@@ -1,0 +1,1048 @@
+{
+  "schema_version": 1,
+  "revision": "0.1.0",
+  "source": "https://github.com/WangxAndy/Camera-Database",
+  "author": "WangxAndy",
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "items": [
+    {
+      "id": "leica-m3",
+      "type": "camera",
+      "brand": "Leica",
+      "model": "Leica M3",
+      "introduced": 1954,
+      "medium": "film",
+      "film": "135",
+      "category": "35 mm rangefinder",
+      "lens": "Summicron 5 cm ƒ/2",
+      "description": "Early chrome body with a double-stroke advance lever and collapsible lens.",
+      "description_zh": "银色早期机身与伸缩式 Summicron 5 cm ƒ/2",
+      "nominal_body_width_mm": 138,
+      "geometry": {
+        "kind": "photo-referenced reconstruction",
+        "source_blender": "5.2.5 LTS",
+        "parts": 589,
+        "triangles": 225614,
+        "xyz_bounds_mm": {
+          "min": [
+            -74.41,
+            -63.045,
+            -0.55
+          ],
+          "max": [
+            74.41,
+            21.963,
+            73.488
+          ],
+          "size": [
+            148.82,
+            85.008,
+            74.038
+          ]
+        }
+      },
+      "revision": "0.1.0",
+      "author": "WangxAndy",
+      "license": "CC-BY-SA-4.0",
+      "references": [
+        {
+          "title": "History",
+          "url": "https://timeline.leica-camera.com/en/years/1954"
+        },
+        {
+          "title": "Dimensions or variant",
+          "url": "https://photoethnography.com/ClassicCameras/LeicaM3.html"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Leica-M3-chrome-Double-Stroke-with-Summicron-2-5cm/A03795"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Leica-M3-chrome-Single-Stroke/A03787"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://commons.wikimedia.org/wiki/File:Leica_M3_camera_with_50mm_F2_lens_by_Pcs34560_20100211.jpg"
+        }
+      ],
+      "assets": [
+        {
+          "role": "source",
+          "path": "cameras/leica-m3/leica-m3.blend",
+          "bytes": 7067809,
+          "sha256": "81fabaf966a916d074f796a826585b4cd7d76234612fc2c337759cf57b133ead",
+          "up_axis": "Z",
+          "unit": "m"
+        },
+        {
+          "role": "exchange",
+          "path": "cameras/leica-m3/leica-m3.glb",
+          "bytes": 12928084,
+          "sha256": "8c51ca9a88c5a9d9e1488a987e67163f73502c58217a0b2d9bc62dcad9787bb3",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "spatial",
+          "path": "cameras/leica-m3/leica-m3.usdz",
+          "bytes": 17248699,
+          "sha256": "774c4e29b411a272b8b572da314665ce45b1db6cfc86189e29b9037708ed9ce3",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "contact",
+          "path": "cameras/leica-m3/contact.png",
+          "bytes": 696184,
+          "sha256": "bbae139f2cc363b3f69c66acade07e8b2c160f9ce1b56d8176870f30ae7ae294",
+          "pixels": [
+            1280,
+            1280
+          ]
+        },
+        {
+          "role": "floor",
+          "path": "cameras/leica-m3/floor.png",
+          "bytes": 72595,
+          "sha256": "991d2805b6d526780d0356458ef621a53fecd06f4d788a2fe42a31c6ef2d03da",
+          "pixels": [
+            800,
+            800
+          ]
+        },
+        {
+          "role": "preview",
+          "path": "cameras/leica-m3/front.jpg",
+          "bytes": 235480,
+          "sha256": "41e0e39069cbddf7e36c2dfc4656542162202c51a59d7c73f4ceb9a5ff182df8",
+          "pixels": [
+            1280,
+            896
+          ],
+          "view": "front",
+          "title": "Front",
+          "title_zh": "正面"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/leica-m3/back.jpg",
+          "bytes": 231702,
+          "sha256": "352f607e88cb299646934f670b937ac965849f2bf604cb3ed068b28c133066ff",
+          "pixels": [
+            1280,
+            896
+          ],
+          "view": "back",
+          "title": "Rear",
+          "title_zh": "背面"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/leica-m3/crown.jpg",
+          "bytes": 159333,
+          "sha256": "d87a4d3d23b6ee0fed7180509390f9b484d74cbaa8c8fc8a36c548415caae3a6",
+          "pixels": [
+            1280,
+            896
+          ],
+          "view": "crown",
+          "title": "Top",
+          "title_zh": "机顶"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/leica-m3/advance.jpg",
+          "bytes": 418645,
+          "sha256": "f5d35c94d8eb38a28c1a3936c48baf3770756b568b83afe2a7d72840ab047981",
+          "pixels": [
+            1600,
+            1000
+          ],
+          "view": "advance",
+          "title": "Double-stroke lever",
+          "title_zh": "双拨过片臂"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/leica-m3/return.jpg",
+          "bytes": 353024,
+          "sha256": "d98d173d97db0762460ee54175a33e9a4132b3b0a87acb1ad4c611277293fccd",
+          "pixels": [
+            1600,
+            1000
+          ],
+          "view": "return",
+          "title": "Rewind knob",
+          "title_zh": "直立倒片钮"
+        }
+      ]
+    },
+    {
+      "id": "rollei-35",
+      "type": "camera",
+      "brand": "Rollei",
+      "model": "Rollei 35",
+      "introduced": 1966,
+      "medium": "film",
+      "film": "135",
+      "category": "35 mm compact",
+      "lens": "Tessar 40 mm ƒ/3.5",
+      "description": "Silver body, left-hand advance lever and twin front dials. The lens is extended.",
+      "description_zh": "银色机身与 Tessar 40 mm ƒ/3.5",
+      "nominal_body_width_mm": 97,
+      "geometry": {
+        "kind": "photo-referenced reconstruction",
+        "source_blender": "5.2.5 LTS",
+        "parts": 397,
+        "triangles": 162029,
+        "xyz_bounds_mm": {
+          "min": [
+            -50.68,
+            -43.089,
+            -0.008
+          ],
+          "max": [
+            48.655,
+            19.169,
+            65.628
+          ],
+          "size": [
+            99.335,
+            62.258,
+            65.636
+          ]
+        }
+      },
+      "revision": "0.1.0",
+      "author": "WangxAndy",
+      "license": "CC-BY-SA-4.0",
+      "references": [
+        {
+          "title": "History",
+          "url": "https://rollei35.rolleigraphy.eu/rollei35numbers.php"
+        },
+        {
+          "title": "Dimensions or variant",
+          "url": "https://www.submin.com/35mm/collection/rollei/cameras/35.htm"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/de/Rollei-35-Rollei-Compur-Gossen-Zeiss/A02204"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Rollei-35-Rollei-Compur-Gossen-Zeiss/A00251"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://vintagecameralab.com/rollei-35/"
+        }
+      ],
+      "assets": [
+        {
+          "role": "source",
+          "path": "cameras/rollei-35/rollei-35.blend",
+          "bytes": 6635456,
+          "sha256": "b55053e32808e84261d4e3a27241ec7d9ee883bbe19fb497b727adf3df75ba6e",
+          "up_axis": "Z",
+          "unit": "m"
+        },
+        {
+          "role": "exchange",
+          "path": "cameras/rollei-35/rollei-35.glb",
+          "bytes": 11021160,
+          "sha256": "e3120273770b43bb00126fa57001786fbbc126c9d1f48bc599c32f3657730544",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "spatial",
+          "path": "cameras/rollei-35/rollei-35.usdz",
+          "bytes": 14319992,
+          "sha256": "adf765a2a1b544fd6eb5162ddbb7db02177fe5d2195cd3e85bdd105e1a82d70f",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "contact",
+          "path": "cameras/rollei-35/contact.png",
+          "bytes": 682322,
+          "sha256": "826e29dcb9483808d4d0d90d8dbad8c235890a5728985f362fcfe33a6fbb376f",
+          "pixels": [
+            1280,
+            1280
+          ]
+        },
+        {
+          "role": "floor",
+          "path": "cameras/rollei-35/floor.png",
+          "bytes": 62360,
+          "sha256": "dd9756ab857cf1762e716fd088e149d60c833aae0a68e59b842c137f58213915",
+          "pixels": [
+            800,
+            800
+          ]
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-35/front.jpg",
+          "bytes": 250195,
+          "sha256": "f094a66df3392a547f317f16ff29202d9b4c710ce4e9570416f9accaef8a91df",
+          "pixels": [
+            1280,
+            896
+          ],
+          "view": "front",
+          "title": "Front",
+          "title_zh": "正面"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-35/back.jpg",
+          "bytes": 258917,
+          "sha256": "9b148d86a3578f9e23fd7b7c75fd98c50cf4d6862f0454257cd7292d9f36bfa2",
+          "pixels": [
+            1280,
+            896
+          ],
+          "view": "back",
+          "title": "Rear",
+          "title_zh": "背面"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-35/crown.jpg",
+          "bytes": 160164,
+          "sha256": "c8ac577c09815eae73c05afc0befcedff066d8478207fe43e260a94e83b3991c",
+          "pixels": [
+            1280,
+            896
+          ],
+          "view": "crown",
+          "title": "Top",
+          "title_zh": "机顶"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-35/advance.jpg",
+          "bytes": 368867,
+          "sha256": "61aae78b9aa0ff8747d4c123196f85bdeef4b3e5a29603de2940e0b65bbb1a5a",
+          "pixels": [
+            1600,
+            1000
+          ],
+          "view": "advance",
+          "title": "Left-hand advance",
+          "title_zh": "左手过片"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-35/return.jpg",
+          "bytes": 361071,
+          "sha256": "978057380ebf9ac0f797a99e5471001e9c1c1a4e9cc25b4b68dc3950ccd58d21",
+          "pixels": [
+            1600,
+            1000
+          ],
+          "view": "return",
+          "title": "Base rewind",
+          "title_zh": "底部回卷"
+        }
+      ]
+    },
+    {
+      "id": "leica-m6",
+      "type": "camera",
+      "brand": "Leica",
+      "model": "Leica M6",
+      "introduced": 1984,
+      "medium": "film",
+      "film": "135",
+      "category": "35 mm rangefinder",
+      "lens": "Summicron-M 50 mm ƒ/2",
+      "description": "Early black classic body with an inclined rewind crank and folding advance lever.",
+      "description_zh": "经典黑色机身与 Summicron-M 50 mm ƒ/2",
+      "nominal_body_width_mm": 138,
+      "geometry": {
+        "kind": "photo-referenced reconstruction",
+        "source_blender": "5.2.5 LTS",
+        "parts": 479,
+        "triangles": 218766,
+        "xyz_bounds_mm": {
+          "min": [
+            -74.07,
+            -58.55,
+            -0.55
+          ],
+          "max": [
+            74.07,
+            21.495,
+            79.325
+          ],
+          "size": [
+            148.14,
+            80.045,
+            79.875
+          ]
+        }
+      },
+      "revision": "0.1.0",
+      "author": "WangxAndy",
+      "license": "CC-BY-SA-4.0",
+      "references": [
+        {
+          "title": "History",
+          "url": "https://www.overgaard.dk/Leica-M6-rangefinder-review-film-rangefinder-camera-and-history.html"
+        },
+        {
+          "title": "Dimensions or variant",
+          "url": "https://www.leitz-auction.com/en/Leica-M6-black-10404-First-Batch/A03422"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Leica-M6-black-10404-outfit/A01128"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Leica-M6-black-10404/A03168"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Leica-M6-black-10404-First-Year/AI-40-40227"
+        }
+      ],
+      "assets": [
+        {
+          "role": "source",
+          "path": "cameras/leica-m6/leica-m6.blend",
+          "bytes": 7767118,
+          "sha256": "dae31a80f7ef859192d39187458880a15b71dae9e80bf0098a5f3320c57bc040",
+          "up_axis": "Z",
+          "unit": "m"
+        },
+        {
+          "role": "exchange",
+          "path": "cameras/leica-m6/leica-m6.glb",
+          "bytes": 13374820,
+          "sha256": "12427024e860ad89c391d809d72232d0951eb1d2591d02c97cf8e97fd7ac15bd",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "spatial",
+          "path": "cameras/leica-m6/leica-m6.usdz",
+          "bytes": 17426471,
+          "sha256": "c9d080188201251d441e0791f7969111ddb51451852f9261f6bbb3ad0eacf407",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "contact",
+          "path": "cameras/leica-m6/contact.png",
+          "bytes": 695824,
+          "sha256": "a8a7828e60a5529f32f5ba694466da02b63b7baa91fce70c3c2e3a9798f64e22",
+          "pixels": [
+            1280,
+            1280
+          ]
+        },
+        {
+          "role": "floor",
+          "path": "cameras/leica-m6/floor.png",
+          "bytes": 72004,
+          "sha256": "17716c47cd24c685e50ea0ba33d9dcedad114ba65e6a3c05157bdff10a10d47e",
+          "pixels": [
+            800,
+            800
+          ]
+        },
+        {
+          "role": "preview",
+          "path": "cameras/leica-m6/front.jpg",
+          "bytes": 217218,
+          "sha256": "3eaa4ebb8044d85ef4d025cb1fab3d04a1547b2fd68d8ebefc6984f7699d0b75",
+          "pixels": [
+            1280,
+            896
+          ],
+          "view": "front",
+          "title": "Front",
+          "title_zh": "正面"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/leica-m6/back.jpg",
+          "bytes": 214247,
+          "sha256": "072d776f16f7a69f97ca8392a80848050cb3dc32a75af3d5d92cd023e80385ea",
+          "pixels": [
+            1280,
+            896
+          ],
+          "view": "back",
+          "title": "Rear",
+          "title_zh": "背面"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/leica-m6/crown.jpg",
+          "bytes": 141521,
+          "sha256": "7bd1ac8981ce57ac6de89f368ded8530a4a65cfb80f5d9a97a024f7f4ea41992",
+          "pixels": [
+            1280,
+            896
+          ],
+          "view": "crown",
+          "title": "Top",
+          "title_zh": "机顶"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/leica-m6/return.jpg",
+          "bytes": 375672,
+          "sha256": "76ef7a36c0e991afda91a0788153f4596b466c63b40b101ab47b356fa6820b60",
+          "pixels": [
+            1600,
+            1000
+          ],
+          "view": "return",
+          "title": "Folding rewind crank",
+          "title_zh": "斜置回卷柄"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/leica-m6/advance.jpg",
+          "bytes": 389356,
+          "sha256": "9554f56bc0762d17f31c70f0c0067e43a8268bdf68ef41a1f1c4dfbc2e6723b1",
+          "pixels": [
+            1600,
+            1000
+          ],
+          "view": "advance",
+          "title": "Film advance",
+          "title_zh": "过片扳手"
+        }
+      ]
+    },
+    {
+      "id": "pentax-645",
+      "type": "camera",
+      "brand": "Pentax",
+      "model": "Pentax 645",
+      "introduced": 1984,
+      "medium": "film",
+      "film": "120",
+      "category": "Medium format SLR",
+      "lens": "SMC Pentax-A 645 75 mm ƒ/2.8",
+      "description": "First-generation body with motor drive, a deep handgrip and a 120 film insert.",
+      "description_zh": "初代 645 与 SMC Pentax-A 645 75 mm ƒ/2.8",
+      "nominal_body_width_mm": 147,
+      "geometry": {
+        "kind": "photo-referenced reconstruction",
+        "source_blender": "5.2.5 LTS",
+        "parts": 417,
+        "triangles": 202446,
+        "xyz_bounds_mm": {
+          "min": [
+            -77.174,
+            -92.632,
+            -1.106
+          ],
+          "max": [
+            75.88,
+            65.733,
+            109.615
+          ],
+          "size": [
+            153.054,
+            158.365,
+            110.721
+          ]
+        }
+      },
+      "revision": "0.1.0",
+      "author": "WangxAndy",
+      "license": "CC-BY-SA-4.0",
+      "references": [
+        {
+          "title": "History",
+          "url": "https://www.ricoh-imaging.co.jp/japan/pentax/pentaxhistory/archives/cameras/pentax_645.html"
+        },
+        {
+          "title": "Dimensions or variant",
+          "url": "https://emulsive.org/reviews/camera-reviews/pentax-camera-reviews/my-journey-with-the-pentax-645"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://commons.wikimedia.org/wiki/File:Pentax645.jpg"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://commons.wikimedia.org/wiki/File:Pentax_645_%2810250849023%29.jpg"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://filmsupply.club/products/pentax-645-with-75mm-f-2-9"
+        }
+      ],
+      "assets": [
+        {
+          "role": "source",
+          "path": "cameras/pentax-645/pentax-645.blend",
+          "bytes": 7060947,
+          "sha256": "56bff5f96bf7f1e659282c9c051d4fd36b694d308c63c1c8298797d6d2232b41",
+          "up_axis": "Z",
+          "unit": "m"
+        },
+        {
+          "role": "exchange",
+          "path": "cameras/pentax-645/pentax-645.glb",
+          "bytes": 12136276,
+          "sha256": "6c899573f7a853b72285fbdc60dae8322e383ccaccf2ae47affa0768880d3e96",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "spatial",
+          "path": "cameras/pentax-645/pentax-645.usdz",
+          "bytes": 15929298,
+          "sha256": "48ed5ecf93a3bb1e5fa0bbe434cb3a087e01f17bf3fbe0151c43734b876cfa8f",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "contact",
+          "path": "cameras/pentax-645/contact.png",
+          "bytes": 688925,
+          "sha256": "5fe112a638933fb64804320989a7ce2599121242dc3a33ccfe7a5f471640e944",
+          "pixels": [
+            1280,
+            1280
+          ]
+        },
+        {
+          "role": "floor",
+          "path": "cameras/pentax-645/floor.png",
+          "bytes": 93880,
+          "sha256": "b88863a5318b49fe2e751472b61e02f38fc75a1632cbcb619f1d635502f2bcd2",
+          "pixels": [
+            800,
+            800
+          ]
+        },
+        {
+          "role": "preview",
+          "path": "cameras/pentax-645/front.jpg",
+          "bytes": 181168,
+          "sha256": "6abaf25c500110e8b9edc83bb705e23eaa2d96e94a051645ae8d193d41d6efb7",
+          "pixels": [
+            1280,
+            896
+          ],
+          "view": "front",
+          "title": "Front",
+          "title_zh": "正面"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/pentax-645/back.jpg",
+          "bytes": 197590,
+          "sha256": "0dc004e1672a8df4748c52ba02e1a02c4d29450256519fb76a7f9eff195d701c",
+          "pixels": [
+            1280,
+            896
+          ],
+          "view": "back",
+          "title": "Rear",
+          "title_zh": "背面"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/pentax-645/crown.jpg",
+          "bytes": 135440,
+          "sha256": "b277600b6c837236ce97b3c763effc378cec3c41aadfbcfc47cec99a799da5ae",
+          "pixels": [
+            1280,
+            896
+          ],
+          "view": "crown",
+          "title": "Top",
+          "title_zh": "机顶"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/pentax-645/advance.jpg",
+          "bytes": 364372,
+          "sha256": "fda088ad7b452b7a2b57c91fd6563c54499bbc71f03e4b2dd55d768ad3c96963",
+          "pixels": [
+            1600,
+            1000
+          ],
+          "view": "advance",
+          "title": "Shutter release",
+          "title_zh": "握柄快门"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/pentax-645/holder.jpg",
+          "bytes": 350214,
+          "sha256": "0aee353d0deef4a4bdb48dcc73b58b435d5ee95fcb52e45087af927c72277630",
+          "pixels": [
+            1600,
+            1000
+          ],
+          "view": "holder",
+          "title": "Film insert lock",
+          "title_zh": "片盒锁"
+        }
+      ]
+    },
+    {
+      "id": "nikon-35ti",
+      "type": "camera",
+      "brand": "Nikon",
+      "model": "Nikon 35Ti",
+      "introduced": 1993,
+      "medium": "film",
+      "film": "135",
+      "category": "35 mm autofocus compact",
+      "lens": "Nikkor 35 mm ƒ/2.8",
+      "description": "Titanium finish and a four-hand instrument cluster. The indicators are static.",
+      "description_zh": "银色钛金属外观与 Nikkor 35 mm ƒ/2.8",
+      "nominal_body_width_mm": 118,
+      "geometry": {
+        "kind": "photo-referenced reconstruction",
+        "source_blender": "5.2.5 LTS",
+        "parts": 457,
+        "triangles": 125483,
+        "xyz_bounds_mm": {
+          "min": [
+            -60.765,
+            -29.315,
+            -0.065
+          ],
+          "max": [
+            60.452,
+            19.934,
+            66.056
+          ],
+          "size": [
+            121.216,
+            49.249,
+            66.122
+          ]
+        }
+      },
+      "revision": "0.1.0",
+      "author": "WangxAndy",
+      "license": "CC-BY-SA-4.0",
+      "references": [
+        {
+          "title": "History",
+          "url": "https://imaging.nikon.com/imaging/information/products_history/1990/"
+        },
+        {
+          "title": "Dimensions or variant",
+          "url": "https://www.mir.com.my/rb/photography/companies/nikon/htmls/models/compact-images/Nikon35Ti28Ti/Html/spec28Ti35TiQD.htm"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://commons.wikimedia.org/wiki/File:Nikon_35Ti_%289565482860%29.jpg"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://commons.wikimedia.org/wiki/File:Nikon_35Ti_top_view_20100506.jpg"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://phillipreeve.net/blog/analogue-adventures-part-43-nikon-35ti/"
+        }
+      ],
+      "assets": [
+        {
+          "role": "source",
+          "path": "cameras/nikon-35ti/nikon-35ti.blend",
+          "bytes": 6698663,
+          "sha256": "2dc3350d66c505b188b696727307ac21356f1e96b9c5f2de2c0548cd44a86805",
+          "up_axis": "Z",
+          "unit": "m"
+        },
+        {
+          "role": "exchange",
+          "path": "cameras/nikon-35ti/nikon-35ti.glb",
+          "bytes": 9363856,
+          "sha256": "589ede7176f2059add35518fb540ad908f15c0de69e847134b0cfe02ad67883b",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "spatial",
+          "path": "cameras/nikon-35ti/nikon-35ti.usdz",
+          "bytes": 11883524,
+          "sha256": "c30459d240639b6af13ee60ffcb796dc562b96826c9848a6af214acd735855fc",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "contact",
+          "path": "cameras/nikon-35ti/contact.png",
+          "bytes": 616627,
+          "sha256": "fc93427a04e2375ade1d6b3ca7eed8b006dd28d25a2213e88db6a1591e975d61",
+          "pixels": [
+            1280,
+            1280
+          ]
+        },
+        {
+          "role": "floor",
+          "path": "cameras/nikon-35ti/floor.png",
+          "bytes": 63672,
+          "sha256": "0e325ac08ec548f85331651223a6457f5c84f4ac05b6880bf67e456f6f4f5b57",
+          "pixels": [
+            800,
+            800
+          ]
+        },
+        {
+          "role": "preview",
+          "path": "cameras/nikon-35ti/front.jpg",
+          "bytes": 264922,
+          "sha256": "49caa71ddb5659311a0114d95f2df222df682a7e9e9e19426b5ceadd7ff54420",
+          "pixels": [
+            1280,
+            896
+          ],
+          "view": "front",
+          "title": "Front",
+          "title_zh": "正面"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/nikon-35ti/back.jpg",
+          "bytes": 253395,
+          "sha256": "1b07c95e1042b9f0899153cba02f39cf59baf4b18e23faaee09265231a449080",
+          "pixels": [
+            1280,
+            896
+          ],
+          "view": "back",
+          "title": "Rear",
+          "title_zh": "背面"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/nikon-35ti/crown.jpg",
+          "bytes": 165860,
+          "sha256": "93808ee6c523150448c2cb813e770bf5595bae5f2f57218cc056952990f03ad9",
+          "pixels": [
+            1280,
+            896
+          ],
+          "view": "crown",
+          "title": "Top",
+          "title_zh": "机顶"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/nikon-35ti/register.jpg",
+          "bytes": 476039,
+          "sha256": "32cef31a782212060ba490b914e8192e0ad3f553b7ccd640ea8c6cb4a01c2f9e",
+          "pixels": [
+            1600,
+            1000
+          ],
+          "view": "register",
+          "title": "Four-hand display",
+          "title_zh": "四针表盘"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/nikon-35ti/advance.jpg",
+          "bytes": 429235,
+          "sha256": "b869efd9e8e39e4d9b6d5546c51fbf45da393d3c1b8df6d404aee22b2a3ffd33",
+          "pixels": [
+            1600,
+            1000
+          ],
+          "view": "advance",
+          "title": "Mode switch",
+          "title_zh": "模式环"
+        }
+      ]
+    },
+    {
+      "id": "hasselblad-xpan",
+      "type": "camera",
+      "brand": "Hasselblad",
+      "model": "Hasselblad XPan",
+      "introduced": 1998,
+      "medium": "film",
+      "film": "135",
+      "category": "Dual-format rangefinder",
+      "lens": "45 mm ƒ/4",
+      "description": "First-generation body with 24 × 36 and 24 × 65 mm formats. Both strap slots are open.",
+      "description_zh": "初代黑色宽幅机身与 45 mm ƒ/4",
+      "nominal_body_width_mm": 166,
+      "geometry": {
+        "kind": "photo-referenced reconstruction",
+        "source_blender": "5.2.5 LTS",
+        "parts": 431,
+        "triangles": 180575,
+        "xyz_bounds_mm": {
+          "min": [
+            -87.754,
+            -69.614,
+            -0.356
+          ],
+          "max": [
+            87.319,
+            23.82,
+            81.908
+          ],
+          "size": [
+            175.073,
+            93.434,
+            82.264
+          ]
+        }
+      },
+      "revision": "0.1.0",
+      "author": "WangxAndy",
+      "license": "CC-BY-SA-4.0",
+      "references": [
+        {
+          "title": "History",
+          "url": "https://www.hasselblad.com/about/history/xpan/"
+        },
+        {
+          "title": "Dimensions or variant",
+          "url": "https://www.manualslib.com/guide/3613315/hasselblad-xpan-manual.html"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Hasselblad-Xpan-45mm/A03984"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://mikeeckman.com/2020/02/hasselblad-xpan-1998/"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.profilmdirect.co.uk/hasselblad-xpan-35mm-rangefinder-film-camera-body-and-45mm-f4-lens-5185-p.asp"
+        }
+      ],
+      "assets": [
+        {
+          "role": "source",
+          "path": "cameras/hasselblad-xpan/hasselblad-xpan.blend",
+          "bytes": 6956235,
+          "sha256": "ecb881276aae2e109abfd3a1001f13cff1a7114d035735e7b31ae8d83c931c7c",
+          "up_axis": "Z",
+          "unit": "m"
+        },
+        {
+          "role": "exchange",
+          "path": "cameras/hasselblad-xpan/hasselblad-xpan.glb",
+          "bytes": 11260624,
+          "sha256": "d17457265c65e03ba8ff0e7551553ab25fa0f7a897d5463fb8c60f454ba2c155",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "spatial",
+          "path": "cameras/hasselblad-xpan/hasselblad-xpan.usdz",
+          "bytes": 14809502,
+          "sha256": "3c5a1569107105ff8034da29b5f9281724f0fd1ccff639dd93a11e450dfcd07b",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "contact",
+          "path": "cameras/hasselblad-xpan/contact.png",
+          "bytes": 716253,
+          "sha256": "669252922f696d7fa91ed31c10edbabfd7dbeee7940f4fbcc9d9863dc0ad4904",
+          "pixels": [
+            1280,
+            1280
+          ]
+        },
+        {
+          "role": "floor",
+          "path": "cameras/hasselblad-xpan/floor.png",
+          "bytes": 81455,
+          "sha256": "3bcdbce7af91cdc2fb1b70550490ec12ea702ec5582f06e8b5c86338ca6d366d",
+          "pixels": [
+            800,
+            800
+          ]
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-xpan/front.jpg",
+          "bytes": 185152,
+          "sha256": "85f99fd1e642fe0abdc635ed2e592ea0991baff834b249546241999318dd9330",
+          "pixels": [
+            1280,
+            896
+          ],
+          "view": "front",
+          "title": "Front",
+          "title_zh": "正面"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-xpan/back.jpg",
+          "bytes": 138428,
+          "sha256": "3740731a7a20dcbb376b8b90345a7f8f97b7bc1e768b9baf871324345e571c32",
+          "pixels": [
+            1280,
+            896
+          ],
+          "view": "back",
+          "title": "Rear",
+          "title_zh": "背面"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-xpan/crown.jpg",
+          "bytes": 148426,
+          "sha256": "32914cfead1259ad13527d70de8e590180a4de21cbcb4a96bce8d0eb12d792fc",
+          "pixels": [
+            1280,
+            896
+          ],
+          "view": "crown",
+          "title": "Top",
+          "title_zh": "机顶"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-xpan/grip.jpg",
+          "bytes": 220668,
+          "sha256": "5d5c4e683bf5c26857383c74515cc7df1c063e91696c3adcd17997fc136078df",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "grip",
+          "title": "Curved grip lug",
+          "title_zh": "握把侧弧形耳"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-xpan/socket.jpg",
+          "bytes": 236176,
+          "sha256": "17ec822a4a73cc56125577b635e15eae63660f2ff78e2af6a5da42aea612cfe8",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "socket",
+          "title": "Straight lug and screw",
+          "title_zh": "直孔与螺钉"
+        }
+      ]
+    }
+  ]
+}

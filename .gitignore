@@ -1,0 +1,5 @@
+.DS_Store
+*.blend[0-9]*
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm

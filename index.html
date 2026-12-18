@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: file:; style-src 'unsafe-inline'; object-src 'none'; base-uri 'none'">
+<title>Camera Database · 相机模型库</title>
+<style>
+:root{--paper:#f4f1e9;--ink:#242825;--sub:#555953;--line:#c5c4b9;--rust:#8c3922;--mono:ui-monospace,SFMono-Regular,Consolas,monospace;--serif:Baskerville,Georgia,"Songti SC",serif}
+*{box-sizing:border-box}body{background:var(--paper);color:var(--ink);padding:0 clamp(18px,4.4vw,82px);margin:auto;max-width:1780px;font:16px/1.55 system-ui,sans-serif}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.26em}a:hover,summary:hover{color:var(--rust)}h1,h2,p{margin:0}
+header{border-bottom:1px solid var(--ink);padding:32px 0 24px;margin-bottom:22px}
+.top,.intro,.bar,footer{display:flex;align-items:center;justify-content:space-between;gap:.7em;flex-wrap:wrap}
+.top,.bar,.lens,.downloads,footer,.intro nav,.plate span{font:12px/1.5 var(--mono)}
+.top{letter-spacing:.08em;text-transform:uppercase;border-bottom:3px double var(--ink);padding-bottom:10px}
+.top strong{font:600 14px system-ui;letter-spacing:.16em}.intro{align-items:baseline;margin-top:23px}
+h1{font:normal clamp(36px,6.5vw,110px)/1 var(--serif);letter-spacing:-.044em}
+.intro nav,footer nav{display:flex;gap:16px;flex-wrap:wrap}
+header p{margin-top:14px;font-size:14px;color:var(--sub)}
+main{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px clamp(26px,2.7vw,54px);align-items:start}
+article{min-width:0}.bar{margin:0 0 8px;color:var(--sub);gap:.3em}.bar span:first-child{color:var(--rust);font-weight:600}
+.gallery{display:grid;grid-template-columns:repeat(5,1fr);grid-template-rows:auto auto;gap:7px;position:relative}
+.gallery input{height:1px;width:1px;position:absolute;opacity:0;margin:0}
+.gallery label{grid-row:2;cursor:pointer;transition:opacity .12s;opacity:.67;min-width:0}
+.gallery label img{display:block;width:100%;height:auto;aspect-ratio:10/7;object-fit:cover}
+.gallery label:hover,.gallery input:focus-visible+label,.gallery input:checked+label{opacity:1}
+.gallery input:checked+label{outline:2px solid var(--rust);outline-offset:2px}
+.gallery input:focus-visible+label,summary:focus-visible,a:focus-visible{outline:3px solid #2b6584;outline-offset:2px}
+.plate{grid-area:1/1/2/6;display:none;position:relative;aspect-ratio:10/7;overflow:hidden}
+.gallery input:checked+label+.plate{display:block}.plate img{display:block;width:100%;height:100%;object-fit:cover}
+.plate span{position:absolute;bottom:8px;left:8px;color:#fff;background:#171a17cf;padding:4px 9px;font-size:11px}
+h2{font:normal clamp(30px,3vw,49px)/1.08 var(--serif);letter-spacing:-.04em;margin:20px 0 7px}
+.lens{color:var(--sub);font-size:13px;min-height:22px}
+.downloads{margin-top:16px;display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid var(--line)}
+.downloads a{text-align:center;padding:10px 0;text-decoration:none;font-weight:600}
+.downloads a+a{border-left:1px solid var(--line)}.downloads a:hover{color:var(--paper);background:#263e36}
+small{font-weight:400;font-size:11px;opacity:.86;white-space:nowrap}
+summary{cursor:pointer;padding:12px 0;font-size:13px}summary span{font:12px var(--mono);color:var(--sub);margin-left:.55em}
+details p,.credits{margin:5px 0 10px;font-size:14px;color:var(--sub)}.credits{display:flex;flex-wrap:wrap;gap:5px 15px}
+footer{border-top:1px solid var(--ink);margin-top:44px;padding:24px 0 46px;line-height:1.8}
+footer p{max-width:65ch}
+@media(max-width:1120px){main{grid-template-columns:repeat(2,minmax(0,1fr))}.downloads small{display:block}}
+@media(max-width:740px){main{grid-template-columns:minmax(0,1fr);gap:32px}header{padding-top:20px}.top,.bar{font-size:11px}.top strong{font-size:12px}h1{font-size:clamp(33px,10.1vw,69px)}.intro nav{margin-top:8px}h2{font-size:36px}.gallery{gap:6px}}
+@media print{main{grid-template-columns:1fr 1fr}article{break-inside:avoid}details,.downloads{display:none}}
+</style></head><body>
+<header>
+<div class="top"><strong>相机模型库</strong><span>1954 – 1998　/　Film cameras</span></div>
+<div class="intro"><h1 lang="en">Camera Database</h1><nav aria-label="数据下载">
+<a href="catalog.json" download>JSON ↓</a><a href="catalog.csv" download>CSV ↓</a>
+<a href="catalog.sqlite3" download>SQLite ↓</a></nav></div>
+<p>六台胶片相机，三十幅模型渲染图。选择缩略图切换视角，点击大图查看细节。</p>
+</header>
+<main><article id="leica-m3">
+<div class="bar"><span>№ 01　/　1954</span><span>35 mm rangefinder</span></div>
+<div class="gallery" role="group" aria-label="Leica M3 views"><input type="radio" name="leica-m3" id="leica-m3-1" checked aria-label="Leica M3 · 正面 / Front">
+<label for="leica-m3-1" title="Leica M3 · 正面 / Front"><img src="cameras/leica-m3/front.jpg" alt="" width="100" height="70"></label>
+<a class="plate" href="cameras/leica-m3/front.jpg" aria-label="Leica M3 · 正面 / Front">
+<img src="cameras/leica-m3/front.jpg" alt="Leica M3 · 正面 / Front" width="1280" height="896">
+<span>1 / 5　正面 · Front</span></a><input type="radio" name="leica-m3" id="leica-m3-2" aria-label="Leica M3 · 背面 / Rear">
+<label for="leica-m3-2" title="Leica M3 · 背面 / Rear"><img src="cameras/leica-m3/back.jpg" alt="" width="100" height="70"></label>
+<a class="plate" href="cameras/leica-m3/back.jpg" aria-label="Leica M3 · 背面 / Rear">
+<img src="cameras/leica-m3/back.jpg" alt="Leica M3 · 背面 / Rear" width="1280" height="896">
+<span>2 / 5　背面 · Rear</span></a><input type="radio" name="leica-m3" id="leica-m3-3" aria-label="Leica M3 · 机顶 / Top">
+<label for="leica-m3-3" title="Leica M3 · 机顶 / Top"><img src="cameras/leica-m3/crown.jpg" alt="" width="100" height="70"></label>
+<a class="plate" href="cameras/leica-m3/crown.jpg" aria-label="Leica M3 · 机顶 / Top">
+<img src="cameras/leica-m3/crown.jpg" alt="Leica M3 · 机顶 / Top" width="1280" height="896">
+<span>3 / 5　机顶 · Top</span></a><input type="radio" name="leica-m3" id="leica-m3-4" aria-label="Leica M3 · 双拨过片臂 / Double-stroke lever">
+<label for="leica-m3-4" title="Leica M3 · 双拨过片臂 / Double-stroke lever"><img src="cameras/leica-m3/advance.jpg" alt="" width="100" height="70"></label>
+<a class="plate" href="cameras/leica-m3/advance.jpg" aria-label="Leica M3 · 双拨过片臂 / Double-stroke lever">
+<img src="cameras/leica-m3/advance.jpg" alt="Leica M3 · 双拨过片臂 / Double-stroke lever" width="1600" height="1000">
+<span>4 / 5　双拨过片臂 · Double-stroke lever</span></a><input type="radio" name="leica-m3" id="leica-m3-5" aria-label="Leica M3 · 直立倒片钮 / Rewind knob">
+<label for="leica-m3-5" title="Leica M3 · 直立倒片钮 / Rewind knob"><img src="cameras/leica-m3/return.jpg" alt="" width="100" height="70"></label>
+<a class="plate" href="cameras/leica-m3/return.jpg" aria-label="Leica M3 · 直立倒片钮 / Rewind knob">
+<img src="cameras/leica-m3/return.jpg" alt="Leica M3 · 直立倒片钮 / Rewind knob" width="1600" height="1000">
+<span>5 / 5　直立倒片钮 · Rewind knob</span></a></div>
+<h2>Leica M3</h2>
+<div class="lens">Summicron 5 cm ƒ/2</div>
+<div class="downloads"><a href="cameras/leica-m3/leica-m3.blend" download aria-label="Leica M3 BLEND">BLEND <small>6.7 MiB</small></a><a href="cameras/leica-m3/leica-m3.glb" download aria-label="Leica M3 GLB">GLB <small>12.3 MiB</small></a><a href="cameras/leica-m3/leica-m3.usdz" download aria-label="Leica M3 USDZ">USDZ <small>16.4 MiB</small></a></div>
+<details><summary>模型信息与出处 <span>Details &amp; sources</span></summary>
+<p>银色早期机身与伸缩式 Summicron 5 cm ƒ/2</p><p lang="en">Early chrome body with a double-stroke advance lever and collapsible lens.</p>
+<p>148.8 × 85.0 × 74.0 mm　·　225,614 triangles</p>
+<nav class="credits" aria-label="Leica M3 sources"><a href="https://timeline.leica-camera.com/en/years/1954" rel="noreferrer">timeline.leica-camera.com</a><a href="https://photoethnography.com/ClassicCameras/LeicaM3.html" rel="noreferrer">photoethnography.com</a><a href="https://www.leitz-auction.com/en/Leica-M3-chrome-Double-Stroke-with-Summicron-2-5cm/A03795" rel="noreferrer">leitz-auction.com</a><a href="https://www.leitz-auction.com/en/Leica-M3-chrome-Single-Stroke/A03787" rel="noreferrer">leitz-auction.com</a><a href="https://commons.wikimedia.org/wiki/File:Leica_M3_camera_with_50mm_F2_lens_by_Pcs34560_20100211.jpg" rel="noreferrer">commons.wikimedia.org</a></nav>
+<nav class="credits"><a download href="cameras/leica-m3/contact.png">机身遮蔽 · UV1</a>
+<a download href="cameras/leica-m3/floor.png">台面阴影 · 400 mm</a></nav>
+</details></article>
+<article id="rollei-35">
+<div class="bar"><span>№ 02　/　1966</span><span>35 mm compact</span></div>
+<div class="gallery" role="group" aria-label="Rollei 35 views"><input type="radio" name="rollei-35" id="rollei-35-1" checked aria-label="Rollei 35 · 正面 / Front">
+<label for="rollei-35-1" title="Rollei 35 · 正面 / Front"><img src="cameras/rollei-35/front.jpg" alt="" width="100" height="70"></label>
+<a class="plate" href="cameras/rollei-35/front.jpg" aria-label="Rollei 35 · 正面 / Front">
+<img src="cameras/rollei-35/front.jpg" alt="Rollei 35 · 正面 / Front" width="1280" height="896">
+<span>1 / 5　正面 · Front</span></a><input type="radio" name="rollei-35" id="rollei-35-2" aria-label="Rollei 35 · 背面 / Rear">
+<label for="rollei-35-2" title="Rollei 35 · 背面 / Rear"><img src="cameras/rollei-35/back.jpg" alt="" width="100" height="70"></label>
+<a class="plate" href="cameras/rollei-35/back.jpg" aria-label="Rollei 35 · 背面 / Rear">
+<img src="cameras/rollei-35/back.jpg" alt="Rollei 35 · 背面 / Rear" width="1280" height="896">
+<span>2 / 5　背面 · Rear</span></a><input type="radio" name="rollei-35" id="rollei-35-3" aria-label="Rollei 35 · 机顶 / Top">
+<label for="rollei-35-3" title="Rollei 35 · 机顶 / Top"><img src="cameras/rollei-35/crown.jpg" alt="" width="100" height="70"></label>
+<a class="plate" href="cameras/rollei-35/crown.jpg" aria-label="Rollei 35 · 机顶 / Top">
+<img src="cameras/rollei-35/crown.jpg" alt="Rollei 35 · 机顶 / Top" width="1280" height="896">
+<span>3 / 5　机顶 · Top</span></a><input type="radio" name="rollei-35" id="rollei-35-4" aria-label="Rollei 35 · 左手过片 / Left-hand advance">
+<label for="rollei-35-4" title="Rollei 35 · 左手过片 / Left-hand advance"><img src="cameras/rollei-35/advance.jpg" alt="" width="100" height="70"></label>
+<a class="plate" href="cameras/rollei-35/advance.jpg" aria-label="Rollei 35 · 左手过片 / Left-hand advance">
+<img src="cameras/rollei-35/advance.jpg" alt="Rollei 35 · 左手过片 / Left-hand advance" width="1600" height="1000">
+<span>4 / 5　左手过片 · Left-hand advance</span></a><input type="radio" name="rollei-35" id="rollei-35-5" aria-label="Rollei 35 · 底部回卷 / Base rewind">
+<label for="rollei-35-5" title="Rollei 35 · 底部回卷 / Base rewind"><img src="cameras/rollei-35/return.jpg" alt="" width="100" height="70"></label>
+<a class="plate" href="cameras/rollei-35/return.jpg" aria-label="Rollei 35 · 底部回卷 / Base rewind">
+<img src="cameras/rollei-35/return.jpg" alt="Rollei 35 · 底部回卷 / Base rewind" width="1600" height="1000">
+<span>5 / 5　底部回卷 · Base rewind</span></a></div>
+<h2>Rollei 35</h2>
+<div class="lens">Tessar 40 mm ƒ/3.5</div>
+<div class="downloads"><a href="cameras/rollei-35/rollei-35.blend" download aria-label="Rollei 35 BLEND">BLEND <small>6.3 MiB</small></a><a href="cameras/rollei-35/rollei-35.glb" download aria-label="Rollei 35 GLB">GLB <small>10.5 MiB</small></a><a href="cameras/rollei-35/rollei-35.usdz" download aria-label="Rollei 35 USDZ">USDZ <small>13.7 MiB</small></a></div>
+<details><summary>模型信息与出处 <span>Details &amp; sources</span></summary>
+<p>银色机身与 Tessar 40 mm ƒ/3.5</p><p lang="en">Silver body, left-hand advance lever and twin front dials. The lens is extended.</p>
+<p>99.3 × 62.3 × 65.6 mm　·　162,029 triangles</p>
+<nav class="credits" aria-label="Rollei 35 sources"><a href="https://rollei35.rolleigraphy.eu/rollei35numbers.php" rel="noreferrer">rollei35.rolleigraphy.eu</a><a href="https://www.submin.com/35mm/collection/rollei/cameras/35.htm" rel="noreferrer">submin.com</a><a href="https://www.leitz-auction.com/de/Rollei-35-Rollei-Compur-Gossen-Zeiss/A02204" rel="noreferrer">leitz-auction.com</a><a href="https://www.leitz-auction.com/en/Rollei-35-Rollei-Compur-Gossen-Zeiss/A00251" rel="noreferrer">leitz-auction.com</a><a href="https://vintagecameralab.com/rollei-35/" rel="noreferrer">vintagecameralab.com</a></nav>
+<nav class="credits"><a download href="cameras/rollei-35/contact.png">机身遮蔽 · UV1</a>
+<a download href="cameras/rollei-35/floor.png">台面阴影 · 400 mm</a></nav>
+</details></article>
+<article id="leica-m6">
+<div class="bar"><span>№ 03　/　1984</span><span>35 mm rangefinder</span></div>
+<div class="gallery" role="group" aria-label="Leica M6 views"><input type="radio" name="leica-m6" id="leica-m6-1" checked aria-label="Leica M6 · 正面 / Front">
+<label for="leica-m6-1" title="Leica M6 · 正面 / Front"><img src="cameras/leica-m6/front.jpg" alt="" width="100" height="70"></label>
+<a class="plate" href="cameras/leica-m6/front.jpg" aria-label="Leica M6 · 正面 / Front">
+<img src="cameras/leica-m6/front.jpg" alt="Leica M6 · 正面 / Front" width="1280" height="896">
+<span>1 / 5　正面 · Front</span></a><input type="radio" name="leica-m6" id="leica-m6-2" aria-label="Leica M6 · 背面 / Rear">
+<label for="leica-m6-2" title="Leica M6 · 背面 / Rear"><img src="cameras/leica-m6/back.jpg" alt="" width="100" height="70"></label>
+<a class="plate" href="cameras/leica-m6/back.jpg" aria-label="Leica M6 · 背面 / Rear">
+<img src="cameras/leica-m6/back.jpg" alt="Leica M6 · 背面 / Rear" width="1280" height="896">
+<span>2 / 5　背面 · Rear</span></a><input type="radio" name="leica-m6" id="leica-m6-3" aria-label="Leica M6 · 机顶 / Top">
+<label for="leica-m6-3" title="Leica M6 · 机顶 / Top"><img src="cameras/leica-m6/crown.jpg" alt="" width="100" height="70"></label>
+<a class="plate" href="cameras/leica-m6/crown.jpg" aria-label="Leica M6 · 机顶 / Top">
+<img src="cameras/leica-m6/crown.jpg" alt="Leica M6 · 机顶 / Top" width="1280" height="896">
+<span>3 / 5　机顶 · Top</span></a><input type="radio" name="leica-m6" id="leica-m6-4" aria-label="Leica M6 · 斜置回卷柄 / Folding rewind crank">
+<label for="leica-m6-4" title="Leica M6 · 斜置回卷柄 / Folding rewind crank"><img src="cameras/leica-m6/return.jpg" alt="" width="100" height="70"></label>
+<a class="plate" href="cameras/leica-m6/return.jpg" aria-label="Leica M6 · 斜置回卷柄 / Folding rewind crank">
+<img src="cameras/leica-m6/return.jpg" alt="Leica M6 · 斜置回卷柄 / Folding rewind crank" width="1600" height="1000">
+<span>4 / 5　斜置回卷柄 · Folding rewind crank</span></a><input type="radio" name="leica-m6" id="leica-m6-5" aria-label="Leica M6 · 过片扳手 / Film advance">
+<label for="leica-m6-5" title="Leica M6 · 过片扳手 / Film advance"><img src="cameras/leica-m6/advance.jpg" alt="" width="100" height="70"></label>
+<a class="plate" href="cameras/leica-m6/advance.jpg" aria-label="Leica M6 · 过片扳手 / Film advance">
+<img src="cameras/leica-m6/advance.jpg" alt="Leica M6 · 过片扳手 / Film advance" width="1600" height="1000">
+<span>5 / 5　过片扳手 · Film advance</span></a></div>
+<h2>Leica M6</h2>
+<div class="lens">Summicron-M 50 mm ƒ/2</div>
+<div class="downloads"><a href="cameras/leica-m6/leica-m6.blend" download aria-label="Leica M6 BLEND">BLEND <small>7.4 MiB</small></a><a href="cameras/leica-m6/leica-m6.glb" download aria-label="Leica M6 GLB">GLB <small>12.8 MiB</small></a><a href="cameras/leica-m6/leica-m6.usdz" download aria-label="Leica M6 USDZ">USDZ <small>16.6 MiB</small></a></div>
+<details><summary>模型信息与出处 <span>Details &amp; sources</span></summary>
+<p>经典黑色机身与 Summicron-M 50 mm ƒ/2</p><p lang="en">Early black classic body with an inclined rewind crank and folding advance lever.</p>
+<p>148.1 × 80.0 × 79.9 mm　·　218,766 triangles</p>
+<nav class="credits" aria-label="Leica M6 sources"><a href="https://www.overgaard.dk/Leica-M6-rangefinder-review-film-rangefinder-camera-and-history.html" rel="noreferrer">overgaard.dk</a><a href="https://www.leitz-auction.com/en/Leica-M6-black-10404-First-Batch/A03422" rel="noreferrer">leitz-auction.com</a><a href="https://www.leitz-auction.com/en/Leica-M6-black-10404-outfit/A01128" rel="noreferrer">leitz-auction.com</a><a href="https://www.leitz-auction.com/en/Leica-M6-black-10404/A03168" rel="noreferrer">leitz-auction.com</a><a href="https://www.leitz-auction.com/en/Leica-M6-black-10404-First-Year/AI-40-40227" rel="noreferrer">leitz-auction.com</a></nav>
+<nav class="credits"><a download href="cameras/leica-m6/contact.png">机身遮蔽 · UV1</a>
+<a download href="cameras/leica-m6/floor.png">台面阴影 · 400 mm</a></nav>
+</details></article>
+<article id="pentax-645">
+<div class="bar"><span>№ 04　/　1984</span><span>Medium format SLR</span></div>
+<div class="gallery" role="group" aria-label="Pentax 645 views"><input type="radio" name="pentax-645" id="pentax-645-1" checked aria-label="Pentax 645 · 正面 / Front">
+<label for="pentax-645-1" title="Pentax 645 · 正面 / Front"><img src="cameras/pentax-645/front.jpg" alt="" width="100" height="70"></label>
+<a class="plate" href="cameras/pentax-645/front.jpg" aria-label="Pentax 645 · 正面 / Front">
+<img src="cameras/pentax-645/front.jpg" alt="Pentax 645 · 正面 / Front" width="1280" height="896">
+<span>1 / 5　正面 · Front</span></a><input type="radio" name="pentax-645" id="pentax-645-2" aria-label="Pentax 645 · 背面 / Rear">
+<label for="pentax-645-2" title="Pentax 645 · 背面 / Rear"><img src="cameras/pentax-645/back.jpg" alt="" width="100" height="70"></label>
+<a class="plate" href="cameras/pentax-645/back.jpg" aria-label="Pentax 645 · 背面 / Rear">
+<img src="cameras/pentax-645/back.jpg" alt="Pentax 645 · 背面 / Rear" width="1280" height="896">
+<span>2 / 5　背面 · Rear</span></a><input type="radio" name="pentax-645" id="pentax-645-3" aria-label="Pentax 645 · 机顶 / Top">
+<label for="pentax-645-3" title="Pentax 645 · 机顶 / Top"><img src="cameras/pentax-645/crown.jpg" alt="" width="100" height="70"></label>
+<a class="plate" href="cameras/pentax-645/crown.jpg" aria-label="Pentax 645 · 机顶 / Top">
+<img src="cameras/pentax-645/crown.jpg" alt="Pentax 645 · 机顶 / Top" width="1280" height="896">
+<span>3 / 5　机顶 · Top</span></a><input type="radio" name="pentax-645" id="pentax-645-4" aria-label="Pentax 645 · 握柄快门 / Shutter release">
+<label for="pentax-645-4" title="Pentax 645 · 握柄快门 / Shutter release"><img src="cameras/pentax-645/advance.jpg" alt="" width="100" height="70"></label>
+<a class="plate" href="cameras/pentax-645/advance.jpg" aria-label="Pentax 645 · 握柄快门 / Shutter release">
+<img src="cameras/pentax-645/advance.jpg" alt="Pentax 645 · 握柄快门 / Shutter release" width="1600" height="1000">
+<span>4 / 5　握柄快门 · Shutter release</span></a><input type="radio" name="pentax-645" id="pentax-645-5" aria-label="Pentax 645 · 片盒锁 / Film insert lock">
+<label for="pentax-645-5" title="Pentax 645 · 片盒锁 / Film insert lock"><img src="cameras/pentax-645/holder.jpg" alt="" width="100" height="70"></label>
+<a class="plate" href="cameras/pentax-645/holder.jpg" aria-label="Pentax 645 · 片盒锁 / Film insert lock">
+<img src="cameras/pentax-645/holder.jpg" alt="Pentax 645 · 片盒锁 / Film insert lock" width="1600" height="1000">
+<span>5 / 5　片盒锁 · Film insert lock</span></a></div>
+<h2>Pentax 645</h2>
+<div class="lens">SMC Pentax-A 645 75 mm ƒ/2.8</div>
+<div class="downloads"><a href="cameras/pentax-645/pentax-645.blend" download aria-label="Pentax 645 BLEND">BLEND <small>6.7 MiB</small></a><a href="cameras/pentax-645/pentax-645.glb" download aria-label="Pentax 645 GLB">GLB <small>11.6 MiB</small></a><a href="cameras/pentax-645/pentax-645.usdz" download aria-label="Pentax 645 USDZ">USDZ <small>15.2 MiB</small></a></div>
+<details><summary>模型信息与出处 <span>Details &amp; sources</span></summary>
+<p>初代 645 与 SMC Pentax-A 645 75 mm ƒ/2.8</p><p lang="en">First-generation body with motor drive, a deep handgrip and a 120 film insert.</p>
+<p>153.1 × 158.4 × 110.7 mm　·　202,446 triangles</p>
+<nav class="credits" aria-label="Pentax 645 sources"><a href="https://www.ricoh-imaging.co.jp/japan/pentax/pentaxhistory/archives/cameras/pentax_645.html" rel="noreferrer">ricoh-imaging.co.jp</a><a href="https://emulsive.org/reviews/camera-reviews/pentax-camera-reviews/my-journey-with-the-pentax-645" rel="noreferrer">emulsive.org</a><a href="https://commons.wikimedia.org/wiki/File:Pentax645.jpg" rel="noreferrer">commons.wikimedia.org</a><a href="https://commons.wikimedia.org/wiki/File:Pentax_645_%2810250849023%29.jpg" rel="noreferrer">commons.wikimedia.org</a><a href="https://filmsupply.club/products/pentax-645-with-75mm-f-2-9" rel="noreferrer">filmsupply.club</a></nav>
+<nav class="credits"><a download href="cameras/pentax-645/contact.png">机身遮蔽 · UV1</a>
+<a download href="cameras/pentax-645/floor.png">台面阴影 · 400 mm</a></nav>
+</details></article>
+<article id="nikon-35ti">
+<div class="bar"><span>№ 05　/　1993</span><span>35 mm autofocus compact</span></div>
+<div class="gallery" role="group" aria-label="Nikon 35Ti views"><input type="radio" name="nikon-35ti" id="nikon-35ti-1" checked aria-label="Nikon 35Ti · 正面 / Front">
+<label for="nikon-35ti-1" title="Nikon 35Ti · 正面 / Front"><img src="cameras/nikon-35ti/front.jpg" alt="" width="100" height="70"></label>
+<a class="plate" href="cameras/nikon-35ti/front.jpg" aria-label="Nikon 35Ti · 正面 / Front">
+<img src="cameras/nikon-35ti/front.jpg" alt="Nikon 35Ti · 正面 / Front" width="1280" height="896">
+<span>1 / 5　正面 · Front</span></a><input type="radio" name="nikon-35ti" id="nikon-35ti-2" aria-label="Nikon 35Ti · 背面 / Rear">
+<label for="nikon-35ti-2" title="Nikon 35Ti · 背面 / Rear"><img src="cameras/nikon-35ti/back.jpg" alt="" width="100" height="70"></label>
+<a class="plate" href="cameras/nikon-35ti/back.jpg" aria-label="Nikon 35Ti · 背面 / Rear">
+<img src="cameras/nikon-35ti/back.jpg" alt="Nikon 35Ti · 背面 / Rear" width="1280" height="896">
+<span>2 / 5　背面 · Rear</span></a><input type="radio" name="nikon-35ti" id="nikon-35ti-3" aria-label="Nikon 35Ti · 机顶 / Top">
+<label for="nikon-35ti-3" title="Nikon 35Ti · 机顶 / Top"><img src="cameras/nikon-35ti/crown.jpg" alt="" width="100" height="70"></label>
+<a class="plate" href="cameras/nikon-35ti/crown.jpg" aria-label="Nikon 35Ti · 机顶 / Top">
+<img src="cameras/nikon-35ti/crown.jpg" alt="Nikon 35Ti · 机顶 / Top" width="1280" height="896">
+<span>3 / 5　机顶 · Top</span></a><input type="radio" name="nikon-35ti" id="nikon-35ti-4" aria-label="Nikon 35Ti · 四针表盘 / Four-hand display">
+<label for="nikon-35ti-4" title="Nikon 35Ti · 四针表盘 / Four-hand display"><img src="cameras/nikon-35ti/register.jpg" alt="" width="100" height="70"></label>
+<a class="plate" href="cameras/nikon-35ti/register.jpg" aria-label="Nikon 35Ti · 四针表盘 / Four-hand display">
+<img src="cameras/nikon-35ti/register.jpg" alt="Nikon 35Ti · 四针表盘 / Four-hand display" width="1600" height="1000">
+<span>4 / 5　四针表盘 · Four-hand display</span></a><input type="radio" name="nikon-35ti" id="nikon-35ti-5" aria-label="Nikon 35Ti · 模式环 / Mode switch">
+<label for="nikon-35ti-5" title="Nikon 35Ti · 模式环 / Mode switch"><img src="cameras/nikon-35ti/advance.jpg" alt="" width="100" height="70"></label>
+<a class="plate" href="cameras/nikon-35ti/advance.jpg" aria-label="Nikon 35Ti · 模式环 / Mode switch">
+<img src="cameras/nikon-35ti/advance.jpg" alt="Nikon 35Ti · 模式环 / Mode switch" width="1600" height="1000">
+<span>5 / 5　模式环 · Mode switch</span></a></div>
+<h2>Nikon 35Ti</h2>
+<div class="lens">Nikkor 35 mm ƒ/2.8</div>
+<div class="downloads"><a href="cameras/nikon-35ti/nikon-35ti.blend" download aria-label="Nikon 35Ti BLEND">BLEND <small>6.4 MiB</small></a><a href="cameras/nikon-35ti/nikon-35ti.glb" download aria-label="Nikon 35Ti GLB">GLB <small>8.9 MiB</small></a><a href="cameras/nikon-35ti/nikon-35ti.usdz" download aria-label="Nikon 35Ti USDZ">USDZ <small>11.3 MiB</small></a></div>
+<details><summary>模型信息与出处 <span>Details &amp; sources</span></summary>
+<p>银色钛金属外观与 Nikkor 35 mm ƒ/2.8</p><p lang="en">Titanium finish and a four-hand instrument cluster. The indicators are static.</p>
+<p>121.2 × 49.2 × 66.1 mm　·　125,483 triangles</p>
+<nav class="credits" aria-label="Nikon 35Ti sources"><a href="https://imaging.nikon.com/imaging/information/products_history/1990/" rel="noreferrer">imaging.nikon.com</a><a href="https://www.mir.com.my/rb/photography/companies/nikon/htmls/models/compact-images/Nikon35Ti28Ti/Html/spec28Ti35TiQD.htm" rel="noreferrer">mir.com.my</a><a href="https://commons.wikimedia.org/wiki/File:Nikon_35Ti_%289565482860%29.jpg" rel="noreferrer">commons.wikimedia.org</a><a href="https://commons.wikimedia.org/wiki/File:Nikon_35Ti_top_view_20100506.jpg" rel="noreferrer">commons.wikimedia.org</a><a href="https://phillipreeve.net/blog/analogue-adventures-part-43-nikon-35ti/" rel="noreferrer">phillipreeve.net</a></nav>
+<nav class="credits"><a download href="cameras/nikon-35ti/contact.png">机身遮蔽 · UV1</a>
+<a download href="cameras/nikon-35ti/floor.png">台面阴影 · 400 mm</a></nav>
+</details></article>
+<article id="hasselblad-xpan">
+<div class="bar"><span>№ 06　/　1998</span><span>Dual-format rangefinder</span></div>
+<div class="gallery" role="group" aria-label="Hasselblad XPan views"><input type="radio" name="hasselblad-xpan" id="hasselblad-xpan-1" checked aria-label="Hasselblad XPan · 正面 / Front">
+<label for="hasselblad-xpan-1" title="Hasselblad XPan · 正面 / Front"><img src="cameras/hasselblad-xpan/front.jpg" alt="" width="100" height="70"></label>
+<a class="plate" href="cameras/hasselblad-xpan/front.jpg" aria-label="Hasselblad XPan · 正面 / Front">
+<img src="cameras/hasselblad-xpan/front.jpg" alt="Hasselblad XPan · 正面 / Front" width="1280" height="896">
+<span>1 / 5　正面 · Front</span></a><input type="radio" name="hasselblad-xpan" id="hasselblad-xpan-2" aria-label="Hasselblad XPan · 背面 / Rear">
+<label for="hasselblad-xpan-2" title="Hasselblad XPan · 背面 / Rear"><img src="cameras/hasselblad-xpan/back.jpg" alt="" width="100" height="70"></label>
+<a class="plate" href="cameras/hasselblad-xpan/back.jpg" aria-label="Hasselblad XPan · 背面 / Rear">
+<img src="cameras/hasselblad-xpan/back.jpg" alt="Hasselblad XPan · 背面 / Rear" width="1280" height="896">
+<span>2 / 5　背面 · Rear</span></a><input type="radio" name="hasselblad-xpan" id="hasselblad-xpan-3" aria-label="Hasselblad XPan · 机顶 / Top">
+<label for="hasselblad-xpan-3" title="Hasselblad XPan · 机顶 / Top"><img src="cameras/hasselblad-xpan/crown.jpg" alt="" width="100" height="70"></label>
+<a class="plate" href="cameras/hasselblad-xpan/crown.jpg" aria-label="Hasselblad XPan · 机顶 / Top">
+<img src="cameras/hasselblad-xpan/crown.jpg" alt="Hasselblad XPan · 机顶 / Top" width="1280" height="896">
+<span>3 / 5　机顶 · Top</span></a><input type="radio" name="hasselblad-xpan" id="hasselblad-xpan-4" aria-label="Hasselblad XPan · 握把侧弧形耳 / Curved grip lug">
+<label for="hasselblad-xpan-4" title="Hasselblad XPan · 握把侧弧形耳 / Curved grip lug"><img src="cameras/hasselblad-xpan/grip.jpg" alt="" width="100" height="70"></label>
+<a class="plate" href="cameras/hasselblad-xpan/grip.jpg" aria-label="Hasselblad XPan · 握把侧弧形耳 / Curved grip lug">
+<img src="cameras/hasselblad-xpan/grip.jpg" alt="Hasselblad XPan · 握把侧弧形耳 / Curved grip lug" width="1600" height="1120">
+<span>4 / 5　握把侧弧形耳 · Curved grip lug</span></a><input type="radio" name="hasselblad-xpan" id="hasselblad-xpan-5" aria-label="Hasselblad XPan · 直孔与螺钉 / Straight lug and screw">
+<label for="hasselblad-xpan-5" title="Hasselblad XPan · 直孔与螺钉 / Straight lug and screw"><img src="cameras/hasselblad-xpan/socket.jpg" alt="" width="100" height="70"></label>
+<a class="plate" href="cameras/hasselblad-xpan/socket.jpg" aria-label="Hasselblad XPan · 直孔与螺钉 / Straight lug and screw">
+<img src="cameras/hasselblad-xpan/socket.jpg" alt="Hasselblad XPan · 直孔与螺钉 / Straight lug and screw" width="1600" height="1120">
+<span>5 / 5　直孔与螺钉 · Straight lug and screw</span></a></div>
+<h2>Hasselblad XPan</h2>
+<div class="lens">45 mm ƒ/4</div>
+<div class="downloads"><a href="cameras/hasselblad-xpan/hasselblad-xpan.blend" download aria-label="Hasselblad XPan BLEND">BLEND <small>6.6 MiB</small></a><a href="cameras/hasselblad-xpan/hasselblad-xpan.glb" download aria-label="Hasselblad XPan GLB">GLB <small>10.7 MiB</small></a><a href="cameras/hasselblad-xpan/hasselblad-xpan.usdz" download aria-label="Hasselblad XPan USDZ">USDZ <small>14.1 MiB</small></a></div>
+<details><summary>模型信息与出处 <span>Details &amp; sources</span></summary>
+<p>初代黑色宽幅机身与 45 mm ƒ/4</p><p lang="en">First-generation body with 24 × 36 and 24 × 65 mm formats. Both strap slots are open.</p>
+<p>175.1 × 93.4 × 82.3 mm　·　180,575 triangles</p>
+<nav class="credits" aria-label="Hasselblad XPan sources"><a href="https://www.hasselblad.com/about/history/xpan/" rel="noreferrer">hasselblad.com</a><a href="https://www.manualslib.com/guide/3613315/hasselblad-xpan-manual.html" rel="noreferrer">manualslib.com</a><a href="https://www.leitz-auction.com/en/Hasselblad-Xpan-45mm/A03984" rel="noreferrer">leitz-auction.com</a><a href="https://mikeeckman.com/2020/02/hasselblad-xpan-1998/" rel="noreferrer">mikeeckman.com</a><a href="https://www.profilmdirect.co.uk/hasselblad-xpan-35mm-rangefinder-film-camera-body-and-45mm-f4-lens-5185-p.asp" rel="noreferrer">profilmdirect.co.uk</a></nav>
+<nav class="credits"><a download href="cameras/hasselblad-xpan/contact.png">机身遮蔽 · UV1</a>
+<a download href="cameras/hasselblad-xpan/floor.png">台面阴影 · 400 mm</a></nav>
+</details></article></main>
+<footer><p>Camera Database　v0.1.0　·　WangxAndy<br>
+外观按实物照片重建，尺寸为估算值。品牌及标志的权利归各自所有者。</p>
+<nav aria-label="授权与校验"><a href="ATTRIBUTION.md">署名说明</a>
+<a href="LICENSE">CC BY-SA 4.0</a><a href="SHA256SUMS">SHA-256</a></nav>
+</footer></body></html>
