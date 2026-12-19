@@ -1,5 +1,7 @@
 camera_id,lens_id,default_lens_id,flange_x_mm,flange_y_mm,flange_z_mm,rotate_x_deg,width_mm,depth_mm,height_mm,triangles
 hasselblad-500cm,zeiss-sonnar-c-150-4,zeiss-planar-c-t-80-28,0.0,-38.65,46.679,90.0,109.604,218.1935,106.6863,506461
 leica-ii,leica-elmar-90-4-ltm-fat,leica-elmar-50-35-ltm,10.521,-17.422,26.054,90.0,133.0705,107.3858,64.4871,547357
+leica-iii,leica-elmar-50-35-ltm,leica-summar-50-2-ltm,10.521,-17.422,26.054,90.0,140.498,65.4375,63.941,525375
+leica-iii,leica-elmar-90-4-ltm-fat,leica-summar-50-2-ltm,10.521,-17.422,26.054,90.0,140.498,107.4818,64.4871,577568
 leica-m11,leica-summicron-m-50-2-iv,leica-apo-summicron-m-35-2-asph,9.5,-19.625,33.7,90.0,147.2001,81.2085,81.4975,383851
 rollei-rolleiflex-sl35,rollei-hft-distagon-35-28-qbm,rollei-hft-planar-50-18-qbm,6.263,-30.414,32.184,90.0,146.1694,103.815,92.7318,378295

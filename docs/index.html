@@ -9,10 +9,10 @@
 <meta name="theme-color" content="#f6f4ed">
 <title>Camera Database · 相机模型库</title>
 <link rel="icon" href="p/leica-i-a/thumb.webp">
-<link rel="stylesheet" href="gallery.css?v=0.7.0">
-<script src="catalog.js?v=0.7.0" defer></script>
-<script src="orbit.js?v=0.7.0" defer></script>
-<script src="reader.js?v=0.7.0" defer></script>
+<link rel="stylesheet" href="gallery.css?v=0.8.0">
+<script src="catalog.js?v=0.8.0" defer></script>
+<script src="orbit.js?v=0.8.0" defer></script>
+<script src="reader.js?v=0.8.0" defer></script>
 </head>
 <body>
 <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -73,7 +73,7 @@
       </div>
     </div>
     <div class="results" id="results" role="list" tabindex="-1"></div>
-    <div class="index-footer"><a id="getdb" data-text="getdb"></a><small>v0.7.0</small></div>
+    <div class="index-footer"><a id="getdb" data-text="getdb"></a><small>v0.8.0</small></div>
   </aside>
   <article id="exhibit" tabindex="-1">
     <div class="mobile-bar"><button id="pick"><svg><use href="#s-list"/></svg><span data-text="choose"></span></button><span id="mobile-summary"></span></div>
@@ -112,6 +112,12 @@
               <button type="button" id="notch" hidden></button>
               <button type="button" id="moved"></button>
             </div>
+            <div id="timing" role="group" hidden>
+              <label for="exposure" data-text="shutter"></label>
+              <select id="exposure"></select>
+              <output for="exposure" id="dialPair" aria-live="polite"></output>
+              <button type="button" id="detail" aria-pressed="false"></button>
+            </div>
             <div id="bellows" role="group" hidden>
               <label for="draw"><span data-text="extension"></span> <b id="mm"></b></label>
               <input type="range" id="draw" min="0" max="50" step="0.5" value="0">
@@ -143,6 +149,12 @@
           <div id="research" hidden><h2 data-text="research"></h2><p data-text="researchNote"></p></div>
           <p id="note"></p>
           <dl id="fields"></dl>
+          <section id="specifications" aria-labelledby="specHeading" hidden>
+            <h2 id="specHeading" data-text="sheets"></h2>
+            <div id="editions"></div>
+            <table aria-labelledby="specHeading" id="sheet"></table>
+            <div id="sheetNotes"></div>
+          </section>
           <div id="get">
             <h2 id="downloadLabel" data-text="download"></h2>
             <div id="files"></div>

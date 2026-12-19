@@ -13,6 +13,11 @@ const displayName = x => x.type === 'lens' && !x.model.startsWith(x.brand) ? x.b
 const pic = (id,key) => (isArchive ? 'docs/' : '') + 'p/' + id + '/' + key + '.webp'
 const word = {
   skip:['跳到展品','Skip to object'], subline:['相机模型库','PHOTOGRAPHIC ARCHIVE'],
+  sheets:['目录规格','Catalogue specifications'],specColumn:['参数','Specification'],variant:['版本','Variant'],catalogueYear:['资料版本','Edition'],
+  sameMount:['同卡口、同焦段对照','Compare on the same mount and focal range'],onlyLens:['仅看这支镜头','This lens only'],
+  pageNo:['第 ','p. '],opticalLayout:['镜组','Elements in groups'],fRange:['光圈','Aperture'],near:['最近对焦','Near limit'],
+  diameter:['最大直径','Diameter'],barrel:['最大长度','Length'],mass:['重量','Mass'],fastest:['最快快门','Top speed'],
+  difference:['底色标出数值不同的行。年份链接指向所用目录。','Shaded rows differ. Year links open the source pages.'],
   gallery:['三维展柜','Gallery'],register:['年代目录','Register'],
   clear:['清空筛选','Reset'],all:['全部','All'],camera:['相机','Cameras'],lens:['镜头','Lenses'],
   brand:['镜头品牌','Lens maker'],system:['相机系统','System'],era:['年代','Decade'],mount:['卡口','Mount'],
@@ -46,6 +51,9 @@ const word = {
   changeLens:['更换镜头','Change lens'],stock:['套机','kit'],loose:['单独下载镜头','Lens file'],
   swapFailed:['镜头未载入，已保留原装配','Could not load the lens. Previous assembly kept.'],
   changing:['正在更换镜头…','Fitting lens…'],
+  shutter:['快门','Shutter'],topKnob:['机顶','Top'],slowKnob:['前盘','Front'],
+  shutterPair:['上弦后的双盘档位','Dial settings after winding'],dials:['双盘特写','Dials'],
+  allCamera:['看整机','Full view'],bulb:['按住开启','Hold open'],timed:['长时曝光','Time'],
   optical:['光学结构','Lens construction'],entire:['整镜','Lens'],train:['镜组','Glass'],
   section:['原位镜组','In place'],group:['整组','Groups'],element:['单片','Elements'],lift:['虚拟移出','Lift out'],
   selectGlass:['选择镜片','Choose glass'],seat:['放回','Return'],study:['单独查看','Isolate'],
@@ -74,11 +82,94 @@ const unique = a => [...new Set(a)]
 const records = db.records
 const byId = Object.fromEntries(records.map(r => [r.id,r]))
 const norm = s => s.normalize('NFKD').toLowerCase().replace(/ƒ/g,'f').replace(/[^\p{L}\p{N}]/gu,'')
+const variantTerms = {
+  "black lacquer": "黑漆",
+  "nickel fittings": "镀镍配件",
+  "Non-standardized": "早期非标准规格",
+  "Single coating": "单层镀膜",
+  "silver aperture ring": "银色光圈环",
+  "Bay VI": "VI 型滤镜卡口",
+  "Bay VIII": "VIII 型滤镜卡口",
+  "later T*": "后期 T* 镀膜",
+  "six elements": "6 片",
+  "black T*": "黑色 T* 镀膜版",
+  "1961 production": "1961 年投产",
+  "listed 1961–63": "1961–63 年在册",
+  "Bellows": "皮腔",
+  "Satin chrome": "哑光镀铬",
+  "Interchangeable, pre-rangefinder": "可换镜头，未联动测距",
+  "Rangefinder coupled": "联动测距",
+  "Rigid": "固定镜筒",
+  "nickel": "镀镍",
+  "ELROO, serial production unconfirmed": "ELROO，量产情况待核",
+  "Available in 1949": "1949 年已有销售记录",
+  "Special commission": "特别订制",
+  "Small series": "小批量",
+  "mirror up": "反光镜预升",
+  "Early 10 inch specimen": "早期 10 英寸版本",
+  "seven elements": "7 片",
+  "chrome with T*": "镀铬 T* 版",
+  "Series VIII": "VIII 系列",
+  "Six elements": "6 片",
+  "Photokina 2014": "2014 年科隆摄影展",
+  "Bellows lens": "皮腔镜头",
+  "Focal-plane shutter": "焦平面快门",
+  "mirror lens": "折返镜头",
+  "Diagonal fisheye": "对角线鱼眼",
+  "Shutterless": "无内置快门",
+  "Leaf shutter": "镜间快门",
+  "IHI order attributed to 1984, also dated 1990–98": "IHI 订制，约 1984 年，另有 1990–98 年的记载",
+  "501C kit": "501C 套装",
+  "205TCC databus": "205TCC 数据总线",
+  "Apollo 11": "阿波罗 11 号",
+  "500EL Data Camera": "500EL 测量相机",
+  "photogrammetry": "摄影测量",
+  "focal-plane shutter": "焦平面快门",
+  "Réseau plate": "测量格网板",
+  "Apollo 8 / 11": "阿波罗 8 号与 11 号",
+  "Photogrammetry": "摄影测量",
+  "Made by Rollei": "禄来制造",
+  "silver ring": "银圈",
+  "black ring": "黑圈",
+  "chrome": "镀铬",
+  "Collapsible": "伸缩镜筒",
+  "fisheye": "鱼眼",
+  "Original": "早期版",
+  "manual floating group": "手动浮动镜组",
+  "FLE marking later": "后期刻有 FLE",
+  "macro": "微距",
+  "apochromatic": "复消色差",
+  "early PCS": "早期 PCS",
+  "coating per Rolleigraphy": "镀膜标法据 Rolleigraphy",
+  "shift and tilt": "移轴与俯仰",
+  "bellows lens": "皮腔镜头",
+  "first deliveries planned for 2006": "原计划 2006 年首批交付",
+  "HFT in 1985 brochure": "1985 年目录标 HFT",
+  "manual": "手动对焦",
+  "80 mm family mentioned in 2013, version undated": "2013 年可见 80 mm 系列，本版年份待核",
+  "aperture ring": "带光圈环",
+  "listed in a user survey": "见用户整理的目录",
+  "no aperture ring": "无光圈环",
+  "portrait project revised from 120 mm": "人像镜头，初案 120 mm",
+  "PQS version discussed in 2007": "2007 年已有 PQS 版讨论",
+  "PQS listing": "PQS 版资料",
+  "date unconfirmed": "年份待核",
+  "Economy Line": "经济版",
+  "photokina": "科隆摄影展",
+  "Portrait proposal": "人像镜头方案",
+  "revised to 150 mm in 2010": "2010 年改为 150 mm",
+  "Manual": "手动对焦"
+}
+function variantZh(r){
+  return r.variant?.split(' · ').map(v=>variantTerms[v]||v
+    .replace(/^(\d+) elements$/,'$1 片')
+    .replace(/^no\. (\d+)$/,'编号 $1')).join(' · ')
+}
 const words = {}
 for (const r of records) {
   const o = db.objects[r.id]
   words[r.id] = [r.id,r.system,r.brand,r.model,r.category,r.mount,names[r.system],names[r.brand],
-    r.year,r.film,r.variant,r.mount==='Fixed'?'固定镜头':'',r.system==='Rollei'?'陆莱禄莱':'',o?.lens].filter(Boolean).map(s=>norm(String(s))).join(' ')
+    r.year,r.film,r.variant,variantZh(r),r.mount==='Fixed'?'固定镜头':'',r.system==='Rollei'?'陆莱禄莱':'',o?.lens].filter(Boolean).map(s=>norm(String(s))).join(' ')
 }
 let type = 'all', mode='gallery', id='', seq=[], reverse=false, slide=0, renderKey=0
 let renderer=null, busy=null, generation=0, zoom=1, move=[0,0], moved=false, touch=new Map(), hold=null
@@ -187,6 +278,7 @@ function populate() {
     b.append(mode==='gallery'?image(pic(r.id,'thumb')):html('time',r.year||'—'))
     const body=html('span')
     const sub=mode==='gallery'?[yearText(r),mountText(r)]:[tr(r.type),mountText(r)]
+    if(mode==='register'&&r.variant)sub.push(lang==='zh'?variantZh(r):r.variant)
     body.append(html('strong',displayName(r)),html('small',sub.join(' · ')))
     const ready=mode!=='gallery' && db.objects[r.id]
     const indicator=icon(ready?'cube':'next')
@@ -265,6 +357,96 @@ function field(k,v){
   $('fields').append(row)
   return row
 }
+// A page in an edition is an observation. Never merge figures across years.
+const sheetChoice=new Map()
+function specifications(r){
+  const section=$('specifications'), picks=$('editions'), table=$('sheet'), notes=$('sheetNotes')
+  picks.replaceChildren()
+  table.replaceChildren()
+  notes.replaceChildren()
+  section.hidden=!r.specifications
+  if(section.hidden)return
+  const main=r.specifications.map(s=>({r,s}))
+  const a=main[0].s
+  const peers=records.filter(x=>x.id!==r.id&&x.mount===r.mount&&x.specifications)
+    .flatMap(x=>x.specifications.map(s=>({r:x,s})))
+    .filter(({s})=>s.focal_min_mm===a.focal_min_mm&&s.focal_max_mm===a.focal_max_mm)
+  function rank(x){
+    return (x.r.brand===r.brand?0:4)+(x.s.open_f_number===a.open_f_number?0:2)+
+      (x.r.model.split(' ')[0]===r.model.split(' ')[0]?0:1)
+  }
+  peers.sort((a,b)=>rank(a)-rank(b)||a.s.catalogue_year-b.s.catalogue_year||a.r.id.localeCompare(b.r.id))
+  const state=sheetChoice.get(r.id)||[0,peers.length?0:-1]
+  sheetChoice.set(r.id,state)
+  function menu(title,group,i){
+    const label=html('label',tr(title)), sel=html('select')
+    sel.id=i?'comparison':'edition'
+    if(i)sel.add(new Option(tr('onlyLens'),'-1'))
+    for(let j=0;j<group.length;j++){
+      const {r:x,s}=group[j]
+      const name=i?s.catalogue_year+' · '+displayName(x):x.references.find(t=>t.url===s.source_url).title
+      sel.add(new Option(name,String(j)))
+    }
+    sel.value=String(state[i])
+    sel.onchange=()=>{state[i]=Number(sel.value);draw()}
+    label.append(sel);picks.append(label)
+  }
+  if(main.length>1)menu('catalogueYear',main,0)
+  if(peers.length)menu('sameMount',peers,1)
+  picks.hidden=!picks.childElementCount
+  function draw(){
+    const current=main[state[0]], alt=peers[state[1]]
+    const show=alt?[current,alt]:[current]
+    const top=html('thead'), head=html('tr'), data=html('tbody')
+    const th=html('th',tr('specColumn'));th.scope='col';head.append(th)
+    for(const {r:x,s} of show){
+      const h=html('th');h.scope='col'
+      const name=displayName(x)
+      if(x===r)h.textContent=name
+      else {
+        const go=link(name,'#'+x.id,false)
+        go.onclick=e=>{
+          if(e.button||e.metaKey||e.ctrlKey||e.altKey||e.shiftKey)return
+          e.preventDefault()
+          jump(x.id)
+        }
+        h.append(go)
+      }
+      const paper=link(s.catalogue_year+' · '+tr('pageNo')+s.pdf_page+(lang==='zh'?' 页 ↗':' ↗'),s.source_url+'#page='+s.pdf_page)
+      paper.title=x.references.find(t=>t.url===s.source_url).title
+      h.append(paper);head.append(h)
+    }
+    top.append(head)
+    notes.replaceChildren()
+    const rows=[
+      ['opticalLayout',s=>lang==='zh'?s.groups+' 组 '+s.elements+' 片':s.elements+' in '+s.groups],
+      ['fRange',s=>'ƒ/'+s.open_f_number+'–'+s.closed_f_number],
+      ['near',s=>s.near_m?s.near_m+' m':'—'],
+      ['diameter',s=>s.diameter_mm+' mm'],
+      ['barrel',s=>s.length_mm+' mm'],
+      ['mass',s=>s.mass_g+' g'],
+      ['fastest',s=>s.shutter_reciprocal_s?'1/'+s.shutter_reciprocal_s+' s':'—']
+    ]
+    for(const [key,fmt] of rows){
+      const row=html('tr'), keyCell=html('th',tr(key))
+      keyCell.scope='row';row.append(keyCell)
+      const values=show.map(x=>fmt(x.s))
+      if(values.every(x=>x==='—'))continue
+      if(alt&&values[0]!==values[1]&&!values.includes('—'))row.className='differs'
+      for(const v of values)row.append(html('td',v))
+      data.append(row)
+    }
+    for(const {r:x,s} of show)if(s.note){
+      const p=html('p')
+      if(alt)p.append(html('strong',x.model+' · '))
+      p.append(lang==='zh'?s.note_zh:s.note)
+      notes.append(p)
+    }
+    if(alt&&data.querySelector('.differs'))notes.append(html('p',tr('difference'),'sheetKey'))
+    table.replaceChildren(top,data)
+  }
+  draw()
+}
 function render(translate=false) {
   const r=byId[id],o=db.objects[id]
   document.title=displayName(r)+' · Camera Database'
@@ -337,12 +519,14 @@ function render(translate=false) {
     }
   }
   if(!translate)$('references').open=!o
-  if(r.variant)field(tr('example'),r.variant)
+  if(r.variant)field(tr('variant'),lang==='zh'?variantZh(r):r.variant)
+  specifications(r)
   $('refs').replaceChildren()
   r.references.forEach((s,i)=>{
     const host=new URL(s.url).hostname.replace(/^www\./,'')
     const section=tr(s.title==='Reference views'?'photo':'citation')
-    const source=link((i+1)+' · '+section+'  '+host+' ↗',s.url)
+    const citation=['Reference views','Catalogue or chronology'].includes(s.title)?section+'  '+host:s.title
+    const source=link((i+1)+' · '+citation+' ↗',s.url)
     source.title=s.url
     $('refs').append(source)
   })
@@ -389,6 +573,7 @@ function stopViewer() {
   $('bench').hidden=true
   $('mechanism').hidden=true
   $('bellows').hidden=true
+  $('timing').hidden=true
   $('lift').replaceChildren()
   for(const el of $('assembly').children)el.disabled=false
   $('frame').hidden=false
@@ -522,6 +707,37 @@ for(const key of ['draw','incline']){
   $(key).onchange=$(key).onpointercancel=()=>adjustBoard(key,true)
 }
 for(const key of ['reverse','neutral'])$(key).onclick=()=>adjustBoard(key,true)
+function shutterPanel(){
+  if(!renderer||$('timing').hidden)return
+  const model=db.objects[id].assembly.motion,menu=$('exposure')
+  const pair=model.settings[renderer.position]
+  describe($('timing'),tr('shutterPair'))
+  if(menu.dataset.lang!==lang||menu.dataset.id!==id){
+    menu.dataset.lang=lang;menu.dataset.id=id
+    menu.replaceChildren()
+    model.settings.forEach(({time},i)=>{
+      const n=time==='T'?'T · '+tr('timed'):time==='Z'?'Z · '+tr('bulb'):
+        (time==='1'?'1':'1/'+time)+(lang==='zh'?' 秒':' s')
+      menu.add(new Option(n,i))
+    })
+  }
+  menu.value=String(renderer.position)
+  $('dialPair').textContent=tr('topKnob')+' '+pair.top.replace('-','–')+'  ·  '+tr('slowKnob')+' '+pair.face
+  $('detail').textContent=tr(renderer.detail?'allCamera':'dials')
+  buttonState($('detail'),renderer.detail)
+}
+$('exposure').onchange=()=>{
+  if(!renderer||$('timing').hidden)return
+  const n=$('exposure').selectedIndex
+  if(n<0)return
+  renderer.movePart(n)
+  shutterPanel()
+}
+$('detail').onclick=()=>{
+  if(!renderer||$('timing').hidden)return
+  renderer.focusDial(!renderer.detail)
+  shutterPanel()
+}
 function markPart(){
   const mode=renderer.part
   for(const key of ['kit','spread'])buttonState($(key),mode===key)
@@ -532,7 +748,10 @@ function markPart(){
   const isBellows=mechanism?.type==='bellows'
   $('bellows').hidden=!isBellows||mode!=='kit'
   if(!$('bellows').hidden)bellowsPanel()
-  $('mechanism').hidden=!mechanism||isBellows||mode!=='kit'
+  const shutter=mechanism?.type==='shutter'
+  $('timing').hidden=!shutter||mode!=='kit'
+  if(!$('timing').hidden)shutterPanel()
+  $('mechanism').hidden=!mechanism||isBellows||shutter||mode!=='kit'
   if(!$('mechanism').hidden){
     const tilt=mechanism.type==='tilt'
     const name=tr(tilt?'rearScreen':'ring')
@@ -580,7 +799,9 @@ function partControls(){
     for(const k of keys) {
       const lens=db.objects[k], n=lens.focal_mm
       const duplicate=keys.some(other=>other!==k&&db.objects[other].focal_mm===n)
-      const choice=new Option(n+'\u2009mm'+(duplicate?' ƒ/'+lens.aperture_max:''),k)
+      const model=byId[k].model
+      const family=duplicate&&/^(Summar|Elmar) /.test(model)?model.split(' ')[0]:''
+      const choice=new Option(family?family+' '+n:n+'\u2009mm'+(duplicate?' ƒ/'+lens.aperture_max:''),k)
       choice.title=displayName(byId[k])
       dial.add(choice)
     }
@@ -712,13 +933,15 @@ async function load3d(file) {
         obj.assembly.film_door?.open_views.includes(view)?'film':obj.assembly.open_views?.includes(view)?
         (view==='ground'?'ground':'spread'):view==='separated'?'spread':'kit'
     const control=obj.assembly?.motion
-    const amount=control?.type==='bellows'?control.views[view]||[0,0,false]:
+    const amount=control?.type==='shutter'?control.views[view]??control.rest:
+      control?.type==='bellows'?control.views[view]||[0,0,false]:
       control?.type==='tilt'?(control.views[view]||0)/control.angle_deg:view===control?.view?1:0
     const orbit=await window.cameraOrbit(canvas,raw,byId[id].type==='lens',()=>{
       if(run===generation){setFrame(slide);status(tr('glfail'))}
     },obj.assembly,initial,amount)
     if(run!==generation){orbit.destroy();return}
     renderer=orbit
+    if(control?.type==='shutter'&&Object.hasOwn(control.views,view))orbit.focusDial(true)
     partControls()
     $stage.classList.add('interactive')
     $('frame').textContent='3D   /   '+(info[1]/1048576).toFixed(1)+' MiB'
@@ -755,7 +978,11 @@ $('orbit').onclick=()=>renderer||busy?setFrame(slide):load3d()
 $('glb').onchange=()=>{const file=$('glb').files[0];if(file)load3d(file)}
 $('plus').onclick=()=>adjust(1.31)
 $('minus').onclick=()=>adjust(1/1.31)
-$('center').onclick=()=>renderer?renderer.reset():resetPhoto()
+$('center').onclick=()=>{
+  if(!renderer)return resetPhoto()
+  renderer.reset()
+  shutterPanel()
+}
 $('mainPhoto').draggable=false
 function position(e){
   const box=$('surface').getBoundingClientRect()
@@ -797,7 +1024,7 @@ function released(e) {
   hold=touch.size?measure():null
 }
 for(const event of ['pointerup','pointercancel','lostpointercapture'])surface.addEventListener(event,released)
-surface.addEventListener('dblclick',()=>{if(renderer)renderer.reset()})
+surface.addEventListener('dblclick',()=>{if(renderer)$('center').click()})
 surface.addEventListener('wheel',e=>{
   if((!renderer && zoom===1 && !$stage.classList.contains('expanded')) || e.ctrlKey)return
   e.preventDefault()
@@ -834,7 +1061,7 @@ $('exhibitions').onclick=()=>setMode('gallery')
 $('previous').onclick=()=>next(-1)
 $('next').onclick=()=>next(1)
 $('order').onclick=()=>{reverse=!reverse;refresh()}
-$('query').oninput=()=>refresh()
+$('query').oninput=()=>refresh($('query').value.trim()?'':id)
 for(const key of facets)$(key).onchange=()=>refresh()
 document.querySelectorAll('[data-kind]').forEach(b=>b.onclick=()=>{
   type=b.dataset.kind;$('maker').value='';$('mount').value=''

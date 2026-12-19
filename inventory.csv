@@ -118,6 +118,7 @@ zeiss-sonnar-superachromat-cf-250-56,lens,Hasselblad,Zeiss,Sonnar Superachromat 
 zeiss-tele-apotessar-cf-500-8,lens,Hasselblad,Zeiss,Tele-Apotessar CF 500 mm ƒ/8,1982,circa,Hasselblad V,,,Photographic lens,,research
 zeiss-tele-tessar-cf-350-56,lens,Hasselblad,Zeiss,Tele-Tessar CF 350 mm ƒ/5.6,1982,family,Hasselblad V,,,Photographic lens,,research
 zeiss-uv-sonnar-cf-105-43,lens,Hasselblad,Zeiss,UV-Sonnar CF 105 mm ƒ/4.3,1982,family,Hasselblad V,,,Photographic lens,,research
+zeiss-f-distagon-cf-ihi-24-35,lens,Hasselblad,Zeiss,F-Distagon CF IHI 24 mm ƒ/3.5,1984,circa,Hasselblad V,,,Photographic lens,"Leaf shutter · ƒ/3.5–22 · IHI order attributed to 1984, also dated 1990–98",research
 zeiss-f-distagon-ihi-24-35,lens,Hasselblad,Zeiss,F-Distagon IHI 24 mm ƒ/3.5,1984,circa,Hasselblad V,,,Photographic lens,Shutterless · ƒ/3.5–5.6,research
 zeiss-tele-tessar-f-350-4,lens,Hasselblad,Zeiss,Tele-Tessar F 350 mm ƒ/4 IF,1985,documented,Hasselblad V,,,Photographic lens,,research
 schneider-kreuznach-variogon-cf-140-280-56,lens,Hasselblad,Schneider-Kreuznach,Variogon CF 140–280 mm ƒ/5.6,1988,circa,Hasselblad V,,,Photographic lens,,research
@@ -195,7 +196,6 @@ hasselblad-xcd-25v-25,lens,Hasselblad,Hasselblad,XCD 25V ƒ/2.5,2024,introduced,
 hasselblad-xcd-75p-34,lens,Hasselblad,Hasselblad,XCD 75P ƒ/3.4,2024,introduced,Hasselblad X,,,Photographic lens,,research
 hasselblad-xcd-35-100e-28-4,lens,Hasselblad,Hasselblad,XCD 35–100E ƒ/2.8–4,2025,introduced,Hasselblad X,,,Photographic lens,,research
 hasselblad-xcd-65e-17,lens,Hasselblad,Hasselblad,XCD 65E ƒ/1.7,2026,introduced,Hasselblad X,,,Photographic lens,,research
-zeiss-f-distagon-cf-ihi-24-35,lens,Hasselblad,Zeiss,F-Distagon CF IHI 24 mm ƒ/3.5,,unknown,Hasselblad V,,,Photographic lens,Leaf shutter · ƒ/3.5–22,research
 leica-ur,camera,Leica,Leica,Ur-Leica,1914,prototype,Fixed,film,135,35 mm viewfinder,1913–14,research
 leica-0-series,camera,Leica,Leica,Leica 0-Series,1923,prototype,Fixed,film,135,35 mm viewfinder,,research
 leica-i-a,camera,Leica,Leica,Leica I (Model A),1925,introduced,Fixed,film,135,35 mm viewfinder,,available
@@ -203,7 +203,7 @@ leica-i-b,camera,Leica,Leica,Leica I (Model B) Compur,1926,production,Fixed,film
 leica-i-c,camera,Leica,Leica,Leica I (Model C),1930,introduced,Leica early screw,film,135,35 mm viewfinder,Non-standardized,research
 leica-ii,camera,Leica,Leica,Leica II (Model D),1932,introduced,Leica LTM,film,135,35 mm rangefinder,,available
 leica-standard,camera,Leica,Leica,Leica Standard (Model E),1932,introduced,Leica LTM,film,135,35 mm viewfinder,,research
-leica-iii,camera,Leica,Leica,Leica III (Model F),1933,introduced,Leica LTM,film,135,35 mm rangefinder,,research
+leica-iii,camera,Leica,Leica,Leica III (Model F),1933,introduced,Leica LTM,film,135,35 mm rangefinder,1933 · black lacquer · nickel fittings,available
 leica-reporter-ff,camera,Leica,Leica,Leica 250 Reporter FF,1934,production,Leica LTM,film,135,35 mm rangefinder,,research
 leica-reporter-gg,camera,Leica,Leica,Leica 250 Reporter GG,1935,production,Leica LTM,film,135,35 mm rangefinder,,research
 leica-iiia,camera,Leica,Leica,Leica IIIa (Model G),1935,introduced,Leica LTM,film,135,35 mm rangefinder,,research
@@ -345,7 +345,10 @@ leica-hektor-73-19-ltm,lens,Leica,Leica,Hektor 7.3 cm ƒ/1.9,1931,introduced,Lei
 leica-elmar-50-35-ltm,lens,Leica,Leica,Elmar 50 mm ƒ/3.5 (coupled),1932,family,Leica LTM,,,Photographic lens,Rangefinder coupled,available
 leica-elmar-90-4-ltm-thin,lens,Leica,Leica,Elmar 9 cm ƒ/4 (thin),1933,circa,Leica LTM,,,Photographic lens,,research
 leica-hektor-135-45-ltm,lens,Leica,Leica,Hektor 13.5 cm ƒ/4.5,1933,introduced,Leica LTM,,,Photographic lens,,research
-leica-summar-50-2-ltm,lens,Leica,Leica,Summar 5 cm ƒ/2,1933,introduced,Leica LTM,,,Photographic lens,,research
+leica-summar-50-2-ltm-chrome,lens,Leica,Leica,Summar 5 cm ƒ/2 (Sumarchrom),1933,documented,Leica LTM,,,Photographic lens,Rigid · chrome,research
+leica-summar-50-2-ltm,lens,Leica,Leica,Summar 5 cm ƒ/2 (Sumarkup),1933,introduced,Leica LTM,,,Photographic lens,Rigid · nickel,available
+leica-summar-50-2-ltm-collapsible-chrome,lens,Leica,Leica,Summar 5 cm ƒ/2 (Sumuschrom),1933,documented,Leica LTM,,,Photographic lens,Collapsible · chrome,research
+leica-summar-50-2-ltm-collapsible,lens,Leica,Leica,Summar 5 cm ƒ/2 (Sumuskup),1933,documented,Leica LTM,,,Photographic lens,Collapsible · nickel,research
 leica-elmar-35-45-ltm,lens,Leica,Leica,Elmar 3.5 cm ƒ/4.5,1934,announced,Leica LTM,,,Photographic lens,"ELROO, serial production unconfirmed",research
 leica-hektor-28-63-ltm,lens,Leica,Leica,Hektor 2.8 cm ƒ/6.3,1935,introduced,Leica LTM,,,Photographic lens,,research
 leica-thambar-90-22-ltm,lens,Leica,Leica,Thambar 9 cm ƒ/2.2,1935,introduced,Leica LTM,,,Photographic lens,,research
@@ -710,63 +713,86 @@ rollei-planar-hft-80-28-sl66,lens,Rollei,Rollei,Planar HFT 80 mm ƒ/2.8,1974,pro
 rollei-hft-distagon-35-28-qbm,lens,Rollei,Rollei,Rollei-HFT Distagon 35 mm ƒ/2.8,1974,family,Rollei QBM,,,Photographic lens,,available
 rollei-hft-planar-50-18-qbm,lens,Rollei,Rollei,Rollei-HFT Planar 50 mm ƒ/1.8,1974,family,Rollei QBM,,,Photographic lens,,available
 zeiss-planar-hft-80-28-sl66,lens,Rollei,Zeiss,Planar HFT 80 mm ƒ/2.8,1974,production,Rollei SL66,,,Photographic lens,Zeiss · silver aperture ring · Bay VI,research
+zeiss-planar-80-28-hft-6000,lens,Rollei,Zeiss,Planar 80 mm ƒ/2.8 HFT,1977,documented,Rollei 6000,,,Photographic lens,Original · SLX,research
 zeiss-mirotar-1000-56-qbm,lens,Rollei,Zeiss,Mirotar 1000 mm ƒ/5.6,1981,production,Rollei QBM,,,Photographic lens,,research
 zeiss-mirotar-500-45-qbm,lens,Rollei,Zeiss,Mirotar 500 mm ƒ/4.5,1981,production,Rollei QBM,,,Photographic lens,,research
 rollei-planar-hft-80-28-sl66-meter,lens,Rollei,Rollei,Planar HFT 80 mm ƒ/2.8 (open-aperture),1982,production,Rollei SL66,,,Photographic lens,Made by Rollei · black ring · Bay VI,research
 zeiss-distagon-28-2-qbm,lens,Rollei,Zeiss,Distagon 28 mm ƒ/2,1982,production,Rollei QBM,,,Photographic lens,,research
 zeiss-distagon-35-14-qbm,lens,Rollei,Zeiss,Distagon 35 mm ƒ/1.4,1982,production,Rollei QBM,,,Photographic lens,,research
+schneider-kreuznach-pcs-super-angulon-55-45-mc-6000,lens,Rollei,Schneider-Kreuznach,PCS Super-Angulon 55 mm ƒ/4.5 MC,1983,documented,Rollei 6000,,,Photographic lens,Original · early PCS · coating per Rolleigraphy,research
+zeiss-distagon-40-4-hft-6000,lens,Rollei,Zeiss,Distagon 40 mm ƒ/4 HFT,1983,documented,Rollei 6000,,,Photographic lens,Original · 10 elements · Bay VIII,research
+zeiss-distagon-50-4-hft-6000,lens,Rollei,Zeiss,Distagon 50 mm ƒ/4 HFT,1983,documented,Rollei 6000,,,Photographic lens,Original · 7 elements,research
 zeiss-makro-planar-60-28-qbm,lens,Rollei,Zeiss,Makro-Planar 60 mm ƒ/2.8,1983,production,Rollei QBM,,,Photographic lens,,research
+zeiss-s-planar-120-56-hft-6000,lens,Rollei,Zeiss,S-Planar 120 mm ƒ/5.6 HFT,1983,documented,Rollei 6000,,,Photographic lens,Original · macro,research
+zeiss-sonnar-150-4-hft-6000,lens,Rollei,Zeiss,Sonnar 150 mm ƒ/4 HFT,1983,documented,Rollei 6000,,,Photographic lens,Original,research
+zeiss-sonnar-250-56-hft-6000,lens,Rollei,Zeiss,Sonnar 250 mm ƒ/5.6 HFT,1983,documented,Rollei 6000,,,Photographic lens,Original,research
 zeiss-tele-tessar-1000-8-qbm,lens,Rollei,Zeiss,Tele-Tessar 1000 mm ƒ/8,1983,production,Rollei QBM,,,Photographic lens,,research
+zeiss-tele-tessar-350-56-hft-6000,lens,Rollei,Zeiss,Tele-Tessar 350 mm ƒ/5.6 HFT,1983,documented,Rollei 6000,,,Photographic lens,Original,research
 rollei-pcs-rolleigon-75-45-sl66,lens,Rollei,Rollei,PCS-Rolleigon 75 mm ƒ/4.5,1984,production,Rollei SL66,,,Photographic lens,,research
 zeiss-distagon-60-35-sl66,lens,Rollei,Zeiss,Distagon 60 mm ƒ/3.5,1984,production,Rollei SL66,,,Photographic lens,,research
+rollei-rolleigon-150-4-hft-6000,lens,Rollei,Rollei,Rolleigon 150 mm ƒ/4 HFT,1985,documented,Rollei 6000,,,Photographic lens,Original · E67 · no. 979150,research
+rollei-rolleigon-50-4-hft-6000,lens,Rollei,Rollei,Rolleigon 50 mm ƒ/4 HFT,1985,documented,Rollei 6000,,,Photographic lens,Original · E77 · no. 979050,research
+rollei-rolleigon-80-28-hft-6000,lens,Rollei,Rollei,Rolleigon 80 mm ƒ/2.8 HFT,1985,documented,Rollei 6000,,,Photographic lens,Original · E67 · no. 979080,research
+schneider-kreuznach-variogon-140-280-56-hft-6000,lens,Rollei,Schneider-Kreuznach,Variogon 140–280 mm ƒ/5.6 HFT,1985,documented,Rollei 6000,,,Photographic lens,Original · HFT in 1985 brochure,research
+schneider-kreuznach-variogon-75-150-45-hft-6000,lens,Rollei,Schneider-Kreuznach,Variogon 75–150 mm ƒ/4.5 HFT,1985,documented,Rollei 6000,,,Photographic lens,Original,research
+zeiss-distagon-60-35-hft-6000,lens,Rollei,Zeiss,Distagon 60 mm ƒ/3.5 HFT,1985,documented,Rollei 6000,,,Photographic lens,Original,research
+zeiss-tele-tessar-500-8-hft-6000,lens,Rollei,Zeiss,Tele-Tessar 500 mm ƒ/8 HFT,1985,documented,Rollei 6000,,,Photographic lens,Original,research
 zeiss-distagon-40-4-fle-sl66,lens,Rollei,Zeiss,Distagon 40 mm ƒ/4 FLE,1986,production,Rollei SL66,,,Photographic lens,,research
+schneider-kreuznach-curtagon-60-35-hft-6000,lens,Rollei,Schneider-Kreuznach,Curtagon 60 mm ƒ/3.5 HFT,1989,documented,Rollei 6000,,,Photographic lens,PQ,research
+schneider-kreuznach-pcs-super-angulon-55-45-hft-6000,lens,Rollei,Schneider-Kreuznach,PCS Super-Angulon 55 mm ƒ/4.5 HFT,1989,documented,Rollei 6000,,,Photographic lens,PQ · shift and tilt,research
+schneider-kreuznach-tele-xenar-150-4-hft-6000,lens,Rollei,Schneider-Kreuznach,Tele-Xenar 150 mm ƒ/4 HFT,1989,documented,Rollei 6000,,,Photographic lens,PQ,research
+schneider-kreuznach-variogon-140-280-56-hft-pq-6000,lens,Rollei,Schneider-Kreuznach,Variogon 140–280 mm ƒ/5.6 HFT PQ,1989,documented,Rollei 6000,,,Photographic lens,1/500 s · no. 86913,research
+schneider-kreuznach-variogon-75-150-45-hft-pq-6000,lens,Rollei,Schneider-Kreuznach,Variogon 75–150 mm ƒ/4.5 HFT PQ,1989,documented,Rollei 6000,,,Photographic lens,1/500 s,research
+schneider-kreuznach-xenotar-80-28-hft-6000,lens,Rollei,Schneider-Kreuznach,Xenotar 80 mm ƒ/2.8 HFT,1989,documented,Rollei 6000,,,Photographic lens,PQ,research
+zeiss-distagon-40-4-hft-fle-6000,lens,Rollei,Zeiss,Distagon 40 mm ƒ/4 HFT FLE,1989,documented,Rollei 6000,,,Photographic lens,PQ · 11 elements · manual floating group · FLE marking later,research
+zeiss-distagon-50-4-hft-pq-6000,lens,Rollei,Zeiss,Distagon 50 mm ƒ/4 HFT PQ,1989,documented,Rollei 6000,,,Photographic lens,7 elements · Bay VI,research
+zeiss-distagon-60-35-hft-pq-6000,lens,Rollei,Zeiss,Distagon 60 mm ƒ/3.5 HFT PQ,1989,documented,Rollei 6000,,,Photographic lens,Bay VI,research
 zeiss-makro-planar-120-4-sl66,lens,Rollei,Zeiss,Makro-Planar 120 mm ƒ/4,1989,production,Rollei SL66,,,Photographic lens,,research
-rollei-af-apogon-80-28-hft-6000,lens,Rollei,Rollei,AF Apogon 80 mm ƒ/2.8 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-rollei-af-tele-apogon-150-4-hft-6000,lens,Rollei,Rollei,AF Tele-Apogon 150 mm ƒ/4 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-rollei-afd-apogon-80-28-hft-6000,lens,Rollei,Rollei,AFD Apogon 80 mm ƒ/2.8 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-rollei-afd-tele-apogon-150-4-hft-6000,lens,Rollei,Rollei,AFD Tele-Apogon 150 mm ƒ/4 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-rollei-apogon-80-28-hft-6000,lens,Rollei,Rollei,Apogon 80 mm ƒ/2.8 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-rollei-makro-apogon-120-4-hft-6000,lens,Rollei,Rollei,Makro-Apogon 120 mm ƒ/4 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-rollei-rolleigon-150-4-hft-6000,lens,Rollei,Rollei,Rolleigon 150 mm ƒ/4 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-rollei-rolleigon-50-4-hft-6000,lens,Rollei,Rollei,Rolleigon 50 mm ƒ/4 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-rollei-rolleigon-80-28-hft-6000,lens,Rollei,Rollei,Rolleigon 80 mm ƒ/2.8 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-schneider-kreuznach-af-super-angulon-50-28-hft-6000,lens,Rollei,Schneider-Kreuznach,AF Super-Angulon 50 mm ƒ/2.8 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-schneider-kreuznach-af-tele-xenar-150-4-hft-6000,lens,Rollei,Schneider-Kreuznach,AF Tele-Xenar 150 mm ƒ/4 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-schneider-kreuznach-af-tele-xenar-180-28-hft-6000,lens,Rollei,Schneider-Kreuznach,AF Tele-Xenar 180 mm ƒ/2.8 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-schneider-kreuznach-af-variogon-60-140-46-hft-6000,lens,Rollei,Schneider-Kreuznach,AF Variogon 60–140 mm ƒ/4.6 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-schneider-kreuznach-af-xenotar-80-28-hft-6000,lens,Rollei,Schneider-Kreuznach,AF Xenotar 80 mm ƒ/2.8 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-schneider-kreuznach-afd-super-angulon-50-28-hft-6000,lens,Rollei,Schneider-Kreuznach,AFD Super-Angulon 50 mm ƒ/2.8 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-schneider-kreuznach-afd-tele-xenar-150-4-hft-6000,lens,Rollei,Schneider-Kreuznach,AFD Tele-Xenar 150 mm ƒ/4 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-schneider-kreuznach-afd-tele-xenar-180-28-hft-6000,lens,Rollei,Schneider-Kreuznach,AFD Tele-Xenar 180 mm ƒ/2.8 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-schneider-kreuznach-afd-variogon-60-140-46-hft-6000,lens,Rollei,Schneider-Kreuznach,AFD Variogon 60–140 mm ƒ/4.6 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-schneider-kreuznach-afd-xenotar-80-28-hft-6000,lens,Rollei,Schneider-Kreuznach,AFD Xenotar 80 mm ƒ/2.8 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-schneider-kreuznach-apo-symmar-150-46-makro-hft-6000,lens,Rollei,Schneider-Kreuznach,Apo-Symmar 150 mm ƒ/4.6 Makro HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-schneider-kreuznach-apo-symmar-makro-90-4-hft-6000,lens,Rollei,Schneider-Kreuznach,Apo-Symmar Makro 90 mm ƒ/4 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-schneider-kreuznach-apo-tele-xenar-300-4-hft-6000,lens,Rollei,Schneider-Kreuznach,Apo-Tele-Xenar 300 mm ƒ/4 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-schneider-kreuznach-curtagon-60-35-hft-6000,lens,Rollei,Schneider-Kreuznach,Curtagon 60 mm ƒ/3.5 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-schneider-kreuznach-pcs-super-angulon-55-45-hft-6000,lens,Rollei,Schneider-Kreuznach,PCS Super-Angulon 55 mm ƒ/4.5 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-schneider-kreuznach-pcs-super-angulon-55-45-mc-6000,lens,Rollei,Schneider-Kreuznach,PCS Super-Angulon 55 mm ƒ/4.5 MC,,unknown,Rollei 6000,,,Photographic lens,,research
-schneider-kreuznach-super-angulon-40-35-hft-6000,lens,Rollei,Schneider-Kreuznach,Super-Angulon 40 mm ƒ/3.5 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-schneider-kreuznach-super-angulon-50-28-hft-6000,lens,Rollei,Schneider-Kreuznach,Super-Angulon 50 mm ƒ/2.8 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-schneider-kreuznach-tele-xenar-150-4-hft-6000,lens,Rollei,Schneider-Kreuznach,Tele-Xenar 150 mm ƒ/4 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-schneider-kreuznach-tele-xenar-180-28-hft-6000,lens,Rollei,Schneider-Kreuznach,Tele-Xenar 180 mm ƒ/2.8 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-schneider-kreuznach-variogon-140-280-56-hft-6000,lens,Rollei,Schneider-Kreuznach,Variogon 140–280 mm ƒ/5.6 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-schneider-kreuznach-variogon-75-150-45-hft-6000,lens,Rollei,Schneider-Kreuznach,Variogon 75–150 mm ƒ/4.5 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-schneider-kreuznach-xenotar-80-2-hft-6000,lens,Rollei,Schneider-Kreuznach,Xenotar 80 mm ƒ/2 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-schneider-kreuznach-xenotar-80-28-hft-6000,lens,Rollei,Schneider-Kreuznach,Xenotar 80 mm ƒ/2.8 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-zeiss-distagon-40-4-hft-6000,lens,Rollei,Zeiss,Distagon 40 mm ƒ/4 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-zeiss-distagon-40-4-hft-fle-6000,lens,Rollei,Zeiss,Distagon 40 mm ƒ/4 HFT FLE,,unknown,Rollei 6000,,,Photographic lens,,research
-zeiss-distagon-50-4-hft-6000,lens,Rollei,Zeiss,Distagon 50 mm ƒ/4 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-zeiss-distagon-50-4-hft-fle-6000,lens,Rollei,Zeiss,Distagon 50 mm ƒ/4 HFT FLE,,unknown,Rollei 6000,,,Photographic lens,,research
-zeiss-distagon-60-35-hft-6000,lens,Rollei,Zeiss,Distagon 60 mm ƒ/3.5 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-zeiss-f-distagon-30-35-hft-6000,lens,Rollei,Zeiss,F-Distagon 30 mm ƒ/3.5 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-zeiss-makro-planar-120-4-hft-6000,lens,Rollei,Zeiss,Makro-Planar 120 mm ƒ/4 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-zeiss-planar-110-2-hft-6000,lens,Rollei,Zeiss,Planar 110 mm ƒ/2 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-zeiss-planar-80-28-hft-6000,lens,Rollei,Zeiss,Planar 80 mm ƒ/2.8 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-zeiss-s-planar-120-56-hft-6000,lens,Rollei,Zeiss,S-Planar 120 mm ƒ/5.6 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-zeiss-sonnar-150-4-hft-6000,lens,Rollei,Zeiss,Sonnar 150 mm ƒ/4 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-zeiss-sonnar-250-56-hft-6000,lens,Rollei,Zeiss,Sonnar 250 mm ƒ/5.6 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-zeiss-tele-apotessar-500-8-hft-6000,lens,Rollei,Zeiss,Tele-Apotessar 500 mm ƒ/8 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-zeiss-tele-tessar-1000-8-hft-6000,lens,Rollei,Zeiss,Tele-Tessar 1000 mm ƒ/8 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-zeiss-tele-tessar-350-56-hft-6000,lens,Rollei,Zeiss,Tele-Tessar 350 mm ƒ/5.6 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
-zeiss-tele-tessar-500-8-hft-6000,lens,Rollei,Zeiss,Tele-Tessar 500 mm ƒ/8 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+zeiss-makro-planar-120-4-hft-6000,lens,Rollei,Zeiss,Makro-Planar 120 mm ƒ/4 HFT,1989,documented,Rollei 6000,,,Photographic lens,PQ,research
+zeiss-planar-80-28-hft-pq-6000,lens,Rollei,Zeiss,Planar 80 mm ƒ/2.8 HFT PQ,1989,documented,Rollei 6000,,,Photographic lens,1/500 s,research
+zeiss-sonnar-150-4-hft-pq-6000,lens,Rollei,Zeiss,Sonnar 150 mm ƒ/4 HFT PQ,1989,documented,Rollei 6000,,,Photographic lens,1/500 s,research
+zeiss-sonnar-250-56-hft-pq-6000,lens,Rollei,Zeiss,Sonnar 250 mm ƒ/5.6 HFT PQ,1989,documented,Rollei 6000,,,Photographic lens,1/500 s,research
+zeiss-tele-tessar-350-56-hft-pq-6000,lens,Rollei,Zeiss,Tele-Tessar 350 mm ƒ/5.6 HFT PQ,1989,documented,Rollei 6000,,,Photographic lens,1/500 s,research
+zeiss-tele-tessar-500-8-hft-pq-6000,lens,Rollei,Zeiss,Tele-Tessar 500 mm ƒ/8 HFT PQ,1989,documented,Rollei 6000,,,Photographic lens,1/500 s,research
+schneider-kreuznach-apo-symmar-150-46-makro-hft-6000,lens,Rollei,Schneider-Kreuznach,Apo-Symmar 150 mm ƒ/4.6 Makro HFT,1993,documented,Rollei 6000,,,Photographic lens,PQ · bellows lens,research
+schneider-kreuznach-apo-symmar-makro-90-4-hft-6000,lens,Rollei,Schneider-Kreuznach,Apo-Symmar Makro 90 mm ƒ/4 HFT,1993,documented,Rollei 6000,,,Photographic lens,PQS · no. 63348,research
+schneider-kreuznach-apo-tele-xenar-300-4-hft-6000,lens,Rollei,Schneider-Kreuznach,Apo-Tele-Xenar 300 mm ƒ/4 HFT,1993,documented,Rollei 6000,,,Photographic lens,PQ · no. 59426,research
+schneider-kreuznach-super-angulon-40-35-hft-6000,lens,Rollei,Schneider-Kreuznach,Super-Angulon 40 mm ƒ/3.5 HFT,1993,documented,Rollei 6000,,,Photographic lens,PQ · no. 59439,research
+schneider-kreuznach-super-angulon-50-28-hft-6000,lens,Rollei,Schneider-Kreuznach,Super-Angulon 50 mm ƒ/2.8 HFT,1993,documented,Rollei 6000,,,Photographic lens,PQS,research
+schneider-kreuznach-tele-xenar-180-28-hft-6000,lens,Rollei,Schneider-Kreuznach,Tele-Xenar 180 mm ƒ/2.8 HFT,1993,documented,Rollei 6000,,,Photographic lens,PQ,research
+schneider-kreuznach-xenotar-80-2-hft-6000,lens,Rollei,Schneider-Kreuznach,Xenotar 80 mm ƒ/2 HFT,1993,documented,Rollei 6000,,,Photographic lens,PQ,research
+zeiss-f-distagon-30-35-hft-6000,lens,Rollei,Zeiss,F-Distagon 30 mm ƒ/3.5 HFT,1993,documented,Rollei 6000,,,Photographic lens,PQ · fisheye,research
+zeiss-planar-80-28-hft-pqs-6000,lens,Rollei,Zeiss,Planar 80 mm ƒ/2.8 HFT PQS,1993,documented,Rollei 6000,,,Photographic lens,1/1000 s,research
+zeiss-sonnar-150-4-hft-pqs-6000,lens,Rollei,Zeiss,Sonnar 150 mm ƒ/4 HFT PQS,1993,documented,Rollei 6000,,,Photographic lens,1/1000 s · no. 59602,research
+zeiss-sonnar-250-56-hft-pqs-6000,lens,Rollei,Zeiss,Sonnar 250 mm ƒ/5.6 HFT PQS,1993,documented,Rollei 6000,,,Photographic lens,1/1000 s · no. 62624,research
+zeiss-tele-tessar-1000-8-hft-6000,lens,Rollei,Zeiss,Tele-Tessar 1000 mm ƒ/8 HFT,1993,documented,Rollei 6000,,,Photographic lens,PQ,research
+zeiss-planar-110-2-hft-6000,lens,Rollei,Zeiss,Planar 110 mm ƒ/2 HFT,1999,announced,Rollei 6000,,,Photographic lens,PQ · no. 86674,research
+zeiss-tele-apotessar-500-8-hft-6000,lens,Rollei,Zeiss,Tele-Apotessar 500 mm ƒ/8 HFT,1999,announced,Rollei 6000,,,Photographic lens,PQS · apochromatic,research
+rollei-sonnar-250-56-hft-el-6000,lens,Rollei,Rollei,Sonnar 250 mm ƒ/5.6 HFT EL,2000,announced,Rollei 6000,,,Photographic lens,Economy Line · photokina,research
+rollei-tele-tessar-500-8-hft-el-6000,lens,Rollei,Rollei,Tele-Tessar 500 mm ƒ/8 HFT EL,2000,announced,Rollei 6000,,,Photographic lens,Economy Line · photokina,research
+schneider-kreuznach-af-tele-xenar-180-28-hft-6000,lens,Rollei,Schneider-Kreuznach,AF Tele-Xenar 180 mm ƒ/2.8 HFT,2002,announced,Rollei 6000,,,Photographic lens,PQ · no. 54701,research
+schneider-kreuznach-af-variogon-60-140-46-hft-6000,lens,Rollei,Schneider-Kreuznach,AF Variogon 60–140 mm ƒ/4.6 HFT,2002,announced,Rollei 6000,,,Photographic lens,PQS · no. 54502,research
+schneider-kreuznach-af-xenotar-80-28-hft-6000,lens,Rollei,Schneider-Kreuznach,AF Xenotar 80 mm ƒ/2.8 HFT,2002,announced,Rollei 6000,,,Photographic lens,PQS · no. 54001,research
+zeiss-distagon-50-4-hft-fle-6000,lens,Rollei,Zeiss,Distagon 50 mm ƒ/4 HFT FLE,2003,documented,Rollei 6000,,,Photographic lens,PQ · 9 elements · no. 86705,research
+rollei-distagon-50-4-hft-el-6000,lens,Rollei,Rollei,Distagon 50 mm ƒ/4 HFT EL,2004,documented,Rollei 6000,,,Photographic lens,Economy Line · M67 · no. 86706,research
+rollei-sonnar-150-4-hft-el-6000,lens,Rollei,Rollei,Sonnar 150 mm ƒ/4 HFT EL,2004,documented,Rollei 6000,,,Photographic lens,Economy Line · M67,research
+schneider-kreuznach-af-super-angulon-50-28-hft-6000,lens,Rollei,Schneider-Kreuznach,AF Super-Angulon 50 mm ƒ/2.8 HFT,2005,announced,Rollei 6000,,,Photographic lens,PQS · no. 54080,research
+schneider-kreuznach-af-tele-xenar-150-4-hft-6000,lens,Rollei,Schneider-Kreuznach,AF Tele-Xenar 150 mm ƒ/4 HFT,2005,announced,Rollei 6000,,,Photographic lens,PQS · first deliveries planned for 2006,research
+schneider-kreuznach-afd-super-angulon-50-28-hft-6000,lens,Rollei,Schneider-Kreuznach,AFD Super-Angulon 50 mm ƒ/2.8 HFT,2006,documented,Rollei 6000,,,Photographic lens,PQS · Hy6 · no. 58080,research
+schneider-kreuznach-afd-tele-xenar-150-4-hft-6000,lens,Rollei,Schneider-Kreuznach,AFD Tele-Xenar 150 mm ƒ/4 HFT,2006,documented,Rollei 6000,,,Photographic lens,PQS · Hy6,research
+schneider-kreuznach-afd-tele-xenar-180-28-hft-6000,lens,Rollei,Schneider-Kreuznach,AFD Tele-Xenar 180 mm ƒ/2.8 HFT,2006,documented,Rollei 6000,,,Photographic lens,PQ · Hy6 · no. 58701,research
+schneider-kreuznach-afd-variogon-60-140-46-hft-6000,lens,Rollei,Schneider-Kreuznach,AFD Variogon 60–140 mm ƒ/4.6 HFT,2006,documented,Rollei 6000,,,Photographic lens,PQS · Hy6,research
+schneider-kreuznach-afd-xenotar-80-28-hft-6000,lens,Rollei,Schneider-Kreuznach,AFD Xenotar 80 mm ƒ/2.8 HFT,2006,documented,Rollei 6000,,,Photographic lens,PQS · Hy6 · no. 58001,research
+schneider-kreuznach-xenotar-80-28-hft-pqs-6000,lens,Rollei,Schneider-Kreuznach,Xenotar 80 mm ƒ/2.8 HFT PQS,2006,documented,Rollei 6000,,,Photographic lens,Manual · 1/1000 s · no. 63350,research
+zeiss-makro-planar-120-4-hft-pqs-6000,lens,Rollei,Zeiss,Makro-Planar 120 mm ƒ/4 HFT PQS,2006,documented,Rollei 6000,,,Photographic lens,1/1000 s · no. 66300,research
+zeiss-tele-tessar-350-56-hft-pqs-6000,lens,Rollei,Zeiss,Tele-Tessar 350 mm ƒ/5.6 HFT PQS,2007,documented,Rollei 6000,,,Photographic lens,PQS version discussed in 2007 · no. 65631,research
+rollei-af-apogon-120-4-hft-6000,lens,Rollei,Rollei,Apogon AF 120 mm ƒ/4 HFT PQS,2008,announced,Rollei 6000,,,Photographic lens,Portrait proposal · revised to 150 mm in 2010,research
+rollei-makro-apogon-120-4-hft-6000,lens,Rollei,Rollei,Makro-Apogon 120 mm ƒ/4 HFT,2008,announced,Rollei 6000,,,Photographic lens,PQS · macro · 1∶4.5,research
+rollei-af-tele-apogon-150-4-hft-6000,lens,Rollei,Rollei,AF Tele-Apogon 150 mm ƒ/4 HFT,2010,announced,Rollei 6000,,,Photographic lens,PQS · portrait project revised from 120 mm,research
+rollei-afd-tele-apogon-150-4-hft-6000,lens,Rollei,Rollei,AFD Tele-Apogon 150 mm ƒ/4 HFT,2010,announced,Rollei 6000,,,Photographic lens,PQS · Hy6 · portrait project revised from 120 mm,research
+rollei-afd-apogon-80-28-hft-6000,lens,Rollei,Rollei,AFD Apogon 80 mm ƒ/2.8 HFT,2014,documented,Rollei 6000,,,Photographic lens,PQS · Hy6 · no aperture ring,research
+rollei-af-apogon-80-28-hft-6000,lens,Rollei,Rollei,AF Apogon 80 mm ƒ/2.8 HFT,2020,documented,Rollei 6000,,,Photographic lens,PQS · aperture ring · listed in a user survey,research
+rollei-apogon-80-28-hft-6000,lens,Rollei,Rollei,Apogon 80 mm ƒ/2.8 HFT,,unknown,Rollei 6000,,,Photographic lens,"PQS · manual · 80 mm family mentioned in 2013, version undated",research
+rollei-planar-80-28-hft-el-6000,lens,Rollei,Rollei,Planar 80 mm ƒ/2.8 HFT EL,,unknown,Rollei 6000,,,Photographic lens,Economy Line · no. 66102,research
+schneider-kreuznach-tele-xenar-150-4-hft-pqs-6000,lens,Rollei,Schneider-Kreuznach,Tele-Xenar 150 mm ƒ/4 HFT PQS,,unknown,Rollei 6000,,,Photographic lens,Manual · PQS listing · date unconfirmed,research
+zeiss-tele-tessar-500-8-hft-pqs-6000,lens,Rollei,Zeiss,Tele-Tessar 500 mm ƒ/8 HFT PQS,,unknown,Rollei 6000,,,Photographic lens,PQS listing · date unconfirmed,research

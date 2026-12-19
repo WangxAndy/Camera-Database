@@ -10,7 +10,7 @@ The chrome Elmar supplied with a 1934 Leica II. Extended tube, seven o’clock c
 
 [ZIP · 整包](https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/leica-elmar-50-35-ltm-0.6.0.zip) · [BLEND](leica-elmar-50-35-ltm.blend) · [GLB](leica-elmar-50-35-ltm.glb) · [USDZ](leica-elmar-50-35-ltm.usdz)
 
-**Shown together · 同组展品**  [Leica II (Model D)](https://wangxandy.github.io/Camera-Database/#leica-ii)
+**Shown together · 同组展品**  [Leica II (Model D)](https://wangxandy.github.io/Camera-Database/#leica-ii) · [Leica III (Model F)](https://wangxandy.github.io/Camera-Database/#leica-iii)
 
 ## Dimensions · 尺寸
 
@@ -46,7 +46,7 @@ The flange centre is the origin. The optical axis faces +Z in Blender and +Y in 
 
 ## Credit · 署名
 
-[Leica Elmar 50 mm ƒ/3.5 (coupled)](https://github.com/WangxAndy/Camera-Database/tree/v0.7.0/lenses/leica-elmar-50-35-ltm), WangxAndy, Camera Database, asset v0.3.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Leica Elmar 50 mm ƒ/3.5 (coupled)](https://github.com/WangxAndy/Camera-Database/tree/v0.8.0/lenses/leica-elmar-50-35-ltm), WangxAndy, Camera Database, asset v0.3.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

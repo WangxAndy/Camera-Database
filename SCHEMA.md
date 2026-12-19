@@ -1,10 +1,17 @@
 # Data guide · 数据说明
 
-Schema 6 · Edition v0.7.0. Files use UTF-8. CSV includes headers, JSON uses null for an unknown scalar and SQLite uses NULL. Stable IDs survive changes of display name, dates and revision.
+Schema 7 · Edition v0.8.0. Files use UTF-8. CSV includes headers, JSON uses null for an unknown scalar and SQLite uses NULL. Stable IDs survive changes of display name, dates and revision.
 
 ## Queries
 
 ```sql
+-- Compare two generations of the 40 mm Distagon at the same aperture
+SELECT l.model, s.catalogue_year, s.elements, s.groups, s.length_mm, s.mass_g,
+       s.source_url || '#page=' || s.pdf_page AS page
+FROM inventory l JOIN lens_specifications s ON s.lens_id=l.id
+WHERE l.mount='Rollei 6000' AND l.brand='Zeiss'
+      AND s.focal_min_mm=40 AND s.focal_max_mm=40 AND s.open_f_number=4
+ORDER BY s.catalogue_year;
 -- Pinned downloads for every SL66 model
 SELECT i.year, i.model, d.zip, d.blend FROM items i
 JOIN downloads d ON d.item_id=i.id WHERE i.mount = 'Rollei SL66' ORDER BY i.year, i.id;
@@ -38,6 +45,7 @@ ORDER BY year IS NULL, year, model;
 | downloads | Permanent model links for GLB, Blender, USDZ and ZIP. 各型号对应的模型下载地址。 |
 | pairings | A combination depicted in the collection. 仅记录展示组合，无法据此判断所有镜头的机械兼容性。 |
 | fittings | Mesh-checked lens alternatives, installation pose and assembled size. 通过表面检查的换镜组合、安装姿态与整机尺寸。 |
+| lens_specifications | Figures printed for a particular version, with year, page, source and caveats. 原厂资料按版本与页码逐条记录。 |
 | elements | Optical elements ordered from subject to image, including group membership. 从物方到像方的逐片结构与分组。 |
 | components | Group names, node counts and alternate poses. 部件前缀、节点数量、展示位置和旋转角度。 |
 | citations, sources | Citations covers the register. Sources covers available models. 全部出处与已有模型出处。 |
@@ -60,7 +68,7 @@ The lens `brand` gives the catalogued maker or brand. `system` groups related eq
 | announced | Announcement | 发表 |
 | available | On sale | 上市记录 |
 | production | Production from | 投产 |
-| documented | Documented | 实物记录 |
+| documented | Documented | 文献或实物记录 |
 | unknown | Year pending | 年份待核 |
 | prototype | Prototype | 原型 |
 | circa | Approximate | 约 |
@@ -108,6 +116,12 @@ An optional `assembly.motion` in the JSON catalogue describes a demonstration fr
 
 用 `assembly.motion` 从整机原位演示运动。对焦环和翻折屏的运动只作用于以 `key` 加两个下划线开头的节点。对焦环按 `offset_mm` 平移，翻折屏绕穿过 `pivot_mm` 的 X 轴向上转动，单位为毫米和度。`stops_deg` 给出包含闭合位置的档位。分解图单独采用分件表的坐标。
 
+### Shutter settings · 快门档位
+
+For `shutter`, `rest` and each value in `views` index the `settings` array from zero. Use `time` as a denominator in seconds or the literal Z or T. `top` and `face` in each setting are dial inscriptions. Start in the saved pose. Rotate nodes with prefix `Body__Fast__` through `top_deg` about +Z through `pivot_mm`. Rotate `Body__Slow__` through `face_deg` about −Y through `face_mm`. Both angles are absolute deltas from the saved pose in Blender world axes. All other nodes stay fixed. GLB maps these axes to +Y and +Z respectively.
+
+快门档位从 0 起编号。`time` 是以秒为单位的分母，或标志 Z、T。每次从文件原位出发，用 `top_deg` 绕机顶轴转动 `Body__Fast__`，用 `face_deg` 绕前盘轴转动 `Body__Slow__`。两轴分别沿 Blender 的 +Z、−Y，轴上一点分别由 `pivot_mm` 与 `face_mm` 给出。保持中心螺钉、相机外壳和镜头不动。
+
 ### Bellows · 皮腔
 
 For `bellows`, `views` gives [extension in mm, upward angle in degrees, reversed]. Start with unposed Blender world coordinates in mm. Positive extension moves the `carrier` and `lens` towards −Y before rotating both around X through `pivot_mm` by the negative angle. In reverse mounting, first send lens vertices (x,y,z) to (−x, 2 × `mount_y_mm` − `reverse_seat_mm` − y, z). The standard stays upright at infinity. Limit the absolute angle to `tilt_deg` × min(1, extension / `full_tilt_mm`). The interpolation is illustrative.
@@ -115,6 +129,18 @@ For `bellows`, `views` gives [extension in mm, upward angle in degrees, reversed
 For the fabric group `key`, keep the rear edge fixed and move the front edge with the carrier. For each neutral (x,y,z), set t = (`rear_y_mm` − y) / (`rear_y_mm` − `front_y_mm`). Interpolate between (x,`rear_y_mm`,z) and the transformed (x,`front_y_mm`,z) using t. Apply the inverse transpose of the local deformation gradient to normals, or regenerate them on the moved mesh. The two mounting states are discrete. The workflow omits disengaging the bayonet, operating the diaphragm and focusing the projected image.
 
 皮腔视图记录伸长量、上仰角和是否反装。镜头与前座先沿 −Y 移动，再绕横轴转动。反装时，先翻转镜头并用前卡口定位。皮腔后缘固定，前缘跟随前座，逐顶点按原始纵向位置插值。中间限位曲线只用于演示。数据库提供两种安装位置，未模拟拆装过程、光圈联动或成像。
+
+## Catalogue specifications
+
+Schema 7 adds [lens_specifications.csv](lens_specifications.csv), the SQLite table of the same name and optional `specifications` in [inventory.json](inventory.json). One observation pairs a lens ID with a source URL and a one-based PDF page. Join on `lens_id` and `source_url` to `citations.item_id` and `citations.url`. A new printing can supply another observation. The web viewer compares records with matching mounts and focal ranges. A match alone says nothing about electronic compatibility.
+
+`catalogue_year` dates the document. `year` and `date_kind` describe the evidence for that variant. A documented year may be later than its introduction. The first series covers 51 lenses from four System 6000 publications (1985, 1989, 1993 and 2006). An indexed lens can have figures while its geometry is still in preparation.
+
+`focal_min_mm` and `focal_max_mm` coincide for a prime. `open_f_number` and `closed_f_number` give the aperture limits. `elements` and `groups` give glass counts. `near_m` is the listed focusing limit in metres. `diameter_mm`, `length_mm` and `mass_g` retain the metric values in that edition. `shutter_reciprocal_s` is the denominator of the fastest marked shutter speed in seconds. A blank value is unreported or inapplicable. Check `note` and `note_zh` before using a figure to scale a reconstruction.
+
+第 7 版在 SQLite、CSV 和总目录 JSON 中加入原厂规格。每一行对应一支镜头和一页原始资料。`catalogue_year` 记录资料年份，`pdf_page` 从文件第一页开始计数。同一型号可有多份资料。镜头条目的 `documented` 年份仅表示该年已有文献或实物记录。
+
+焦距、直径和长度以毫米计，最近对焦距离以米计，重量以克计。最大、最小光圈均记为光圈值，快门栏存最快一档的分母。原表只有倍率时保留空的距离字段。个别资料的镜组数或重量存在冲突，请先看 `note_zh`。建模尺寸另见 `items`。
 
 ## Film door
 

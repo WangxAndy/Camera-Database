@@ -1,15 +1,18 @@
 # Camera Database · 相机模型库
 
-[**Explore in 3D · 打开三维展柜**](https://wangxandy.github.io/Camera-Database/)  /  [Download · 下载](https://github.com/WangxAndy/Camera-Database/releases/tag/v0.7.0)  /  [CC BY-SA 4.0](ATTRIBUTION.md)
+[**Explore in 3D · 打开三维展柜**](https://wangxandy.github.io/Camera-Database/)  /  [Download · 下载](https://github.com/WangxAndy/Camera-Database/releases/tag/v0.8.0)  /  [CC BY-SA 4.0](ATTRIBUTION.md)
 
 <a href="https://wangxandy.github.io/Camera-Database/#leica-ii"><img src="cameras/leica-ii/front.jpg" width="32%" alt="Leica II (Model D)"></a><a href="https://wangxandy.github.io/Camera-Database/#rollei-rolleiflex-28f"><img src="cameras/rollei-rolleiflex-28f/front.jpg" width="32%" alt="Rolleiflex 2.8 F"></a><a href="https://wangxandy.github.io/Camera-Database/#hasselblad-500cm"><img src="cameras/hasselblad-500cm/front.jpg" width="32%" alt="Hasselblad 500C/M"></a>
 
-**16 cameras and 13 standalone lenses** in Blender, GLB and USDZ. Browse the studio renders or turn a model around in the browser. Each reconstruction is based on photographs, with approximate dimensions, engraving and glass.
+**17 cameras and 14 standalone lenses** in Blender, GLB and USDZ. Browse the studio renders or turn a model around in the browser. Each reconstruction is based on photographs, with approximate dimensions, engraving and glass.
 
-**16 台相机与 13 支独立镜头**。可看多角度渲染图、在线旋转模型，或下载 Blender、GLB 与 USDZ。模型按实物照片和文献重建，尺寸、刻字和玻璃曲面含估算。
+**17 台相机与 14 支独立镜头**。可看多角度渲染图、在线旋转模型，或下载 Blender、GLB 与 USDZ。模型按实物照片和文献重建，尺寸、刻字和玻璃曲面含估算。
+
+[**Compare the 40 mm Distagons · 两代 Distagon 对照**](https://wangxandy.github.io/Camera-Database/#zeiss-distagon-40-4-hft-6000)　The 1985 and 1989 catalogues show how the floating design changed the barrel length. 比较两版镜头的长度、重量和镜组，点年份可打开原厂目录。
 
 ### Try in 3D · 查看 3D
 
+- [**Leica III**](https://wangxandy.github.io/Camera-Database/#leica-iii) · Select **Dials** and switch from 1/60 to 1/2 s. 点「双盘特写」比较快慢档，再看独立的 [Summar](https://wangxandy.github.io/Camera-Database/#leica-summar-50-2-ltm) 六片四组结构。
 - [**Rolleiflex SL66**](https://wangxandy.github.io/Camera-Database/#rollei-rolleiflex-sl66) · Draw out the bellows. Tilt the standard, then reverse the Planar. 拉开皮腔，试着俯仰镜头座，再反装 [80 mm Planar](https://wangxandy.github.io/Camera-Database/#zeiss-planar-80-28-sl66)。
 - [**Hasselblad X2D 100C**](https://wangxandy.github.io/Camera-Database/#hasselblad-x2d-100c) · Tilt the display to 40° or 70°. 试试翻折屏的两档角度，再单看机身卡口。
 - [**XCD 2,5/55V**](https://wangxandy.github.io/Camera-Database/#hasselblad-xcd-55v-25) · Slide the focus ring or inspect nine elements in eight groups. 滑动对焦环查看距离刻度，点「镜组」看八组九片玻璃。
@@ -26,9 +29,9 @@
 
 [Hasselblad](systems/hasselblad.md)  /  [Leica](systems/leica.md)  /  [Nikon](systems/nikon.md)  /  [Pentax](systems/pentax.md)  /  [Rollei](systems/rollei.md)
 
-The historical index includes **314 camera and 457 lens records**. Only rows marked **3D** have files. The index follows the camera system, then the maker of the lens, the mount and the year. Undated records appear last. Coverage is partial.
+The historical index includes **314 camera and 483 lens records**. Only rows marked **3D** have files. The index follows the camera system, then the maker of the lens, the mount and the year. Undated records appear last. Coverage is partial.
 
-历史目录共有 **771 条**记录，涵盖 314 款机身与 457 款镜头。带 **3D** 的条目已有模型。系统与镜头品牌分别记录，例如哈苏 1600F 下可找到柯达 Ektar。年份无可靠依据时留空。目录仍在补充。
+历史目录共有 **797 条**记录，涵盖 314 款机身与 483 款镜头。带 **3D** 的条目已有模型。系统与镜头品牌分别记录，例如哈苏 1600F 下可找到柯达 Ektar。年份无可靠依据时留空。目录仍在补充。
 
 ## Models · 可下载模型
 
@@ -39,6 +42,8 @@ The historical index includes **314 camera and 457 lens records**. Only rows mar
 | 1931 | Lens · 镜头 | [Leica Elmar 9 cm ƒ/4 (fat)](lenses/leica-elmar-90-4-ltm-fat/) | Leica LTM | [3D](https://wangxandy.github.io/Camera-Database/#leica-elmar-90-4-ltm-fat) · [GLB](lenses/leica-elmar-90-4-ltm-fat/leica-elmar-90-4-ltm-fat.glb) · [USDZ](https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/leica-elmar-90-4-ltm-fat/leica-elmar-90-4-ltm-fat.usdz) · [Blender](https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/leica-elmar-90-4-ltm-fat/leica-elmar-90-4-ltm-fat.blend) · [ZIP](https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/leica-elmar-90-4-ltm-fat-0.6.0.zip) |
 | 1932 | Lens · 镜头 | [Leica Elmar 50 mm ƒ/3.5 (coupled)](lenses/leica-elmar-50-35-ltm/) | Leica LTM | [3D](https://wangxandy.github.io/Camera-Database/#leica-elmar-50-35-ltm) · [GLB](lenses/leica-elmar-50-35-ltm/leica-elmar-50-35-ltm.glb) · [USDZ](https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/leica-elmar-50-35-ltm/leica-elmar-50-35-ltm.usdz) · [Blender](https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/leica-elmar-50-35-ltm/leica-elmar-50-35-ltm.blend) · [ZIP](https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/leica-elmar-50-35-ltm-0.6.0.zip) |
 | 1932 | Camera · 机身 | [Leica II (Model D)](cameras/leica-ii/) | Leica LTM | [3D](https://wangxandy.github.io/Camera-Database/#leica-ii) · [GLB](cameras/leica-ii/leica-ii.glb) · [USDZ](https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/leica-ii/leica-ii.usdz) · [Blender](https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/leica-ii/leica-ii.blend) · [ZIP](https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/leica-ii-0.6.0.zip) |
+| 1933 | Camera · 机身 | [Leica III (Model F)](cameras/leica-iii/) | Leica LTM | [3D](https://wangxandy.github.io/Camera-Database/#leica-iii) · [GLB](cameras/leica-iii/leica-iii.glb) · [USDZ](https://github.com/WangxAndy/Camera-Database/releases/download/v0.8.0/leica-iii.usdz) · [Blender](https://github.com/WangxAndy/Camera-Database/releases/download/v0.8.0/leica-iii.blend) · [ZIP](https://github.com/WangxAndy/Camera-Database/releases/download/v0.8.0/leica-iii-0.8.0.zip) |
+| 1933 | Lens · 镜头 | [Leica Summar 5 cm ƒ/2 (Sumarkup)](lenses/leica-summar-50-2-ltm/) | Leica LTM | [3D](https://wangxandy.github.io/Camera-Database/#leica-summar-50-2-ltm) · [GLB](lenses/leica-summar-50-2-ltm/leica-summar-50-2-ltm.glb) · [USDZ](https://github.com/WangxAndy/Camera-Database/releases/download/v0.8.0/leica-summar-50-2-ltm.usdz) · [Blender](https://github.com/WangxAndy/Camera-Database/releases/download/v0.8.0/leica-summar-50-2-ltm.blend) · [ZIP](https://github.com/WangxAndy/Camera-Database/releases/download/v0.8.0/leica-summar-50-2-ltm-0.8.0.zip) |
 | 1948 | Camera · 机身 | [Hasselblad 1600F](cameras/hasselblad-1600f/) | Hasselblad 1600F/1000F | [3D](https://wangxandy.github.io/Camera-Database/#hasselblad-1600f) · [GLB](cameras/hasselblad-1600f/hasselblad-1600f.glb) · [USDZ](https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/hasselblad-1600f/hasselblad-1600f.usdz) · [Blender](https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/hasselblad-1600f/hasselblad-1600f.blend) · [ZIP](https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/hasselblad-1600f-0.6.0.zip) |
 | 1949 | Lens · 镜头 | [Kodak Ektar 80 mm ƒ/2.8](lenses/kodak-ektar-80-28-hasselblad/) | Hasselblad 1600F/1000F | [3D](https://wangxandy.github.io/Camera-Database/#kodak-ektar-80-28-hasselblad) · [GLB](lenses/kodak-ektar-80-28-hasselblad/kodak-ektar-80-28-hasselblad.glb) · [USDZ](https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/kodak-ektar-80-28-hasselblad/kodak-ektar-80-28-hasselblad.usdz) · [Blender](https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/kodak-ektar-80-28-hasselblad/kodak-ektar-80-28-hasselblad.blend) · [ZIP](https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/kodak-ektar-80-28-hasselblad-0.6.0.zip) |
 | 1954 | Camera · 机身 | [Leica M3](cameras/leica-m3/) | Leica M | [3D](https://wangxandy.github.io/Camera-Database/#leica-m3) · [GLB](cameras/leica-m3/leica-m3.glb) · [USDZ](https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/leica-m3/leica-m3.usdz) · [Blender](https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/leica-m3/leica-m3.blend) · [ZIP](https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/leica-m3-0.6.0.zip) |
@@ -71,6 +76,7 @@ The historical index includes **314 camera and 457 lens records**. Only rows mar
 | Models with geometry · 已有模型 | [JSON](catalog.json) · [CSV](catalog.csv) |
 | Full index · 型号目录 | [JSON](inventory.json) · [CSV](inventory.csv) · [Citations](citations.csv) |
 | Components · 分件表 | [CSV](components.csv) · [500C/M ↗](https://wangxandy.github.io/Camera-Database/#hasselblad-500cm) |
+| Published lens dimensions · 镜头目录规格 | [CSV](lens_specifications.csv) · [How to compare](SCHEMA.md#catalogue-specifications) |
 | Lens elements · 镜片分组 | [CSV](elements.csv) · [Group order](SCHEMA.md#lens-elements) |
 | Alternate lenses · 可换镜头 | [CSV](fittings.csv) · [Assembly instructions](SCHEMA.md#lens-changes) |
 | Relational database · 关系数据库 | [SQLite](catalog.sqlite3) · [Schema](SCHEMA.md) |

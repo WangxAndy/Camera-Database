@@ -112,8 +112,9 @@ function unpack(raw,parts,mode,swap=null,motion=null) {
     const first=v,start=j
     for(const p of pieces) {
       if(mobile){
-        const key=p.node.name.split('__')[0]
-        const flag=motion.type==='bellows'?
+        const [key,control]=p.node.name.split('__')
+        const flag=motion.type==='shutter'?
+          key!==motion.key?0:control===motion.top?1:control===motion.face?5:0:motion.type==='bellows'?
           key===motion.key?4:key===motion.lens?3:key===motion.carrier?2:0:key===motion.key?1:0
         if(flag)mobile.fill(flag,v,v+p.pos.length/3)
         mesh.flag=flag
@@ -183,22 +184,29 @@ uniform float floorY;
 `
 // Use exactly the same vertex motion for the model and both shadow passes.
 // Flags 2, 3 and 4 select the SL66 carrier, reversible lens and cloth.
+// On a Leica III flag 1 turns the speed knob and 5 the separate slow dial.
 const mechanism=`
 layout(location=3) in float moving;
 uniform vec3 travel;
 uniform mat3 hinge;
 uniform vec4 collars;
 uniform float reversedLens;
+uniform vec4 slowDial;
+vec2 dialRotate(vec2 p){
+  return mat2(slowDial.x,slowDial.y,-slowDial.y,slowDial.x)*p;
+}
 vec3 tip(vec3 p){return hinge*vec3(p.xy,collars.x)+travel;}
 float blendWeight(float depth){return (depth-collars.y)/(collars.x-collars.y);}
 vec3 placed(vec3 p){
   if(moving<.5)return p;
+  if(moving>4.5)return vec3(dialRotate(p.xy)+slowDial.zw,p.z);
   if(moving>3.5)return mix(vec3(p.xy,collars.y),tip(p),blendWeight(p.z));
   if(moving>2.5 && reversedLens>.5)p.xz=collars.zw-p.xz;
   return hinge*p+travel;
 }
 vec3 turned(vec3 v,vec3 p){
   if(moving<.5)return v;
+  if(moving>4.5)return vec3(dialRotate(v.xy),v.z);
   if(moving>3.5){
     // The cloth stretches at one end and is fixed at the other. Use
     // the cofactor matrix of this same ruled surface for its normal.
@@ -554,7 +562,24 @@ function railPoint(p,flag,pose){
   const depth=y*hinge[1][2]+z*hinge[2][2]+travel[2]
   return [x,y+(h-y)*t,rear+(depth-rear)*t]
 }
+function shutterState(m,value){
+  return Number.isInteger(value)&&value>=0&&value<m.settings.length?value:m.rest
+}
+function toViewer(g,[x,y,z]){
+  return [x,z,-y].map((w,i)=>(.001*w-g.center[i])/g.extent)
+}
+// Each dial has a fixed axis in the chassis. The front turns about -Y
+// in Blender (+Z here) while the top rotates about Blender Z (glTF Y).
+function shutterTransform(m,g,value){
+  const {top_deg,face_deg}=m.settings[shutterState(m,value)]
+  const [x,,z]=toViewer(g,m.pivot_mm),[u,v]=toViewer(g,m.face_mm)
+  const a=top_deg*Math.PI/180,b=face_deg*Math.PI/180
+  const c=Math.cos(a),s=Math.sin(a),ct=Math.cos(b),st=Math.sin(b)
+  return {hinge:[[c,0,-s],[0,1,0],[s,0,c]],travel:[x*(1-c)-z*s,0,z*(1-c)+x*s],
+          slowDial:[ct,st,u*(1-ct)+v*st,v*(1-ct)-u*st]}
+}
 function movement(motion,g,amount){
+  if(g.mobile&&motion.type==='shutter')return shutterTransform(motion,g,amount)
   if(g.mobile&&motion.type==='bellows')return railTransform(motion,g,amount)
   const identity=[[1,0,0],[0,1,0],[0,0,1]]
   if(!g.mobile||!amount)return {hinge:identity,travel:[0,0,0]}
@@ -572,7 +597,9 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit',initialMoti
   const geometry=(state,optic)=>displayMesh(raw,assembly,state,optic)
   let mode=initial,swap=null,g=geometry(mode,null)
   const bellows=assembly?.motion?.type==='bellows'
-  let amount=bellows?limits(assembly.motion,initialMotion):initialMotion,changed=false,settle=true
+  const shutter=assembly?.motion?.type==='shutter'
+  let amount=bellows?limits(assembly.motion,initialMotion):shutter?shutterState(assembly.motion,initialMotion):initialMotion
+  let changed=false,settle=true,detail=false
   if(!parts)raw=null
   const images=await Promise.all(g.images.map(decode))
   const gl=canvas.getContext('webgl2',{alpha:false,depth:true,antialias:true,powerPreference:'low-power',preserveDrawingBuffer:true})
@@ -670,6 +697,7 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit',initialMoti
       for(const b of g.blended)b.placed=bellows&&g.mobile?railPoint(b.sortCenter,b.flag,pose):b.sortCenter
       for(const program of [objects,caster]){
         program.use();program.three('travel',travel);program.mat('hinge',hinge)
+        program.four('slowDial',pose.slowDial||[1,0,0,0])
         program.four('collars',pose.collars||[1,0,0,0]);program.one('reversedLens',pose.reversedLens||0)
       }
       gl.bindVertexArray(atlas)
@@ -712,6 +740,7 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit',initialMoti
       if(lens&&mode==='spread')return [Math.PI+.335,.295]
       if(lens&&(/^G|^E\d/.test(mode)))return [Math.PI-.527,.36]
       if(g.mobile&&bellows)return [.994,.226]
+      if(g.mobile&&shutter)return [-.421,.493]
       if(bellows&&mode==='spread')return [-1.013,.467]
       if(mode==='Crank')return [-1.14,.39]
       if(mode==='Board')return [.359,.171]
@@ -732,6 +761,12 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit',initialMoti
       return [-.428,.291]
     }
     let start=origin()
+    function focusDial(enabled){
+      if(!shutter||!g.mobile)return
+      defaults()
+      if(enabled){detail=true;yaw=-.242;pitch=.752}
+      redraw()
+    }
     function fit(height){
       const [rt,up,bk]=basis(...start)
       // Leave the top and bottom controls outside the subject on first open.
@@ -796,11 +831,23 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit',initialMoti
         canvas.width=w;canvas.height=h;aspect=w/h;fit(r.height)
       }
       const axes=basis(yaw,pitch)
+      let eye=scale(axes[2],dist),magnification=1
+      if(detail){
+        // Keep the inspection point fixed through rolls, lens swaps and
+        // resizes, including the much longer 90 mm Elmar.
+        const m=assembly.motion
+        const centre=scale(add(m.pivot_mm,m.face_mm),.5)
+        centre[1]-=2.7;centre[2]+=5.1
+        eye=add(eye,toViewer(g,centre))
+        const available=Math.max(.36,1-188/r.height)
+        const radius=Math.max(24/aspect,18.8/available)
+        magnification=(dist-.24)*g.extent*1000/(radius*margin)
+      }
       const uniforms=p=>{
-        p.use();p.mat('basis',axes);p.three('eye',scale(axes[2],dist))
+        p.use();p.mat('basis',axes);p.three('eye',eye)
         const tilt=g.mobile&&assembly.motion.type==='tilt'
         const lift=g.mobile&&bellows?Math.min(.315,98/r.height):tilt?Math.min(.184,92/r.height):(trainView(mode)||g.mobile)?Math.min(.17,48/r.height):0
-        p.one('aspect',aspect);p.one('focal',zoom*margin);p.two('slide',[dx,dy+lift])
+        p.one('aspect',aspect);p.one('focal',zoom*magnification*margin);p.two('slide',[dx,dy+lift])
       }
       gl.viewport(0,0,w,h)
       gl.clear(gl.DEPTH_BUFFER_BIT|gl.COLOR_BUFFER_BIT)
@@ -848,12 +895,16 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit',initialMoti
       canvas.dataset.part=mode
       canvas.dataset.optic=swap?.id||assembly?.lens_id||''
       canvas.dataset.span=g.span.join(',')
+      if(g.mobile&&shutter){
+        canvas.dataset.detail=detail?'dials':'camera'
+      }else delete canvas.dataset.detail
       if(g.mobile&&bellows)canvas.dataset.travel=JSON.stringify(amount)
+      else if(g.mobile&&shutter)canvas.dataset.travel=assembly.motion.settings[amount].time
       else if(g.mobile)canvas.dataset.travel=String(Math.round(amount*(assembly.motion.angle_deg||100)))
       else delete canvas.dataset.travel
     }
     function redraw(){if(!dead&&!frame)frame=requestAnimationFrame(draw)}
-    function defaults(){yaw=start[0];pitch=start[1];zoom=1;dx=dy=0}
+    function defaults(){detail=false;yaw=start[0];pitch=start[1];zoom=1;dx=dy=0}
     function move(x,y){
       const lim=Math.min(10,zoom*.82)
       dx=Math.min(lim,Math.max(-lim,x));dy=Math.min(lim,Math.max(-lim,y))
@@ -861,12 +912,13 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit',initialMoti
     defaults();draw()
     const initError=gl.getError()
     if(initError!==gl.NO_ERROR){console.error('Orbit startup GL error',initError);throw Error('webgl')}
-    return {destroy,redraw,
+    return {destroy,redraw,focusDial,
+      get detail(){return detail},
       get part(){return mode},
       get position(){return amount},
       movePart(value,final=true){
         if(!g.mobile||dead||(!bellows&&!Number.isFinite(value)))return
-        amount=bellows?limits(assembly.motion,value):Math.min(1,Math.max(0,value))
+        amount=bellows?limits(assembly.motion,value):shutter?shutterState(assembly.motion,value):Math.min(1,Math.max(0,value))
         changed=true;settle=final
         // Coalesce slider drags. Render a chosen stop or the last value now,
         // even in a WebKit view which throttles animation callbacks.

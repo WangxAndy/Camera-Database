@@ -74,7 +74,7 @@ The camera files include **Leica Elmar 50 mm ƒ/3.5 (coupled)**. In **View 3D**,
 
 ## Credit · 署名
 
-[Leica II (Model D)](https://github.com/WangxAndy/Camera-Database/tree/v0.7.0/cameras/leica-ii), WangxAndy, Camera Database, asset v0.3.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Leica II (Model D)](https://github.com/WangxAndy/Camera-Database/tree/v0.8.0/cameras/leica-ii), WangxAndy, Camera Database, asset v0.3.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

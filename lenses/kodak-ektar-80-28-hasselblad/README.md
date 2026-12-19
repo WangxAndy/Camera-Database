@@ -1,6 +1,6 @@
 # Kodak Ektar 80 mm ƒ/2.8
 
-Documented / 实物记录 1949  ·  Reference / 参照实物 1950  ·  Hasselblad 1600F/1000F  ·  [3D ↗](https://wangxandy.github.io/Camera-Database/#kodak-ektar-80-28-hasselblad)
+Documented / 文献或实物记录 1949  ·  Reference / 参照实物 1950  ·  Hasselblad 1600F/1000F  ·  [3D ↗](https://wangxandy.github.io/Camera-Database/#kodak-ektar-80-28-hasselblad)
 
 ![Kodak Ektar 80 mm ƒ/2.8](front.jpg)
 
@@ -38,7 +38,7 @@ The flange centre is the origin. The optical axis faces +Z in Blender and +Y in 
 
 ## Credit · 署名
 
-[Kodak Ektar 80 mm ƒ/2.8](https://github.com/WangxAndy/Camera-Database/tree/v0.7.0/lenses/kodak-ektar-80-28-hasselblad), WangxAndy, Camera Database, asset v0.2.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Kodak Ektar 80 mm ƒ/2.8](https://github.com/WangxAndy/Camera-Database/tree/v0.8.0/lenses/kodak-ektar-80-28-hasselblad), WangxAndy, Camera Database, asset v0.2.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

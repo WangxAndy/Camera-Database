@@ -95,7 +95,7 @@ In the 3D view, slide to **MF** to expose the metric and imperial scales. Slide 
 
 ## Credit · 署名
 
-[Hasselblad XCD 55V ƒ/2.5](https://github.com/WangxAndy/Camera-Database/tree/v0.7.0/lenses/hasselblad-xcd-55v-25), WangxAndy, Camera Database, asset v0.6.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Hasselblad XCD 55V ƒ/2.5](https://github.com/WangxAndy/Camera-Database/tree/v0.8.0/lenses/hasselblad-xcd-55v-25), WangxAndy, Camera Database, asset v0.6.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

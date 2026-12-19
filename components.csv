@@ -34,10 +34,20 @@ leica-apo-summicron-m-35-2-asph,Hood,Hood,遮光罩,3,8812,-24.0,0.0,12.0,0.0,0.
 leica-apo-summicron-m-35-2-asph,Stop,Diaphragm,光圈,14,5036,24.0,0.0,22.5,0.0,0.0,0.0
 leica-ii,Body,Body,机身,586,295110,0.0,0.0,0.0,0.0,0.0,0.0
 leica-ii,Lens,Lens,镜头,238,200054,0.0,-43.0,0.0,0.0,0.0,0.0
+leica-iii,Body,Body,机身,598,325321,0.0,0.0,0.0,0.0,0.0,0.0
+leica-iii,Lens,Lens,镜头,275,260488,0.0,-43.0,0.0,0.0,0.0,0.0
 leica-m11,Battery,Battery,电池,29,7098,-17.0,-5.0,-68.0,0.0,0.0,0.0
 leica-m11,Body,Body,机身,301,203376,0.0,0.0,0.0,0.0,0.0,0.0
 leica-m11,Card,SD card,存储卡,16,3564,44.0,6.0,-55.0,0.0,0.0,0.0
 leica-m11,Lens,Lens,镜头,463,264690,0.0,-64.0,0.0,0.0,0.0,0.0
+leica-summar-50-2-ltm,Body,Barrel,镜筒,228,187110,-23.0,0.0,0.0,0.0,0.0,0.0
+leica-summar-50-2-ltm,E01,Element 1,第 1 片,4,10416,23.0,0.0,20.0,0.0,0.0,0.0
+leica-summar-50-2-ltm,E02,Element 2,第 2 片,3,9240,23.0,0.0,12.0,0.0,0.0,0.0
+leica-summar-50-2-ltm,E03,Element 3,第 3 片,3,9240,23.0,0.0,12.0,0.0,0.0,0.0
+leica-summar-50-2-ltm,E04,Element 4,第 4 片,3,9240,23.0,0.0,-2.0,0.0,0.0,0.0
+leica-summar-50-2-ltm,E05,Element 5,第 5 片,3,9240,23.0,0.0,-2.0,0.0,0.0,0.0
+leica-summar-50-2-ltm,E06,Element 6,第 6 片,4,10416,23.0,0.0,-10.0,0.0,0.0,0.0
+leica-summar-50-2-ltm,Stop,Diaphragm,光圈,27,15586,23.0,0.0,5.0,0.0,0.0,0.0
 rollei-rolleiflex-28f,Body,Body with fixed lenses,机身与固定镜头,775,329165,0.0,0.0,0.0,0.0,0.0,0.0
 rollei-rolleiflex-28f,Front,Front gate,取景罩前盖,45,17179,0.0,109.29,166.98,90.0,0.0,0.0
 rollei-rolleiflex-28f,LFront,Left front wing,左前折板,37,9088,102.827,-31.36,166.53,90.0,0.0,-90.0
