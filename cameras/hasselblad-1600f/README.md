@@ -41,7 +41,7 @@ Bounds include the fitted lens and projecting controls. The body faces −Y in B
 
 ## Credit · 署名
 
-[Hasselblad 1600F](https://github.com/WangxAndy/Camera-Database/tree/v0.8.0/cameras/hasselblad-1600f), WangxAndy, Camera Database, asset v0.2.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Hasselblad 1600F](https://github.com/WangxAndy/Camera-Database/tree/v0.9.0/cameras/hasselblad-1600f), WangxAndy, Camera Database, asset v0.2.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

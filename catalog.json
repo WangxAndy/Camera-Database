@@ -1,6 +1,6 @@
 {
-  "schema_version": 7,
-  "revision": "0.8.0",
+  "schema_version": 8,
+  "revision": "0.9.0",
   "source": "https://github.com/WangxAndy/Camera-Database",
   "author": "WangxAndy",
   "license": "CC-BY-SA-4.0",
@@ -2514,6 +2514,876 @@
         "blend": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/kodak-ektar-80-28-hasselblad/kodak-ektar-80-28-hasselblad.blend",
         "glb": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/kodak-ektar-80-28-hasselblad/kodak-ektar-80-28-hasselblad.glb",
         "usdz": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/kodak-ektar-80-28-hasselblad/kodak-ektar-80-28-hasselblad.usdz"
+      }
+    },
+    {
+      "id": "hasselblad-swa",
+      "type": "camera",
+      "brand": "Hasselblad",
+      "system": "Hasselblad",
+      "model": "Hasselblad SWA",
+      "year": 1954,
+      "date_kind": "production",
+      "mount": "Fixed",
+      "medium": "film",
+      "film": "120",
+      "category": "6×6 superwide",
+      "variant": "Zeiss Biogon 38 mm ƒ/4.5",
+      "references": [
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Hasselblad-Supreme-Wide-Angle-outfit/A02414"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Hasselblad-Supreme-Wide-Angle/AI-34-37355"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/reviews/camera-reviews/hasselblad-camera-reviews/the-hasselblad-v-system-master-guide-overview"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://filmphotograph.com/hasselblad-supreme-wide-angle-1954"
+        },
+        {
+          "title": "Hasselblad · Supreme Wide Angle · 1954 · pp. 4, 20",
+          "url": "https://cdn.hasselblad.com/manuals/SWA_Manual/1.0.0/Supreme-Wide-User-Guide-1954.pdf"
+        },
+        {
+          "title": "Glass Bodies · Hasselblad SWA",
+          "url": "https://glassbodies.com/cameras/hasselblad-swa/"
+        },
+        {
+          "title": "Dan Cuny · Hasselblad Super Wide · early version",
+          "url": "https://www.dancuny.com/camera-collecting-blog/2020/9/21/hasselblad-super-wide-early-version"
+        }
+      ],
+      "introduced": null,
+      "geometry": {
+        "kind": "photo-referenced reconstruction",
+        "source_blender": "5.2.5 LTS",
+        "parts": 861,
+        "triangles": 556987,
+        "xyz_bounds_mm": {
+          "min": [
+            -59.509,
+            -73.856,
+            -1.374
+          ],
+          "max": [
+            49.06,
+            83.097,
+            139.302
+          ],
+          "size": [
+            108.569,
+            156.953,
+            140.675
+          ]
+        }
+      },
+      "revision": "0.9.0",
+      "author": "WangxAndy",
+      "license": "CC-BY-SA-4.0",
+      "assets": [
+        {
+          "role": "source",
+          "path": "cameras/hasselblad-swa/hasselblad-swa.blend",
+          "bytes": 9618798,
+          "sha256": "ddf81fd95598aef9aeb9c7bb233fadb957ffdcc2fc79b2ae5d8a3dab6a659e26",
+          "up_axis": "Z",
+          "unit": "m",
+          "download_url": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.9.0/hasselblad-swa.blend"
+        },
+        {
+          "role": "exchange",
+          "path": "cameras/hasselblad-swa/hasselblad-swa.glb",
+          "bytes": 21595156,
+          "sha256": "6ac9433086c65e14d501e0f4ed8551a72134d0645f922c764fb0d8b48f3f4f03",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "spatial",
+          "path": "cameras/hasselblad-swa/hasselblad-swa.usdz",
+          "bytes": 30047668,
+          "sha256": "ca697c57b7e11adda300750cdf1bc6b87a248ef5f539bfd801ba90c2611bfc72",
+          "up_axis": "Y",
+          "unit": "m",
+          "download_url": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.9.0/hasselblad-swa.usdz"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-swa/front.jpg",
+          "bytes": 270843,
+          "sha256": "154777d0da8b7b763e47add414f5b8617039bdbc5eee7672e07755ae9a36fb3e",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "front",
+          "title": "Front",
+          "title_zh": "正面"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-swa/head.jpg",
+          "bytes": 235469,
+          "sha256": "77e6283c46ee86a16bb8a91c5db20456c799d1c3f177677886070af51c03ef96",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "head",
+          "title": "Elevation",
+          "title_zh": "正视"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-swa/back.jpg",
+          "bytes": 280690,
+          "sha256": "727b885cf4a7737ccc68a74368fecd0a4d1b691ff77d31b868461eb25b9a90d3",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "back",
+          "title": "Rear",
+          "title_zh": "背面"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-swa/side.jpg",
+          "bytes": 267529,
+          "sha256": "3ad29d0063836611bcd4f6f2f7a02121fb03a13c0d72e685fafb676b3f18a9e6",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "side",
+          "title": "Side",
+          "title_zh": "侧面"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-swa/crown.jpg",
+          "bytes": 226274,
+          "sha256": "c9c0a374367944cd34f98707520da2176b7031e5469b2e097d6861b0ffb75a85",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "crown",
+          "title": "Top",
+          "title_zh": "机顶"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-swa/base.jpg",
+          "bytes": 227051,
+          "sha256": "68d9afb91f442308e00ca76f26ca867fd0222c3dc4f37faaeb3c78ed4e44ec28",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "base",
+          "title": "Bottom",
+          "title_zh": "底部"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-swa/finder.jpg",
+          "bytes": 316181,
+          "sha256": "529d26a47dc83d0a950250a692627a9e0727292110db6798f2231a7ad463f70e",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "finder",
+          "title": "Viewfinder",
+          "title_zh": "取景器"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-swa/bubble.jpg",
+          "bytes": 441390,
+          "sha256": "4612382591490c4fba87af8d066b7e1f4b2d679eacc38e73ef454fd5b2f531a6",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "bubble",
+          "title": "Spirit level",
+          "title_zh": "机顶水平仪"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-swa/prism.jpg",
+          "bytes": 172706,
+          "sha256": "b30df1bb34ab053e716ced5f98c8687e82bc1ff12237417dfe773633df4443bc",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "prism",
+          "title": "Prism readout",
+          "title_zh": "棱镜读数"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-swa/wind.jpg",
+          "bytes": 483454,
+          "sha256": "b0501744af86386839ced897a4ef2d4fef586f21a33777494f447e23bcd04dcd",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "wind",
+          "title": "Film advance",
+          "title_zh": "卷片轮"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-swa/dial.jpg",
+          "bytes": 707314,
+          "sha256": "03288d7b2ff76d301cadc06ab7e703c9ae0ec4de7229eb39a2ab33849e4a9409",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "dial",
+          "title": "Film reminder",
+          "title_zh": "片种记忆盘"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-swa/register.jpg",
+          "bytes": 233312,
+          "sha256": "cc252595461b1855696e807bd9eda7195cd2058e695df964cbcdba603fca79ff",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "register",
+          "title": "Film back",
+          "title_zh": "胶卷后背"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-swa/gate.jpg",
+          "bytes": 211383,
+          "sha256": "33ed018159691de0bdb65c7cbdb874b879e122193e0f6db1f27cf1d0a39b43ff",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "gate",
+          "title": "Film gate",
+          "title_zh": "片门和后组"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-swa/body.jpg",
+          "bytes": 249069,
+          "sha256": "b263d15e3f3c5a1eeac803c4c3cf776130a3c42204617c5fc177ffd92e8f5697",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "body",
+          "title": "Shell and fixed lens",
+          "title_zh": "机身与固定镜头"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-swa/darkslide.jpg",
+          "bytes": 238286,
+          "sha256": "8ff986db504bb951d547a733e2dcba1342c1d8406def677f6ea2131734b85e4e",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "darkslide",
+          "title": "Dark slide",
+          "title_zh": "遮光插板"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-swa/separated.jpg",
+          "bytes": 223948,
+          "sha256": "81e448e87c01c543ee183d9fd14a63f355a6a751e145a2b088208809acb5efd0",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "separated",
+          "title": "Exploded view",
+          "title_zh": "分解视图"
+        }
+      ],
+      "description": "CIW 1047 with its fixed 38 mm Biogon and later CT 26557 magazine. Lift off the finder to see the circular level or look into the small prism beside the eyepiece. Tilt the camera to follow the bubble. Its sensitivity and reflected image are illustrative.",
+      "description_zh": "1954 年的 CIW 1047，配固定式 Biogon 38 mm 和后来装上的 CT 26557 片盒。取下取景器能看见机顶水平仪，也可从目镜旁的小棱镜读数。倾斜机身，观察气泡如何移动。灵敏度和棱镜内的像为示意。",
+      "lens": "Zeiss Biogon 38 mm ƒ/4.5",
+      "nominal_body_width_mm": 87,
+      "focal_mm": null,
+      "aperture_max": null,
+      "specimen": 1954,
+      "assembly": {
+        "kind": "integral",
+        "fixed_lens_id": "zeiss-biogon-38-45-swa",
+        "blender_registration_mm": [
+          0,
+          0,
+          45.69
+        ],
+        "parts": [
+          {
+            "key": "Body",
+            "en": "Body with Biogon",
+            "zh": "机身连镜头",
+            "offset_mm": [
+              0,
+              0,
+              0
+            ],
+            "nodes": 600,
+            "triangles": 415754
+          },
+          {
+            "key": "Finder",
+            "en": "Finder",
+            "zh": "取景器",
+            "offset_mm": [
+              0,
+              0,
+              41
+            ],
+            "nodes": 36,
+            "triangles": 44647
+          },
+          {
+            "key": "Back",
+            "en": "Film magazine",
+            "zh": "胶片后背",
+            "offset_mm": [
+              0,
+              77,
+              0
+            ],
+            "nodes": 219,
+            "triangles": 94842
+          },
+          {
+            "key": "Slide",
+            "en": "Dark slide",
+            "zh": "遮光插板",
+            "offset_mm": [
+              102,
+              23,
+              0
+            ],
+            "nodes": 6,
+            "triangles": 1744
+          }
+        ],
+        "motion": {
+          "type": "level",
+          "key": "Body",
+          "finder": "Finder",
+          "bubble": "Bubble",
+          "image": "Image",
+          "pivot_mm": [
+            0,
+            12.608,
+            45.69
+          ],
+          "vial_mm": [
+            25.68,
+            15.44,
+            92.94
+          ],
+          "prism_mm": [
+            24.523,
+            23.419,
+            122.38
+          ],
+          "radius_mm": 29.4,
+          "limit_deg": 4,
+          "views": {
+            "bubble": [
+              0,
+              0
+            ],
+            "prism": [
+              0,
+              0
+            ]
+          }
+        },
+        "dark_slide": {
+          "key": "Slide",
+          "offset_mm": [
+            93,
+            0,
+            0
+          ],
+          "view": "darkslide"
+        }
+      },
+      "downloads": {
+        "zip": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.9.0/hasselblad-swa-0.9.0.zip",
+        "blend": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.9.0/hasselblad-swa.blend",
+        "glb": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.9.0/cameras/hasselblad-swa/hasselblad-swa.glb",
+        "usdz": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.9.0/hasselblad-swa.usdz"
+      }
+    },
+    {
+      "id": "zeiss-biogon-38-45-swa",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Biogon 38 mm ƒ/4.5 · SWA",
+      "year": 1954,
+      "date_kind": "production",
+      "mount": "Fixed",
+      "medium": null,
+      "film": null,
+      "category": "Integrated lens",
+      "variant": "Early Synchro-Compur · half-turn focus",
+      "references": [
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Hasselblad-Supreme-Wide-Angle-outfit/A02414"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Hasselblad-Supreme-Wide-Angle/AI-34-37355"
+        },
+        {
+          "title": "Hasselblad · Supreme Wide Angle · 1954 · pp. 4, 20",
+          "url": "https://cdn.hasselblad.com/manuals/SWA_Manual/1.0.0/Supreme-Wide-User-Guide-1954.pdf"
+        },
+        {
+          "title": "Glass Bodies · Hasselblad SWA",
+          "url": "https://glassbodies.com/cameras/hasselblad-swa/"
+        },
+        {
+          "title": "Glass Bodies · Zeiss Biogon 38 mm ƒ/4.5",
+          "url": "https://glassbodies.com/lenses/biogon-38mm-f45/"
+        },
+        {
+          "title": "Marco Cavina · Zeiss Biogon 38 mm ƒ/4.5",
+          "url": "https://www.marcocavina.com/articoli_fotografici/Zeiss_Biogon_38mm_4%2C5/00_pag.htm"
+        }
+      ],
+      "introduced": null,
+      "geometry": {
+        "kind": "photo-referenced reconstruction",
+        "source_blender": "5.2.5 LTS",
+        "parts": 446,
+        "triangles": 311738,
+        "xyz_bounds_mm": {
+          "min": [
+            -39.534,
+            -35.977,
+            -16.722
+          ],
+          "max": [
+            35.977,
+            35.977,
+            73.856
+          ],
+          "size": [
+            75.511,
+            71.954,
+            90.578
+          ]
+        }
+      },
+      "revision": "0.9.0",
+      "author": "WangxAndy",
+      "license": "CC-BY-SA-4.0",
+      "assets": [
+        {
+          "role": "source",
+          "path": "lenses/zeiss-biogon-38-45-swa/zeiss-biogon-38-45-swa.blend",
+          "bytes": 3223294,
+          "sha256": "8684d6b28543d2226e7ea20f7af6953258ea06824550a62fe72474683fd9c7b8",
+          "up_axis": "Z",
+          "unit": "m",
+          "download_url": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.9.0/zeiss-biogon-38-45-swa.blend"
+        },
+        {
+          "role": "exchange",
+          "path": "lenses/zeiss-biogon-38-45-swa/zeiss-biogon-38-45-swa.glb",
+          "bytes": 8888708,
+          "sha256": "1d0064b4714e4e0843ababf68acf1af5fcaa68d3436cb5092010c8ad3b9c6318",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "spatial",
+          "path": "lenses/zeiss-biogon-38-45-swa/zeiss-biogon-38-45-swa.usdz",
+          "bytes": 13884064,
+          "sha256": "13da5e9a5364d9ef391e612664c1688c726554905265d2c5026f3582d369a8a3",
+          "up_axis": "Y",
+          "unit": "m",
+          "download_url": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.9.0/zeiss-biogon-38-45-swa.usdz"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/zeiss-biogon-38-45-swa/front.jpg",
+          "bytes": 241302,
+          "sha256": "c2b0645135850acd52d59e47d08a1a399842bbf8939920ad08fa0473f7c9b0bc",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "front",
+          "title": "Front",
+          "title_zh": "正面"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/zeiss-biogon-38-45-swa/head.jpg",
+          "bytes": 217383,
+          "sha256": "fd186caf922a5c8b06bda3ad521b9699f2b89a5b11845efd94bbe9c3128188ca",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "head",
+          "title": "Elevation",
+          "title_zh": "正视"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/zeiss-biogon-38-45-swa/back.jpg",
+          "bytes": 173994,
+          "sha256": "afb084c033930a65687bbf2a9a18070f86e6d188b966f6012d85768a7ada8853",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "back",
+          "title": "Rear quarter",
+          "title_zh": "背面斜视"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/zeiss-biogon-38-45-swa/base.jpg",
+          "bytes": 150784,
+          "sha256": "efad39c3239144ee5ef6e9855b21ad6ea994baf8ba1d5e4f169a74622a4f09a3",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "base",
+          "title": "Rear fitting",
+          "title_zh": "后卡口"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/zeiss-biogon-38-45-swa/barrel.jpg",
+          "bytes": 186191,
+          "sha256": "00ee5b0645b3074a19f1dce0eb59b3129acb80ff47678419294d97556b09f3cc",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "barrel",
+          "title": "Barrel",
+          "title_zh": "镜筒"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/zeiss-biogon-38-45-swa/distance.jpg",
+          "bytes": 268990,
+          "sha256": "8d0edbc97371ddb73adf19d0e3f7e5476118a5b0bd799b21b0f8e5bac0f223d8",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "distance",
+          "title": "Distance scale",
+          "title_zh": "距离刻度"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/zeiss-biogon-38-45-swa/sync.jpg",
+          "bytes": 330742,
+          "sha256": "d9884c14a1c8719549d326218985777043b498bdfcfc309d5f1892f85539aead",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "sync",
+          "title": "Sync contact",
+          "title_zh": "闪光同步接点"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/zeiss-biogon-38-45-swa/mark.jpg",
+          "bytes": 341202,
+          "sha256": "f07d582d74a5278c9de6074065cb19cf60f404f4f78e2cf60784ff7263945e13",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "mark",
+          "title": "Engraving",
+          "title_zh": "铭刻"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/zeiss-biogon-38-45-swa/section.jpg",
+          "bytes": 153928,
+          "sha256": "35fbd394d1bde2f9b6a0c983984622b9b46bf7e7edbde835adb6407613497aab",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "section",
+          "title": "Optical train",
+          "title_zh": "镜组"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/zeiss-biogon-38-45-swa/train.jpg",
+          "bytes": 133663,
+          "sha256": "90b1cc21074be489815e783b994dd09156aee0ec465c546b3f2d7514c99f2de0",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "train",
+          "title": "Lens groups",
+          "title_zh": "光学分组"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/zeiss-biogon-38-45-swa/separated.jpg",
+          "bytes": 207213,
+          "sha256": "c531adae2afd1c2e1338742394cb0e6a37a950d4f592c3b20a978b450c0f0777",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "separated",
+          "title": "Exploded view",
+          "title_zh": "分解视图"
+        }
+      ],
+      "description": "The fixed lens of the 1954 SWA, no. 1074066. Look for the two distance scales and the hand-cocked Synchro-Compur. The eight elements form five groups. This separate study uses estimated curves and spacing from later sections of the same design. Removing cemented elements is virtual.",
+      "description_zh": "1954 年 SWA 的固定镜头，编号 1074066。米与英尺各占半圈，快门独立上弦。八片五组，曲面和间距参照后期同构型剖面估计。胶合片只能虚拟分离。",
+      "lens": null,
+      "nominal_body_width_mm": null,
+      "focal_mm": 38,
+      "aperture_max": 4.5,
+      "specimen": 1954,
+      "assembly": {
+        "kind": "optics",
+        "parts": [
+          {
+            "key": "Body",
+            "en": "Barrel",
+            "zh": "镜筒",
+            "offset_mm": [
+              -37,
+              0,
+              0
+            ],
+            "nodes": 408,
+            "triangles": 227522
+          },
+          {
+            "key": "Stop",
+            "en": "Diaphragm",
+            "zh": "光圈",
+            "offset_mm": [
+              37,
+              0,
+              -5
+            ],
+            "nodes": 12,
+            "triangles": 6936
+          },
+          {
+            "key": "E01",
+            "en": "Element 1",
+            "zh": "第 1 片",
+            "offset_mm": [
+              37,
+              0,
+              28
+            ],
+            "nodes": 4,
+            "triangles": 10416
+          },
+          {
+            "key": "E02",
+            "en": "Element 2",
+            "zh": "第 2 片",
+            "offset_mm": [
+              37,
+              0,
+              11
+            ],
+            "nodes": 4,
+            "triangles": 10416
+          },
+          {
+            "key": "E03",
+            "en": "Element 3",
+            "zh": "第 3 片",
+            "offset_mm": [
+              37,
+              0,
+              0
+            ],
+            "nodes": 3,
+            "triangles": 9744
+          },
+          {
+            "key": "E04",
+            "en": "Element 4",
+            "zh": "第 4 片",
+            "offset_mm": [
+              37,
+              0,
+              0
+            ],
+            "nodes": 3,
+            "triangles": 9240
+          },
+          {
+            "key": "E05",
+            "en": "Element 5",
+            "zh": "第 5 片",
+            "offset_mm": [
+              37,
+              0,
+              -9
+            ],
+            "nodes": 3,
+            "triangles": 9240
+          },
+          {
+            "key": "E06",
+            "en": "Element 6",
+            "zh": "第 6 片",
+            "offset_mm": [
+              37,
+              0,
+              -9
+            ],
+            "nodes": 2,
+            "triangles": 8064
+          },
+          {
+            "key": "E07",
+            "en": "Element 7",
+            "zh": "第 7 片",
+            "offset_mm": [
+              37,
+              0,
+              -9
+            ],
+            "nodes": 3,
+            "triangles": 9744
+          },
+          {
+            "key": "E08",
+            "en": "Element 8",
+            "zh": "第 8 片",
+            "offset_mm": [
+              37,
+              0,
+              -20
+            ],
+            "nodes": 4,
+            "triangles": 10416
+          }
+        ],
+        "groups": [
+          [
+            "E01"
+          ],
+          [
+            "E02"
+          ],
+          [
+            "E03",
+            "E04"
+          ],
+          [
+            "E05",
+            "E06",
+            "E07"
+          ],
+          [
+            "E08"
+          ]
+        ],
+        "section_gaps_mm": [
+          48,
+          31,
+          20,
+          11,
+          0
+        ],
+        "diaphragm_gap_mm": 15,
+        "lift_mm": 60,
+        "section_mm": [
+          45.672,
+          45.672,
+          85.274
+        ],
+        "train_mm": [
+          45.672,
+          45.672,
+          133.274
+        ],
+        "spread_mm": [
+          136.3699,
+          71.9538,
+          133.274
+        ],
+        "groups_mm": [
+          [
+            45.672,
+            45.672,
+            11.6968
+          ],
+          [
+            39.374,
+            39.374,
+            12.7204
+          ],
+          [
+            22.996,
+            22.996,
+            19.217
+          ],
+          [
+            23.022,
+            23.022,
+            18.814
+          ],
+          [
+            41.7,
+            41.7,
+            12.2069
+          ]
+        ]
+      },
+      "datum": "flange",
+      "downloads": {
+        "zip": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.9.0/zeiss-biogon-38-45-swa-0.9.0.zip",
+        "blend": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.9.0/zeiss-biogon-38-45-swa.blend",
+        "glb": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.9.0/lenses/zeiss-biogon-38-45-swa/zeiss-biogon-38-45-swa.glb",
+        "usdz": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.9.0/zeiss-biogon-38-45-swa.usdz"
       }
     },
     {

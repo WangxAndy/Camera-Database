@@ -3,6 +3,10 @@ hasselblad-500cm,Back,A12 back,A12 片盒,128,58448,0.0,63.0,0.0,0.0,0.0,0.0
 hasselblad-500cm,Body,Body,机身,282,137425,0.0,0.0,0.0,0.0,0.0,0.0
 hasselblad-500cm,Finder,Finder,取景器,21,17236,0.0,0.0,54.0,0.0,0.0,0.0
 hasselblad-500cm,Lens,Lens,镜头,457,237444,0.0,-76.0,0.0,0.0,0.0,0.0
+hasselblad-swa,Back,Film magazine,胶片后背,219,94842,0.0,77.0,0.0,0.0,0.0,0.0
+hasselblad-swa,Body,Body with Biogon,机身连镜头,600,415754,0.0,0.0,0.0,0.0,0.0,0.0
+hasselblad-swa,Finder,Finder,取景器,36,44647,0.0,0.0,41.0,0.0,0.0,0.0
+hasselblad-swa,Slide,Dark slide,遮光插板,6,1744,102.0,23.0,0.0,0.0,0.0,0.0
 hasselblad-x2d-100c,Battery,Battery,电池,19,5670,-23.0,1.0,-79.0,0.0,0.0,0.0
 hasselblad-x2d-100c,Body,Body,机身,299,208398,0.0,0.0,0.0,0.0,0.0,0.0
 hasselblad-x2d-100c,Display,Rear display,翻折屏,75,18636,81.0,55.0,-76.0,-19.0,0.0,154.0
@@ -65,6 +69,16 @@ rollei-rolleiflex-sl66,Body,Body,机身,555,189260,0.0,0.0,0.0,0.0,0.0,0.0
 rollei-rolleiflex-sl66,Crank,Film crank,卷片摇柄,9,7380,-133.164,-15.518,0.0,0.0,0.0,180.0
 rollei-rolleiflex-sl66,Finder,Folding finder,折叠取景器,23,6980,0.0,0.0,58.0,0.0,0.0,0.0
 rollei-rolleiflex-sl66,Lens,Planar 80 mm,Planar 80 毫米,306,290797,0.0,-87.0,0.0,0.0,0.0,0.0
+zeiss-biogon-38-45-swa,Body,Barrel,镜筒,408,227522,-37.0,0.0,0.0,0.0,0.0,0.0
+zeiss-biogon-38-45-swa,E01,Element 1,第 1 片,4,10416,37.0,0.0,28.0,0.0,0.0,0.0
+zeiss-biogon-38-45-swa,E02,Element 2,第 2 片,4,10416,37.0,0.0,11.0,0.0,0.0,0.0
+zeiss-biogon-38-45-swa,E03,Element 3,第 3 片,3,9744,37.0,0.0,0.0,0.0,0.0,0.0
+zeiss-biogon-38-45-swa,E04,Element 4,第 4 片,3,9240,37.0,0.0,0.0,0.0,0.0,0.0
+zeiss-biogon-38-45-swa,E05,Element 5,第 5 片,3,9240,37.0,0.0,-9.0,0.0,0.0,0.0
+zeiss-biogon-38-45-swa,E06,Element 6,第 6 片,2,8064,37.0,0.0,-9.0,0.0,0.0,0.0
+zeiss-biogon-38-45-swa,E07,Element 7,第 7 片,3,9744,37.0,0.0,-9.0,0.0,0.0,0.0
+zeiss-biogon-38-45-swa,E08,Element 8,第 8 片,4,10416,37.0,0.0,-20.0,0.0,0.0,0.0
+zeiss-biogon-38-45-swa,Stop,Diaphragm,光圈,12,6936,37.0,0.0,-5.0,0.0,0.0,0.0
 zeiss-planar-80-28-sl66,Body,Barrel,镜筒,259,210787,-32.0,0.0,0.0,0.0,0.0,0.0
 zeiss-planar-80-28-sl66,E01,Element 1,第 1 片,4,10416,32.0,0.0,38.0,0.0,0.0,0.0
 zeiss-planar-80-28-sl66,E02,Element 2,第 2 片,3,9240,32.0,0.0,30.0,0.0,0.0,0.0

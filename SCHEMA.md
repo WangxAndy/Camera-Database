@@ -1,10 +1,16 @@
 # Data guide · 数据说明
 
-Schema 7 · Edition v0.8.0. Files use UTF-8. CSV includes headers, JSON uses null for an unknown scalar and SQLite uses NULL. Stable IDs survive changes of display name, dates and revision.
+Schema 8 · Edition v0.9.0. Files use UTF-8. CSV includes headers, JSON uses null for an unknown scalar and SQLite uses NULL. Stable IDs survive changes of display name, dates and revision.
 
 ## Queries
 
 ```sql
+-- Compare fixed Biogons on successive superwide cameras
+SELECT c.year, c.model, l.model, l.year, l.date_kind, l.status
+FROM integrated_optics r JOIN inventory c ON c.id = r.camera_id
+JOIN inventory l ON l.id = r.lens_id
+WHERE c.system = 'Hasselblad' AND r.role = 'taking'
+ORDER BY c.year, l.year, l.id;
 -- Compare two generations of the 40 mm Distagon at the same aperture
 SELECT l.model, s.catalogue_year, s.elements, s.groups, s.length_mm, s.mass_g,
        s.source_url || '#page=' || s.pdf_page AS page
@@ -43,6 +49,7 @@ ORDER BY year IS NULL, year, model;
 | items, cameras, lenses | Only downloadable models. 仅可下载模型。 |
 | assets | Each logical path, size and SHA-256. Use downloads to locate binaries. 每个文件的逻辑路径、字节数和校验值。 |
 | downloads | Permanent model links for GLB, Blender, USDZ and ZIP. 各型号对应的模型下载地址。 |
+| integrated_optics | Fixed optics, including catalogue entries without a mesh. 固定装配关系，含待建模条目。 |
 | pairings | A combination depicted in the collection. 仅记录展示组合，无法据此判断所有镜头的机械兼容性。 |
 | fittings | Mesh-checked lens alternatives, installation pose and assembled size. 通过表面检查的换镜组合、安装姿态与整机尺寸。 |
 | lens_specifications | Figures printed for a particular version, with year, page, source and caveats. 原厂资料按版本与页码逐条记录。 |
@@ -76,7 +83,7 @@ The lens `brand` gives the catalogued maker or brand. `system` groups related eq
 
 ## Geometry · 几何
 
-`xyz_bounds_mm` uses Blender axes and includes every visible part. The first three dimension columns in the flat table are X, Y and Z extents. All scene and exchange coordinates are in metres. Browser previews use the unmodified GLB files. Lens fronts point toward +Z in Blender, +Y in GLB. Camera fronts point toward −Y in Blender, +Z in GLB. A lens `datum` at the flange is approximate and intended for visual layouts.
+`xyz_bounds_mm` uses Blender axes and includes every visible part. The first three dimension columns in the flat table are X, Y and Z extents. All scene and exchange coordinates are in metres. Browser previews use the unmodified GLB files. Lens fronts point toward +Z in Blender, +Y in GLB. Camera fronts point toward −Y in Blender, +Z in GLB. An interchangeable lens uses an approximate flange centre for visual layouts. The independent SWA Biogon study uses the centre of the front panel.
 
 外包尺寸含镜头、手柄、卷片轮等突出件，使用 Blender 坐标，数值以毫米记录。场景与交换文件以米为单位。独立镜头的原点取卡口平面中心，便于组装演示。配对不代表每个源文件都提供可拆卸机身。
 
@@ -131,6 +138,12 @@ For the fabric group `key`, keep the rear edge fixed and move the front edge wit
 皮腔视图记录伸长量、上仰角和是否反装。镜头与前座先沿 −Y 移动，再绕横轴转动。反装时，先翻转镜头并用前卡口定位。皮腔后缘固定，前缘跟随前座，逐顶点按原始纵向位置插值。中间限位曲线只用于演示。数据库提供两种安装位置，未模拟拆装过程、光圈联动或成像。
 
 ## Catalogue specifications
+
+Schema 8 introduces [integrated_optics.csv](integrated_optics.csv), the corresponding SQLite table and `inventory.json.integrated_optics`. The key is `camera_id, lens_id, role`. The taking lens forms the picture. The viewing role is reserved for the upper lens on a twin-lens reflex. Different lenses on one body may describe changes over its production life. A fixed unit never appears in `pairings` or `fittings`. The downloadable example uses `assembly.fixed_lens_id` and a registration point in Blender millimetres.
+
+第 8 版把机身与固定镜头关联起来。拍摄镜头用 `taking`，双反的独立取景镜头预留 `viewing`。同一型号可在不同生产阶段配不同镜头。固定镜头的单独文件供结构研究。不能据此判断可换装。
+
+The SWA uses `motion.type = level`. Body and finder retain their own display elements. For bank b and pitch p in radians, the teaching projection has h = R sin(b) and v = R cos(b) sin(p). Move `Body__Bubble__` by (h,−v,0) and `Finder__Image__` by (h,0,−v) in local Blender mm before turning the assembly about `pivot_mm`. Use the declared `limit_deg` on both axes. These values illustrate a spirit level and one reflection. The eye image, fluid response and calibration are estimates. The separate dark slide uses its own translation along X.
 
 Schema 7 adds [lens_specifications.csv](lens_specifications.csv), the SQLite table of the same name and optional `specifications` in [inventory.json](inventory.json). One observation pairs a lens ID with a source URL and a one-based PDF page. Join on `lens_id` and `source_url` to `citations.item_id` and `citations.url`. A new printing can supply another observation. The web viewer compares records with matching mounts and focal ranges. A match alone says nothing about electronic compatibility.
 

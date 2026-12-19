@@ -90,7 +90,7 @@ The camera files include **Leica Summar 5 cm ƒ/2 (Sumarkup)**. In **View 3D**, 
 
 ## Credit · 署名
 
-[Leica III (Model F)](https://github.com/WangxAndy/Camera-Database/tree/v0.8.0/cameras/leica-iii), WangxAndy, Camera Database, asset v0.8.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Leica III (Model F)](https://github.com/WangxAndy/Camera-Database/tree/v0.9.0/cameras/leica-iii), WangxAndy, Camera Database, asset v0.8.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

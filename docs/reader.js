@@ -61,6 +61,12 @@ const word = {
   reverse:['反装','Reverse'],reverseLabel:['反装镜头','Reverse lens'],neutral:['复位','Reset'],
   extendFirst:['先拉开皮腔','Extend the bellows first'],seatBoard:['收起皮腔并正装镜头','Retract bellows and seat lens normally'],
   rearScreen:['翻折屏','Rear screen'],tilt:['翻屏','Tilt'],foldDisplay:['合上屏幕','Close screen'],tiltDisplay:['翻起屏幕','Tilt screen'],
+  bank:['横倾','Roll'],pitch:['俯仰','Pitch'],level:['水平仪','Level'],
+  vialLabel:['机顶气泡水平仪','Spirit level on top'],through:['取景器棱镜像','Reflected level in finder'],
+  prism:['棱镜','Prism'],topLevel:['机顶','Top'],upright:['回正','Centre'],slideOut:['抽出插板','Slide out'],
+  builtIn:['机身固定镜头','Built-in optics'],host:['对应机身','Cameras'],
+  fixedHelp:['按出厂配置收录，同一机型不同批次的镜头可能有变化。','Factory configurations can vary by production series.'],
+  viewing:['取景','Viewing'],taking:['拍摄','Taking'],indexOnly:['资料','Index'],
   ring:['对焦环','Focus ring'],manual:['手动对焦','Manual focus'],automatic:['自动对焦','Autofocus'],
   benchNote:['镜片移出仅作结构演示','Virtual separation for study'],
   component:['单件','Part'],partsLabel:['单独查看部件','Isolate component'],
@@ -83,6 +89,16 @@ const records = db.records
 const byId = Object.fromEntries(records.map(r => [r.id,r]))
 const norm = s => s.normalize('NFKD').toLowerCase().replace(/ƒ/g,'f').replace(/[^\p{L}\p{N}]/gu,'')
 const variantTerms = {
+  "Early Synchro-Compur": "早期 Synchro-Compur",
+  "half-turn focus": "对焦行程半圈",
+  "Revised barrel": "改版镜筒",
+  "near full-turn focus": "对焦行程近一圈",
+  "Coupled EV scales": "联动曝光值刻度",
+  "Black": "黑色",
+  "non-T*": "未标 T*",
+  "start date disputed": "起始年份存疑",
+  "later T*": "后期为 T*",
+  "revised glass": "更换玻璃配方",
   "black lacquer": "黑漆",
   "nickel fittings": "镀镍配件",
   "Non-standardized": "早期非标准规格",
@@ -165,10 +181,16 @@ function variantZh(r){
     .replace(/^(\d+) elements$/,'$1 片')
     .replace(/^no\. (\d+)$/,'编号 $1')).join(' · ')
 }
+const integrated = {}
+for(const {camera_id:a,lens_id:b,role} of db.integrated){
+  ;(integrated[a]??=[]).push({key:b,role})
+  ;(integrated[b]??=[]).push({key:a,role})
+}
 const words = {}
 for (const r of records) {
   const o = db.objects[r.id]
   words[r.id] = [r.id,r.system,r.brand,r.model,r.category,r.mount,names[r.system],names[r.brand],
+    ...(integrated[r.id]||[]).map(({key})=>byId[key].model),
     r.year,r.film,r.variant,variantZh(r),r.mount==='Fixed'?'固定镜头':'',r.system==='Rollei'?'陆莱禄莱':'',o?.lens].filter(Boolean).map(s=>norm(String(s))).join(' ')
 }
 let type = 'all', mode='gallery', id='', seq=[], reverse=false, slide=0, renderKey=0
@@ -447,6 +469,26 @@ function specifications(r){
   }
   draw()
 }
+function relatedList(r){
+  const built=integrated[r.id]||[]
+  const related=[...(db.pairs[r.id]||[]),...Object.keys(db.pairs).filter(k=>db.pairs[k].includes(r.id))]
+  const title=$('other').querySelector('h2')
+  title.dataset.text=built.length?(r.type==='camera'?'builtIn':'host'):'together'
+  title.textContent=tr(title.dataset.text)
+  const box=$('pairs')
+  box.replaceChildren()
+  for(const {key,role} of [...built,...related.map(key=>({key}))]){
+    const item=byId[key],b=html('button',null,'pair'),ready=!!db.objects[key]
+    const label=html('span'),sub=[yearText(item),role?tr(role):mountText(item)]
+    if(role&&item.variant)sub.push(lang==='zh'?variantZh(item):item.variant)
+    label.append(html('strong',displayName(item)),html('small',sub.join(' · ')))
+    b.append(ready?image(pic(key,'thumb')):html('span',tr('indexOnly'),'catalogue'),label,icon('next'))
+    b.onclick=()=>jump(key)
+    b.dataset.item=key
+    box.append(b)
+  }
+  $('other').hidden=!box.childElementCount
+}
 function render(translate=false) {
   const r=byId[id],o=db.objects[id]
   document.title=displayName(r)+' · Camera Database'
@@ -457,13 +499,13 @@ function render(translate=false) {
   $('presentation').classList.toggle('pending',!o)
   for(const key of ['gallery','note','get'])$(key).hidden=!o
   $('research').hidden=!!o
-  $('other').hidden=true
+  relatedList(r)
   $('note').textContent=o?(lang==='zh'?o.description_zh:o.description):''
   $('fields').replaceChildren()
   field(db.years[r.date_kind][lang==='zh'?1:0],r.year||'—')
   if(o?.specimen && o.specimen!==r.year) field(tr('example'),o.specimen)
   if(r.type==='lens')field(tr('lensMaker'),localized(r.brand))
-  field(tr('mount'),mountText(r)).title=tr('mounthelp')
+  field(tr('mount'),mountText(r)).title=tr(r.mount==='Fixed'?'fixedHelp':'mounthelp')
   if(r.film)field(tr('film'),r.film)
   if(o?.lens)field(tr('lensName'),o.lens)
   if(o?.focal_mm)field(tr('focal'),o.focal_mm+' mm')
@@ -488,17 +530,6 @@ function render(translate=false) {
     bundle.append(html('small','ZIP'),icon('down'))
     $('files').append(bundle)
     $('revision').textContent='v'+o.revision
-    const also=[...(db.pairs[id]||[]), ...Object.keys(db.pairs).filter(k=>db.pairs[k].includes(id))]
-    $('other').hidden=!also.length
-    $('pairs').replaceChildren()
-    for(const key of also) {
-      const item=byId[key],b=html('button',null,'pair')
-      const label=html('span')
-      label.append(html('strong',displayName(item)),html('small',String(item.year)+' · '+item.mount))
-      b.append(image(pic(key,'thumb')),label,icon('next'))
-      b.onclick=()=>jump(key)
-      $('pairs').append(b)
-    }
     const list=$('strip')
     list.replaceChildren()
     o.views.forEach(([key,en,zh],i)=>{
@@ -574,6 +605,7 @@ function stopViewer() {
   $('mechanism').hidden=true
   $('bellows').hidden=true
   $('timing').hidden=true
+  $('level').hidden=true
   $('lift').replaceChildren()
   for(const el of $('assembly').children)el.disabled=false
   $('frame').hidden=false
@@ -738,11 +770,41 @@ $('detail').onclick=()=>{
   renderer.focusDial(!renderer.detail)
   shutterPanel()
 }
+function levelPanel(){
+  if(!renderer||$('level').hidden)return
+  const limit=db.objects[id].assembly.motion.limit_deg
+  const prism=renderer.part==='prism'
+  describe($('level'),tr(prism?'through':'vialLabel'))
+  $('alternate').textContent=tr(prism?'topLevel':'prism')
+  describe($('alternate'),tr(prism?'vialLabel':'through'))
+  for(const [i,key] of ['bank','pitch'].entries()){
+    const d=renderer.position[i]
+    $(key).min=-limit
+    $(key).max=limit
+    $(key).value=d
+    const n=(d>0?'+':'')+d.toFixed(1)+'°'
+    $(key+'Deg').textContent=n
+    $(key).setAttribute('aria-valuetext',n)
+    describe($(key),tr(key))
+  }
+}
+function setLevel(center,final){
+  if(!renderer||$('level').hidden)return
+  renderer.movePart(center?[0,0]:[$('bank').valueAsNumber,$('pitch').valueAsNumber],final)
+  levelPanel()
+}
+for(const key of ['bank','pitch']){
+  $(key).oninput=()=>setLevel(false,false)
+  $(key).onchange=()=>setLevel(false,true)
+}
+$('upright').onclick=()=>setLevel(true,true)
+$('alternate').onclick=()=>selectPart(renderer?.part==='bubble'?'prism':'bubble')
 function markPart(){
   const mode=renderer.part
   for(const key of ['kit','spread'])buttonState($(key),mode===key)
   const onRail=mode==='train'||mode.startsWith('train:')
-  buttonState($('ground'),mode==='ground'||mode==='film'||onRail)
+  const leveling=mode==='bubble'||mode==='prism'
+  buttonState($('ground'),mode==='ground'||mode==='film'||onRail||leveling)
   $('bench').hidden=!onRail
   const mechanism=db.objects[id].assembly.motion
   const isBellows=mechanism?.type==='bellows'
@@ -751,7 +813,10 @@ function markPart(){
   const shutter=mechanism?.type==='shutter'
   $('timing').hidden=!shutter||mode!=='kit'
   if(!$('timing').hidden)shutterPanel()
-  $('mechanism').hidden=!mechanism||isBellows||shutter||mode!=='kit'
+  const level=mechanism?.type==='level'
+  $('level').hidden=!level||!leveling
+  if(leveling)levelPanel()
+  $('mechanism').hidden=!mechanism||isBellows||shutter||level||mode!=='kit'
   if(!$('mechanism').hidden){
     const tilt=mechanism.type==='tilt'
     const name=tr(tilt?'rearScreen':'ring')
@@ -775,7 +840,7 @@ function markPart(){
     $('seat').disabled=!$('lift').value
   }
   const menu=$('component')
-  menu.value=onRail||['kit','spread','ground','film'].includes(mode)?'':mode
+  menu.value=onRail||leveling||['kit','spread','ground','film'].includes(mode)?'':mode
   menu.classList.toggle('solo',!!menu.value)
   if(!$('optic').hidden){
     $('optic').value=renderer.optic
@@ -811,23 +876,25 @@ function partControls(){
   $('frame').hidden=true
   $('kit').textContent=tr(hood?'folded':glass?'entire':'kit')
   $('spread').textContent=tr(hood?'opened':'spread')
-  const door=!!assembly.film_door
-  $('ground').textContent=tr(door?'filmDoor':glass?'train':'ground')
+  const door=!!assembly.film_door,level=assembly.motion?.type==='level'
+  $('ground').textContent=tr(level?'level':door?'filmDoor':glass?'train':'ground')
   if(door){
     const compact=document.createElement('span')
     compact.className='short-door'
     compact.textContent=tr('shortDoor')
     $('ground').append(compact)
   }
-  describe($('ground'),tr(door?'filmPath':glass?'optical':'ground'))
-  $('ground').dataset.pose=door?'film':glass?'train':'ground'
-  $('ground').hidden=!(hood||door||glass)
+  describe($('ground'),tr(level?'level':door?'filmPath':glass?'optical':'ground'))
+  $('ground').dataset.pose=level?'bubble':door?'film':glass?'train':'ground'
+  $('ground').hidden=!(hood||door||glass||level)
   box.classList.toggle('door',door)
+  box.classList.toggle('level',level)
   menu.hidden=hood
   const placeholder=new Option(tr('component'),'')
   placeholder.disabled=true
   menu.replaceChildren(placeholder)
   describe(menu,tr('partsLabel'))
+  if(assembly.dark_slide)menu.add(new Option(tr('slideOut'),assembly.dark_slide.view))
   for(const p of parts)if(!glass||!/^E\d/.test(p.key))menu.add(new Option(p[lang],p.key))
   if(glass){
     menu.add(new Option(tr('section'),'section'))
@@ -929,11 +996,12 @@ async function load3d(file) {
     $('canvases').append(canvas)
     const obj=db.objects[id], parts=obj.assembly?.parts
     const view=obj.views[slide][0]
-    const initial=!parts?'kit':obj.assembly.kind==='optics'&&['train','section'].includes(view)?view:
+    const fixedView=obj.assembly?.kind==='integral'?{prism:'prism',bubble:'bubble',darkslide:'darkslide',register:'Back',body:'Body'}[view]:null
+    const initial=!parts?'kit':fixedView?fixedView:obj.assembly.kind==='optics'&&['train','section'].includes(view)?view:
         obj.assembly.film_door?.open_views.includes(view)?'film':obj.assembly.open_views?.includes(view)?
         (view==='ground'?'ground':'spread'):view==='separated'?'spread':'kit'
     const control=obj.assembly?.motion
-    const amount=control?.type==='shutter'?control.views[view]??control.rest:
+    const amount=control?.type==='level'?[0,0]:control?.type==='shutter'?control.views[view]??control.rest:
       control?.type==='bellows'?control.views[view]||[0,0,false]:
       control?.type==='tilt'?(control.views[view]||0)/control.angle_deg:view===control?.view?1:0
     const orbit=await window.cameraOrbit(canvas,raw,byId[id].type==='lens',()=>{

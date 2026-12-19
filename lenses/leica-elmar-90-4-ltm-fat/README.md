@@ -43,7 +43,7 @@ The flange centre is the origin. The optical axis faces +Z in Blender and +Y in 
 
 ## Credit · 署名
 
-[Leica Elmar 9 cm ƒ/4 (fat)](https://github.com/WangxAndy/Camera-Database/tree/v0.8.0/lenses/leica-elmar-90-4-ltm-fat), WangxAndy, Camera Database, asset v0.4.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Leica Elmar 9 cm ƒ/4 (fat)](https://github.com/WangxAndy/Camera-Database/tree/v0.9.0/lenses/leica-elmar-90-4-ltm-fat), WangxAndy, Camera Database, asset v0.4.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

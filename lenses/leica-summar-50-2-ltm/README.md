@@ -87,7 +87,7 @@ Each element has its own closed mesh. The drawing gives an approximate profile. 
 
 ## Credit · 署名
 
-[Leica Summar 5 cm ƒ/2 (Sumarkup)](https://github.com/WangxAndy/Camera-Database/tree/v0.8.0/lenses/leica-summar-50-2-ltm), WangxAndy, Camera Database, asset v0.8.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Leica Summar 5 cm ƒ/2 (Sumarkup)](https://github.com/WangxAndy/Camera-Database/tree/v0.9.0/lenses/leica-summar-50-2-ltm), WangxAndy, Camera Database, asset v0.8.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

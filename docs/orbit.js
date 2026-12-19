@@ -113,7 +113,9 @@ function unpack(raw,parts,mode,swap=null,motion=null) {
     for(const p of pieces) {
       if(mobile){
         const [key,control]=p.node.name.split('__')
-        const flag=motion.type==='shutter'?
+        const flag=motion.type==='level'?
+          key===motion.key&&control===motion.bubble?7:key===motion.finder&&control===motion.image?8:6:
+          motion.type==='shutter'?
           key!==motion.key?0:control===motion.top?1:control===motion.face?5:0:motion.type==='bellows'?
           key===motion.key?4:key===motion.lens?3:key===motion.carrier?2:0:key===motion.key?1:0
         if(flag)mobile.fill(flag,v,v+p.pos.length/3)
@@ -192,6 +194,7 @@ uniform mat3 hinge;
 uniform vec4 collars;
 uniform float reversedLens;
 uniform vec4 slowDial;
+uniform vec2 vial;
 vec2 dialRotate(vec2 p){
   return mat2(slowDial.x,slowDial.y,-slowDial.y,slowDial.x)*p;
 }
@@ -199,6 +202,11 @@ vec3 tip(vec3 p){return hinge*vec3(p.xy,collars.x)+travel;}
 float blendWeight(float depth){return (depth-collars.y)/(collars.x-collars.y);}
 vec3 placed(vec3 p){
   if(moving<.5)return p;
+  if(moving>5.5){
+    if(moving>7.5)p.xy+=vec2(vial.x,-vial.y);
+    else if(moving>6.5)p.xz+=vial;
+    return hinge*p+travel;
+  }
   if(moving>4.5)return vec3(dialRotate(p.xy)+slowDial.zw,p.z);
   if(moving>3.5)return mix(vec3(p.xy,collars.y),tip(p),blendWeight(p.z));
   if(moving>2.5 && reversedLens>.5)p.xz=collars.zw-p.xz;
@@ -206,6 +214,7 @@ vec3 placed(vec3 p){
 }
 vec3 turned(vec3 v,vec3 p){
   if(moving<.5)return v;
+  if(moving>5.5)return hinge*v;
   if(moving>4.5)return vec3(dialRotate(v.xy),v.z);
   if(moving>3.5){
     // The cloth stretches at one end and is fixed at the other. Use
@@ -517,6 +526,19 @@ function displayMesh(raw,assembly,state,optic=null){
     const placed=opticalPose(assembly,state)
     if(placed)return unpack(raw,placed,'spread')
   }
+  if(assembly?.motion?.type==='level'){
+    if(state==='bubble'||state==='prism'){
+      const {finder}=assembly.motion
+      const layout=parts.map(p=>({...p,hidden:state==='bubble'&&p.key===finder}))
+      return unpack(raw,layout,'kit',null,assembly.motion)
+    }
+    const slide=assembly.dark_slide
+    if(state===slide?.view){
+      const layout=parts.map(p=>({key:p.key,offset_mm:p.key===slide.key?slide.offset_mm:[0,0,0]}))
+      return unpack(raw,layout,'spread')
+    }
+    return unpack(raw,parts,state)
+  }
   if(state!=='film')return unpack(raw,parts,state,optic,state==='kit'?assembly?.motion:null)
   // The rear moves on its own hinge. The lens stays on the body.
   const door=assembly?.film_door
@@ -578,7 +600,32 @@ function shutterTransform(m,g,value){
   return {hinge:[[c,0,-s],[0,1,0],[s,0,c]],travel:[x*(1-c)-z*s,0,z*(1-c)+x*s],
           slowDial:[ct,st,u*(1-ct)+v*st,v*(1-ct)-u*st]}
 }
+function levelState(m,value){
+  const {limit_deg:k}=m
+  return [0,1].map(i=>Number.isFinite(value?.[i])?Math.min(k,Math.max(-k,value[i])):0)
+}
+function rotateAxes(columns,point){
+  return add(add(scale(columns[0],point[0]),scale(columns[1],point[1])),scale(columns[2],point[2]))
+}
+function levelPose(m,g,amount){
+  // In glTF the front is +Z, +X is the operator's left. Right side down
+  // raises +X. Tilting the lens up raises +Z. Project the upward vector
+  // onto the local two axes of the vial, then reflect in a 45° plane.
+  const [b,p]=levelState(m,amount).map(d=>d*Math.PI/180)
+  const cb=Math.cos(b),sb=Math.sin(b),cp=Math.cos(p),sp=Math.sin(p)
+  const hinge=[[cb,sb,0],[-sb*cp,cb*cp,-sp],[-sb*sp,cb*sp,cp]]
+  const pivot=toViewer(g,m.pivot_mm)
+  const travel=add(pivot,scale(rotateAxes(hinge,pivot),-1))
+  const vial=scale([sb,cb*sp],m.radius_mm*.001/g.extent)
+  return {hinge,travel,vial}
+}
+function levelPoint(pt,flag,pose){
+  const [h,v]=pose.vial
+  const d=flag===7?[h,0,v]:flag===8?[h,-v,0]:[0,0,0]
+  return add(rotateAxes(pose.hinge,add(pt,d)),pose.travel)
+}
 function movement(motion,g,amount){
+  if(g.mobile&&motion.type==='level')return levelPose(motion,g,amount)
   if(g.mobile&&motion.type==='shutter')return shutterTransform(motion,g,amount)
   if(g.mobile&&motion.type==='bellows')return railTransform(motion,g,amount)
   const identity=[[1,0,0],[0,1,0],[0,0,1]]
@@ -597,8 +644,9 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit',initialMoti
   const geometry=(state,optic)=>displayMesh(raw,assembly,state,optic)
   let mode=initial,swap=null,g=geometry(mode,null)
   const bellows=assembly?.motion?.type==='bellows'
+  const level=assembly?.motion?.type==='level'
   const shutter=assembly?.motion?.type==='shutter'
-  let amount=bellows?limits(assembly.motion,initialMotion):shutter?shutterState(assembly.motion,initialMotion):initialMotion
+  let amount=level?levelState(assembly.motion,initialMotion):bellows?limits(assembly.motion,initialMotion):shutter?shutterState(assembly.motion,initialMotion):initialMotion
   let changed=false,settle=true,detail=false
   if(!parts)raw=null
   const images=await Promise.all(g.images.map(decode))
@@ -694,9 +742,11 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit',initialMoti
     function illuminate(fast=false){
       const pose=movement(assembly?.motion,g,amount)
       const {hinge,travel}=pose
-      for(const b of g.blended)b.placed=bellows&&g.mobile?railPoint(b.sortCenter,b.flag,pose):b.sortCenter
+      for(const b of g.blended)b.placed=level&&g.mobile?levelPoint(b.sortCenter,b.flag,pose):
+        bellows&&g.mobile?railPoint(b.sortCenter,b.flag,pose):b.sortCenter
       for(const program of [objects,caster]){
         program.use();program.three('travel',travel);program.mat('hinge',hinge)
+        program.two('vial',pose.vial||[0,0])
         program.four('slowDial',pose.slowDial||[1,0,0,0])
         program.four('collars',pose.collars||[1,0,0,0]);program.one('reversedLens',pose.reversedLens||0)
       }
@@ -739,6 +789,11 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit',initialMoti
       if(trainView(mode)||mode==='section')return [-.285,.208]
       if(lens&&mode==='spread')return [Math.PI+.335,.295]
       if(lens&&(/^G|^E\d/.test(mode)))return [Math.PI-.527,.36]
+      if(g.mobile&&level)return mode==='prism'?[Math.PI,.052]:[Math.PI,1.42]
+      if(level&&mode==='darkslide')return [Math.PI-.553,.418]
+      if(level&&mode==='spread')return [.747,.416]
+      if(level&&mode==='Body')return [Math.PI-.386,.259]
+      if(level&&mode==='kit')return [-.619,.393]
       if(g.mobile&&bellows)return [.994,.226]
       if(g.mobile&&shutter)return [-.421,.493]
       if(bellows&&mode==='spread')return [-1.013,.467]
@@ -832,7 +887,16 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit',initialMoti
       }
       const axes=basis(yaw,pitch)
       let eye=scale(axes[2],dist),magnification=1
-      if(detail){
+      if(g.mobile&&level){
+        // Frame the fixed reticle, not the moving air bubble. Preserve
+        // bank and pitch between the two viewpoints and after a resize.
+        const m=assembly.motion,prism=mode==='prism'
+        const center=toViewer(g,prism?m.prism_mm:m.vial_mm)
+        eye=add(eye,levelPoint(center,6,levelPose(m,g,amount)))
+        const available=Math.max(.327,1-223/r.height)
+        const radius=Math.max(12.2/aspect,10.15/available)
+        magnification=(dist-.12)*g.extent*1000/(radius*margin)
+      }else if(detail){
         // Keep the inspection point fixed through rolls, lens swaps and
         // resizes, including the much longer 90 mm Elmar.
         const m=assembly.motion
@@ -846,7 +910,7 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit',initialMoti
       const uniforms=p=>{
         p.use();p.mat('basis',axes);p.three('eye',eye)
         const tilt=g.mobile&&assembly.motion.type==='tilt'
-        const lift=g.mobile&&bellows?Math.min(.315,98/r.height):tilt?Math.min(.184,92/r.height):(trainView(mode)||g.mobile)?Math.min(.17,48/r.height):0
+        const lift=g.mobile&&level?Math.min(.297,79/r.height):g.mobile&&bellows?Math.min(.315,98/r.height):tilt?Math.min(.184,92/r.height):(trainView(mode)||g.mobile)?Math.min(.17,48/r.height):0
         p.one('aspect',aspect);p.one('focal',zoom*magnification*margin);p.two('slide',[dx,dy+lift])
       }
       gl.viewport(0,0,w,h)
@@ -898,7 +962,7 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit',initialMoti
       if(g.mobile&&shutter){
         canvas.dataset.detail=detail?'dials':'camera'
       }else delete canvas.dataset.detail
-      if(g.mobile&&bellows)canvas.dataset.travel=JSON.stringify(amount)
+      if(g.mobile&&(bellows||level))canvas.dataset.travel=JSON.stringify(amount)
       else if(g.mobile&&shutter)canvas.dataset.travel=assembly.motion.settings[amount].time
       else if(g.mobile)canvas.dataset.travel=String(Math.round(amount*(assembly.motion.angle_deg||100)))
       else delete canvas.dataset.travel
@@ -917,8 +981,8 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit',initialMoti
       get part(){return mode},
       get position(){return amount},
       movePart(value,final=true){
-        if(!g.mobile||dead||(!bellows&&!Number.isFinite(value)))return
-        amount=bellows?limits(assembly.motion,value):shutter?shutterState(assembly.motion,value):Math.min(1,Math.max(0,value))
+        if(!g.mobile||dead||(!bellows&&!level&&!Number.isFinite(value)))return
+        amount=level?levelState(assembly.motion,value):bellows?limits(assembly.motion,value):shutter?shutterState(assembly.motion,value):Math.min(1,Math.max(0,value))
         changed=true;settle=final
         // Coalesce slider drags. Render a chosen stop or the last value now,
         // even in a WebKit view which throttles animation callbacks.
@@ -991,6 +1055,6 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit',initialMoti
     }
   }catch(e){destroy();throw e}
 }
-if(typeof module==='object'&&module.exports)module.exports={displayMesh,travelVector,movement,limits,railPoint,mechanism}
+if(typeof module==='object'&&module.exports)module.exports={displayMesh,travelVector,movement,limits,railPoint,mechanism,levelPoint}
 else window.cameraOrbit=open
 })()

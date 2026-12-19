@@ -90,7 +90,7 @@ SL66 说明书记录了 50 毫米行程和上下各 8° 的俯仰范围。转轴
 
 ## Credit · 署名
 
-[Rolleiflex SL66](https://github.com/WangxAndy/Camera-Database/tree/v0.8.0/cameras/rollei-rolleiflex-sl66), WangxAndy, Camera Database, asset v0.7.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Rolleiflex SL66](https://github.com/WangxAndy/Camera-Database/tree/v0.9.0/cameras/rollei-rolleiflex-sl66), WangxAndy, Camera Database, asset v0.7.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

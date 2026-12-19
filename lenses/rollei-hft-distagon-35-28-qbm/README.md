@@ -42,7 +42,7 @@ The flange centre is the origin. The optical axis faces +Z in Blender and +Y in 
 
 ## Credit · 署名
 
-[Rollei-HFT Distagon 35 mm ƒ/2.8](https://github.com/WangxAndy/Camera-Database/tree/v0.8.0/lenses/rollei-hft-distagon-35-28-qbm), WangxAndy, Camera Database, asset v0.4.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Rollei-HFT Distagon 35 mm ƒ/2.8](https://github.com/WangxAndy/Camera-Database/tree/v0.9.0/lenses/rollei-hft-distagon-35-28-qbm), WangxAndy, Camera Database, asset v0.4.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 
