@@ -1,6 +1,6 @@
 {
-  "schema_version": 2,
-  "revision": "0.2.0",
+  "schema_version": 3,
+  "revision": "0.3.0",
   "source": "https://github.com/WangxAndy/Camera-Database",
   "author": "WangxAndy",
   "license": "CC-BY-SA-4.0",
@@ -250,6 +250,81 @@
       "revision": "0.2.0"
     },
     {
+      "id": "leica-elmar-35-35-ltm",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Elmar 3.5 cm ƒ/3.5",
+      "year": 1930,
+      "date_kind": "introduced",
+      "mount": "Leica LTM",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.summichronica.com/screw-mount-lenses-35mm"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-elmar-50-35-ltm-early",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Elmar 50 mm ƒ/3.5 (uncoupled)",
+      "year": 1930,
+      "date_kind": "introduced",
+      "mount": "Leica LTM",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "Interchangeable, pre-rangefinder",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-US/blog/photography/carl-merkin-50mm-elmar"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.summichronica.com/screw-mount-lenses-50mm"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/elmar-50mm-f35/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leicasocietyinternational.org/blog/2021/02/leica-lenses-without-serial-numbers"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-hektor-50-25-ltm",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Hektor 50 mm ƒ/2.5",
+      "year": 1930,
+      "date_kind": "announced",
+      "mount": "Leica LTM",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.summichronica.com/screw-mount-lenses-50mm"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "leica-i-c",
       "type": "camera",
       "brand": "Leica",
@@ -266,6 +341,73 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://leica-camera.com/en-AT/press/100-years-leica-witness-century-1925-2025-1"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-elmar-135-45-ltm",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Elmar 135 mm ƒ/4.5",
+      "year": 1931,
+      "date_kind": "introduced",
+      "mount": "Leica LTM",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.summichronica.com/screw-mount-lenses-135mm"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-elmar-90-4-ltm-fat",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Elmar 9 cm ƒ/4 (fat)",
+      "year": 1931,
+      "date_kind": "introduced",
+      "mount": "Leica LTM",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.summichronica.com/screw-mount-lenses-90mm"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-hektor-73-19-ltm",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Hektor 7.3 cm ƒ/1.9",
+      "year": 1931,
+      "date_kind": "introduced",
+      "mount": "Leica LTM",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leicalenslist.com/lenses/leica-hektor-73cm-f19"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
         }
       ],
       "status": "research"
@@ -292,6 +434,68 @@
       "status": "research"
     },
     {
+      "id": "leica-elmar-50-35-ltm",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Elmar 50 mm ƒ/3.5 (coupled)",
+      "year": 1932,
+      "date_kind": "family",
+      "mount": "Leica LTM",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "Rangefinder coupled",
+      "references": [
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Leica-II-Mod.-D-bright-chrome/A02822"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Leica-II-Mod.-D-bright-chrome/A02335"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Elmar-nickel-3.5-50mm-f-25/A02474"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Elmar-3.5-5cm/AI-13-17218"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.summichronica.com/screw-mount-lenses-50mm"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-US/blog/photography/carl-merkin-50mm-elmar"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leicasocietyinternational.org/blog/2018/05/third-party-leica-screw-mount-lenses-vintage-modern"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/elmar-50mm-f35/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.filmfurbish.com/product-page/leitz-50mm-f3-5-elmar-ltm-lens-condition-mint-mint-2"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.photoethnography.com/ClassicCameras/Lens-LSM.html"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://japb.net/theory/lensmounts/ltm/"
+        }
+      ],
+      "status": "available",
+      "revision": "0.3.0"
+    },
+    {
       "id": "leica-ii",
       "type": "camera",
       "brand": "Leica",
@@ -306,11 +510,56 @@
       "variant": null,
       "references": [
         {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Leica-II-Mod.-D-bright-chrome/A02822"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Leica-II-Mod.-D-bright-chrome/A02335"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Leica-II-Mod.-D-bright-chrome/A03900"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://flashbackcamera.jp/en/products/027319-leica-dii-blackchrome"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Elmar-nickel-3.5-50mm-f-25/A02474"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Elmar-3.5-5cm/AI-13-17218"
+        },
+        {
           "title": "Catalogue or chronology",
           "url": "https://www.summichronica.com/leica-camera-serial-numbers"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.earlyphotography.co.uk/site/entry_C560.html"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://kamerastore.com/en-us/products/leica-ii-ltm-m39"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leicasocietyinternational.org/blog/2018/05/third-party-leica-screw-mount-lenses-vintage-modern"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://wiki.l-camera-forum.com/leica-wiki.en/index.php/Leica_II_%28model_D%29"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.leicahistorica.com/II.html"
         }
       ],
-      "status": "research"
+      "status": "available",
+      "revision": "0.3.0"
     },
     {
       "id": "leica-standard",
@@ -376,6 +625,52 @@
       "status": "research"
     },
     {
+      "id": "leica-elmar-90-4-ltm-thin",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Elmar 9 cm ƒ/4 (thin)",
+      "year": 1933,
+      "date_kind": "circa",
+      "mount": "Leica LTM",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.summichronica.com/screw-mount-lenses-90mm"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-hektor-135-45-ltm",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Hektor 13.5 cm ƒ/4.5",
+      "year": 1933,
+      "date_kind": "introduced",
+      "mount": "Leica LTM",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.summichronica.com/screw-mount-lenses-135mm"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "leica-iii",
       "type": "camera",
       "brand": "Leica",
@@ -392,6 +687,27 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://www.summichronica.com/leica-camera-serial-numbers"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-summar-50-2-ltm",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Summar 5 cm ƒ/2",
+      "year": 1933,
+      "date_kind": "introduced",
+      "mount": "Leica LTM",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.summichronica.com/screw-mount-lenses-50mm"
         }
       ],
       "status": "research"
@@ -434,6 +750,27 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://tlr.rolleigraphy.eu/tlr44numbers.php"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-elmar-35-45-ltm",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Elmar 3.5 cm ƒ/4.5",
+      "year": 1934,
+      "date_kind": "announced",
+      "mount": "Leica LTM",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "ELROO, serial production unconfirmed",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.summichronica.com/screw-mount-lenses-35mm"
         }
       ],
       "status": "research"
@@ -523,6 +860,31 @@
       "status": "research"
     },
     {
+      "id": "leica-hektor-28-63-ltm",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Hektor 2.8 cm ƒ/6.3",
+      "year": 1935,
+      "date_kind": "introduced",
+      "mount": "Leica LTM",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.summichronica.com/screw-mount-lenses-28mm"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "leica-reporter-gg",
       "type": "camera",
       "brand": "Leica",
@@ -560,6 +922,52 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://www.summichronica.com/leica-camera-serial-numbers"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-thambar-90-22-ltm",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Thambar 9 cm ƒ/2.2",
+      "year": 1935,
+      "date_kind": "introduced",
+      "mount": "Leica LTM",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.summichronica.com/screw-mount-lenses-90mm"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-xenon-50-15-ltm",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Xenon 5 cm ƒ/1.5",
+      "year": 1935,
+      "date_kind": "introduced",
+      "mount": "Leica LTM",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.summichronica.com/screw-mount-lenses-50mm"
         }
       ],
       "status": "research"
@@ -716,6 +1124,27 @@
       "status": "research"
     },
     {
+      "id": "leica-summar-tropen-50-2-ltm",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Summar Tropen 5 cm ƒ/2",
+      "year": 1938,
+      "date_kind": "prototype",
+      "mount": "Leica LTM",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.summichronica.com/screw-mount-lenses-50mm"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "rollei-rolleicord-ii-3",
       "type": "camera",
       "brand": "Rollei",
@@ -795,6 +1224,27 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://tlr.rolleigraphy.eu/snprewar.php"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-summitar-50-2-ltm",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Summitar 5 cm ƒ/2",
+      "year": 1939,
+      "date_kind": "introduced",
+      "mount": "Leica LTM",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.summichronica.com/screw-mount-lenses-50mm"
         }
       ],
       "status": "research"
@@ -1035,6 +1485,27 @@
       "status": "research"
     },
     {
+      "id": "leica-summaron-35-35-ltm",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Summaron 3.5 cm ƒ/3.5",
+      "year": 1946,
+      "date_kind": "announced",
+      "mount": "Leica LTM",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "Available in 1949",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.summichronica.com/screw-mount-lenses-35mm"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "rollei-rolleicord-ii-5",
       "type": "camera",
       "brand": "Rollei",
@@ -1098,6 +1569,64 @@
       "revision": "0.2.0"
     },
     {
+      "id": "kodak-ektar-254-56-hasselblad",
+      "type": "lens",
+      "brand": "Kodak",
+      "system": "Hasselblad",
+      "model": "Ektar 254 mm ƒ/5.6",
+      "year": 1948,
+      "date_kind": "prototype",
+      "mount": "Hasselblad 1600F/1000F",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "Early 10 inch specimen · EI 0002",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.marcocavina.com/articoli_fotografici/Hasselblad_first_lenses/00_pag.htm"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.nocsensei.com/camera/tecnica/marco-cavina/marcocavina/obiettivi-kodak-per-hasselblad/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/List_of_lenses_for_Hasselblad_cameras"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "kodak-wide-field-ektar-55-63-hasselblad",
+      "type": "lens",
+      "brand": "Kodak",
+      "system": "Hasselblad",
+      "model": "Wide Field Ektar 55 mm ƒ/6.3",
+      "year": 1948,
+      "date_kind": "announced",
+      "mount": "Hasselblad 1600F/1000F",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "Small series · mirror up",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.marcocavina.com/articoli_fotografici/Hasselblad_first_lenses/00_pag.htm"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.nocsensei.com/camera/tecnica/marco-cavina/marcocavina/obiettivi-kodak-per-hasselblad/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/List_of_lenses_for_Hasselblad_cameras"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "leica-iic",
       "type": "camera",
       "brand": "Leica",
@@ -1114,6 +1643,35 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://www.summichronica.com/leica-camera-serial-numbers"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "kodak-ektar-135-35-hasselblad",
+      "type": "lens",
+      "brand": "Kodak",
+      "system": "Hasselblad",
+      "model": "Ektar 135 mm ƒ/3.5",
+      "year": 1949,
+      "date_kind": "production",
+      "mount": "Hasselblad 1600F/1000F",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.marcocavina.com/articoli_fotografici/Hasselblad_first_lenses/00_pag.htm"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/ektar-135mm-f35/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.hasselbladhistorical.eu/HW/HWPre57Lenses.aspx"
         }
       ],
       "status": "research"
@@ -1169,6 +1727,27 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://www.summichronica.com/leica-camera-serial-numbers"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-summarit-50-15-ltm",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Summarit 5 cm ƒ/1.5",
+      "year": 1949,
+      "date_kind": "production",
+      "mount": "Leica LTM",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.summichronica.com/screw-mount-lenses-50mm"
         }
       ],
       "status": "research"
@@ -1262,6 +1841,48 @@
       "status": "research"
     },
     {
+      "id": "leica-snapshot-elmar-35-4-ltm",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Snapshot Elmar 3.5 cm ƒ/4",
+      "year": 1950,
+      "date_kind": "prototype",
+      "mount": "Leica LTM",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.summichronica.com/screw-mount-lenses-35mm"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-summitar-star-50-2-ltm",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Summitar* 5 cm ƒ/2",
+      "year": 1950,
+      "date_kind": "prototype",
+      "mount": "Leica LTM",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.summichronica.com/screw-mount-lenses-50mm"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "rollei-rolleicord-iii",
       "type": "camera",
       "brand": "Rollei",
@@ -1278,6 +1899,35 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://tlr.rolleigraphy.eu/sncord.php"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-sonnar-250-4-early",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Sonnar 250 mm ƒ/4",
+      "year": 1951,
+      "date_kind": "documented",
+      "mount": "Hasselblad 1600F/1000F",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.marcocavina.com/articoli_fotografici/Hasselblad_first_lenses/00_pag.htm"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.hasselbladhistorical.eu/HW/HWPre57Lenses.aspx"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.hasselbladhistorical.eu/HW/HWPre57ZLds.aspx"
         }
       ],
       "status": "research"
@@ -1409,6 +2059,60 @@
       "status": "research"
     },
     {
+      "id": "zeiss-tessar-80-28-early",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Tessar 80 mm ƒ/2.8",
+      "year": 1953,
+      "date_kind": "circa",
+      "mount": "Hasselblad 1600F/1000F",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/List_of_lenses_for_Hasselblad_cameras"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.marcocavina.com/articoli_fotografici/Hasselblad_first_lenses/00_pag.htm"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.hasselbladhistorical.eu/HW/HWPre57Lenses.aspx"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.hasselbladhistorical.eu/HW/HWPre57ZLds.aspx"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-summicron-50-2-ltm-collapsible",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Summicron 5 cm ƒ/2 (collapsible)",
+      "year": 1953,
+      "date_kind": "introduced",
+      "mount": "Leica LTM",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.summichronica.com/screw-mount-lenses-50mm"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "rollei-rolleicord-iv",
       "type": "camera",
       "brand": "Rollei",
@@ -1446,6 +2150,64 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://emulsive.org/reviews/camera-reviews/hasselblad-camera-reviews/the-hasselblad-v-system-master-guide-overview"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-distagon-60-56-early",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Distagon 60 mm ƒ/5.6",
+      "year": 1954,
+      "date_kind": "introduced",
+      "mount": "Hasselblad 1600F/1000F",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "Zeiss 10 41 02",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.nocsensei.com/camera/tecnica/marco-cavina/marcocavina/i-carl-zeiss-distagon-60mm-per-hasselblad/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://lenspire.zeiss.com/photo/app/uploads/2018/02/en_CLB41_Nasse_LensNames_Distagon.pdf"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.marcocavina.com/articoli_fotografici/Hasselblad_first_lenses/00_pag.htm"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.hasselbladhistorical.eu/HW/HWPre57Lenses.aspx"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.hasselbladhistorical.eu/HW/HWPre57ZLds.aspx"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-compur-summicron-50-2-ltm",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Compur-Summicron 5 cm ƒ/2",
+      "year": 1954,
+      "date_kind": "introduced",
+      "mount": "Leica LTM",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.summichronica.com/screw-mount-lenses-50mm"
         }
       ],
       "status": "research"
@@ -1606,6 +2368,60 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://tlr.rolleigraphy.org/sn75.php"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-sonnar-250-56-early",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Sonnar 250 mm ƒ/5.6",
+      "year": 1955,
+      "date_kind": "introduced",
+      "mount": "Hasselblad 1600F/1000F",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.marcocavina.com/articoli_fotografici/Hasselblad_first_lenses/00_pag.htm"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.hasselbladhistorical.eu/HW/HWPre57Lenses.aspx"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.hasselbladhistorical.eu/HW/HWPre57ZLds.aspx"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-summaron-28-56-ltm",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Summaron 2.8 cm ƒ/5.6",
+      "year": 1955,
+      "date_kind": "introduced",
+      "mount": "Leica LTM",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.summichronica.com/screw-mount-lenses-28mm"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
         }
       ],
       "status": "research"
@@ -1812,6 +2628,31 @@
       "status": "research"
     },
     {
+      "id": "zeiss-distagon-c-60-56",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Distagon C 60 mm ƒ/5.6",
+      "year": 1957,
+      "date_kind": "introduced",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "10 41 11",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.nocsensei.com/camera/tecnica/marco-cavina/marcocavina/i-carl-zeiss-distagon-60mm-per-hasselblad/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.marcocavina.com/articoli_fotografici/Hasselblad_first_lenses/00_pag.htm"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "zeiss-planar-c-80-28",
       "type": "lens",
       "brand": "Zeiss",
@@ -1823,8 +2664,12 @@
       "medium": null,
       "film": null,
       "category": "Photographic lens",
-      "variant": null,
+      "variant": "10 20 19 · six elements",
       "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.marcocavina.com/articoli_fotografici/Zeiss_Planar_2%2C8-80_six_lenses/00_pag.htm"
+        },
         {
           "title": "Catalogue or chronology",
           "url": "https://emulsive.org/articles/the-hasselblad-v-system-master-guide-c-and-c-t-star-lenses"
@@ -1832,6 +2677,39 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://jacksonlauriecameras.com/lenses/zeiss-planar-80mm/"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-sonnar-c-150-4",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Sonnar C 150 mm ƒ/4",
+      "year": 1957,
+      "date_kind": "introduced",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "Satin chrome · B50",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.kenrockwell.com/hasselblad/150mm-f4-c.htm"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/List_of_lenses_for_Hasselblad_cameras"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://kamerastore.com/en-eu/products/hasselblad-150mm-f4-sonnar-c-silver-20060-hasselblad-v-t156663"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/articles/the-hasselblad-v-system-master-guide-c-and-c-t-star-lenses"
         }
       ],
       "status": "research"
@@ -1853,6 +2731,27 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://apotelyt.com/camera-kit/leica-m-catalog"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-elmar-50-28-ltm",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Elmar 50 mm ƒ/2.8",
+      "year": 1957,
+      "date_kind": "introduced",
+      "mount": "Leica LTM",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.summichronica.com/screw-mount-lenses-50mm"
         }
       ],
       "status": "research"
@@ -1988,6 +2887,27 @@
       "status": "research"
     },
     {
+      "id": "leica-summaron-35-28-ltm",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Summaron 35 mm ƒ/2.8",
+      "year": 1958,
+      "date_kind": "introduced",
+      "mount": "Leica LTM",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.summichronica.com/screw-mount-lenses-35mm"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "leica-summaron-35-28-m",
       "type": "lens",
       "brand": "Leica",
@@ -2004,6 +2924,27 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://apotelyt.com/camera-kit/leica-m-catalog"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-summicron-35-2-ltm",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Summicron 35 mm ƒ/2",
+      "year": 1958,
+      "date_kind": "introduced",
+      "mount": "Leica LTM",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.summichronica.com/screw-mount-lenses-35mm"
         }
       ],
       "status": "research"
@@ -2135,6 +3076,27 @@
       "status": "research"
     },
     {
+      "id": "leica-elmarit-90-28-ltm",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Elmarit 90 mm ƒ/2.8",
+      "year": 1959,
+      "date_kind": "introduced",
+      "mount": "Leica LTM",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.summichronica.com/screw-mount-lenses-90mm"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "leica-elmarit-90-28-m",
       "type": "lens",
       "brand": "Leica",
@@ -2172,6 +3134,27 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://apotelyt.com/camera-line/leica-m-system"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-summilux-50-14-ltm",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Summilux 50 mm ƒ/1.4",
+      "year": 1959,
+      "date_kind": "introduced",
+      "mount": "Leica LTM",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.summichronica.com/screw-mount-lenses-50mm"
         }
       ],
       "status": "research"
@@ -2261,6 +3244,27 @@
       "status": "research"
     },
     {
+      "id": "leica-elmar-135-4-ltm",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Elmar 135 mm ƒ/4",
+      "year": 1960,
+      "date_kind": "introduced",
+      "mount": "Leica LTM",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.summichronica.com/screw-mount-lenses-135mm"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "leica-elmar-135-4-m",
       "type": "lens",
       "brand": "Leica",
@@ -2282,6 +3286,27 @@
       "status": "research"
     },
     {
+      "id": "leica-summicron-50-2-ltm-rigid",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Summicron 5 cm ƒ/2 (rigid)",
+      "year": 1960,
+      "date_kind": "introduced",
+      "mount": "Leica LTM",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.summichronica.com/screw-mount-lenses-50mm"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "rollei-rolleiflex-28f",
       "type": "camera",
       "brand": "Rollei",
@@ -2296,19 +3321,44 @@
       "variant": null,
       "references": [
         {
-          "title": "Catalogue or chronology",
-          "url": "https://tlr.rolleigraphy.org/sn80.php"
-        },
-        {
           "title": "Reference views",
           "url": "https://www.leitz-auction.com/en/Rolleiflex-2.8F-Planar/A02510"
         },
         {
           "title": "Reference views",
           "url": "https://www.leitz-auction.com/en/Rolleiflex-2.8F-Planar/AI-24-29026"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Rolleiflex-2.8F-Planar/A02869"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Rolleiflex-2.8F-Planar/AI-31-35218"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://coelncameras.com/products/rollei-rolleiflex-2-8f-planar-olc-2210"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://tlr.rolleigraphy.org/sn80.php"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://kamerastore.com/en-fi/products/rollei-rolleiflex-2-8f"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.butkus.org/chinon/rollei/rolleiflex_35-28/rolleiflex_35-28_splash.htm"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://tlr.rolleigraphy.eu/sn80.php"
         }
       ],
-      "status": "research"
+      "status": "available",
+      "revision": "0.3.0"
     },
     {
       "id": "rollei-rolleimagic",
@@ -2327,6 +3377,31 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://tlr.rolleigraphy.eu/snmagic.php"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-distagon-c-60-4",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Distagon C 60 mm ƒ/4",
+      "year": 1961,
+      "date_kind": "production",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "10 41 34 · 1961 production · listed 1961–63",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.nocsensei.com/camera/tecnica/marco-cavina/marcocavina/i-carl-zeiss-distagon-60mm-per-hasselblad/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/articles/the-hasselblad-v-system-master-guide-c-and-c-t-star-lenses"
         }
       ],
       "status": "research"
@@ -2437,6 +3512,31 @@
       "status": "research"
     },
     {
+      "id": "zeiss-planar-c-80-28-ii",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Planar C 80 mm ƒ/2.8 (7 elements)",
+      "year": 1962,
+      "date_kind": "production",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "10 20 76 · seven elements",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.marcocavina.com/articoli_fotografici/Zeiss_Planar_2%2C8-80_six_lenses/00_pag.htm"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/articles/the-hasselblad-v-system-master-guide-c-and-c-t-star-lenses"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "rollei-rolleicord-vb-1",
       "type": "camera",
       "brand": "Rollei",
@@ -2495,6 +3595,27 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://tlr.rolleigraphy.eu/snmagic.php"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-elmar-90-4-ltm-triplet",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Elmar 90 mm ƒ/4 (three elements)",
+      "year": 1963,
+      "date_kind": "announced",
+      "mount": "Leica LTM",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.summichronica.com/screw-mount-lenses-90mm"
         }
       ],
       "status": "research"
@@ -2579,6 +3700,35 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://tlr.rolleigraphy.eu/tlr44numbers.php"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-distagon-c-50-4",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Distagon C 50 mm ƒ/4",
+      "year": 1964,
+      "date_kind": "introduced",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.kenrockwell.com/hasselblad/50mm-f4-c.htm"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/List_of_lenses_for_Hasselblad_cameras"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/articles/the-hasselblad-v-system-master-guide-c-and-c-t-star-lenses"
         }
       ],
       "status": "research"
@@ -2772,6 +3922,31 @@
       "status": "research"
     },
     {
+      "id": "leica-super-angulon-r-21-34",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Super-Angulon-R 21 mm ƒ/3.4",
+      "year": 1964,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "leica-tele-elmarit-90-28-m",
       "type": "lens",
       "brand": "Leica",
@@ -2809,6 +3984,56 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://emulsive.org/reviews/camera-reviews/hasselblad-camera-reviews/the-hasselblad-v-system-master-guide-overview"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-elcan-r-180-34",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Elcan-R 180 mm ƒ/3.4",
+      "year": 1965,
+      "date_kind": "production",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-elcan-r-75-2",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Elcan-R 75 mm ƒ/2",
+      "year": 1965,
+      "date_kind": "production",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
         }
       ],
       "status": "research"
@@ -2960,6 +4185,48 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://apotelyt.com/camera-kit/leica-m-catalog"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-telyt-r-400-56",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Telyt-R 400 mm ƒ/5.6",
+      "year": 1966,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-telyt-r-560-56",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Telyt-R 560 mm ƒ/5.6",
+      "year": 1966,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
         }
       ],
       "status": "research"
@@ -3376,6 +4643,56 @@
       "status": "research"
     },
     {
+      "id": "leica-super-angulon-r-21-4",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Super-Angulon-R 21 mm ƒ/4",
+      "year": 1968,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-telyt-400-68",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Telyt 400 mm ƒ/6.8",
+      "year": 1968,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "rollei-rolleiflex-sl26",
       "type": "camera",
       "brand": "Rollei",
@@ -3570,6 +4887,30 @@
       "variant": null,
       "references": [
         {
+          "title": "Reference views",
+          "url": "https://kamerastore.com/en-us/products/hasselblad-500c-m-silver-10026-hasselblad-v-t140733"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://kamerastore.com/en-us/products/hasselblad-500c-m-silver-10026-hasselblad-v-t126345"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://kamerastore.com/en-us/products/hasselblad-a12-film-magazine-30074-chrome-hasselblad-v-45"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://kamerastore.com/en-us/products/hasselblad-500c-m-silver-10026-hasselblad-v-t139445"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Hasselblad-500-C-M-chrome-outfit/AI-41-40941"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://kamerastore.com/en-us/products/hasselblad-80mm-f2-8-planar-t-c-20028-hasselblad-v-t133614"
+        },
+        {
           "title": "Catalogue or chronology",
           "url": "https://www.hasselblad.com/about/history/500-series/"
         },
@@ -3578,15 +4919,16 @@
           "url": "https://emulsive.org/reviews/camera-reviews/hasselblad-camera-reviews/the-hasselblad-v-system-master-guide-overview"
         },
         {
-          "title": "Reference views",
-          "url": "https://www.leitz-auction.com/en/Hasselblad-500-C-M-chrome-outfit/AI-41-40941"
+          "title": "Catalogue or chronology",
+          "url": "https://www.graphics.cornell.edu/~westin/misc/mounts-by-register.html"
         },
         {
-          "title": "Reference views",
-          "url": "https://kamerastore.com/en-us/products/hasselblad-500c-m-silver-10026-hasselblad-v-t140733"
+          "title": "Catalogue or chronology",
+          "url": "https://vintagecameralab.com/hasselblad-500-cm/"
         }
       ],
-      "status": "research"
+      "status": "available",
+      "revision": "0.3.0"
     },
     {
       "id": "hasselblad-500elm",
@@ -3605,6 +4947,102 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://emulsive.org/reviews/camera-reviews/hasselblad-camera-reviews/the-hasselblad-v-system-master-guide-overview"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-elmarit-r-28-28-i",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Elmarit-R 28 mm ƒ/2.8 I",
+      "year": 1970,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-pa-curtagon-r-35-4",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "PA-Curtagon-R 35 mm ƒ/4",
+      "year": 1970,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-summicron-r-90-2",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Summicron-R 90 mm ƒ/2",
+      "year": 1970,
+      "date_kind": "family",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-telyt-r-250-4-i",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Telyt-R 250 mm ƒ/4 I",
+      "year": 1970,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
         }
       ],
       "status": "research"
@@ -3841,6 +5279,102 @@
       "status": "research"
     },
     {
+      "id": "leica-telyt-r-560-68",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Telyt-R 560 mm ƒ/6.8",
+      "year": 1971,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-planar-c-t-80-28",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Planar C T* 80 mm ƒ/2.8",
+      "year": 1972,
+      "date_kind": "circa",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "10 20 76 · black T*",
+      "references": [
+        {
+          "title": "Reference views",
+          "url": "https://kamerastore.com/en-us/products/hasselblad-80mm-f2-8-planar-t-c-20028-hasselblad-v-t133614"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://kamerastore.com/en-sg/products/hasselblad-80mm-f2-8-planar-t-c-20028-hasselblad-v-t132911"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://kamerastore.com/en-us/products/hasselblad-500c-m-silver-10026-hasselblad-v-t140733"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.marcocavina.com/articoli_fotografici/Zeiss_Planar_2%2C8-80_six_lenses/00_pag.htm"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/articles/the-hasselblad-v-system-master-guide-c-and-c-t-star-lenses"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://jacksonlauriecameras.com/lenses/zeiss-planar-80mm/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.graphics.cornell.edu/~westin/misc/mounts-by-register.html"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://kamerastore.com/en-eu/products/hasselblad-80mm-f2-8-planar-t-c-hasselblad-v"
+        }
+      ],
+      "status": "available",
+      "revision": "0.3.0"
+    },
+    {
+      "id": "zeiss-planar-c-t-80-28-chrome",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Planar C T* 80 mm ƒ/2.8 (chrome)",
+      "year": 1972,
+      "date_kind": "production",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "10 20 76 · chrome with T*",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.marcocavina.com/articoli_fotografici/Zeiss_Planar_2%2C8-80_six_lenses/00_pag.htm"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "leica-elcan-50-2-m",
       "type": "lens",
       "brand": "Leica",
@@ -3929,6 +5463,56 @@
       "status": "research"
     },
     {
+      "id": "leica-summicron-r-35-2-i",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Summicron-R 35 mm ƒ/2 I",
+      "year": 1972,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-telyt-s-800-63",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Telyt-S 800 mm ƒ/6.3",
+      "year": 1972,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "zeiss-distagon-18-4-qbm",
       "type": "lens",
       "brand": "Zeiss",
@@ -3987,6 +5571,31 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://klassik-cameras.de/Rollei_QBM_Zeiss_dt_old.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-distagon-c-t-50-4",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Distagon C T* 50 mm ƒ/4",
+      "year": 1973,
+      "date_kind": "circa",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "Series VIII",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.kenrockwell.com/hasselblad/50mm-f4-c.htm"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/articles/the-hasselblad-v-system-master-guide-c-and-c-t-star-lenses"
         }
       ],
       "status": "research"
@@ -4139,14 +5748,14 @@
       "status": "research"
     },
     {
-      "id": "zeiss-planar-c-t-80-28",
+      "id": "leica-elmarit-r-24-28",
       "type": "lens",
-      "brand": "Zeiss",
-      "system": "Hasselblad",
-      "model": "Planar C T* 80 mm ƒ/2.8",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Elmarit-R 24 mm ƒ/2.8",
       "year": 1974,
-      "date_kind": "circa",
-      "mount": "Hasselblad V",
+      "date_kind": "introduced",
+      "mount": "Leica R",
       "medium": null,
       "film": null,
       "category": "Photographic lens",
@@ -4154,19 +5763,11 @@
       "references": [
         {
           "title": "Catalogue or chronology",
-          "url": "https://emulsive.org/articles/the-hasselblad-v-system-master-guide-c-and-c-t-star-lenses"
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
         },
         {
           "title": "Catalogue or chronology",
-          "url": "https://jacksonlauriecameras.com/lenses/zeiss-planar-80mm/"
-        },
-        {
-          "title": "Reference views",
-          "url": "https://kamerastore.com/en-sg/products/hasselblad-80mm-f2-8-planar-t-c-20028-hasselblad-v-t132911"
-        },
-        {
-          "title": "Reference views",
-          "url": "https://kamerastore.com/en-us/products/hasselblad-80mm-f2-8-planar-t-c-20028-hasselblad-v-t133614"
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
         }
       ],
       "status": "research"
@@ -4234,6 +5835,31 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://apotelyt.com/camera-kit/leica-m-catalog"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-vario-elmar-r-80-200-45",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Vario-Elmar-R 80–200 mm ƒ/4.5",
+      "year": 1974,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
         }
       ],
       "status": "research"
@@ -4339,6 +5965,131 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://www.stichtingbehoudvanoud.nl/onze-collectie/fotografica/fototoestellen/rollei"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-distagon-c-60-35",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Distagon C T* 60 mm ƒ/3.5",
+      "year": 1975,
+      "date_kind": "introduced",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "10 48 52",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.nocsensei.com/camera/tecnica/marco-cavina/marcocavina/i-carl-zeiss-distagon-60mm-per-hasselblad/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/articles/the-hasselblad-v-system-master-guide-c-and-c-t-star-lenses"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-apo-telyt-r-180-34",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "APO-Telyt-R 180 mm ƒ/3.4",
+      "year": 1975,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-elmarit-r-19-28-i",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Elmarit-R 19 mm ƒ/2.8 I",
+      "year": 1975,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-fisheye-elmarit-r-16-28",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Fisheye-Elmarit-R 16 mm ƒ/2.8",
+      "year": 1975,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-elmar-r-180-4",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Elmar-R 180 mm ƒ/4",
+      "year": 1976,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
         }
       ],
       "status": "research"
@@ -4541,6 +6292,31 @@
       "status": "research"
     },
     {
+      "id": "leica-summicron-r-35-2-ii",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Summicron-R 35 mm ƒ/2 II",
+      "year": 1977,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "leica-m4-2",
       "type": "camera",
       "brand": "Leica",
@@ -4557,6 +6333,56 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://apotelyt.com/camera-line/leica-m-system"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-macro-elmar-r-100-4",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Macro-Elmar-R 100 mm ƒ/4",
+      "year": 1978,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-vario-elmar-r-75-200-45",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Vario-Elmar-R 75–200 mm ƒ/4.5",
+      "year": 1978,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
         }
       ],
       "status": "research"
@@ -4927,6 +6753,31 @@
       "status": "research"
     },
     {
+      "id": "leica-mr-telyt-r-500-8",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "MR-Telyt-R 500 mm ƒ/8",
+      "year": 1980,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "leica-summilux-m-75-14",
       "type": "lens",
       "brand": "Leica",
@@ -4943,6 +6794,106 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://apotelyt.com/camera-kit/leica-m-catalog"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-summilux-r-80-14",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Summilux-R 80 mm ƒ/1.4",
+      "year": 1980,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-super-elmar-r-15-35",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Super-Elmar-R 15 mm ƒ/3.5",
+      "year": 1980,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-telyt-r-250-4-ii",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Telyt-R 250 mm ƒ/4 II",
+      "year": 1980,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-telyt-r-350-48",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Telyt-R 350 mm ƒ/4.8",
+      "year": 1980,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
         }
       ],
       "status": "research"
@@ -5027,6 +6978,56 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://klassik-cameras.de/Rollei_QBM_Zeiss_dt_old.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-distagon-cf-60-35",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Distagon CF 60 mm ƒ/3.5",
+      "year": 1982,
+      "date_kind": "introduced",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "10 48 69",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.nocsensei.com/camera/tecnica/marco-cavina/marcocavina/i-carl-zeiss-distagon-60mm-per-hasselblad/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/List_of_lenses_for_Hasselblad_cameras"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-distagon-cf-50-4",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Distagon CF T* 50 mm ƒ/4",
+      "year": 1982,
+      "date_kind": "introduced",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "B60",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.kenrockwell.com/hasselblad/50mm-f4-c.htm"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/List_of_lenses_for_Hasselblad_cameras"
         }
       ],
       "status": "research"
@@ -5158,6 +7159,31 @@
       "status": "research"
     },
     {
+      "id": "leica-vario-elmar-r-35-70-35",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Vario-Elmar-R 35–70 mm ƒ/3.5",
+      "year": 1983,
+      "date_kind": "family",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "rollei-rolleiflex-28f-aurum",
       "type": "camera",
       "brand": "Rollei",
@@ -5263,6 +7289,31 @@
       "status": "research"
     },
     {
+      "id": "leica-apo-telyt-r-280-28",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "APO-Telyt-R 280 mm ƒ/2.8",
+      "year": 1984,
+      "date_kind": "family",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "leica-m6",
       "type": "camera",
       "brand": "Leica",
@@ -5307,6 +7358,56 @@
       ],
       "status": "available",
       "revision": "0.1.0"
+    },
+    {
+      "id": "leica-summilux-r-35-14",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Summilux-R 35 mm ƒ/1.4",
+      "year": 1984,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-vario-elmar-r-70-210-4",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Vario-Elmar-R 70–210 mm ƒ/4",
+      "year": 1984,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
     },
     {
       "id": "pentax-645",
@@ -5599,6 +7700,31 @@
       "status": "research"
     },
     {
+      "id": "leica-apo-macro-elmarit-r-100-28",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "APO-Macro-Elmarit-R 100 mm ƒ/2.8",
+      "year": 1987,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "rollei-rolleiflex-28gx",
       "type": "camera",
       "brand": "Rollei",
@@ -5725,6 +7851,31 @@
       "status": "research"
     },
     {
+      "id": "leica-pc-super-angulon-r-28-28",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "PC-Super-Angulon-R 28 mm ƒ/2.8",
+      "year": 1988,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "rollei-rolleiflex-6008-pro",
       "type": "camera",
       "brand": "Rollei",
@@ -5762,6 +7913,31 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://emulsive.org/reviews/camera-reviews/hasselblad-camera-reviews/the-hasselblad-v-system-master-guide-overview"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-distagon-cf-fle-50-4",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Distagon CF FLE 50 mm ƒ/4",
+      "year": 1989,
+      "date_kind": "introduced",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "B60",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.kenrockwell.com/hasselblad/50mm-f4-c.htm"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/List_of_lenses_for_Hasselblad_cameras"
         }
       ],
       "status": "research"
@@ -5851,6 +8027,31 @@
       "status": "research"
     },
     {
+      "id": "leica-elmarit-r-19-28-ii",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Elmarit-R 19 mm ƒ/2.8 II",
+      "year": 1990,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "leica-r-e",
       "type": "camera",
       "brand": "Leica",
@@ -5867,6 +8068,31 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://apotelyt.com/camera-line/leica-r-system"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-vario-elmar-r-28-70-35-45",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Vario-Elmar-R 28–70 mm ƒ/3.5–4.5",
+      "year": 1990,
+      "date_kind": "family",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
         }
       ],
       "status": "research"
@@ -5934,6 +8160,31 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://apotelyt.com/camera-kit/leica-m-catalog"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-apo-telyt-r-400-28",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "APO-Telyt-R 400 mm ƒ/2.8",
+      "year": 1992,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
         }
       ],
       "status": "research"
@@ -6018,6 +8269,31 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://apotelyt.com/camera-kit/leica-m-catalog"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-apo-telyt-r-280-4",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "APO-Telyt-R 280 mm ƒ/4",
+      "year": 1993,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
         }
       ],
       "status": "research"
@@ -6166,6 +8442,31 @@
       "status": "research"
     },
     {
+      "id": "leica-apo-summicron-r-180-2",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "APO-Summicron-R 180 mm ƒ/2",
+      "year": 1994,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "leica-elmar-m-50-28",
       "type": "lens",
       "brand": "Leica",
@@ -6182,6 +8483,31 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://apotelyt.com/camera-kit/leica-m-catalog"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-elmarit-r-28-28-ii",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Elmarit-R 28 mm ƒ/2.8 II",
+      "year": 1994,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
         }
       ],
       "status": "research"
@@ -6296,6 +8622,31 @@
       "status": "research"
     },
     {
+      "id": "leica-vario-apo-elmarit-r-70-180-28",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Vario-APO-Elmarit-R 70–180 mm ƒ/2.8",
+      "year": 1995,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "rollei-rolleiflex-28gx-2",
       "type": "camera",
       "brand": "Rollei",
@@ -6359,6 +8710,156 @@
       "status": "research"
     },
     {
+      "id": "leica-apo-telyt-r-280-28-module",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "APO-Telyt-R 280 mm ƒ/2.8 Module",
+      "year": 1996,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-apo-telyt-r-400-28-module",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "APO-Telyt-R 400 mm ƒ/2.8 Module",
+      "year": 1996,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-apo-telyt-r-400-4-module",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "APO-Telyt-R 400 mm ƒ/4 Module",
+      "year": 1996,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-apo-telyt-r-560-4-module",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "APO-Telyt-R 560 mm ƒ/4 Module",
+      "year": 1996,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-apo-telyt-r-560-56-module",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "APO-Telyt-R 560 mm ƒ/5.6 Module",
+      "year": 1996,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-apo-telyt-r-800-56-module",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "APO-Telyt-R 800 mm ƒ/5.6 Module",
+      "year": 1996,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "leica-r8",
       "type": "camera",
       "brand": "Leica",
@@ -6375,6 +8876,56 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://apotelyt.com/camera-line/leica-r-system"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-vario-elmar-r-105-280-42",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Vario-Elmar-R 105–280 mm ƒ/4.2",
+      "year": 1996,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-vario-elmar-r-80-200-4",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Vario-Elmar-R 80–200 mm ƒ/4",
+      "year": 1996,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
         }
       ],
       "status": "research"
@@ -6443,6 +8994,81 @@
       "status": "research"
     },
     {
+      "id": "zeiss-distagon-cb-60-35",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Distagon CB 60 mm ƒ/3.5",
+      "year": 1997,
+      "date_kind": "introduced",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "10 49 40",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.nocsensei.com/camera/tecnica/marco-cavina/marcocavina/i-carl-zeiss-distagon-60mm-per-hasselblad/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/List_of_lenses_for_Hasselblad_cameras"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-planar-cb-80-28",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Planar CB 80 mm ƒ/2.8",
+      "year": 1997,
+      "date_kind": "introduced",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "Six elements",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.nocsensei.com/camera/tecnica/marco-cavina/marcocavina/i-carl-zeiss-distagon-60mm-per-hasselblad/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/List_of_lenses_for_Hasselblad_cameras"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-tessar-cb-160-48",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Tessar CB 160 mm ƒ/4.8",
+      "year": 1997,
+      "date_kind": "introduced",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.nocsensei.com/camera/tecnica/marco-cavina/marcocavina/i-carl-zeiss-distagon-60mm-per-hasselblad/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/List_of_lenses_for_Hasselblad_cameras"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "leica-elmarit-m-21-28-asph",
       "type": "lens",
       "brand": "Leica",
@@ -6480,6 +9106,31 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://apotelyt.com/camera-kit/leica-m-catalog"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-vario-elmar-r-35-70-4",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Vario-Elmar-R 35–70 mm ƒ/4",
+      "year": 1997,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
         }
       ],
       "status": "research"
@@ -6674,6 +9325,31 @@
       "status": "research"
     },
     {
+      "id": "leica-apo-elmarit-r-180-28-i",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "APO-Elmarit-R 180 mm ƒ/2.8 I",
+      "year": 1998,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "leica-apo-summicron-m-90-2-asph",
       "type": "lens",
       "brand": "Leica",
@@ -6783,6 +9459,27 @@
       "status": "research"
     },
     {
+      "id": "leica-summilux-r-50-14-iii",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Summilux-R 50 mm ƒ/1.4 III",
+      "year": 1998,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "leica-tri-elmar-m-28-35-50",
       "type": "lens",
       "brand": "Leica",
@@ -6799,6 +9496,31 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://apotelyt.com/camera-kit/leica-m-catalog"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-vario-elmarit-r-35-70-28-asph",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Vario-Elmarit-R 35–70 mm ƒ/2.8 ASPH.",
+      "year": 1998,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
         }
       ],
       "status": "research"
@@ -6892,6 +9614,94 @@
       "status": "research"
     },
     {
+      "id": "leica-summicron-50-2-ltm-11619",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Summicron 50 mm ƒ/2 (11619)",
+      "year": 1999,
+      "date_kind": "production",
+      "mount": "Leica LTM",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.summichronica.com/screw-mount-lenses-50mm"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-summicron-35-2-asph-ltm",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Summicron ASPH. 35 mm ƒ/2",
+      "year": 1999,
+      "date_kind": "production",
+      "mount": "Leica LTM",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.summichronica.com/screw-mount-lenses-35mm"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-summilux-50-14-ltm-11621",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Summilux 50 mm ƒ/1.4 (11621)",
+      "year": 1999,
+      "date_kind": "production",
+      "mount": "Leica LTM",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.summichronica.com/screw-mount-lenses-50mm"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-distagon-cfi-50-4",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Distagon CFi FLE 50 mm ƒ/4",
+      "year": 2000,
+      "date_kind": "introduced",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "B60",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.kenrockwell.com/hasselblad/50mm-f4-c.htm"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/List_of_lenses_for_Hasselblad_cameras"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "leica-digilux-zoom-2000",
       "type": "camera",
       "brand": "Leica",
@@ -6950,6 +9760,56 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://emulsive.org/reviews/camera-reviews/hasselblad-camera-reviews/the-hasselblad-v-system-master-guide-overview"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-distagon-cfi-60-35",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Distagon CFi 60 mm ƒ/3.5",
+      "year": 2001,
+      "date_kind": "introduced",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "10 49 57",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.nocsensei.com/camera/tecnica/marco-cavina/marcocavina/i-carl-zeiss-distagon-60mm-per-hasselblad/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/List_of_lenses_for_Hasselblad_cameras"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-super-elmarit-r-15-28-asph",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Super-Elmarit-R 15 mm ƒ/2.8 ASPH.",
+      "year": 2001,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
         }
       ],
       "status": "research"
@@ -7080,6 +9940,31 @@
       "status": "research"
     },
     {
+      "id": "leica-apo-summicron-r-90-2",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "APO-Summicron-R 90 mm ƒ/2",
+      "year": 2002,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "leica-digilux-1",
       "type": "camera",
       "brand": "Leica",
@@ -7142,6 +10027,31 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://apotelyt.com/camera-line/leica-r-system"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-vario-elmar-r-21-35-35-40-asph",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Vario-Elmar-R 21–35 mm ƒ/3.5–4.0 ASPH.",
+      "year": 2002,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
         }
       ],
       "status": "research"
@@ -7444,6 +10354,31 @@
       "status": "research"
     },
     {
+      "id": "leica-apo-elmarit-r-180-28-ii",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "APO-Elmarit-R 180 mm ƒ/2.8 II",
+      "year": 2004,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "leica-macro-elmar-m-90-4",
       "type": "lens",
       "brand": "Leica",
@@ -7481,6 +10416,31 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://www.summichronica.com/bayonet-mount-lenses-50mm"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-vario-elmarit-r-28-90-28-45-asph",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Vario-Elmarit-R 28–90 mm ƒ/2.8–4.5 ASPH.",
+      "year": 2004,
+      "date_kind": "introduced",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
         }
       ],
       "status": "research"
@@ -7623,6 +10583,102 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://en.wikipedia.org/wiki/Hasselblad"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-distagon-zv-50-4",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Distagon T* 50 mm ƒ/4 ZV",
+      "year": 2006,
+      "date_kind": "announced",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.photoscala.de/2006/09/28/photokina-2006-zeiss-objektive-fuer-nikon-leica-und-hasselblad/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/List_of_lenses_for_Hasselblad_cameras"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-makro-planar-zv-120-4",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Makro-Planar T* 120 mm ƒ/4 ZV",
+      "year": 2006,
+      "date_kind": "announced",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.photoscala.de/2006/09/28/photokina-2006-zeiss-objektive-fuer-nikon-leica-und-hasselblad/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/List_of_lenses_for_Hasselblad_cameras"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-sonnar-zv-180-4",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Sonnar T* 180 mm ƒ/4 ZV",
+      "year": 2006,
+      "date_kind": "announced",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.photoscala.de/2006/09/28/photokina-2006-zeiss-objektive-fuer-nikon-leica-und-hasselblad/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/List_of_lenses_for_Hasselblad_cameras"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-apo-telyt-r-1600-56",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "APO-Telyt-R 1600 mm ƒ/5.6",
+      "year": 2006,
+      "date_kind": "documented",
+      "mount": "Leica R",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "Special commission",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.overgaard.dk/leica_lens_compendium.html"
         }
       ],
       "status": "research"
@@ -10606,120 +13662,11 @@
       "status": "research"
     },
     {
-      "id": "kodak-ektar-135-35-hasselblad",
-      "type": "lens",
-      "brand": "Kodak",
-      "system": "Hasselblad",
-      "model": "Ektar 135 mm ƒ/3.5",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Hasselblad 1600F/1000F",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://www.hasselbladhistorical.eu/HW/HWPre57Lenses.aspx"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "zeiss-distagon-60-56-early",
-      "type": "lens",
-      "brand": "Zeiss",
-      "system": "Hasselblad",
-      "model": "Distagon 60 mm ƒ/5.6",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Hasselblad 1600F/1000F",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://www.hasselbladhistorical.eu/HW/HWPre57Lenses.aspx"
-        },
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://www.hasselbladhistorical.eu/HW/HWPre57ZLds.aspx"
-        }
-      ],
-      "status": "research"
-    },
-    {
       "id": "zeiss-distagon-c-40-4",
       "type": "lens",
       "brand": "Zeiss",
       "system": "Hasselblad",
       "model": "Distagon C 40 mm ƒ/4",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Hasselblad V",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://emulsive.org/articles/the-hasselblad-v-system-master-guide-c-and-c-t-star-lenses"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "zeiss-distagon-c-50-4",
-      "type": "lens",
-      "brand": "Zeiss",
-      "system": "Hasselblad",
-      "model": "Distagon C 50 mm ƒ/4",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Hasselblad V",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://emulsive.org/articles/the-hasselblad-v-system-master-guide-c-and-c-t-star-lenses"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "zeiss-distagon-c-60-4",
-      "type": "lens",
-      "brand": "Zeiss",
-      "system": "Hasselblad",
-      "model": "Distagon C 60 mm ƒ/4",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Hasselblad V",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://emulsive.org/articles/the-hasselblad-v-system-master-guide-c-and-c-t-star-lenses"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "zeiss-distagon-c-60-35",
-      "type": "lens",
-      "brand": "Zeiss",
-      "system": "Hasselblad",
-      "model": "Distagon C T* 60 mm ƒ/3.5",
       "year": null,
       "date_kind": "unknown",
       "mount": "Hasselblad V",
@@ -10814,29 +13761,12 @@
       "references": [
         {
           "title": "Catalogue or chronology",
-          "url": "https://www.hasselbladhistorical.eu/HW/HWPre57Lenses.aspx"
+          "url": "https://www.marcocavina.com/articoli_fotografici/Hasselblad_first_lenses/00_pag.htm"
         },
         {
           "title": "Catalogue or chronology",
-          "url": "https://www.hasselbladhistorical.eu/HW/HWPre57ZLds.aspx"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "zeiss-sonnar-250-4-early",
-      "type": "lens",
-      "brand": "Zeiss",
-      "system": "Hasselblad",
-      "model": "Sonnar 250 mm ƒ/4",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Hasselblad 1600F/1000F",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
+          "url": "https://en.wikipedia.org/wiki/List_of_lenses_for_Hasselblad_cameras"
+        },
         {
           "title": "Catalogue or chronology",
           "url": "https://www.hasselbladhistorical.eu/HW/HWPre57Lenses.aspx"
@@ -10844,52 +13774,6 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://www.hasselbladhistorical.eu/HW/HWPre57ZLds.aspx"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "zeiss-sonnar-250-56-early",
-      "type": "lens",
-      "brand": "Zeiss",
-      "system": "Hasselblad",
-      "model": "Sonnar 250 mm ƒ/5.6",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Hasselblad 1600F/1000F",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://www.hasselbladhistorical.eu/HW/HWPre57Lenses.aspx"
-        },
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://www.hasselbladhistorical.eu/HW/HWPre57ZLds.aspx"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "zeiss-sonnar-c-150-4",
-      "type": "lens",
-      "brand": "Zeiss",
-      "system": "Hasselblad",
-      "model": "Sonnar C 150 mm ƒ/4",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Hasselblad V",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://emulsive.org/articles/the-hasselblad-v-system-master-guide-c-and-c-t-star-lenses"
         }
       ],
       "status": "research"
@@ -10958,31 +13842,6 @@
       "status": "research"
     },
     {
-      "id": "zeiss-tessar-80-28-early",
-      "type": "lens",
-      "brand": "Zeiss",
-      "system": "Hasselblad",
-      "model": "Tessar 80 mm ƒ/2.8",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Hasselblad 1600F/1000F",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://www.hasselbladhistorical.eu/HW/HWPre57Lenses.aspx"
-        },
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://www.hasselbladhistorical.eu/HW/HWPre57ZLds.aspx"
-        }
-      ],
-      "status": "research"
-    },
-    {
       "id": "zeiss-uv-sonnar-c-105-43",
       "type": "lens",
       "brand": "Zeiss",
@@ -10999,1140 +13858,6 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://emulsive.org/articles/the-hasselblad-v-system-master-guide-c-and-c-t-star-lenses"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-apo-elmarit-r-180-28-i",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "APO-Elmarit-R 180 mm ƒ/2.8 I",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-apo-elmarit-r-180-28-ii",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "APO-Elmarit-R 180 mm ƒ/2.8 II",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-apo-macro-elmarit-r-100-28",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "APO-Macro-Elmarit-R 100 mm ƒ/2.8",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-apo-summicron-r-180-2",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "APO-Summicron-R 180 mm ƒ/2",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-apo-summicron-r-90-2",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "APO-Summicron-R 90 mm ƒ/2",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-apo-telyt-r-180-34",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "APO-Telyt-R 180 mm ƒ/3.4",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-apo-telyt-r-280-28",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "APO-Telyt-R 280 mm ƒ/2.8",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-apo-telyt-r-280-28-module",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "APO-Telyt-R 280 mm ƒ/2.8 Module",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-apo-telyt-r-280-4",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "APO-Telyt-R 280 mm ƒ/4",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-apo-telyt-r-400-28",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "APO-Telyt-R 400 mm ƒ/2.8",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-apo-telyt-r-400-28-module",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "APO-Telyt-R 400 mm ƒ/2.8 Module",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-apo-telyt-r-400-4-module",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "APO-Telyt-R 400 mm ƒ/4 Module",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-apo-telyt-r-560-4-module",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "APO-Telyt-R 560 mm ƒ/4 Module",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-apo-telyt-r-560-56-module",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "APO-Telyt-R 560 mm ƒ/5.6 Module",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-apo-telyt-r-800-56-module",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "APO-Telyt-R 800 mm ƒ/5.6 Module",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-elcan-r-180-34",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "Elcan-R 180 mm ƒ/3.4",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-elcan-r-75-2",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "Elcan-R 75 mm ƒ/2",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-elmar-r-180-4",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "Elmar-R 180 mm ƒ/4",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-elmarit-r-19-28-i",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "Elmarit-R 19 mm ƒ/2.8 I",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-elmarit-r-19-28-ii",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "Elmarit-R 19 mm ƒ/2.8 II",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-elmarit-r-24-28",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "Elmarit-R 24 mm ƒ/2.8",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-elmarit-r-28-28-i",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "Elmarit-R 28 mm ƒ/2.8 I",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-elmarit-r-28-28-ii",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "Elmarit-R 28 mm ƒ/2.8 II",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-fisheye-elmarit-r-16-28",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "Fisheye-Elmarit-R 16 mm ƒ/2.8",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-mr-telyt-r-500-8",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "MR-Telyt-R 500 mm ƒ/8",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-macro-elmar-r-100-4",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "Macro-Elmar-R 100 mm ƒ/4",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-pc-super-angulon-r-28-28",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "PC-Super-Angulon-R 28 mm ƒ/2.8",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-summicron-r-35-2-i",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "Summicron-R 35 mm ƒ/2 I",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-summicron-r-35-2-ii",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "Summicron-R 35 mm ƒ/2 II",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-summicron-r-90-2",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "Summicron-R 90 mm ƒ/2",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-summilux-r-35-14",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "Summilux-R 35 mm ƒ/1.4",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-summilux-r-80-14",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "Summilux-R 80 mm ƒ/1.4",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-super-angulon-r-21-34",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "Super-Angulon-R 21 mm ƒ/3.4",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-super-angulon-r-21-4",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "Super-Angulon-R 21 mm ƒ/4",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-super-elmar-r-15-35",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "Super-Elmar-R 15 mm ƒ/3.5",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-super-elmarit-r-15-28-asph",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "Super-Elmarit-R 15 mm ƒ/2.8 ASPH.",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-telyt-400-68",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "Telyt 400 mm ƒ/6.8",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-telyt-r-250-4-i",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "Telyt-R 250 mm ƒ/4 I",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-telyt-r-250-4-ii",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "Telyt-R 250 mm ƒ/4 II",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-telyt-r-350-48",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "Telyt-R 350 mm ƒ/4.8",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-telyt-r-560-68",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "Telyt-R 560 mm ƒ/6.8",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-telyt-s-800-63",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "Telyt-S 800 mm ƒ/6.3",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-vario-apo-elmarit-r-70-180-28",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "Vario-APO-Elmarit-R 70–180 mm ƒ/2.8",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-vario-elmar-r-105-280-42",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "Vario-Elmar-R 105–280 mm ƒ/4.2",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-vario-elmar-r-21-35-35-40-asph",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "Vario-Elmar-R 21–35 mm ƒ/3.5–4.0 ASPH.",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-vario-elmar-r-28-70-35-45",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "Vario-Elmar-R 28–70 mm ƒ/3.5–4.5",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-vario-elmar-r-35-70-35",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "Vario-Elmar-R 35–70 mm ƒ/3.5",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-vario-elmar-r-35-70-4",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "Vario-Elmar-R 35–70 mm ƒ/4",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-vario-elmar-r-70-210-4",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "Vario-Elmar-R 70–210 mm ƒ/4",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-vario-elmar-r-75-200-45",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "Vario-Elmar-R 75–200 mm ƒ/4.5",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-vario-elmar-r-80-200-4",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "Vario-Elmar-R 80–200 mm ƒ/4",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-vario-elmar-r-80-200-45",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "Vario-Elmar-R 80–200 mm ƒ/4.5",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-vario-elmarit-r-28-90-28-45-asph",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "Vario-Elmarit-R 28–90 mm ƒ/2.8–4.5 ASPH.",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "leica-vario-elmarit-r-35-70-28-asph",
-      "type": "lens",
-      "brand": "Leica",
-      "system": "Leica",
-      "model": "Vario-Elmarit-R 35–70 mm ƒ/2.8 ASPH.",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Leica R",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://apotelyt.com/camera-kit/leica-r-catalog"
         }
       ],
       "status": "research"

@@ -12,7 +12,27 @@ const basis=(a,e)=>{
   const s=Math.sin(a),c=Math.cos(a),r=[c,0,-s],z=[s*Math.cos(e),Math.sin(e),c*Math.cos(e)]
   return [r,cross(z,r),z]
 }
-function unpack(raw) {
+// Apply a second pose to static nodes. Blender's world axes X, Y, Z
+// correspond to glTF X, -Z, Y. Each motion is extrinsic, then translated.
+function poseNode(node,part){
+  let t=node.translation||[0,0,0]
+  if(part.rotation_deg){
+    let q=node.rotation||[0,0,0,1]
+    const basis=[[1,0,0],[0,0,-1],[0,1,0]]
+    for(let i=0;i<3;i++){
+      if(!part.rotation_deg[i])continue
+      const a=part.rotation_deg[i]*Math.PI/360
+      const w=Math.cos(a),v=scale(basis[i],Math.sin(a)),xyz=q.slice(0,3)
+      const d=scale(cross(v,t),2)
+      t=add(t,add(scale(d,w),cross(v,d)))
+      q=[...add(add(scale(xyz,w),scale(v,q[3])),cross(v,xyz)),w*q[3]-dot(v,xyz)]
+    }
+    node.rotation=q
+  }
+  const [x,y,z]=part.offset_mm
+  node.translation=add(t,scale([x,z,-y],.001))
+}
+function unpack(raw,parts,mode) {
   const d=new DataView(raw),int=at=>d.getUint32(at,true)
   if (int(0)!==0x46546c67 || int(4)!==2 || int(8)!==raw.byteLength || int(16)!==0x4e4f534a)throw Error('header')
   const size=int(12), offset=28+size
@@ -38,10 +58,19 @@ function unpack(raw) {
       images:[map(p.baseColorTexture),map(p.metallicRoughnessTexture),map(m.normalTexture)]
     }
   })
+  const groups=new Map((parts||[]).map(p=>[p.key,p]))
+  const single=groups.has(mode), spread=mode==='spread'||mode==='ground'
+  if(!single && !spread && mode!=='kit')throw Error('part')
   const solids=materials.map(()=>[]),glass=[]
   let nv=0,ni=0
   for (const node of doc.nodes) {
     if(node.children||node.matrix||node.skin)throw Error('hierarchy')
+    if(groups.size) {
+      const key=node.name?.split('__')[0], part=groups.get(key)
+      if(!part)throw Error('part')
+      if(single && key!==mode)continue
+      if(spread)poseNode(node,part)
+    }
     for(const part of doc.meshes[node.mesh].primitives) {
       if((part.mode??4)!==4)throw Error('indices')
       const a=part.attributes
@@ -53,7 +82,7 @@ function unpack(raw) {
       ni+=p.ix.length
     }
   }
-  if(nv>3200000 || ni>4800000 || ni%3)throw Error('size')
+  if(!nv || nv>3200000 || ni>4800000 || ni%3)throw Error('size')
   const verts=new Float32Array(nv*8),indices=new Uint32Array(ni),min=[Infinity,Infinity,Infinity],max=min.map(n=>-n)
   let v=0,j=0
   function batch(pieces) {
@@ -96,6 +125,7 @@ function unpack(raw) {
   if(!(extent>0 && extent<1))throw Error('bounds')
   for(let i=0;i<verts.length;i+=8)for(let k=0;k<3;k++)verts[i+k]=(verts[i+k]-center[k])/extent
   return {verts,indices,images,opaque,blended,count,floor:(min[1]-center[1])/extent,
+          span:[0,2,1].map(i=>Math.round(1e6*(max[i]-min[i]))/1000),
           size:max.map((x,i)=>(x-min[i])/extent)}
 }
 
@@ -332,8 +362,9 @@ async function decode(image){
   const img=new Image(),url=URL.createObjectURL(image)
   try {img.src=url;await img.decode();return img} finally {URL.revokeObjectURL(url)}
 }
-async function open(canvas,raw,lens,fail) {
-  const g=unpack(raw)
+async function open(canvas,raw,lens,fail,parts=null,initial='kit') {
+  let mode=initial,g=unpack(raw,parts,mode)
+  if(!parts)raw=null
   const images=await Promise.all(g.images.map(decode))
   const gl=canvas.getContext('webgl2',{alpha:false,depth:true,antialias:true,powerPreference:'low-power',preserveDrawingBuffer:true})
   if(!gl)throw Error('webgl')
@@ -357,12 +388,15 @@ async function open(canvas,raw,lens,fail) {
     for(const p of [objects,background,caster])keep('Program',p.pipe)
     const atlas=keep('VertexArray',gl.createVertexArray())
     gl.bindVertexArray(atlas)
-    function upload(type,data){
-      const buf=keep('Buffer',gl.createBuffer())
-      gl.bindBuffer(type,buf);gl.bufferData(type,data,gl.STATIC_DRAW)
+    const vertexBuffer=keep('Buffer',gl.createBuffer()),indexBuffer=keep('Buffer',gl.createBuffer())
+    function upload(){
+      gl.bindVertexArray(atlas)
+      gl.bindBuffer(gl.ARRAY_BUFFER,vertexBuffer)
+      gl.bufferData(gl.ARRAY_BUFFER,g.verts,gl.STATIC_DRAW)
+      gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,indexBuffer)
+      gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,g.indices,gl.STATIC_DRAW)
     }
-    upload(gl.ARRAY_BUFFER,g.verts)
-    upload(gl.ELEMENT_ARRAY_BUFFER,g.indices)
+    upload()
     for(const [loc,size,offset] of [[0,3,0],[1,3,12],[2,2,24]]){
       gl.enableVertexAttribArray(loc);gl.vertexAttribPointer(loc,size,gl.FLOAT,false,32,offset)
     }
@@ -386,16 +420,7 @@ async function open(canvas,raw,lens,fail) {
     gl.texImage2D(gl.TEXTURE_2D,0,gl.DEPTH_COMPONENT24,size,size,0,gl.DEPTH_COMPONENT,gl.UNSIGNED_INT,null)
     for(const p of [gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER])gl.texParameteri(gl.TEXTURE_2D,p,gl.NEAREST)
     for(const p of [gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T])gl.texParameteri(gl.TEXTURE_2D,p,gl.CLAMP_TO_EDGE)
-    gl.bindFramebuffer(gl.FRAMEBUFFER,fb)
-    gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.DEPTH_ATTACHMENT,gl.TEXTURE_2D,shadow,0)
-    gl.drawBuffers([gl.NONE]);gl.readBuffer(gl.NONE)
-    if(gl.checkFramebufferStatus(gl.FRAMEBUFFER)!==gl.FRAMEBUFFER_COMPLETE)throw Error('webgl')
-    caster.use();caster.mat('keySpace',keySpace)
-    gl.viewport(0,0,size,size)
-    gl.enable(gl.DEPTH_TEST)
-    gl.clear(gl.DEPTH_BUFFER_BIT)
-    gl.drawElements(gl.TRIANGLES,g.count,gl.UNSIGNED_INT,0)
-    // The depth buffer is generated once per mesh. No render loop while idle.
+    // Regenerate contact shadows only when the selection or pose changes.
     const dome=keep('Texture',gl.createTexture())
     gl.activeTexture(gl.TEXTURE4)
     gl.bindTexture(gl.TEXTURE_2D,dome)
@@ -404,30 +429,52 @@ async function open(canvas,raw,lens,fail) {
     for(const p of [gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T])gl.texParameteri(gl.TEXTURE_2D,p,gl.CLAMP_TO_EDGE)
     gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_COMPARE_MODE,gl.COMPARE_REF_TO_TEXTURE)
     gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_COMPARE_FUNC,gl.LEQUAL)
-    gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.DEPTH_ATTACHMENT,gl.TEXTURE_2D,dome,0)
-    if(gl.checkFramebufferStatus(gl.FRAMEBUFFER)!==gl.FRAMEBUFFER_COMPLETE)throw Error('webgl')
-    gl.clear(gl.DEPTH_BUFFER_BIT)
-    const directions=[],step=size/4
-    for(let i=0;i<16;i++){
-      const view=basis(i*2.399963+.28,Math.asin(1-(i+.5)/8))
-      directions.push(...view)
-      caster.mat('keySpace',view)
-      gl.viewport(i%4*step,Math.floor(i/4)*step,step,step)
+    function illuminate(){
+      gl.bindFramebuffer(gl.FRAMEBUFFER,fb)
+      gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.DEPTH_ATTACHMENT,gl.TEXTURE_2D,shadow,0)
+      gl.drawBuffers([gl.NONE]);gl.readBuffer(gl.NONE)
+      if(gl.checkFramebufferStatus(gl.FRAMEBUFFER)!==gl.FRAMEBUFFER_COMPLETE)throw Error('webgl')
+      caster.use();caster.mat('keySpace',keySpace)
+      gl.viewport(0,0,size,size)
+      gl.enable(gl.DEPTH_TEST)
+      gl.clear(gl.DEPTH_BUFFER_BIT)
       gl.drawElements(gl.TRIANGLES,g.count,gl.UNSIGNED_INT,0)
+      gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.DEPTH_ATTACHMENT,gl.TEXTURE_2D,dome,0)
+      if(gl.checkFramebufferStatus(gl.FRAMEBUFFER)!==gl.FRAMEBUFFER_COMPLETE)throw Error('webgl')
+      gl.clear(gl.DEPTH_BUFFER_BIT)
+      const directions=[],step=size/4
+      for(let i=0;i<16;i++){
+        const view=basis(i*2.399963+.28,Math.asin(1-(i+.5)/8))
+        directions.push(...view)
+        caster.mat('keySpace',view)
+        gl.viewport(i%4*step,Math.floor(i/4)*step,step,step)
+        gl.drawElements(gl.TRIANGLES,g.count,gl.UNSIGNED_INT,0)
+      }
+      objects.use();objects.mat('directions[0]',directions);objects.int('blockers',4)
+      gl.bindFramebuffer(gl.FRAMEBUFFER,null)
+      for(const p of [objects,background]){
+        p.use();p.mat('keySpace',keySpace);p.one('floorY',g.floor-.001);p.int('depthField',3)
+      }
+      background.three('span',g.size)
     }
-    objects.use();objects.mat('directions[0]',directions);objects.int('blockers',4)
-    gl.bindFramebuffer(gl.FRAMEBUFFER,null)
-    for(const p of [objects,background]){
-      p.use();p.mat('keySpace',keySpace);p.one('floorY',g.floor-.001);p.int('depthField',3)
-    }
-    background.three('span',g.size)
+    illuminate()
     objects.use()
     for(const [k,name] of ['colour','metalMap','grain'].entries())objects.int(name,k)
     let yaw,pitch,zoom,dx,dy,dist,aspect,margin=5.6
-    const start=lens?[Math.PI-.51,.627]:[-.428,.291]
-    function fit(){
+    function origin() {
+      if(lens)return [Math.PI-.51,.627]
+      if(mode==='ground')return [Math.PI,1.565]
+      if(mode==='spread')return parts.some(p=>p.rotation_deg)?[-.545,.353]:[-1.082,.328]
+      if(mode==='Finder')return [.48,.818]
+      if(mode==='Body')return [.337,.29]
+      if(mode==='Back')return [-.534,.244]
+      return [-.428,.291]
+    }
+    let start=origin()
+    function fit(height){
       const [rt,up,bk]=basis(...start)
-      const radius=1/.85
+      // Leave the top and bottom controls outside the subject on first open.
+      const vertical=Math.min(.86,Math.max(.56,1-126/height))
       let need=1
       const v=g.verts
       for(let i=0;i<v.length;i+=8){
@@ -435,7 +482,7 @@ async function open(canvas,raw,lens,fail) {
         const w=rt[0]*x+rt[1]*y+rt[2]*z
         const h=up[0]*x+up[1]*y+up[2]*z
         const depth=bk[0]*x+bk[1]*y+bk[2]*z
-        need=Math.max(need,depth+Math.max(Math.abs(w)/aspect,Math.abs(h))*margin*radius)
+        need=Math.max(need,depth+Math.max(Math.abs(w)/(aspect*.875),Math.abs(h)/vertical)*margin)
       }
       dist=need
     }
@@ -446,7 +493,7 @@ async function open(canvas,raw,lens,fail) {
       const ratio=Math.min(2,window.devicePixelRatio||1,2100/Math.max(r.width,r.height))
       const w=Math.max(1,Math.round(r.width*ratio)),h=Math.max(1,Math.round(r.height*ratio))
       if(canvas.width!==w || canvas.height!==h || !dist){
-        canvas.width=w;canvas.height=h;aspect=w/h;fit()
+        canvas.width=w;canvas.height=h;aspect=w/h;fit(r.height)
       }
       const axes=basis(yaw,pitch)
       const uniforms=p=>{
@@ -481,6 +528,8 @@ async function open(canvas,raw,lens,fail) {
       gl.depthMask(true)
       gl.disable(gl.BLEND)
       canvas.dataset.triangles=String(g.indices.length/3)
+      canvas.dataset.part=mode
+      canvas.dataset.span=g.span.join(',')
     }
     function redraw(){if(!dead&&!frame)frame=requestAnimationFrame(draw)}
     function defaults(){yaw=start[0];pitch=start[1];zoom=1;dx=dy=0}
@@ -491,6 +540,18 @@ async function open(canvas,raw,lens,fail) {
     defaults();draw()
     if(gl.getError()!==gl.NO_ERROR)throw Error('webgl')
     return {destroy,redraw,
+      get part(){return mode},
+      select(key){
+        if(!parts||key===mode||dead)return
+        try{
+          g=unpack(raw,parts,key)
+          mode=key;start=origin()
+          upload();illuminate()
+          dist=0;defaults()
+          cancelAnimationFrame(frame);draw()
+          if(gl.getError()!==gl.NO_ERROR)throw Error('webgl')
+        }catch(_){fail()}
+      },
       reset(){defaults();redraw()},
       turn(x,y){
         const k=Math.PI/Math.max(260,Math.min(840,canvas.clientWidth))

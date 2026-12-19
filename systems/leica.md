@@ -11,7 +11,7 @@
 | 1925 · Introduction / 推出 | Leica | Leica I (Model A) | Fixed | [3D](https://wangxandy.github.io/Camera-Database/#leica-i-a) · [Files](../cameras/leica-i-a/) | [1](https://www.leitz-auction.com/en/Leica-I-Mod.-A-Elmar/A01806) [2](https://www.leitz-auction.com/en/Leica-I-Mod.-A-Elmar/A00965) [3](https://www.leitz-auction.com/en/Leica-I-Mod.-A-Elmar/A02296) [4](https://leica-camera.com/en-US/photography/100-years/the-history-of-the-leica-I) [5](https://kameramuseum.de/objekte/leitz-leica-i-a/) |
 | 1926 · Production from / 投产 | Leica | Leica I (Model B) Compur | Fixed | Index · 资料 | [1](https://www.summichronica.com/leica-camera-serial-numbers) |
 | 1930 · Introduction / 推出 | Leica | Leica I (Model C) | Leica early screw | Index · 资料 | [1](https://leica-camera.com/en-AT/press/100-years-leica-witness-century-1925-2025-1) |
-| 1932 · Introduction / 推出 | Leica | Leica II (Model D) | Leica LTM | Index · 资料 | [1](https://www.summichronica.com/leica-camera-serial-numbers) |
+| 1932 · Introduction / 推出 | Leica | Leica II (Model D) | Leica LTM | [3D](https://wangxandy.github.io/Camera-Database/#leica-ii) · [Files](../cameras/leica-ii/) | [1](https://www.leitz-auction.com/en/Leica-II-Mod.-D-bright-chrome/A02822) [2](https://www.leitz-auction.com/en/Leica-II-Mod.-D-bright-chrome/A02335) [3](https://www.leitz-auction.com/en/Leica-II-Mod.-D-bright-chrome/A03900) [4](https://flashbackcamera.jp/en/products/027319-leica-dii-blackchrome) [5](https://www.leitz-auction.com/en/Elmar-nickel-3.5-50mm-f-25/A02474) [6](https://www.leitz-auction.com/en/Elmar-3.5-5cm/AI-13-17218) [7](https://www.summichronica.com/leica-camera-serial-numbers) [8](https://www.earlyphotography.co.uk/site/entry_C560.html) [9](https://kamerastore.com/en-us/products/leica-ii-ltm-m39) [10](https://leicasocietyinternational.org/blog/2018/05/third-party-leica-screw-mount-lenses-vintage-modern) [11](https://wiki.l-camera-forum.com/leica-wiki.en/index.php/Leica_II_%28model_D%29) [12](https://www.leicahistorica.com/II.html) |
 | 1932 · Introduction / 推出 | Leica | Leica Standard (Model E) | Leica LTM | Index · 资料 | [1](https://www.summichronica.com/leica-camera-serial-numbers) |
 | 1933 · Introduction / 推出 | Leica | Leica III (Model F) | Leica LTM | Index · 资料 | [1](https://www.summichronica.com/leica-camera-serial-numbers) |
 | 1934 · Production from / 投产 | Leica | Leica 250 Reporter FF | Leica LTM | Index · 资料 | [1](https://www.summichronica.com/leica-camera-serial-numbers) |
@@ -143,21 +143,52 @@
 
 | Year · 年份 | Brand · 品牌 | Model · 型号 | Mount · 卡口 | Record · 状态 | Source · 出处 |
 |---|---|---|---|---|---|
+| 1930 · Introduction / 推出 | Leica | Elmar 3.5 cm ƒ/3.5 | Leica LTM | Index · 资料 | [1](https://www.summichronica.com/screw-mount-lenses-35mm) |
+| 1930 · Introduction / 推出 | Leica | Elmar 50 mm ƒ/3.5 (uncoupled) | Leica LTM | Index · 资料 | [1](https://leica-camera.com/en-US/blog/photography/carl-merkin-50mm-elmar) [2](https://www.summichronica.com/screw-mount-lenses-50mm) [3](https://glassbodies.com/lenses/elmar-50mm-f35/) [4](https://leicasocietyinternational.org/blog/2021/02/leica-lenses-without-serial-numbers) |
+| 1930 · Announcement / 发表 | Leica | Hektor 50 mm ƒ/2.5 | Leica LTM | Index · 资料 | [1](https://www.summichronica.com/screw-mount-lenses-50mm) |
+| 1931 · Introduction / 推出 | Leica | Elmar 135 mm ƒ/4.5 | Leica LTM | Index · 资料 | [1](https://www.summichronica.com/screw-mount-lenses-135mm) |
+| 1931 · Introduction / 推出 | Leica | Elmar 9 cm ƒ/4 (fat) | Leica LTM | Index · 资料 | [1](https://www.summichronica.com/screw-mount-lenses-90mm) |
+| 1931 · Introduction / 推出 | Leica | Hektor 7.3 cm ƒ/1.9 | Leica LTM | Index · 资料 | [1](https://leicalenslist.com/lenses/leica-hektor-73cm-f19) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
+| 1932 · Series / 系列 | Leica | Elmar 50 mm ƒ/3.5 (coupled) | Leica LTM | [3D](https://wangxandy.github.io/Camera-Database/#leica-elmar-50-35-ltm) · [Files](../lenses/leica-elmar-50-35-ltm/) | [1](https://www.leitz-auction.com/en/Leica-II-Mod.-D-bright-chrome/A02822) [2](https://www.leitz-auction.com/en/Leica-II-Mod.-D-bright-chrome/A02335) [3](https://www.leitz-auction.com/en/Elmar-nickel-3.5-50mm-f-25/A02474) [4](https://www.leitz-auction.com/en/Elmar-3.5-5cm/AI-13-17218) [5](https://www.summichronica.com/screw-mount-lenses-50mm) [6](https://leica-camera.com/en-US/blog/photography/carl-merkin-50mm-elmar) [7](https://leicasocietyinternational.org/blog/2018/05/third-party-leica-screw-mount-lenses-vintage-modern) [8](https://glassbodies.com/lenses/elmar-50mm-f35/) [9](https://www.filmfurbish.com/product-page/leitz-50mm-f3-5-elmar-ltm-lens-condition-mint-mint-2) [10](https://www.photoethnography.com/ClassicCameras/Lens-LSM.html) [11](https://japb.net/theory/lensmounts/ltm/) |
+| 1933 · Approximate / 约 | Leica | Elmar 9 cm ƒ/4 (thin) | Leica LTM | Index · 资料 | [1](https://www.summichronica.com/screw-mount-lenses-90mm) |
+| 1933 · Introduction / 推出 | Leica | Hektor 13.5 cm ƒ/4.5 | Leica LTM | Index · 资料 | [1](https://www.summichronica.com/screw-mount-lenses-135mm) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
+| 1933 · Introduction / 推出 | Leica | Summar 5 cm ƒ/2 | Leica LTM | Index · 资料 | [1](https://www.summichronica.com/screw-mount-lenses-50mm) |
+| 1934 · Announcement / 发表 | Leica | Elmar 3.5 cm ƒ/4.5 | Leica LTM | Index · 资料 | [1](https://www.summichronica.com/screw-mount-lenses-35mm) |
+| 1935 · Introduction / 推出 | Leica | Hektor 2.8 cm ƒ/6.3 | Leica LTM | Index · 资料 | [1](https://www.summichronica.com/screw-mount-lenses-28mm) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
+| 1935 · Introduction / 推出 | Leica | Thambar 9 cm ƒ/2.2 | Leica LTM | Index · 资料 | [1](https://www.summichronica.com/screw-mount-lenses-90mm) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
+| 1935 · Introduction / 推出 | Leica | Xenon 5 cm ƒ/1.5 | Leica LTM | Index · 资料 | [1](https://www.summichronica.com/screw-mount-lenses-50mm) |
+| 1938 · Prototype / 原型 | Leica | Summar Tropen 5 cm ƒ/2 | Leica LTM | Index · 资料 | [1](https://www.summichronica.com/screw-mount-lenses-50mm) |
+| 1939 · Introduction / 推出 | Leica | Summitar 5 cm ƒ/2 | Leica LTM | Index · 资料 | [1](https://www.summichronica.com/screw-mount-lenses-50mm) |
+| 1946 · Announcement / 发表 | Leica | Summaron 3.5 cm ƒ/3.5 | Leica LTM | Index · 资料 | [1](https://www.summichronica.com/screw-mount-lenses-35mm) |
+| 1949 · Production from / 投产 | Leica | Summarit 5 cm ƒ/1.5 | Leica LTM | Index · 资料 | [1](https://www.summichronica.com/screw-mount-lenses-50mm) |
+| 1950 · Prototype / 原型 | Leica | Snapshot Elmar 3.5 cm ƒ/4 | Leica LTM | Index · 资料 | [1](https://www.summichronica.com/screw-mount-lenses-35mm) |
+| 1950 · Prototype / 原型 | Leica | Summitar* 5 cm ƒ/2 | Leica LTM | Index · 资料 | [1](https://www.summichronica.com/screw-mount-lenses-50mm) |
+| 1953 · Introduction / 推出 | Leica | Summicron 5 cm ƒ/2 (collapsible) | Leica LTM | Index · 资料 | [1](https://www.summichronica.com/screw-mount-lenses-50mm) |
+| 1954 · Introduction / 推出 | Leica | Compur-Summicron 5 cm ƒ/2 | Leica LTM | Index · 资料 | [1](https://www.summichronica.com/screw-mount-lenses-50mm) |
 | 1954 · Introduction / 推出 | Leica | Elmar 5 cm ƒ/3.5 | Leica M | Index · 资料 | [1](https://www.summichronica.com/bayonet-mount-lenses-50mm) [2](https://apotelyt.com/camera-kit/leica-m-catalog) |
 | 1954 · Introduction / 推出 | Leica | Elmar 9 cm ƒ/4 I | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
 | 1954 · Introduction / 推出 | Leica | Summicron 5 cm ƒ/2 (Collapsible) | Leica M | [3D](https://wangxandy.github.io/Camera-Database/#leica-summicron-5cm-2-collapsible-m) · [Files](../lenses/leica-summicron-5cm-2-collapsible-m/) | [1](https://www.leitz-auction.com/en/Summicron-2-5cm-SOOIC-M-no.920981/A03973) [2](https://www.summichronica.com/bayonet-mount-lenses-50mm) |
+| 1955 · Introduction / 推出 | Leica | Summaron 2.8 cm ƒ/5.6 | Leica LTM | Index · 资料 | [1](https://www.summichronica.com/screw-mount-lenses-28mm) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
 | 1956 · Announcement / 发表 | Leica | Summicron 50 mm ƒ/2 II Dual Range | Leica M | Index · 资料 | [1](https://www.summichronica.com/bayonet-mount-lenses-50mm) |
 | 1956 · Announcement / 发表 | Leica | Summicron 50 mm ƒ/2 II Rigid | Leica M | Index · 资料 | [1](https://www.summichronica.com/bayonet-mount-lenses-50mm) |
 | 1957 · Introduction / 推出 | Leica | Elmar 5 cm ƒ/2.8 | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
+| 1957 · Introduction / 推出 | Leica | Elmar 50 mm ƒ/2.8 | Leica LTM | Index · 资料 | [1](https://www.summichronica.com/screw-mount-lenses-50mm) |
 | 1957 · Introduction / 推出 | Leica | Summicron 9 cm ƒ/2 I | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
+| 1958 · Introduction / 推出 | Leica | Summaron 35 mm ƒ/2.8 | Leica LTM | Index · 资料 | [1](https://www.summichronica.com/screw-mount-lenses-35mm) |
 | 1958 · Introduction / 推出 | Leica | Summaron 35 mm ƒ/2.8 | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
+| 1958 · Introduction / 推出 | Leica | Summicron 35 mm ƒ/2 | Leica LTM | Index · 资料 | [1](https://www.summichronica.com/screw-mount-lenses-35mm) |
 | 1958 · Introduction / 推出 | Leica | Summicron 35 mm ƒ/2 I | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
 | 1958 · Introduction / 推出 | Leica | Super-Angulon 21 mm ƒ/4 | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
+| 1959 · Introduction / 推出 | Leica | Elmarit 90 mm ƒ/2.8 | Leica LTM | Index · 资料 | [1](https://www.summichronica.com/screw-mount-lenses-90mm) |
 | 1959 · Introduction / 推出 | Leica | Elmarit 90 mm ƒ/2.8 | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
+| 1959 · Introduction / 推出 | Leica | Summilux 50 mm ƒ/1.4 | Leica LTM | Index · 资料 | [1](https://www.summichronica.com/screw-mount-lenses-50mm) |
 | 1959 · Introduction / 推出 | Leica | Summilux 50 mm ƒ/1.4 I | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
+| 1960 · Introduction / 推出 | Leica | Elmar 135 mm ƒ/4 | Leica LTM | Index · 资料 | [1](https://www.summichronica.com/screw-mount-lenses-135mm) |
 | 1960 · Introduction / 推出 | Leica | Elmar 135 mm ƒ/4 | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
+| 1960 · Introduction / 推出 | Leica | Summicron 5 cm ƒ/2 (rigid) | Leica LTM | Index · 资料 | [1](https://www.summichronica.com/screw-mount-lenses-50mm) |
 | 1961 · Introduction / 推出 | Leica | Summilux 35 mm ƒ/1.4 I | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
 | 1961 · Introduction / 推出 | Leica | Summilux 50 mm ƒ/1.4 II | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
+| 1963 · Announcement / 发表 | Leica | Elmar 90 mm ƒ/4 (three elements) | Leica LTM | Index · 资料 | [1](https://www.summichronica.com/screw-mount-lenses-90mm) |
 | 1963 · Introduction / 推出 | Leica | Elmarit 135 mm ƒ/2.8 I | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
 | 1963 · Introduction / 推出 | Leica | Summicron 90 mm ƒ/2 II | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
 | 1963 · Introduction / 推出 | Leica | Super-Angulon 21 mm ƒ/3.4 | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
@@ -167,26 +198,49 @@
 | 1964 · Production from / 投产 | Leica | Elmarit-R 35 mm ƒ/2.8 I | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.photoethnography.com/ClassicCameras/Lens-R.html) |
 | 1964 · Production from / 投产 | Leica | Elmarit-R 90 mm ƒ/2.8 I | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.photoethnography.com/ClassicCameras/Lens-R.html) |
 | 1964 · Production from / 投产 | Leica | Summicron-R 50 mm ƒ/2.0 I | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.photoethnography.com/ClassicCameras/Lens-R.html) |
+| 1964 · Introduction / 推出 | Leica | Super-Angulon-R 21 mm ƒ/3.4 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
 | 1964 · Introduction / 推出 | Leica | Tele-Elmarit 90 mm ƒ/2.8 | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
+| 1965 · Production from / 投产 | Leica | Elcan-R 180 mm ƒ/3.4 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
+| 1965 · Production from / 投产 | Leica | Elcan-R 75 mm ƒ/2 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
 | 1965 · Introduction / 推出 | Leica | Elmarit 28 mm ƒ/2.8 I | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
 | 1965 · Introduction / 推出 | Leica | Tele-Elmar 135 mm ƒ/4 | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
 | 1966 · Introduction / 推出 | Leica | Noctilux 50 mm ƒ/1.2 | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
+| 1966 · Introduction / 推出 | Leica | Telyt-R 400 mm ƒ/5.6 | Leica R | Index · 资料 | [1](https://www.overgaard.dk/leica_lens_compendium.html) |
+| 1966 · Introduction / 推出 | Leica | Telyt-R 560 mm ƒ/5.6 | Leica R | Index · 资料 | [1](https://www.overgaard.dk/leica_lens_compendium.html) |
 | 1967 · Introduction / 推出 | Leica | Summilux 35 mm ƒ/1.4 II | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
 | 1968 · Production from / 投产 | Leica | Elmarit-R 135 mm ƒ/2.8 II | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.photoethnography.com/ClassicCameras/Lens-R.html) |
 | 1968 · Production from / 投产 | Leica | Elmarit-R 180 mm ƒ/2.8 I | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.photoethnography.com/ClassicCameras/Lens-R.html) |
+| 1968 · Introduction / 推出 | Leica | Super-Angulon-R 21 mm ƒ/4 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
+| 1968 · Introduction / 推出 | Leica | Telyt 400 mm ƒ/6.8 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
 | 1969 · Introduction / 推出 | Leica | Summicron 35 mm ƒ/2 II | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
 | 1969 · Introduction / 推出 | Leica | Summicron 50 mm ƒ/2 III | Leica M | Index · 资料 | [1](https://www.summichronica.com/bayonet-mount-lenses-50mm) |
 | 1969 · Production from / 投产 | Leica | Summilux-R 50 mm ƒ/1.4 I | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.photoethnography.com/ClassicCameras/Lens-R.html) |
+| 1970 · Introduction / 推出 | Leica | Elmarit-R 28 mm ƒ/2.8 I | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
+| 1970 · Introduction / 推出 | Leica | PA-Curtagon-R 35 mm ƒ/4 | Leica R | Index · 资料 | [1](https://www.overgaard.dk/leica_lens_compendium.html) |
+| 1970 · Series / 系列 | Leica | Summicron-R 90 mm ƒ/2 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
+| 1970 · Introduction / 推出 | Leica | Telyt-R 250 mm ƒ/4 I | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
 | 1971 · Introduction / 推出 | Leica | Summicron 35 mm ƒ/2 III | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
+| 1971 · Introduction / 推出 | Leica | Telyt-R 560 mm ƒ/6.8 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
 | 1972 · Introduction / 推出 | Leica | Elcan 50 mm ƒ/2 | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
 | 1972 · Introduction / 推出 | Leica | Elmarit 28 mm ƒ/2.8 II | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
 | 1972 · Production from / 投产 | Leica | Macro-Elmarit-R 60 mm ƒ/2.8 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.photoethnography.com/ClassicCameras/Lens-R.html) |
+| 1972 · Introduction / 推出 | Leica | Summicron-R 35 mm ƒ/2 I | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
+| 1972 · Introduction / 推出 | Leica | Telyt-S 800 mm ƒ/6.3 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
+| 1974 · Introduction / 推出 | Leica | Elmarit-R 24 mm ƒ/2.8 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
 | 1974 · Production from / 投产 | Leica | Elmarit-R 35 mm ƒ/2.8 II | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.photoethnography.com/ClassicCameras/Lens-R.html) |
 | 1974 · Introduction / 推出 | Leica | Tele-Elmarit-M 90 mm ƒ/2.8 | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
+| 1974 · Introduction / 推出 | Leica | Vario-Elmar-R 80–200 mm ƒ/4.5 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
+| 1975 · Introduction / 推出 | Leica | APO-Telyt-R 180 mm ƒ/3.4 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
+| 1975 · Introduction / 推出 | Leica | Elmarit-R 19 mm ƒ/2.8 I | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
+| 1975 · Introduction / 推出 | Leica | Fisheye-Elmarit-R 16 mm ƒ/2.8 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
+| 1976 · Introduction / 推出 | Leica | Elmar-R 180 mm ƒ/4 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
 | 1976 · Introduction / 推出 | Leica | Elmarit-M 135 mm ƒ/2.8 III | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
 | 1976 · Introduction / 推出 | Leica | Noctilux-M 50 mm ƒ/1 | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
 | 1976 · Production from / 投产 | Leica | Summicron-R 50 mm ƒ/2.0 II | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.photoethnography.com/ClassicCameras/Lens-R.html) |
 | 1977 · Production from / 投产 | Leica | Elmarit-R 90 mm ƒ/2.8 II | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.photoethnography.com/ClassicCameras/Lens-R.html) |
+| 1977 · Introduction / 推出 | Leica | Summicron-R 35 mm ƒ/2 II | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
+| 1978 · Introduction / 推出 | Leica | Macro-Elmar-R 100 mm ƒ/4 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
+| 1978 · Introduction / 推出 | Leica | Vario-Elmar-R 75–200 mm ƒ/4.5 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
 | 1979 · Introduction / 推出 | Leica | Elmarit-M 28 mm ƒ/2.8 III | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
 | 1979 · Production from / 投产 | Leica | Elmarit-R 35 mm ƒ/2.8 III | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.photoethnography.com/ClassicCameras/Lens-R.html) |
 | 1979 · Introduction / 推出 | Leica | Summicron-M 35 mm ƒ/2 IV | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
@@ -194,25 +248,64 @@
 | 1979 · Production from / 投产 | Leica | Summilux-R 50 mm ƒ/1.4 II | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.photoethnography.com/ClassicCameras/Lens-R.html) |
 | 1980 · Introduction / 推出 | Leica | Elmarit-M 21 mm ƒ/2.8 | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
 | 1980 · Production from / 投产 | Leica | Elmarit-R 180 mm ƒ/2.8 II | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.photoethnography.com/ClassicCameras/Lens-R.html) |
+| 1980 · Introduction / 推出 | Leica | MR-Telyt-R 500 mm ƒ/8 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
 | 1980 · Introduction / 推出 | Leica | Summilux-M 75 mm ƒ/1.4 | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
+| 1980 · Introduction / 推出 | Leica | Summilux-R 80 mm ƒ/1.4 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
+| 1980 · Introduction / 推出 | Leica | Super-Elmar-R 15 mm ƒ/3.5 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
+| 1980 · Introduction / 推出 | Leica | Telyt-R 250 mm ƒ/4 II | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
+| 1980 · Introduction / 推出 | Leica | Telyt-R 350 mm ƒ/4.8 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
 | 1982 · Introduction / 推出 | Leica | Summicron-M 90 mm ƒ/2 III | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
+| 1983 · Series / 系列 | Leica | Vario-Elmar-R 35–70 mm ƒ/3.5 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
+| 1984 · Series / 系列 | Leica | APO-Telyt-R 280 mm ƒ/2.8 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
+| 1984 · Introduction / 推出 | Leica | Summilux-R 35 mm ƒ/1.4 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
+| 1984 · Introduction / 推出 | Leica | Vario-Elmar-R 70–210 mm ƒ/4 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
+| 1987 · Introduction / 推出 | Leica | APO-Macro-Elmarit-R 100 mm ƒ/2.8 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
+| 1988 · Introduction / 推出 | Leica | PC-Super-Angulon-R 28 mm ƒ/2.8 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
 | 1990 · Introduction / 推出 | Leica | Elmarit-M 90 mm ƒ/2.8 | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
+| 1990 · Introduction / 推出 | Leica | Elmarit-R 19 mm ƒ/2.8 II | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
+| 1990 · Series / 系列 | Leica | Vario-Elmar-R 28–70 mm ƒ/3.5–4.5 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
 | 1991 · Introduction / 推出 | Leica | Summilux-M 35 mm ƒ/1.4 Aspherical | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
+| 1992 · Introduction / 推出 | Leica | APO-Telyt-R 400 mm ƒ/2.8 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
 | 1992 · Introduction / 推出 | Leica | Elmarit-M 28 mm ƒ/2.8 IV | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
 | 1992 · Introduction / 推出 | Leica | Summilux-M 50 mm ƒ/1.4 III | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
+| 1993 · Introduction / 推出 | Leica | APO-Telyt-R 280 mm ƒ/4 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
+| 1994 · Introduction / 推出 | Leica | APO-Summicron-R 180 mm ƒ/2 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
 | 1994 · Introduction / 推出 | Leica | Elmar-M 50 mm ƒ/2.8 | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
+| 1994 · Introduction / 推出 | Leica | Elmarit-R 28 mm ƒ/2.8 II | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
 | 1994 · Introduction / 推出 | Leica | Summicron-M 50 mm ƒ/2 V | Leica M | Index · 资料 | [1](https://www.summichronica.com/bayonet-mount-lenses-50mm) [2](https://kamerastore.com/en-us/products/leica-50mm-f2-summicron-m-type-v-black-11826-11719-leica-m-t121981) |
 | 1994 · Introduction / 推出 | Leica | Summilux-M 35 mm ƒ/1.4 ASPH. (11874) | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
+| 1995 · Introduction / 推出 | Leica | Vario-APO-Elmarit-R 70–180 mm ƒ/2.8 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
+| 1996 · Introduction / 推出 | Leica | APO-Telyt-R 280 mm ƒ/2.8 Module | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
+| 1996 · Introduction / 推出 | Leica | APO-Telyt-R 400 mm ƒ/2.8 Module | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
+| 1996 · Introduction / 推出 | Leica | APO-Telyt-R 400 mm ƒ/4 Module | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
+| 1996 · Introduction / 推出 | Leica | APO-Telyt-R 560 mm ƒ/4 Module | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
+| 1996 · Introduction / 推出 | Leica | APO-Telyt-R 560 mm ƒ/5.6 Module | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
+| 1996 · Introduction / 推出 | Leica | APO-Telyt-R 800 mm ƒ/5.6 Module | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
+| 1996 · Introduction / 推出 | Leica | Vario-Elmar-R 105–280 mm ƒ/4.2 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
+| 1996 · Introduction / 推出 | Leica | Vario-Elmar-R 80–200 mm ƒ/4 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
 | 1997 · Introduction / 推出 | Leica | Elmarit-M 21 mm ƒ/2.8 ASPH. | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
 | 1997 · Introduction / 推出 | Leica | Summicron-M 35 mm ƒ/2 ASPH. | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
+| 1997 · Introduction / 推出 | Leica | Vario-Elmar-R 35–70 mm ƒ/4 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
+| 1998 · Introduction / 推出 | Leica | APO-Elmarit-R 180 mm ƒ/2.8 I | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
 | 1998 · Introduction / 推出 | Leica | APO-Summicron-M 90 mm ƒ/2 ASPH. | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
 | 1998 · Introduction / 推出 | Leica | APO-Telyt-M 135 mm ƒ/3.4 | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
 | 1998 · Introduction / 推出 | Leica | Elmarit-M 24 mm ƒ/2.8 ASPH. | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
+| 1998 · Introduction / 推出 | Leica | Summilux-R 50 mm ƒ/1.4 III | Leica R | Index · 资料 | [1](https://www.overgaard.dk/leica_lens_compendium.html) |
 | 1998 · Introduction / 推出 | Leica | Tri-Elmar-M 28/35/50 mm ƒ/4 ASPH. | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
+| 1998 · Introduction / 推出 | Leica | Vario-Elmarit-R 35–70 mm ƒ/2.8 ASPH. | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
+| 1999 · Production from / 投产 | Leica | Summicron 50 mm ƒ/2 (11619) | Leica LTM | Index · 资料 | [1](https://www.summichronica.com/screw-mount-lenses-50mm) |
+| 1999 · Production from / 投产 | Leica | Summicron ASPH. 35 mm ƒ/2 | Leica LTM | Index · 资料 | [1](https://www.summichronica.com/screw-mount-lenses-35mm) |
+| 1999 · Production from / 投产 | Leica | Summilux 50 mm ƒ/1.4 (11621) | Leica LTM | Index · 资料 | [1](https://www.summichronica.com/screw-mount-lenses-50mm) |
 | 2000 · Introduction / 推出 | Leica | Summicron-M 28 mm ƒ/2 ASPH. | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
+| 2001 · Introduction / 推出 | Leica | Super-Elmarit-R 15 mm ƒ/2.8 ASPH. | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
+| 2002 · Introduction / 推出 | Leica | APO-Summicron-R 90 mm ƒ/2 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
+| 2002 · Introduction / 推出 | Leica | Vario-Elmar-R 21–35 mm ƒ/3.5–4.0 ASPH. | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
+| 2004 · Introduction / 推出 | Leica | APO-Elmarit-R 180 mm ƒ/2.8 II | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
 | 2004 · Introduction / 推出 | Leica | Macro-Elmar-M 90 mm ƒ/4 | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
 | 2004 · Introduction / 推出 | Leica | Summilux-M 50 mm ƒ/1.4 ASPH. | Leica M | Index · 资料 | [1](https://www.summichronica.com/bayonet-mount-lenses-50mm) |
+| 2004 · Introduction / 推出 | Leica | Vario-Elmarit-R 28–90 mm ƒ/2.8–4.5 ASPH. | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) [2](https://www.overgaard.dk/leica_lens_compendium.html) |
 | 2005 · Introduction / 推出 | Leica | APO-Summicron-M 75 mm ƒ/2 ASPH. | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
+| 2006 · Documented / 实物记录 | Leica | APO-Telyt-R 1600 mm ƒ/5.6 | Leica R | Index · 资料 | [1](https://www.overgaard.dk/leica_lens_compendium.html) |
 | 2006 · Introduction / 推出 | Leica | Elmarit-M 28 mm ƒ/2.8 ASPH. | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
 | 2006 · Introduction / 推出 | Leica | Tri-Elmar-M 16/18/21 mm ƒ/4 ASPH. | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
 | 2007 · Introduction / 推出 | Leica | Summarit-M 35 mm ƒ/2.5 | Leica M | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-m-catalog) |
@@ -238,57 +331,3 @@
 | 2022 · Introduction / 推出 | Leica | Summilux-M 35 mm ƒ/1.4 Classic | Leica M | Index · 资料 | [1](https://leica-camera.com/sites/default/files/2022-10/press_release_summilux-m_35_classic_oct_2022_0.pdf) |
 | 2023 · Introduction / 推出 | Leica | Summilux-M 50 mm ƒ/1.4 ASPH. (2023) | Leica M | Index · 资料 | [1](https://www.summichronica.com/bayonet-mount-lenses-50mm) |
 | 2026 · Introduction / 推出 | Leica | Noctilux-M 35 mm ƒ/1.2 ASPH. | Leica M | Index · 资料 | [1](https://leica-camera.com/en-US/press/new-leica-noctilux-m-35-f12-asph) |
-| — · Year pending / 年份待核 | Leica | APO-Elmarit-R 180 mm ƒ/2.8 I | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | APO-Elmarit-R 180 mm ƒ/2.8 II | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | APO-Macro-Elmarit-R 100 mm ƒ/2.8 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | APO-Summicron-R 180 mm ƒ/2 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | APO-Summicron-R 90 mm ƒ/2 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | APO-Telyt-R 180 mm ƒ/3.4 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | APO-Telyt-R 280 mm ƒ/2.8 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | APO-Telyt-R 280 mm ƒ/2.8 Module | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | APO-Telyt-R 280 mm ƒ/4 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | APO-Telyt-R 400 mm ƒ/2.8 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | APO-Telyt-R 400 mm ƒ/2.8 Module | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | APO-Telyt-R 400 mm ƒ/4 Module | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | APO-Telyt-R 560 mm ƒ/4 Module | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | APO-Telyt-R 560 mm ƒ/5.6 Module | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | APO-Telyt-R 800 mm ƒ/5.6 Module | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | Elcan-R 180 mm ƒ/3.4 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | Elcan-R 75 mm ƒ/2 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | Elmar-R 180 mm ƒ/4 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | Elmarit-R 19 mm ƒ/2.8 I | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | Elmarit-R 19 mm ƒ/2.8 II | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | Elmarit-R 24 mm ƒ/2.8 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | Elmarit-R 28 mm ƒ/2.8 I | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | Elmarit-R 28 mm ƒ/2.8 II | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | Fisheye-Elmarit-R 16 mm ƒ/2.8 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | MR-Telyt-R 500 mm ƒ/8 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | Macro-Elmar-R 100 mm ƒ/4 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | PC-Super-Angulon-R 28 mm ƒ/2.8 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | Summicron-R 35 mm ƒ/2 I | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | Summicron-R 35 mm ƒ/2 II | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | Summicron-R 90 mm ƒ/2 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | Summilux-R 35 mm ƒ/1.4 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | Summilux-R 80 mm ƒ/1.4 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | Super-Angulon-R 21 mm ƒ/3.4 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | Super-Angulon-R 21 mm ƒ/4 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | Super-Elmar-R 15 mm ƒ/3.5 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | Super-Elmarit-R 15 mm ƒ/2.8 ASPH. | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | Telyt 400 mm ƒ/6.8 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | Telyt-R 250 mm ƒ/4 I | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | Telyt-R 250 mm ƒ/4 II | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | Telyt-R 350 mm ƒ/4.8 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | Telyt-R 560 mm ƒ/6.8 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | Telyt-S 800 mm ƒ/6.3 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | Vario-APO-Elmarit-R 70–180 mm ƒ/2.8 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | Vario-Elmar-R 105–280 mm ƒ/4.2 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | Vario-Elmar-R 21–35 mm ƒ/3.5–4.0 ASPH. | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | Vario-Elmar-R 28–70 mm ƒ/3.5–4.5 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | Vario-Elmar-R 35–70 mm ƒ/3.5 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | Vario-Elmar-R 35–70 mm ƒ/4 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | Vario-Elmar-R 70–210 mm ƒ/4 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | Vario-Elmar-R 75–200 mm ƒ/4.5 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | Vario-Elmar-R 80–200 mm ƒ/4 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | Vario-Elmar-R 80–200 mm ƒ/4.5 | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | Vario-Elmarit-R 28–90 mm ƒ/2.8–4.5 ASPH. | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |
-| — · Year pending / 年份待核 | Leica | Vario-Elmarit-R 35–70 mm ƒ/2.8 ASPH. | Leica R | Index · 资料 | [1](https://apotelyt.com/camera-kit/leica-r-catalog) |

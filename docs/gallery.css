@@ -99,13 +99,14 @@ h1{font:500 clamp(35px,3.42vw,62px)/1.08 var(--serif);letter-spacing:-.042em;tex
 #stage.interactive .surface{touch-action:none;cursor:grab}
 #stage.interactive .surface:active{cursor:grabbing}
 #stage.interactive{touch-action:none}
+#stage:has(canvas):not(.expanded){width:100%;min-height:clamp(340px,75vw,426px)}
 #stage:focus-visible{outline-offset:3px}
 .stage-top,.stage-bottom{position:absolute;left:16px;right:16px;z-index:2;pointer-events:none;gap:8px}
 .stage-top{top:16px;align-items:flex-start}
 .stage-bottom{bottom:16px}
 #stage button,#message{pointer-events:auto}
 #stage button{min-height:38px}
-#stage .stage-top button,.tools,.caption{background:#1c1c19aa;color:#fff;border:1px solid #ffffff30;border-radius:4px;backdrop-filter:blur(13px)}
+#stage .stage-top button,.tools,.caption,#assembly{background:#1c1c19aa;color:#fff;border:1px solid #ffffff30;border-radius:4px;backdrop-filter:blur(13px)}
 #stage .stage-top button,.tools button{width:38px;height:38px;border-radius:4px}
 #stage button:hover,.tools button:hover{color:#fff;background-color:#272823}
 #stage :focus-visible{outline:2px solid white;outline-offset:2px}
@@ -113,6 +114,18 @@ h1{font:500 clamp(35px,3.42vw,62px)/1.08 var(--serif);letter-spacing:-.042em;tex
 .launch{display:inline-flex;align-items:center;gap:8px;background:#fffef6;color:var(--ink);border-radius:4px;font:570 14px/1.25 var(--sans);padding:0 16px;box-shadow:0 1px 5px #1819191c}
 .launch svg{width:18px}
 .tools{gap:0}
+#assembly{pointer-events:auto;display:flex;align-items:stretch;overflow:hidden;min-width:0}
+#stage #assembly button,#stage #component{display:block;font:13px/1.35 var(--sans);width:auto;min-height:38px;min-width:44px;color:#fff;outline-offset:-4px;border:0;border-radius:0;padding:0 12px;background:none}
+#stage #component{cursor:pointer;width:auto;min-width:74px;max-width:110px;padding-right:5px;color-scheme:dark}
+#stage #component option{background:#2f302d;color:white}
+#stage #assembly button[aria-pressed="true"],#stage #component.solo{background:#faf9f2;color:var(--ink);outline-color:var(--accent)}
+#stage #assembly button:hover,#stage #component:hover{box-shadow:inset 0 0 0 1px #ffffff80}
+#stage #component:focus-visible{outline-width:2px}
+#stage.expanded #assembly button,#stage.expanded #component{min-height:44px}
+@media(max-width:1050px){
+  #stage #assembly button,#stage #component{padding:0 8px;font-size:12px}
+  #stage #component{padding-right:1px;max-width:94px}
+}
 .tools button{width:34px;height:36px}
 #message{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);background:#171915dc;color:white;padding:12px 17px;border-radius:4px;width:max-content;max-width:85%;text-align:center;font:14px/1.5 var(--sans)}
 .strip{display:flex;align-items:center;gap:8px;margin:14px -4px 0;padding:4px 4px 6px;overflow-x:auto;scrollbar-width:thin}

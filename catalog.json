@@ -1,6 +1,6 @@
 {
-  "schema_version": 2,
-  "revision": "0.2.0",
+  "schema_version": 3,
+  "revision": "0.3.0",
   "source": "https://github.com/WangxAndy/Camera-Database",
   "author": "WangxAndy",
   "license": "CC-BY-SA-4.0",
@@ -398,6 +398,521 @@
       "aperture_max": null,
       "specimen": 1929,
       "assembly": null
+    },
+    {
+      "id": "leica-elmar-50-35-ltm",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Elmar 50 mm ƒ/3.5 (coupled)",
+      "year": 1932,
+      "date_kind": "family",
+      "mount": "Leica LTM",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "Rangefinder coupled",
+      "references": [
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Leica-II-Mod.-D-bright-chrome/A02822"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Leica-II-Mod.-D-bright-chrome/A02335"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Elmar-nickel-3.5-50mm-f-25/A02474"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Elmar-3.5-5cm/AI-13-17218"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.summichronica.com/screw-mount-lenses-50mm"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-US/blog/photography/carl-merkin-50mm-elmar"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leicasocietyinternational.org/blog/2018/05/third-party-leica-screw-mount-lenses-vintage-modern"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/elmar-50mm-f35/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.filmfurbish.com/product-page/leitz-50mm-f3-5-elmar-ltm-lens-condition-mint-mint-2"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.photoethnography.com/ClassicCameras/Lens-LSM.html"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://japb.net/theory/lensmounts/ltm/"
+        }
+      ],
+      "introduced": null,
+      "geometry": {
+        "kind": "photo-referenced reconstruction",
+        "source_blender": "5.2.5 LTS",
+        "parts": 238,
+        "triangles": 200054,
+        "xyz_bounds_mm": {
+          "min": [
+            -23.325,
+            -23.325,
+            -7.61
+          ],
+          "max": [
+            23.325,
+            23.325,
+            31.658
+          ],
+          "size": [
+            46.65,
+            46.65,
+            39.268
+          ]
+        }
+      },
+      "revision": "0.3.0",
+      "author": "WangxAndy",
+      "license": "CC-BY-SA-4.0",
+      "assets": [
+        {
+          "role": "source",
+          "path": "lenses/leica-elmar-50-35-ltm/leica-elmar-50-35-ltm.blend",
+          "bytes": 2590879,
+          "sha256": "f283a88e6e1ee7553119c7a415c4dc563f19eb975e1d87c370cd608de401cf8a",
+          "up_axis": "Z",
+          "unit": "m"
+        },
+        {
+          "role": "exchange",
+          "path": "lenses/leica-elmar-50-35-ltm/leica-elmar-50-35-ltm.glb",
+          "bytes": 7229720,
+          "sha256": "6a6bfe4c2e864bbf7705646996f5def295367926a5863e31183963661b8ae1b9",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "spatial",
+          "path": "lenses/leica-elmar-50-35-ltm/leica-elmar-50-35-ltm.usdz",
+          "bytes": 9995345,
+          "sha256": "6dfaffaf6b1bfad792a0de24836eb5e5098fb6ed51c78dec559eea70ca2b24b3",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/leica-elmar-50-35-ltm/front.jpg",
+          "bytes": 231796,
+          "sha256": "a742fa58c5b953abfc1c82334cd4775533304db55170c69b62552ba3a3ddf90b",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "front",
+          "title": "Front",
+          "title_zh": "正面"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/leica-elmar-50-35-ltm/head.jpg",
+          "bytes": 243793,
+          "sha256": "768cd68a6382224c9b9e51b47540705d20efcb374bee8734a7c3669a22dcbe4d",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "head",
+          "title": "Elevation",
+          "title_zh": "正视"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/leica-elmar-50-35-ltm/back.jpg",
+          "bytes": 233185,
+          "sha256": "1cdf1f45db25f7776b05a0abd136484ff03da6bb708ae0469245ca5eaa7c3c7c",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "back",
+          "title": "Rear quarter",
+          "title_zh": "背面斜视"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/leica-elmar-50-35-ltm/base.jpg",
+          "bytes": 248966,
+          "sha256": "fb6c6fe974ffc860c7a2b0b2d29e9415f469be016e949554f657e716dfed605c",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "base",
+          "title": "Rear fitting",
+          "title_zh": "后卡口"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/leica-elmar-50-35-ltm/barrel.jpg",
+          "bytes": 246073,
+          "sha256": "6487005e8e7cfca698f401af598ce7b7ad80b4e8e89ccf7054a311aa2ada6fb9",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "barrel",
+          "title": "Barrel",
+          "title_zh": "镜筒"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/leica-elmar-50-35-ltm/lock.jpg",
+          "bytes": 296631,
+          "sha256": "738b615d88b9b62b8d4c2aa243aed260b5d411eb9a67d0c657184235f17dae3c",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "lock",
+          "title": "Infinity lock",
+          "title_zh": "无限远锁扣"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/leica-elmar-50-35-ltm/mount.jpg",
+          "bytes": 346229,
+          "sha256": "e5e3bc7581b699cac35ed37a772120cc7b164276ad5b0b051ddcf75209abd96a",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "mount",
+          "title": "Mount",
+          "title_zh": "卡口"
+        }
+      ],
+      "description": "The chrome Elmar supplied with a 1934 Leica II. Extended tube, seven o’clock catch, 10 diaphragm blades and the early f/3.5–18 scale. The year in the register refers to the coupled family.",
+      "description_zh": "取自 1934 年徕卡 II 套机的亮铬 Elmar，镜筒伸出。七点钟方向有无限远锁扣，光圈为十叶，前环保留 3.5 到 18 的早期刻度。目录年份按联动测距系列记录。",
+      "lens": null,
+      "nominal_body_width_mm": null,
+      "focal_mm": 50,
+      "aperture_max": 3.5,
+      "specimen": 1934,
+      "assembly": null,
+      "datum": "flange"
+    },
+    {
+      "id": "leica-ii",
+      "type": "camera",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Leica II (Model D)",
+      "year": 1932,
+      "date_kind": "introduced",
+      "mount": "Leica LTM",
+      "medium": "film",
+      "film": "135",
+      "category": "35 mm rangefinder",
+      "variant": null,
+      "references": [
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Leica-II-Mod.-D-bright-chrome/A02822"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Leica-II-Mod.-D-bright-chrome/A02335"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Leica-II-Mod.-D-bright-chrome/A03900"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://flashbackcamera.jp/en/products/027319-leica-dii-blackchrome"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Elmar-nickel-3.5-50mm-f-25/A02474"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Elmar-3.5-5cm/AI-13-17218"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.summichronica.com/leica-camera-serial-numbers"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.earlyphotography.co.uk/site/entry_C560.html"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://kamerastore.com/en-us/products/leica-ii-ltm-m39"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leicasocietyinternational.org/blog/2018/05/third-party-leica-screw-mount-lenses-vintage-modern"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://wiki.l-camera-forum.com/leica-wiki.en/index.php/Leica_II_%28model_D%29"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.leicahistorica.com/II.html"
+        }
+      ],
+      "introduced": 1932,
+      "geometry": {
+        "kind": "photo-referenced reconstruction",
+        "source_blender": "5.2.5 LTS",
+        "parts": 824,
+        "triangles": 495164,
+        "xyz_bounds_mm": {
+          "min": [
+            -66.629,
+            -49.08,
+            -0.085
+          ],
+          "max": [
+            66.441,
+            16.262,
+            63.854
+          ],
+          "size": [
+            133.071,
+            65.342,
+            63.939
+          ]
+        }
+      },
+      "revision": "0.3.0",
+      "author": "WangxAndy",
+      "license": "CC-BY-SA-4.0",
+      "assets": [
+        {
+          "role": "source",
+          "path": "cameras/leica-ii/leica-ii.blend",
+          "bytes": 9515993,
+          "sha256": "00a455682536d2573412aed16dad9893ca54873e1bfcaa5859606f7f21d33e98",
+          "up_axis": "Z",
+          "unit": "m"
+        },
+        {
+          "role": "exchange",
+          "path": "cameras/leica-ii/leica-ii.glb",
+          "bytes": 21383740,
+          "sha256": "5b953e6178c1145b314f242df47a7ec2302265fa8bbab65e1925d2799311f793",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "spatial",
+          "path": "cameras/leica-ii/leica-ii.usdz",
+          "bytes": 28699503,
+          "sha256": "17c3163684831e9f0b462cfb5c89dda1a27b1962569447b159d734a08390bb21",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/leica-ii/front.jpg",
+          "bytes": 331405,
+          "sha256": "b4967f7270358938a47d514df77971c9a1ebcddc548b70f8e494381b5c622c59",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "front",
+          "title": "Front",
+          "title_zh": "正面"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/leica-ii/separated.jpg",
+          "bytes": 255419,
+          "sha256": "a5b9e613b8346e28e9afac668d5f8dd2d548f969838547383f559b3addd8052b",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "separated",
+          "title": "Exploded view",
+          "title_zh": "分解视图"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/leica-ii/throat.jpg",
+          "bytes": 364625,
+          "sha256": "e691dcac596d10f7a92c6778766a2fc507a651152d01bc45586b92c19ad2fa40",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "throat",
+          "title": "Body mount",
+          "title_zh": "机身卡口"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/leica-ii/crown.jpg",
+          "bytes": 210526,
+          "sha256": "b534d920e8a4e64a56b984129d9f76ff32ec349d56c3cbbdc07426651cd5b317",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "crown",
+          "title": "Top",
+          "title_zh": "机顶"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/leica-ii/base.jpg",
+          "bytes": 212738,
+          "sha256": "41894637fba10a853de5256ab02ea109e5833e818c5066775823d47bf5835563",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "base",
+          "title": "Bottom",
+          "title_zh": "底部"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/leica-ii/back.jpg",
+          "bytes": 347830,
+          "sha256": "f2f5acba1c164dff5d9934b51a24b03a705a634d0a13d10f1f74a762471fdaf4",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "back",
+          "title": "Rear",
+          "title_zh": "背面"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/leica-ii/transport.jpg",
+          "bytes": 342832,
+          "sha256": "f5026c222bd4c079262bde622e1930665583bd5652e7bd694adc7b55dea77c5d",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "transport",
+          "title": "Transport",
+          "title_zh": "过片机构"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/leica-ii/scale.jpg",
+          "bytes": 496580,
+          "sha256": "efe8420531d6e0166f2a28e0c19b898dfc084a010316dd09dd50b42c9462adb6",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "scale",
+          "title": "Depth of field",
+          "title_zh": "景深标尺"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/leica-ii/finder.jpg",
+          "bytes": 377926,
+          "sha256": "0d68bcc519a64c6d4f49ee9974184ddd9d3dbc0fdf97065510e5258901ad80fc",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "finder",
+          "title": "Viewfinder",
+          "title_zh": "取景器"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/leica-ii/head.jpg",
+          "bytes": 369575,
+          "sha256": "c3edb4fd8a95c9c3530490321ab966ac96479ab3f506655be1ff548f8e1575c0",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "head",
+          "title": "Elevation",
+          "title_zh": "正视"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/leica-ii/coupling.jpg",
+          "bytes": 446086,
+          "sha256": "55b488e7aaf2ed2e92fc5afa5d624555b2c2b6fff969dfad03de5e54d4e1e421",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "coupling",
+          "title": "Rangefinder coupling",
+          "title_zh": "测距联动"
+        }
+      ],
+      "description": "A bright chrome 1934 example with separate rangefinder and viewing windows, a pressed shutter-speed platform and a matched Elmar. The roller and fabric shutter are visible with the lens removed.",
+      "description_zh": "以 1934 年亮铬版为参照。测距与取景分窗，快门盘有弧形凸肩。取下同套 Elmar 可见联动滚轮和布帘快门。",
+      "lens": "Leitz Elmar 50 mm ƒ/3.5",
+      "nominal_body_width_mm": 133,
+      "focal_mm": null,
+      "aperture_max": null,
+      "specimen": 1934,
+      "assembly": {
+        "lens_id": "leica-elmar-50-35-ltm",
+        "blender_flange_mm": [
+          10.521,
+          -17.422,
+          26.054
+        ],
+        "rotate_x_deg": 90,
+        "parts": [
+          {
+            "key": "Body",
+            "en": "Body",
+            "zh": "机身",
+            "offset_mm": [
+              0,
+              0,
+              0
+            ],
+            "nodes": 586,
+            "triangles": 295110
+          },
+          {
+            "key": "Lens",
+            "en": "Lens",
+            "zh": "镜头",
+            "offset_mm": [
+              0,
+              -43,
+              0
+            ],
+            "nodes": 238,
+            "triangles": 200054
+          }
+        ]
+      }
     },
     {
       "id": "hasselblad-1600f",
@@ -1122,6 +1637,416 @@
       "datum": "flange"
     },
     {
+      "id": "rollei-rolleiflex-28f",
+      "type": "camera",
+      "brand": "Rollei",
+      "system": "Rollei",
+      "model": "Rolleiflex 2.8 F",
+      "year": 1960,
+      "date_kind": "production",
+      "mount": "Fixed",
+      "medium": "film",
+      "film": "120",
+      "category": "6×6 TLR",
+      "variant": null,
+      "references": [
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Rolleiflex-2.8F-Planar/A02510"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Rolleiflex-2.8F-Planar/AI-24-29026"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Rolleiflex-2.8F-Planar/A02869"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Rolleiflex-2.8F-Planar/AI-31-35218"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://coelncameras.com/products/rollei-rolleiflex-2-8f-planar-olc-2210"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://tlr.rolleigraphy.org/sn80.php"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://kamerastore.com/en-fi/products/rollei-rolleiflex-2-8f"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.butkus.org/chinon/rollei/rolleiflex_35-28/rolleiflex_35-28_splash.htm"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://tlr.rolleigraphy.eu/sn80.php"
+        }
+      ],
+      "introduced": null,
+      "geometry": {
+        "kind": "photo-referenced reconstruction",
+        "source_blender": "5.2.5 LTS",
+        "parts": 992,
+        "triangles": 399160,
+        "xyz_bounds_mm": {
+          "min": [
+            -42.964,
+            -67.89,
+            0.0
+          ],
+          "max": [
+            62.083,
+            35.808,
+            146.146
+          ],
+          "size": [
+            105.047,
+            103.698,
+            146.146
+          ]
+        }
+      },
+      "revision": "0.3.0",
+      "author": "WangxAndy",
+      "license": "CC-BY-SA-4.0",
+      "assets": [
+        {
+          "role": "source",
+          "path": "cameras/rollei-rolleiflex-28f/rollei-rolleiflex-28f.blend",
+          "bytes": 8106252,
+          "sha256": "4d953eaf00261a930b4ca5cf1542184be72c8ff87f4378a28bd8a3dd73362561",
+          "up_axis": "Z",
+          "unit": "m"
+        },
+        {
+          "role": "exchange",
+          "path": "cameras/rollei-rolleiflex-28f/rollei-rolleiflex-28f.glb",
+          "bytes": 18371692,
+          "sha256": "9feea7005fd72f3b4f17329fb809d2b37bb1fc618f6a8e34da6ada75b9435d21",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "spatial",
+          "path": "cameras/rollei-rolleiflex-28f/rollei-rolleiflex-28f.usdz",
+          "bytes": 24260515,
+          "sha256": "356ce30e20c3e32eaa0045ec66f3fa6526756bfc99abc57db12fd1920ea9d94d",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-28f/front.jpg",
+          "bytes": 281136,
+          "sha256": "49d8a81fded8643b65d4cf68da5c0bc99cdbbdf7cc4f5714739793c6d339697d",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "front",
+          "title": "Front",
+          "title_zh": "正面"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-28f/opened.jpg",
+          "bytes": 258023,
+          "sha256": "331e3c0eb49ff764af99b5d3e5fefd23c5c74cf83d041b3559f3d8418f72c048",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "opened",
+          "title": "Hood open",
+          "title_zh": "展开取景罩"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-28f/ground.jpg",
+          "bytes": 190192,
+          "sha256": "393053f450dcee552575e93e143036086997c3a703b73d05b44d117b83c92796",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "ground",
+          "title": "Focusing screen",
+          "title_zh": "对焦屏"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-28f/openback.jpg",
+          "bytes": 225974,
+          "sha256": "8c994b3ad979c975cdce6e4397090e3568728a607baebd79e04c393bc1b375a7",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "openback",
+          "title": "Rear sight",
+          "title_zh": "后取景窗"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-28f/back.jpg",
+          "bytes": 287173,
+          "sha256": "ccc982bd3bd6eb348cc6d8794b60914824568078c7de57c54a10caf5bf58a359",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "back",
+          "title": "Rear",
+          "title_zh": "背面"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-28f/crown.jpg",
+          "bytes": 316134,
+          "sha256": "2fbb55441950460fd7e0b9eecf71e6a88b15d7e2d86c3885c6bcc0b49d822660",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "crown",
+          "title": "Top",
+          "title_zh": "机顶"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-28f/base.jpg",
+          "bytes": 262925,
+          "sha256": "a71160b575a80a9037a824db75b89982bb3902b8b13009513effb32861a0cfb0",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "base",
+          "title": "Bottom",
+          "title_zh": "底部"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-28f/head.jpg",
+          "bytes": 250330,
+          "sha256": "bcaa45330462961cb65f04c347fe5e5dc871985177ab3303fab35b71c6ed977f",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "head",
+          "title": "Elevation",
+          "title_zh": "正视"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-28f/cells.jpg",
+          "bytes": 386594,
+          "sha256": "7e00f9abdb36f43ad56a730dfbe27edc64c8ecb81ae02e37db8dd03610acba50",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "cells",
+          "title": "Twin lenses",
+          "title_zh": "双镜头"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-28f/shutter.jpg",
+          "bytes": 416820,
+          "sha256": "270d164fc8472319f369940906ebd3d979270ad09e8bc10e9d62666afde1031e",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "shutter",
+          "title": "Shutter",
+          "title_zh": "快门"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-28f/meter.jpg",
+          "bytes": 432246,
+          "sha256": "111a131c5869e7a2c6dbf04baef4a6f5790ae71664eacae7baa1bc906b7494d9",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "meter",
+          "title": "Light meter",
+          "title_zh": "测光表"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-28f/wind.jpg",
+          "bytes": 333685,
+          "sha256": "2d828c063f208aae47ccdfaa173595d87935ac8e3c90ffbf7afd329bda4aefab",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "wind",
+          "title": "Film advance",
+          "title_zh": "卷片轮"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-28f/badge.jpg",
+          "bytes": 400821,
+          "sha256": "8529f55a1c57a9e708dd43f667616e38e45bf8f5fb24c969134315e08be8de3e",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "badge",
+          "title": "Meter cells",
+          "title_zh": "测光窗"
+        }
+      ],
+      "description": "The top Heidosmat frames the picture. The lower Planar exposes the film through a five-blade shutter. Open the waist-level finder to see the focusing screen, then turn the camera to inspect the meter and transport crank.",
+      "description_zh": "上方 Heidosmat 用来取景，下方 Planar 后面是五叶镜间快门。展开腰平取景罩，俯看对焦屏。转过机身，可以看到两侧的指针式测光表和折叠卷片摇柄。",
+      "lens": "Heidosmat 80 mm ƒ/2.8 · Zeiss Planar 80 mm ƒ/2.8",
+      "nominal_body_width_mm": null,
+      "focal_mm": null,
+      "aperture_max": null,
+      "specimen": 1961,
+      "assembly": {
+        "kind": "hood",
+        "open_views": [
+          "opened",
+          "openback",
+          "ground"
+        ],
+        "parts": [
+          {
+            "key": "Body",
+            "en": "Body with fixed lenses",
+            "zh": "机身与固定镜头",
+            "offset_mm": [
+              0,
+              0,
+              0
+            ],
+            "nodes": 775,
+            "triangles": 329165
+          },
+          {
+            "key": "Front",
+            "en": "Front gate",
+            "zh": "取景罩前盖",
+            "offset_mm": [
+              0,
+              109.29,
+              166.98
+            ],
+            "rotation_deg": [
+              90,
+              0,
+              0
+            ],
+            "nodes": 45,
+            "triangles": 17179
+          },
+          {
+            "key": "Rear",
+            "en": "Rear sight",
+            "zh": "后取景窗",
+            "offset_mm": [
+              0,
+              -102.789,
+              163.94
+            ],
+            "rotation_deg": [
+              -90,
+              0,
+              0
+            ],
+            "nodes": 26,
+            "triangles": 16720
+          },
+          {
+            "key": "LFront",
+            "en": "Left front wing",
+            "zh": "左前折板",
+            "offset_mm": [
+              102.827,
+              -31.36,
+              166.53
+            ],
+            "rotation_deg": [
+              90,
+              0,
+              -90
+            ],
+            "nodes": 37,
+            "triangles": 9088
+          },
+          {
+            "key": "LRear",
+            "en": "Left rear wing",
+            "zh": "左后折板",
+            "offset_mm": [
+              -170.156,
+              29.809,
+              166.53
+            ],
+            "rotation_deg": [
+              90,
+              0,
+              90
+            ],
+            "nodes": 36,
+            "triangles": 8960
+          },
+          {
+            "key": "RFront",
+            "en": "Right front wing",
+            "zh": "右前折板",
+            "offset_mm": [
+              -102.827,
+              -31.36,
+              166.53
+            ],
+            "rotation_deg": [
+              90,
+              0,
+              90
+            ],
+            "nodes": 37,
+            "triangles": 9088
+          },
+          {
+            "key": "RRear",
+            "en": "Right rear wing",
+            "zh": "右后折板",
+            "offset_mm": [
+              170.156,
+              29.809,
+              166.53
+            ],
+            "rotation_deg": [
+              90,
+              0,
+              -90
+            ],
+            "nodes": 36,
+            "triangles": 8960
+          }
+        ],
+        "open_size_mm": [
+          105.047,
+          103.698,
+          200.83
+        ]
+      }
+    },
+    {
       "id": "rollei-35",
       "type": "camera",
       "brand": "Rollei",
@@ -1298,6 +2223,525 @@
       "date_kind": "introduced",
       "year": 1966,
       "variant": null
+    },
+    {
+      "id": "hasselblad-500cm",
+      "type": "camera",
+      "brand": "Hasselblad",
+      "system": "Hasselblad",
+      "model": "Hasselblad 500C/M",
+      "year": 1970,
+      "date_kind": "introduced",
+      "mount": "Hasselblad V",
+      "medium": "film",
+      "film": "120",
+      "category": "6×6 SLR",
+      "variant": null,
+      "references": [
+        {
+          "title": "Reference views",
+          "url": "https://kamerastore.com/en-us/products/hasselblad-500c-m-silver-10026-hasselblad-v-t140733"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://kamerastore.com/en-us/products/hasselblad-500c-m-silver-10026-hasselblad-v-t126345"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://kamerastore.com/en-us/products/hasselblad-a12-film-magazine-30074-chrome-hasselblad-v-45"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://kamerastore.com/en-us/products/hasselblad-500c-m-silver-10026-hasselblad-v-t139445"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Hasselblad-500-C-M-chrome-outfit/AI-41-40941"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://kamerastore.com/en-us/products/hasselblad-80mm-f2-8-planar-t-c-20028-hasselblad-v-t133614"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.hasselblad.com/about/history/500-series/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/reviews/camera-reviews/hasselblad-camera-reviews/the-hasselblad-v-system-master-guide-overview"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.graphics.cornell.edu/~westin/misc/mounts-by-register.html"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://vintagecameralab.com/hasselblad-500-cm/"
+        }
+      ],
+      "introduced": 1970,
+      "geometry": {
+        "kind": "photo-referenced reconstruction",
+        "source_blender": "5.2.5 LTS",
+        "parts": 888,
+        "triangles": 450601,
+        "xyz_bounds_mm": {
+          "min": [
+            -60.613,
+            -85.051,
+            -0.292
+          ],
+          "max": [
+            48.991,
+            83.411,
+            106.394
+          ],
+          "size": [
+            109.604,
+            168.462,
+            106.686
+          ]
+        }
+      },
+      "revision": "0.3.0",
+      "author": "WangxAndy",
+      "license": "CC-BY-SA-4.0",
+      "assets": [
+        {
+          "role": "source",
+          "path": "cameras/hasselblad-500cm/hasselblad-500cm.blend",
+          "bytes": 8755706,
+          "sha256": "c9446cc8e983f1ef41c0b158f3150a6580a138a4c016f0208e75843835411263",
+          "up_axis": "Z",
+          "unit": "m"
+        },
+        {
+          "role": "exchange",
+          "path": "cameras/hasselblad-500cm/hasselblad-500cm.glb",
+          "bytes": 20982920,
+          "sha256": "f5b86af2883e360fdaebeee5161c5a81515231c59c02f6685d27bb8ebfc90446",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "spatial",
+          "path": "cameras/hasselblad-500cm/hasselblad-500cm.usdz",
+          "bytes": 26769667,
+          "sha256": "d51817862e248e32195988ac73f2fe0e7bfabe9e869413e73906398083151475",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-500cm/front.jpg",
+          "bytes": 304815,
+          "sha256": "ddc0fc3f8d1c6b9b1fa157d846e9d7598478cdc7d1d7fd0349595a6c6a3793a4",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "front",
+          "title": "Front",
+          "title_zh": "正面"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-500cm/separated.jpg",
+          "bytes": 251237,
+          "sha256": "d7bd968d337cb91bf9349b6bb2a6ce44747ecda49c34af079208bd8281a514d4",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "separated",
+          "title": "Exploded view",
+          "title_zh": "分解视图"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-500cm/throat.jpg",
+          "bytes": 300456,
+          "sha256": "dc939081a52765cb80ab469557df1228044f09362c3e111db88ddf172a65bfd9",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "throat",
+          "title": "Body mount",
+          "title_zh": "机身卡口"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-500cm/ground.jpg",
+          "bytes": 254250,
+          "sha256": "0d344611c54ac021c10bd77aba8dc0ba8e898030cb28b0aa758683e0f31c3083",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "ground",
+          "title": "Focusing screen",
+          "title_zh": "对焦屏"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-500cm/darkslide.jpg",
+          "bytes": 240402,
+          "sha256": "1437c78bb5f71ef9d733602ef9064907d7dbe1c3ce361f96ad9020a377b333f4",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "darkslide",
+          "title": "Dark slide",
+          "title_zh": "遮光插板"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-500cm/wind.jpg",
+          "bytes": 482367,
+          "sha256": "f68123538cb554e3224caefea9ebdc1d0229004f1914efcbac7fe9796ea7357f",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "wind",
+          "title": "Film advance",
+          "title_zh": "卷片轮"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-500cm/side.jpg",
+          "bytes": 338554,
+          "sha256": "9d2879534df4f7e2b3efc83427844a3dc32d306e96e468f494fb8e22a68dcdd4",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "side",
+          "title": "Side",
+          "title_zh": "侧面"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-500cm/back.jpg",
+          "bytes": 345665,
+          "sha256": "f2cf8240bd0b8a3e54549dbed21681b0958d17e7c6f4ad344ecf273f943f389f",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "back",
+          "title": "Rear",
+          "title_zh": "背面"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-500cm/crown.jpg",
+          "bytes": 289434,
+          "sha256": "0c84fbfb1c63fb59882dc22ff66cd3620309c38cfb87f1ccf0b2fd41869c56e3",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "crown",
+          "title": "Top",
+          "title_zh": "机顶"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-500cm/base.jpg",
+          "bytes": 315116,
+          "sha256": "35e2b98648b8a35579334750c8a233715dee004e933a45dcc4697f5e3bf240fb",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "base",
+          "title": "Bottom",
+          "title_zh": "底部"
+        }
+      ],
+      "description": "Chrome 500C/M with a folding crank, closed waist-level finder and A12 back. The bare body reveals the reflex mirror, winding coupling and focusing screen.",
+      "description_zh": "银色 500C/M，配折叠卷片摇柄、腰平取景器和 A12 片盒。拆去镜头与取景器，可见反光镜、上弦联轴器和对焦屏。",
+      "lens": "Zeiss Planar C T* 80 mm ƒ/2.8",
+      "nominal_body_width_mm": 90,
+      "focal_mm": null,
+      "aperture_max": null,
+      "specimen": null,
+      "assembly": {
+        "lens_id": "zeiss-planar-c-t-80-28",
+        "blender_flange_mm": [
+          0,
+          -38.65,
+          46.679
+        ],
+        "rotate_x_deg": 90,
+        "parts": [
+          {
+            "key": "Body",
+            "en": "Body",
+            "zh": "机身",
+            "offset_mm": [
+              0,
+              0,
+              0
+            ],
+            "nodes": 282,
+            "triangles": 137425
+          },
+          {
+            "key": "Lens",
+            "en": "Lens",
+            "zh": "镜头",
+            "offset_mm": [
+              0,
+              -76,
+              0
+            ],
+            "nodes": 457,
+            "triangles": 237492
+          },
+          {
+            "key": "Finder",
+            "en": "Finder",
+            "zh": "取景器",
+            "offset_mm": [
+              0,
+              0,
+              54
+            ],
+            "nodes": 21,
+            "triangles": 17236
+          },
+          {
+            "key": "Back",
+            "en": "A12 back",
+            "zh": "A12 片盒",
+            "offset_mm": [
+              0,
+              63,
+              0
+            ],
+            "nodes": 128,
+            "triangles": 58448
+          }
+        ]
+      }
+    },
+    {
+      "id": "zeiss-planar-c-t-80-28",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Planar C T* 80 mm ƒ/2.8",
+      "year": 1972,
+      "date_kind": "circa",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "10 20 76 · black T*",
+      "references": [
+        {
+          "title": "Reference views",
+          "url": "https://kamerastore.com/en-us/products/hasselblad-80mm-f2-8-planar-t-c-20028-hasselblad-v-t133614"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://kamerastore.com/en-sg/products/hasselblad-80mm-f2-8-planar-t-c-20028-hasselblad-v-t132911"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://kamerastore.com/en-us/products/hasselblad-500c-m-silver-10026-hasselblad-v-t140733"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.marcocavina.com/articoli_fotografici/Zeiss_Planar_2%2C8-80_six_lenses/00_pag.htm"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/articles/the-hasselblad-v-system-master-guide-c-and-c-t-star-lenses"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://jacksonlauriecameras.com/lenses/zeiss-planar-80mm/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.graphics.cornell.edu/~westin/misc/mounts-by-register.html"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://kamerastore.com/en-eu/products/hasselblad-80mm-f2-8-planar-t-c-hasselblad-v"
+        }
+      ],
+      "introduced": null,
+      "geometry": {
+        "kind": "photo-referenced reconstruction",
+        "source_blender": "5.2.5 LTS",
+        "parts": 457,
+        "triangles": 237492,
+        "xyz_bounds_mm": {
+          "min": [
+            -39.747,
+            -38.97,
+            -5.316
+          ],
+          "max": [
+            39.106,
+            38.97,
+            46.401
+          ],
+          "size": [
+            78.853,
+            77.939,
+            51.717
+          ]
+        }
+      },
+      "revision": "0.3.0",
+      "author": "WangxAndy",
+      "license": "CC-BY-SA-4.0",
+      "assets": [
+        {
+          "role": "source",
+          "path": "lenses/zeiss-planar-c-t-80-28/zeiss-planar-c-t-80-28.blend",
+          "bytes": 2539212,
+          "sha256": "fbde265215e3c2d6ab0e4a307fe896a452d0f497da32bcb05c99f7387f4e5c5a",
+          "up_axis": "Z",
+          "unit": "m"
+        },
+        {
+          "role": "exchange",
+          "path": "lenses/zeiss-planar-c-t-80-28/zeiss-planar-c-t-80-28.glb",
+          "bytes": 8417912,
+          "sha256": "c508258b1fa6cf7ab01ef33f9504550183a014c531bc2a4d282f54929b293b7a",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "spatial",
+          "path": "lenses/zeiss-planar-c-t-80-28/zeiss-planar-c-t-80-28.usdz",
+          "bytes": 11687725,
+          "sha256": "f698b88a1376e549ade7e304f3aadfd2c7b61d6a1a0768c8719e3387326e5817",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/zeiss-planar-c-t-80-28/front.jpg",
+          "bytes": 246843,
+          "sha256": "9988fb82a3cb2f932a85d0bcbb56b3eb19d53e65cece9f20b4d90c2f3fd4a85a",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "front",
+          "title": "Front",
+          "title_zh": "正面"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/zeiss-planar-c-t-80-28/back.jpg",
+          "bytes": 217976,
+          "sha256": "766840811215b16bb27cc01dd9ac4c850fd6858387d26bb08c936acebb166837",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "back",
+          "title": "Rear quarter",
+          "title_zh": "背面斜视"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/zeiss-planar-c-t-80-28/head.jpg",
+          "bytes": 249752,
+          "sha256": "8367f5f63663fb98a69e8daa0508ac584b9333e11e82e3ab18f6de3d78e2607c",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "head",
+          "title": "Elevation",
+          "title_zh": "正视"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/zeiss-planar-c-t-80-28/base.jpg",
+          "bytes": 233594,
+          "sha256": "4ad2d1340a024364377e4610b39e2062656b9f66e0c2a9515ad943bb53509f9f",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "base",
+          "title": "Rear fitting",
+          "title_zh": "后卡口"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/zeiss-planar-c-t-80-28/barrel.jpg",
+          "bytes": 264250,
+          "sha256": "bd5bd630ee6f88dd0429d44992361ac626d966fb0f70ce10c2dd60b523f451a9",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "barrel",
+          "title": "Barrel",
+          "title_zh": "镜筒"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/zeiss-planar-c-t-80-28/mark.jpg",
+          "bytes": 252274,
+          "sha256": "f1aa70964ca65668d612f029c2608e50340429d85f5f4ef909ad02d7d7d2e2c1",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "mark",
+          "title": "Engraving",
+          "title_zh": "铭刻"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/zeiss-planar-c-t-80-28/shutter.jpg",
+          "bytes": 287340,
+          "sha256": "9dcebcaa5b3d5f8fff0ba249b99454e46b6f2eb24736e8cd1a0366c604fcc67a",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "shutter",
+          "title": "Shutter",
+          "title_zh": "快门"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/zeiss-planar-c-t-80-28/mount.jpg",
+          "bytes": 335917,
+          "sha256": "eafb87c090b40bb96efc3ad692042a3659d35e0f6ab5eb72ba702a2a13a0150d",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "mount",
+          "title": "Mount",
+          "title_zh": "卡口"
+        }
+      ],
+      "description": "Black Synchro-Compur barrel with coupled scales and a three-lug bayonet. The first T* batch in 1972 still had a chrome finish. This model shows the subsequent black finish.",
+      "description_zh": "黑色镜筒，联动曝光刻度，三爪卡口。1972 年首批 T* 镀膜版仍为银色。模型采用随后出现的黑色表面处理。",
+      "lens": null,
+      "nominal_body_width_mm": null,
+      "focal_mm": 80,
+      "aperture_max": 2.8,
+      "specimen": null,
+      "assembly": null,
+      "datum": "flange"
     },
     {
       "id": "rollei-hft-planar-50-18-qbm",
@@ -2564,6 +4008,12 @@
     ],
     "hasselblad-xpan": [
       "hasselblad-xpan-45-4"
+    ],
+    "hasselblad-500cm": [
+      "zeiss-planar-c-t-80-28"
+    ],
+    "leica-ii": [
+      "leica-elmar-50-35-ltm"
     ]
   }
 }

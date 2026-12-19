@@ -1,0 +1,14 @@
+item_id,component,label_en,label_zh,nodes,triangles,offset_x_mm,offset_y_mm,offset_z_mm,rotation_x_deg,rotation_y_deg,rotation_z_deg
+hasselblad-500cm,Back,A12 back,A12 片盒,128,58448,0.0,63.0,0.0,0.0,0.0,0.0
+hasselblad-500cm,Body,Body,机身,282,137425,0.0,0.0,0.0,0.0,0.0,0.0
+hasselblad-500cm,Finder,Finder,取景器,21,17236,0.0,0.0,54.0,0.0,0.0,0.0
+hasselblad-500cm,Lens,Lens,镜头,457,237492,0.0,-76.0,0.0,0.0,0.0,0.0
+leica-ii,Body,Body,机身,586,295110,0.0,0.0,0.0,0.0,0.0,0.0
+leica-ii,Lens,Lens,镜头,238,200054,0.0,-43.0,0.0,0.0,0.0,0.0
+rollei-rolleiflex-28f,Body,Body with fixed lenses,机身与固定镜头,775,329165,0.0,0.0,0.0,0.0,0.0,0.0
+rollei-rolleiflex-28f,Front,Front gate,取景罩前盖,45,17179,0.0,109.29,166.98,90.0,0.0,0.0
+rollei-rolleiflex-28f,LFront,Left front wing,左前折板,37,9088,102.827,-31.36,166.53,90.0,0.0,-90.0
+rollei-rolleiflex-28f,LRear,Left rear wing,左后折板,36,8960,-170.156,29.809,166.53,90.0,0.0,90.0
+rollei-rolleiflex-28f,RFront,Right front wing,右前折板,37,9088,-102.827,-31.36,166.53,90.0,0.0,90.0
+rollei-rolleiflex-28f,RRear,Right rear wing,右后折板,36,8960,170.156,29.809,166.53,90.0,0.0,-90.0
+rollei-rolleiflex-28f,Rear,Rear sight,后取景窗,26,16720,0.0,-102.789,163.94,-90.0,0.0,0.0

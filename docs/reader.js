@@ -41,6 +41,9 @@ const word = {
   pickImg:['渲染角度','Studio angles'],views:['视图','Views'],photo:['实物参考','Reference views'],citation:['资料','Documentation'],
   space:['模型已载入','Model loaded'],listed:['款',' records'],available:['件',' models'],lang:['Switch to English','切换为中文'],
   count:['条目','Record'],match:['型号','Model'],by:['系统','System'],mounthelp:['卡口为系列名称，具体兼容性须按版本核对。','The mount is a family label. Check compatibility by version.'],
+  assembly:['装配视图','Assembly'],kit:['整机','Kit'],spread:['分解','Explode'],
+  hood:['取景罩','Finder hood'],folded:['合罩','Closed'],opened:['开罩','Open'],ground:['俯看','Top'],
+  component:['单件','Part'],partsLabel:['单独查看部件','Isolate component'],
   offline:['离线查看','Offline view'],sourcefile:['Blender 源文件','Blender source']
 }
 const chinese = /^zh\b/i.test(navigator.language)
@@ -305,7 +308,7 @@ function render(translate=false) {
     })
     if(!translate)setFrame(0)
     else if(renderer || busy){
-      if(renderer)viewGuide()
+      if(renderer){viewGuide();partControls()}
       else status(tr('load'))
       toggleLabel()
     }else{
@@ -360,6 +363,8 @@ function stopViewer() {
   if (busy){busy.abort();busy=null}
   if(renderer){renderer.destroy();renderer=null}
   $('canvases').replaceChildren()
+  $('assembly').hidden=true
+  $('frame').hidden=false
   photo.hidden=false
   status('')
   resetPhoto()
@@ -398,6 +403,42 @@ async function verify(raw,info) {
 function viewGuide() {
   $('guide').textContent=tr(drawer.matches || navigator.maxTouchPoints>0 || matchMedia('(pointer:coarse)').matches ? 'help3d':'helpAlt')
 }
+function markPart(){
+  const mode=renderer.part
+  for(const key of ['kit','spread','ground'])buttonState($(key),mode===key)
+  const menu=$('component')
+  menu.value=['kit','spread','ground'].includes(mode)?'':mode
+  menu.classList.toggle('solo',!!menu.value)
+}
+function partControls(){
+  const parts=db.objects[id].assembly?.parts
+  if(!parts)return
+  const box=$('assembly'), menu=$('component')
+  const hood=db.objects[id].assembly.kind==='hood'
+  box.setAttribute('aria-label',tr(hood?'hood':'assembly'))
+  $('frame').hidden=true
+  $('kit').textContent=tr(hood?'folded':'kit')
+  $('spread').textContent=tr(hood?'opened':'spread')
+  $('ground').textContent=tr('ground')
+  $('ground').hidden=!hood
+  menu.hidden=hood
+  const placeholder=new Option(tr('component'),'')
+  placeholder.disabled=true
+  menu.replaceChildren(placeholder)
+  describe(menu,tr('partsLabel'))
+  for(const p of parts)menu.add(new Option(p[lang],p.key))
+  box.hidden=false
+  markPart()
+}
+function selectPart(key){
+  if(!renderer||!key)return
+  renderer.select(key)
+  if(renderer)markPart()
+}
+$('kit').onclick=()=>selectPart('kit')
+$('spread').onclick=()=>selectPart('spread')
+$('ground').onclick=()=>selectPart('ground')
+$('component').onchange=e=>selectPart(e.currentTarget.value)
 async function load3d(file) {
   if(!db.objects[id])return
   const info=db.objects[id].files.glb
@@ -423,9 +464,16 @@ async function load3d(file) {
     if(run!==generation)return
     const canvas=html('canvas')
     $('canvases').append(canvas)
-    const orbit=await window.cameraOrbit(canvas,raw,byId[id].type==='lens',()=>{if(run===generation){setFrame(slide);status(tr('glfail'))}})
+    const obj=db.objects[id], parts=obj.assembly?.parts
+    const view=obj.views[slide][0]
+    const initial=!parts?'kit':obj.assembly.open_views?.includes(view)?
+        (view==='ground'?'ground':'spread'):view==='separated'?'spread':'kit'
+    const orbit=await window.cameraOrbit(canvas,raw,byId[id].type==='lens',()=>{
+      if(run===generation){setFrame(slide);status(tr('glfail'))}
+    },parts,initial)
     if(run!==generation){orbit.destroy();return}
     renderer=orbit
+    partControls()
     $stage.classList.add('interactive')
     $('frame').textContent='3D   /   '+(info[1]/1048576).toFixed(1)+' MiB'
     for (const b of $('strip').children)buttonState(b,false)
@@ -510,6 +558,7 @@ surface.addEventListener('wheel',e=>{
   adjust(Math.exp(-Math.max(-120,Math.min(120,e.deltaY))*.003),position(e))
 },{passive:false})
 $stage.onkeydown=e=>{
+  if(e.target.closest('select'))return
   if(e.key==='+'||e.key==='=')adjust(1.2)
   else if(e.key==='-')adjust(1/1.2)
   else if(e.key==='0')$('center').click()

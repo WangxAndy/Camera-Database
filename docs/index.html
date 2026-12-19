@@ -9,10 +9,10 @@
 <meta name="theme-color" content="#f6f4ed">
 <title>Camera Database · 相机模型库</title>
 <link rel="icon" href="p/leica-i-a/thumb.webp">
-<link rel="stylesheet" href="gallery.css">
-<script src="catalog.js" defer></script>
-<script src="orbit.js" defer></script>
-<script src="reader.js" defer></script>
+<link rel="stylesheet" href="gallery.css?v=0.3.0">
+<script src="catalog.js?v=0.3.0" defer></script>
+<script src="orbit.js?v=0.3.0" defer></script>
+<script src="reader.js?v=0.3.0" defer></script>
 </head>
 <body>
 <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -73,7 +73,7 @@
       </div>
     </div>
     <div class="results" id="results" role="list" tabindex="-1"></div>
-    <div class="index-footer"><a id="getdb" data-text="getdb"></a><small>v0.2.0</small></div>
+    <div class="index-footer"><a id="getdb" data-text="getdb"></a><small>v0.3.0</small></div>
   </aside>
   <article id="exhibit" tabindex="-1">
     <div class="mobile-bar"><button id="pick"><svg><use href="#s-list"/></svg><span data-text="choose"></span></button><span id="mobile-summary"></span></div>
@@ -96,6 +96,12 @@
             </div>
             <div class="stage-top">
               <span class="caption" id="frame"></span>
+              <div id="assembly" role="group" hidden>
+                <button id="kit" aria-pressed="true"></button>
+                <button id="spread" aria-pressed="false"></button>
+                <button id="ground" aria-pressed="false" hidden></button>
+                <select id="component"></select>
+              </div>
               <button id="expand" data-label="enlarge"><svg><use href="#s-expand"/></svg></button>
             </div>
             <div id="message" role="status" hidden></div>
