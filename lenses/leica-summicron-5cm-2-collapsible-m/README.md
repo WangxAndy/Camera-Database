@@ -36,7 +36,7 @@ The flange centre is the origin. The optical axis faces +Z in Blender and +Y in 
 
 ## Credit · 署名
 
-[Leica Summicron 5 cm ƒ/2 (Collapsible)](https://github.com/WangxAndy/Camera-Database/tree/v0.4.0/lenses/leica-summicron-5cm-2-collapsible-m), WangxAndy, Camera Database, asset v0.4.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Leica Summicron 5 cm ƒ/2 (Collapsible)](https://github.com/WangxAndy/Camera-Database/tree/v0.5.0/lenses/leica-summicron-5cm-2-collapsible-m), WangxAndy, Camera Database, asset v0.4.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

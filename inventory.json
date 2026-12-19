@@ -1,6 +1,6 @@
 {
-  "schema_version": 4,
-  "revision": "0.4.0",
+  "schema_version": 5,
+  "revision": "0.5.0",
   "source": "https://github.com/WangxAndy/Camera-Database",
   "author": "WangxAndy",
   "license": "CC-BY-SA-4.0",
@@ -9742,6 +9742,14 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://leica.xxxxxxxx.jp/kaisetu_degital.htm"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://wiki.l-camera-forum.com/leica-wiki.en/index.php/Serial_Numbers_Leica_Cameras"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://americanhistory.si.edu/collections/nmah_1424140"
         }
       ],
       "status": "research"
@@ -9839,7 +9847,7 @@
       "type": "camera",
       "brand": "Leica",
       "system": "Leica",
-      "model": "Leica Digilux Zoom 2000",
+      "model": "Leica Digilux 4.3",
       "year": 2000,
       "date_kind": "introduced",
       "mount": "Fixed",
@@ -9851,6 +9859,18 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://leica.xxxxxxxx.jp/kaisetu_degital.htm"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.dpreview.com/articles/7988880748/leicadigilux43/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://wiki.l-camera-forum.com/leica-wiki.en/index.php/Serial_Numbers_Leica_Cameras"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://americanhistory.si.edu/collections/nmah_1424140"
         }
       ],
       "status": "research"
@@ -10964,6 +10984,48 @@
       "status": "research"
     },
     {
+      "id": "panasonic-leica-d-summilux-25-14",
+      "type": "lens",
+      "brand": "Panasonic",
+      "system": "Leica",
+      "model": "Leica D Summilux 25 mm ƒ/1.4 ASPH.",
+      "year": 2006,
+      "date_kind": "announced",
+      "mount": "Four Thirds",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.imaging-resource.com/ir-archive/news-archive/sales-under-way-of-first-two-leica-lenses-designed-specifically-for-the-digital-slr-camera-2/"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "panasonic-leica-d-vario-elmarit-14-50-28-35",
+      "type": "lens",
+      "brand": "Panasonic",
+      "system": "Leica",
+      "model": "Leica D Vario-Elmarit 14–50 mm ƒ/2.8–3.5 ASPH. MEGA O.I.S.",
+      "year": 2006,
+      "date_kind": "announced",
+      "mount": "Four Thirds",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.imaging-resource.com/ir-archive/news-archive/sales-under-way-of-first-two-leica-lenses-designed-specifically-for-the-digital-slr-camera-2/"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "hasselblad-h2f",
       "type": "camera",
       "brand": "Hasselblad",
@@ -11114,6 +11176,48 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://apotelyt.com/camera-kit/leica-m-catalog"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "panasonic-leica-d-vario-elmar-14-150-35-56",
+      "type": "lens",
+      "brand": "Panasonic",
+      "system": "Leica",
+      "model": "Leica D Vario-Elmar 14–150 mm ƒ/3.5–5.6 ASPH. MEGA O.I.S.",
+      "year": 2007,
+      "date_kind": "introduced",
+      "mount": "Four Thirds",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.dpreview.com/articles/9626729381/leica40150/"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "panasonic-leica-d-vario-elmar-14-50-38-56",
+      "type": "lens",
+      "brand": "Panasonic",
+      "system": "Leica",
+      "model": "Leica D Vario-Elmar 14–50 mm ƒ/3.8–5.6 MEGA O.I.S.",
+      "year": 2007,
+      "date_kind": "introduced",
+      "mount": "Four Thirds",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.dpreview.com/articles/5709948735/leica1450/"
         }
       ],
       "status": "research"
@@ -11337,6 +11441,35 @@
       "status": "research"
     },
     {
+      "id": "leica-apo-elmar-s-180-35",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "APO-Elmar-S 180 mm ƒ/3.5",
+      "year": 2009,
+      "date_kind": "introduced",
+      "mount": "Leica S",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "APO-Tele-Elmar-S (2009)",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.photoscala.de/2009/07/30/leica-s2-preise-und-termine-2x-aktualisiert/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.reddotforum.com/content/2020/04/the-definitive-guide-to-leica-s-lenses/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/Leica_S-System"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "leica-m9",
       "type": "camera",
       "brand": "Leica",
@@ -11374,6 +11507,39 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://leica-camera.com/en-GB/press-images/iconic-leica-products"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.photoscala.de/2009/07/30/leica-s2-preise-und-termine-2x-aktualisiert/"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-s2-p",
+      "type": "camera",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Leica S2-P",
+      "year": 2009,
+      "date_kind": "introduced",
+      "mount": "Leica S",
+      "medium": "digital",
+      "film": null,
+      "category": "Digital SLR",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.photoscala.de/2009/07/30/leica-s2-preise-und-termine-2x-aktualisiert/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.dpreview.com/articles/0241953158/leicassystemprice/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/Leica_S-System"
         }
       ],
       "status": "research"
@@ -11395,6 +11561,35 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://leica-camera.com/en-GB/press-images/iconic-leica-products"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-summarit-s-70-25",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Summarit-S 70 mm ƒ/2.5 ASPH.",
+      "year": 2009,
+      "date_kind": "introduced",
+      "mount": "Leica S",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.photoscala.de/2009/07/30/leica-s2-preise-und-termine-2x-aktualisiert/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.reddotforum.com/content/2020/04/the-definitive-guide-to-leica-s-lenses/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/Leica_S-System"
         }
       ],
       "status": "research"
@@ -11471,6 +11666,35 @@
       "status": "research"
     },
     {
+      "id": "leica-apo-macro-summarit-s-120-25",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "APO-Macro-Summarit-S 120 mm ƒ/2.5",
+      "year": 2010,
+      "date_kind": "available",
+      "mount": "Leica S",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.pressebox.de/inaktiv/leica-camera-ag/portrait-objektiv-leica-apo-macro-summarit-s-1-2-5-120-mm-neues-zubehr-und-und-ein-kamera-firmware-update-s-sind-ab-sofort-verfgbar/boxid/374214"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.reddotforum.com/content/2020/04/the-definitive-guide-to-leica-s-lenses/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/Leica_S-System"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "leica-d-lux-5",
       "type": "camera",
       "brand": "Leica",
@@ -11534,6 +11758,35 @@
       "status": "research"
     },
     {
+      "id": "leica-summarit-s-35-25",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Summarit-S 35 mm ƒ/2.5 ASPH.",
+      "year": 2010,
+      "date_kind": "available",
+      "mount": "Leica S",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.photoscala.de/2010/05/12/ab-sofort-im-handel-leica-summarit-s-2535-asph/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.reddotforum.com/content/2020/04/the-definitive-guide-to-leica-s-lenses/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/Leica_S-System"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "leica-summilux-m-35-14-11663",
       "type": "lens",
       "brand": "Leica",
@@ -11575,6 +11828,35 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://www.hasselblad.com/h-system/"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-elmarit-s-30-28",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Elmarit-S 30 mm ƒ/2.8 ASPH.",
+      "year": 2011,
+      "date_kind": "introduced",
+      "mount": "Leica S",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.reddotforum.com/content/2011/10/leica-introduces-elmarit-s-30mm-f-2-8-asph/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.reddotforum.com/content/2020/04/the-definitive-guide-to-leica-s-lenses/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/Leica_S-System"
         }
       ],
       "status": "research"
@@ -11714,6 +11996,68 @@
       "status": "research"
     },
     {
+      "id": "leica-apo-elmar-s-180-35-cs",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "APO-Elmar-S 180 mm ƒ/3.5 CS",
+      "year": 2012,
+      "date_kind": "announced",
+      "mount": "Leica S",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://photographybay.com/2012/05/10/5-new-leica-s-system-lenses/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-int/photography/lenses/s/apo-elmar-s-180mm-f3-5-cs"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.reddotforum.com/content/2020/04/the-definitive-guide-to-leica-s-lenses/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/Leica_S-System"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-apo-macro-summarit-s-120-25-cs",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "APO-Macro-Summarit-S 120 mm ƒ/2.5 CS",
+      "year": 2012,
+      "date_kind": "announced",
+      "mount": "Leica S",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://photographybay.com/2012/05/10/5-new-leica-s-system-lenses/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.reddotforum.com/content/2020/04/the-definitive-guide-to-leica-s-lenses/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/Leica_S-System"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "leica-apo-summicron-m-50-2",
       "type": "lens",
       "brand": "Leica",
@@ -11730,6 +12074,35 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://apotelyt.com/camera-kit/leica-m-catalog"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-elmarit-s-30-28-cs",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Elmarit-S 30 mm ƒ/2.8 ASPH. CS",
+      "year": 2012,
+      "date_kind": "announced",
+      "mount": "Leica S",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://photographybay.com/2012/05/10/5-new-leica-s-system-lenses/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.reddotforum.com/content/2020/04/the-definitive-guide-to-leica-s-lenses/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/Leica_S-System"
         }
       ],
       "status": "research"
@@ -11798,6 +12171,35 @@
       "status": "research"
     },
     {
+      "id": "leica-s-typ-006",
+      "type": "camera",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Leica S (Typ 006)",
+      "year": 2012,
+      "date_kind": "announced",
+      "mount": "Leica S",
+      "medium": "digital",
+      "film": null,
+      "category": "Digital SLR",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/Leica_S-System"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.reddotforum.com/content/2012/09/photokina-2012-day-2-the-leica-s-part-1/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.dpreview.com/articles/4815112694/leica-s-medium-format-lens/"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "leica-v-lux-4",
       "type": "camera",
       "brand": "Leica",
@@ -11814,6 +12216,27 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://leica.xxxxxxxx.jp/kaisetu_degital.htm"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-v-lux-40",
+      "type": "camera",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Leica V-Lux 40",
+      "year": 2012,
+      "date_kind": "introduced",
+      "mount": "Fixed",
+      "medium": "digital",
+      "film": null,
+      "category": "Digital fixed lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leicarumors.com/2012/05/10/leica-v-lux-40-compact-camera-with-an-extensive-range-of-features.aspx/"
         }
       ],
       "status": "research"
@@ -11840,6 +12263,159 @@
       "status": "research"
     },
     {
+      "id": "leica-summarit-s-35-25-cs",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Summarit-S 35 mm ƒ/2.5 ASPH. CS",
+      "year": 2012,
+      "date_kind": "announced",
+      "mount": "Leica S",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://photographybay.com/2012/05/10/5-new-leica-s-system-lenses/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.reddotforum.com/content/2020/04/the-definitive-guide-to-leica-s-lenses/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/Leica_S-System"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-summarit-s-70-25-cs",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Summarit-S 70 mm ƒ/2.5 ASPH. CS",
+      "year": 2012,
+      "date_kind": "announced",
+      "mount": "Leica S",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://photographybay.com/2012/05/10/5-new-leica-s-system-lenses/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.reddotforum.com/content/2020/04/the-definitive-guide-to-leica-s-lenses/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/Leica_S-System"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-super-elmar-s-24-35",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Super-Elmar-S 24 mm ƒ/3.5 ASPH.",
+      "year": 2012,
+      "date_kind": "announced",
+      "mount": "Leica S",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.dpreview.com/articles/4815112694/leica-s-medium-format-lens/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.reddotforum.com/content/2020/04/the-definitive-guide-to-leica-s-lenses/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/Leica_S-System"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-ts-apo-elmar-s-120-56",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "TS-APO-Elmar-S 120 mm ƒ/5.6 ASPH.",
+      "year": 2012,
+      "date_kind": "announced",
+      "mount": "Leica S",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.dpreview.com/articles/4815112694/leica-s-medium-format-lens/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.reddotforum.com/content/2012/09/leica-announces-the-new-leica-ts-apo-elmar-s-120-mm-f-5-6-asph-tilt-shift-lens/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.reddotforum.com/content/2020/04/the-definitive-guide-to-leica-s-lenses/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/Leica_S-System"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-vario-elmar-s-30-90-35-56",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Vario-Elmar-S 30–90 mm ƒ/3.5–5.6 ASPH.",
+      "year": 2012,
+      "date_kind": "announced",
+      "mount": "Leica S",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.dpreview.com/articles/4815112694/leica-s-medium-format-lens/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.reddotforum.com/content/2012/09/leica-announces-the-new-leica-vario-elmar-s-30-90-mm-f-3-5-5-6-asph/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.reddotforum.com/content/2020/04/the-definitive-guide-to-leica-s-lenses/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/Leica_S-System"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "rollei-rolleiflex-28fx-n",
       "type": "camera",
       "brand": "Rollei",
@@ -11856,6 +12432,64 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://tlr.rolleigraphy.org/sn80.php"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-elmarit-s-45-28",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Elmarit-S 45 mm ƒ/2.8 ASPH.",
+      "year": 2013,
+      "date_kind": "introduced",
+      "mount": "Leica S",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.dpreview.com/articles/6149206943/leica-announces-elmarit-s-45-mm-f-2-8-asph-wide-angle-lens/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.reddotforum.com/content/2020/04/the-definitive-guide-to-leica-s-lenses/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/Leica_S-System"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-elmarit-s-45-28-cs",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Elmarit-S 45 mm ƒ/2.8 ASPH. CS",
+      "year": 2013,
+      "date_kind": "introduced",
+      "mount": "Leica S",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.dpreview.com/articles/6149206943/leica-announces-elmarit-s-45-mm-f-2-8-asph-wide-angle-lens/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.reddotforum.com/content/2020/04/the-definitive-guide-to-leica-s-lenses/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/Leica_S-System"
         }
       ],
       "status": "research"
@@ -11953,6 +12587,35 @@
       "status": "research"
     },
     {
+      "id": "leica-apo-vario-elmar-tl-55-135-35-45",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "APO-Vario-Elmar-TL 55–135 mm ƒ/3.5–4.5 ASPH.",
+      "year": 2014,
+      "date_kind": "announced",
+      "mount": "Leica L",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "APS-C · T → TL",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-DK/Company/Press-Centre/Press-Releases/Photokina-2014/Press-Release-New-lenses-for-the-LEICA-T-camera-system"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-US/photography/lenses/cl-tl"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/Leica_L-Mount"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "leica-d-lux-109",
       "type": "camera",
       "brand": "Leica",
@@ -12016,6 +12679,31 @@
       "status": "research"
     },
     {
+      "id": "leica-s-e-typ-006",
+      "type": "camera",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Leica S-E (Typ 006)",
+      "year": 2014,
+      "date_kind": "available",
+      "mount": "Leica S",
+      "medium": "digital",
+      "film": null,
+      "category": "Digital SLR",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-US/Company/Press-Centre/Press-Releases/Photokina-2014/Press-Release-New-LEICA-S-E-The-entry-level-model-for-the-Leica-S-medium-format-system"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/Leica_S-System"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "leica-t",
       "type": "camera",
       "brand": "Leica",
@@ -12032,6 +12720,10 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://leica-camera.com/en-GB/press-images/iconic-leica-products"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.dpreview.com/reviews/6677972472/leica-t-typ701/"
         }
       ],
       "status": "research"
@@ -12184,6 +12876,122 @@
       "status": "research"
     },
     {
+      "id": "leica-summicron-s-100-2",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Summicron-S 100 mm ƒ/2 ASPH.",
+      "year": 2014,
+      "date_kind": "introduced",
+      "mount": "Leica S",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-US/Company/Press-Centre/Press-Releases/2014/Press-Release-New-Leica-Summicron-S-100-mm-f-2-ASPH.-fast-portrait-lens"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.reddotforum.com/content/2020/04/the-definitive-guide-to-leica-s-lenses/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/Leica_S-System"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-summicron-tl-23-2",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Summicron-TL 23 mm ƒ/2 ASPH.",
+      "year": 2014,
+      "date_kind": "introduced",
+      "mount": "Leica L",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "APS-C · T → TL",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.dpreview.com/reviews/6677972472/leica-t-typ701/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-US/photography/lenses/cl-tl"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/Leica_L-Mount"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-super-vario-elmar-tl-11-23-35-45",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Super-Vario-Elmar-TL 11–23 mm ƒ/3.5–4.5 ASPH.",
+      "year": 2014,
+      "date_kind": "announced",
+      "mount": "Leica L",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "APS-C · T → TL",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-DK/Company/Press-Centre/Press-Releases/Photokina-2014/Press-Release-New-lenses-for-the-LEICA-T-camera-system"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-US/photography/lenses/cl-tl"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/Leica_L-Mount"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-vario-elmar-tl-18-56-35-56",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Vario-Elmar-TL 18–56 mm ƒ/3.5–5.6 ASPH.",
+      "year": 2014,
+      "date_kind": "introduced",
+      "mount": "Leica L",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "APS-C · T → TL",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.dpreview.com/reviews/6677972472/leica-t-typ701/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-US/photography/lenses/cl-tl"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/Leica_L-Mount"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "leica-m-262",
       "type": "camera",
       "brand": "Leica",
@@ -12247,6 +13055,31 @@
       "status": "research"
     },
     {
+      "id": "leica-s-typ-007",
+      "type": "camera",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Leica S (Typ 007)",
+      "year": 2015,
+      "date_kind": "available",
+      "mount": "Leica S",
+      "medium": "digital",
+      "film": null,
+      "category": "Digital SLR",
+      "variant": "Photokina 2014",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-int/Company/Press-Centre/Press-Releases/2015/Press-Release-Redefining-medium-format-photography-The-LEICA-S-Typ-007-combines-the-best-image-quality-with-maximum-speed-and-perfect-handling"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/Leica_S-System"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "leica-sl",
       "type": "camera",
       "brand": "Leica",
@@ -12284,6 +13117,31 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://apotelyt.com/camera-kit/leica-m-catalog"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-vario-elmarit-sl-24-90-28-4",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Vario-Elmarit-SL 24–90 mm ƒ/2.8–4 ASPH.",
+      "year": 2015,
+      "date_kind": "introduced",
+      "mount": "Leica L",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/pl-PL/Company/Press-Centre/Press-Releases/2015/Press-Release-The-LEICA-SL-mirrorless-system-camera-sets-new-standards-in-terms-of-speed%2C-picture-quality-and-versatility"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-US/photography/lenses/sl"
         }
       ],
       "status": "research"
@@ -12402,6 +13260,60 @@
       "status": "research"
     },
     {
+      "id": "leica-apo-macro-elmarit-tl-60-28",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "APO-Macro-Elmarit-TL 60 mm ƒ/2.8 ASPH.",
+      "year": 2016,
+      "date_kind": "available",
+      "mount": "Leica L",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "APS-C",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/es-MX/Company/Press-Centre/Press-Releases/Press-Releases-2016/Press-Release-A-new-addition-to-the-Leica-T-lens-portfolio-the-Leica-APO-Macro-Elmarit-TL-60-mm-f-2.8-ASPH.-prime-lens-is-available-from-today"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.reddotforum.com/content/2015/10/new-tl-lenses-coming-soon/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-US/photography/lenses/cl-tl"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-apo-vario-elmarit-sl-90-280-28-4",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "APO-Vario-Elmarit-SL 90–280 mm ƒ/2.8–4",
+      "year": 2016,
+      "date_kind": "introduced",
+      "mount": "Leica L",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://lavidaleica.com/content/leica-announces-apo-vario-elmarit-sl-90-280mm-f28-4"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-US/photography/lenses/sl"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "leica-m-d-262",
       "type": "camera",
       "brand": "Leica",
@@ -12439,6 +13351,56 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://leica-camera.com/en-GB/press-images/iconic-leica-products"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-US/Company/Press-Centre/Press-Releases/Press-Releases-2016/Press-Release-Leica-SOFORT-makes-photography-tangible"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-tl",
+      "type": "camera",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Leica TL",
+      "year": 2016,
+      "date_kind": "introduced",
+      "mount": "Leica L",
+      "medium": "digital",
+      "film": null,
+      "category": "Digital mirrorless",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://lfi-online.de/en/stories/leica-tl-17545.html"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/Leica_TL"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-x-u-113",
+      "type": "camera",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Leica X-U (Typ 113)",
+      "year": 2016,
+      "date_kind": "introduced",
+      "mount": "Fixed",
+      "medium": "digital",
+      "film": null,
+      "category": "Digital fixed lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-US/Company/Press-Centre/Press-Releases/Press-Releases-2016/Press-Release-Leica-X-U-%E2%80%93-the-new-outdoor-camera-guarantees-uncompromising-picture-quality-under-even-the-harshest-conditions"
         }
       ],
       "status": "research"
@@ -12460,6 +13422,64 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://apotelyt.com/camera-kit/leica-m-catalog"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-summilux-sl-50-14-i",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Summilux-SL 50 mm ƒ/1.4 ASPH. (11180)",
+      "year": 2016,
+      "date_kind": "available",
+      "mount": "Leica L",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "E82",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leicarumors.com/2016/12/12/leica-summilux-sl-50mm-f1-4-asph-lens-now-shipping.aspx/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://findingrange.com/2019/08/29/leica-summilux-sl-50mm-f1-4-asph-lens-review/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.mpb.com/en-us/product/leica-50mm-f-1-4-summilux-sl-asph-11180"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-summilux-tl-35-14",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Summilux-TL 35 mm ƒ/1.4 ASPH.",
+      "year": 2016,
+      "date_kind": "available",
+      "mount": "Leica L",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "APS-C",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-int/Company/Press-Centre/Press-Releases/Press-Releases-2016/Press-Release-LEICA-SUMMILUX-TL-35-mm-f-1.4-ASPH.-the-new-reference-lens-in-the-APS-C-segment-is-available-from-today"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.reddotforum.com/content/2015/10/new-tl-lenses-coming-soon/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-US/photography/lenses/cl-tl"
         }
       ],
       "status": "research"
@@ -12510,6 +13530,31 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://www.hasselblad.com/x-system/lenses/xcd-3-5-120/"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-elmarit-tl-18-28",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Elmarit-TL 18 mm ƒ/2.8 ASPH.",
+      "year": 2017,
+      "date_kind": "introduced",
+      "mount": "Leica L",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "APS-C",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-US/Company/Press-Centre/Press-Releases/2017/Press-Release-New-camera-Leica-CL-expands-the-Leica-APS-C-System"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-US/photography/lenses/cl-tl"
         }
       ],
       "status": "research"
@@ -12725,6 +13770,77 @@
       "status": "research"
     },
     {
+      "id": "leica-apo-summicron-sl-75-2",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "APO-Summicron-SL 75 mm ƒ/2 ASPH.",
+      "year": 2018,
+      "date_kind": "introduced",
+      "mount": "Leica L",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/es-MX/Company/Press-Centre/Press-Releases/2018-not-urgent-translatable/Press-Release-New-prime-lenses-for-the-Leica-SL-System-Superior-performance-and-the-finest-arts-of-engineering-in-compact-design"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-US/photography/lenses/sl"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-apo-summicron-sl-90-2",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "APO-Summicron-SL 90 mm ƒ/2 ASPH.",
+      "year": 2018,
+      "date_kind": "introduced",
+      "mount": "Leica L",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/es-MX/Company/Press-Centre/Press-Releases/2018-not-urgent-translatable/Press-Release-New-prime-lenses-for-the-Leica-SL-System-Superior-performance-and-the-finest-arts-of-engineering-in-compact-design"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-US/photography/lenses/sl"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-c-lux",
+      "type": "camera",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Leica C-Lux",
+      "year": 2018,
+      "date_kind": "introduced",
+      "mount": "Fixed",
+      "medium": "digital",
+      "film": null,
+      "category": "Digital fixed lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-US/Company/Press-Centre/Press-Releases/2018-not-urgent-translatable/Press-Release-Leica-C-Lux-The-versatile-compact-camera-with-a-15x-zoom%2C-a-practical-touchscreen-and-exceptional-design"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "leica-d-lux-7",
       "type": "camera",
       "brand": "Leica",
@@ -12792,6 +13908,31 @@
       "status": "research"
     },
     {
+      "id": "leica-super-vario-elmar-sl-16-35-35-45",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Super-Vario-Elmar-SL 16–35 mm ƒ/3.5–4.5 ASPH.",
+      "year": 2018,
+      "date_kind": "introduced",
+      "mount": "Leica L",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-US/Company/Press-Centre/Press-Releases/2018-not-urgent-translatable/Press-Release-Versatile-wide-angle-lens-Super-Vario-Elmar-SL-16%E2%80%9335-3.5%E2%80%934.5-ASPH.-expands-the-SL-System"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-US/photography/lenses/sl"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "hasselblad-907x-special",
       "type": "camera",
       "brand": "Hasselblad",
@@ -12850,6 +13991,60 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://www.hasselblad.com/press/press-releases/2019/hasselblad-expands-reach-of-medium-format/"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-apo-summicron-sl-35-2",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "APO-Summicron-SL 35 mm ƒ/2 ASPH.",
+      "year": 2019,
+      "date_kind": "introduced",
+      "mount": "Leica L",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-GB/Company/Press-Centre/Press-Releases/2019-not-urgent-translatable/Press-Release-New-prime-lens-for-the-Leica-SL-System"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-US/photography/lenses/sl"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-apo-summicron-sl-50-2",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "APO-Summicron-SL 50 mm ƒ/2 ASPH.",
+      "year": 2019,
+      "date_kind": "announced",
+      "mount": "Leica L",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.dpreview.com/news/3465162553/leica-announces-apo-summicron-sl-50mm-f2-l-mount-lens/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/sites/default/files/pm-15327-11185_Datenblatt_APO-Summicron-SL-50-ASPH_en.pdf"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-US/photography/lenses/sl"
         }
       ],
       "status": "research"
@@ -13060,6 +14255,10 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://leica-camera.com/en-US/Company/Press-Centre/Press-Releases/2020/Press-Release-Leica-S3-Leica-Camera-delivers-the-latest-model-of-the-Leica-S-medium-format-system-to-retailers"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/Leica_S-System"
         }
       ],
       "status": "research"
@@ -13081,6 +14280,94 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://leica-camera.com/en-GB/press-images/iconic-leica-products"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-apo-summicron-m-35-2-asph",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "APO-Summicron-M 35 mm ƒ/2 ASPH.",
+      "year": 2021,
+      "date_kind": "introduced",
+      "mount": "Leica M",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "11699",
+      "references": [
+        {
+          "title": "Reference views",
+          "url": "https://classic.leica-camera.com/en/Leica-APO-Summicron-M-35mm-f-2-ASPH-11699/11699SH-4790100"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.reddotforum.com/content/2021/03/leica-apo-summicron-m-35mm-f-2-asph/"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://re-camera-shop.com/category/detail/?pid=211625&stid=5"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/sites/default/files/2021-09/EN_APO-Summicron_35_2.pdf"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-US/photography/lenses/m/apo-summicron-m-35-f2-asph-black-anodized-finish/technical-specification"
+        }
+      ],
+      "status": "available",
+      "revision": "0.5.0"
+    },
+    {
+      "id": "leica-apo-summicron-sl-28-2",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "APO-Summicron-SL 28 mm ƒ/2 ASPH.",
+      "year": 2021,
+      "date_kind": "introduced",
+      "mount": "Leica L",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.reddotforum.com/content/2021/02/leica-apo-summicron-sl-28mm-f-2-asph/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-US/photography/lenses/sl"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-vario-elmarit-sl-24-70-28",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Vario-Elmarit-SL 24–70 mm ƒ/2.8 ASPH.",
+      "year": 2021,
+      "date_kind": "introduced",
+      "mount": "Leica L",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-int/Company/Press-Centre/Press-Releases/2021/Press-Release-Leica-releases-a-new%2C-universal-zoom-lens-%E2%80%93-and-launches-two-lens-and-camera-sets-for-SL-System-newcomers"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-US/photography/lenses/sl"
         }
       ],
       "status": "research"
@@ -13184,11 +14471,40 @@
       "variant": null,
       "references": [
         {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Leica-M11-chrome-20201/A03360"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://leica-camera.com/ja-JP/press-images/leica-m11"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.photographyblog.com/reviews/leica_m11_review"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://leicacamerausa.com/leica-m11-lithium-ion-battery-bp-scl7-silver.html"
+        },
+        {
           "title": "Catalogue or chronology",
           "url": "https://leica-camera.com/en-GB/press-images/iconic-leica-products"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-US/press/new-leica-m11-legend-reinvented"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/sites/default/files/pm-73222-Leica-M11_Instructions_en.pdf"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/Leica_M_mount"
         }
       ],
-      "status": "research"
+      "status": "available",
+      "revision": "0.5.0"
     },
     {
       "id": "leica-m6-2022",
@@ -13338,6 +14654,56 @@
       "status": "research"
     },
     {
+      "id": "leica-summicron-sl-35-2",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Summicron-SL 35 mm ƒ/2 ASPH.",
+      "year": 2023,
+      "date_kind": "introduced",
+      "mount": "Leica L",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.reddotforum.com/content/2023/02/leica-introduces-lightweight-summicron-sl-35-and-50mm-f-2-asph-lenses/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-US/photography/lenses/sl"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-summicron-sl-50-2",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Summicron-SL 50 mm ƒ/2 ASPH.",
+      "year": 2023,
+      "date_kind": "introduced",
+      "mount": "Leica L",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.reddotforum.com/content/2023/02/leica-introduces-lightweight-summicron-sl-35-and-50mm-f-2-asph-lenses/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-US/photography/lenses/sl"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "leica-summilux-m-50-14-asph-2023",
       "type": "lens",
       "brand": "Leica",
@@ -13354,6 +14720,81 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://www.summichronica.com/bayonet-mount-lenses-50mm"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-super-apo-summicron-sl-21-2",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Super-APO-Summicron-SL 21 mm ƒ/2 ASPH.",
+      "year": 2023,
+      "date_kind": "introduced",
+      "mount": "Leica L",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-US/press/leica-expands-sl-system-two-new-ultra-wide-angle-lenses-super-vario-elmarit-sl-14-24-f28-asph"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-US/photography/lenses/sl"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-super-vario-elmarit-sl-14-24-28",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Super-Vario-Elmarit-SL 14–24 mm ƒ/2.8 ASPH.",
+      "year": 2023,
+      "date_kind": "introduced",
+      "mount": "Leica L",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-US/press/leica-expands-sl-system-two-new-ultra-wide-angle-lenses-super-vario-elmarit-sl-14-24-f28-asph"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-US/photography/lenses/sl"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-vario-elmar-sl-100-400-5-63",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Vario-Elmar-SL 100–400 mm ƒ/5–6.3",
+      "year": 2023,
+      "date_kind": "introduced",
+      "mount": "Leica L",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/sites/default/files/2023-03/press_release_leica_new_sl-system_telephoto_zoom_lens_and_extender.pdf"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-US/photography/lenses/sl"
         }
       ],
       "status": "research"
@@ -13531,6 +14972,31 @@
       "status": "research"
     },
     {
+      "id": "leica-vario-elmarit-sl-70-200-28",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Vario-Elmarit-SL 70–200 mm ƒ/2.8 ASPH.",
+      "year": 2024,
+      "date_kind": "introduced",
+      "mount": "Leica L",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-US/press/leica-completes-trinity-series-for-the-sl-system"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-US/photography/lenses/sl"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "rollei-35af",
       "type": "camera",
       "brand": "Rollei",
@@ -13657,6 +15123,31 @@
       "status": "research"
     },
     {
+      "id": "leica-vario-elmarit-sl-28-70-28",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Vario-Elmarit-SL 28–70 mm ƒ/2.8 ASPH.",
+      "year": 2025,
+      "date_kind": "introduced",
+      "mount": "Leica L",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/sites/default/files/2025-06/Press-Release_Leica-Vario-Elmarit-SL_1_2.8_28-70-ASPH_06_2025_enGB.pdf"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-US/photography/lenses/sl"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "hasselblad-xcd-65e-17",
       "type": "lens",
       "brand": "Hasselblad",
@@ -13673,6 +15164,35 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://www.hasselblad.com/press/press-releases/2026/hasselblad-introduces-new-flagship-standard-prime-lens-the-xcd-1-7-65e/"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-apo-macro-elmarit-sl-100-28",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "APO-Macro-Elmarit-SL 100 mm ƒ/2.8",
+      "year": 2026,
+      "date_kind": "announced",
+      "mount": "Leica L",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-int/press/new-leica-sl3-p"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.reddotforum.com/content/2026/06/leica-introduces-the-apo-macro-elmarit-sl-100-f-2-8/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-US/photography/lenses/sl"
         }
       ],
       "status": "research"
@@ -13740,6 +15260,35 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://leica-camera.com/en-US/press/new-leica-noctilux-m-35-f12-asph"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "leica-summilux-sl-50-14-ii",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Summilux-SL 50 mm ƒ/1.4 ASPH. (11195)",
+      "year": 2026,
+      "date_kind": "announced",
+      "mount": "Leica L",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "E67",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-int/press/new-leica-sl3-p"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-US/photography/lenses/sl/summilux-sl-50mm-f1-4-asph-black-anodized-finish"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-US/photography/lenses/sl"
         }
       ],
       "status": "research"

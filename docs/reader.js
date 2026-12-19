@@ -46,6 +46,10 @@ const word = {
   changeLens:['更换镜头','Change lens'],stock:['套机','kit'],loose:['单独下载镜头','Lens file'],
   swapFailed:['镜头未载入，已保留原装配','Could not load the lens. Previous assembly kept.'],
   changing:['正在更换镜头…','Fitting lens…'],
+  optical:['光学结构','Lens construction'],entire:['整镜','Lens'],train:['镜组','Glass'],
+  section:['原位镜组','In place'],group:['整组','Groups'],element:['单片','Elements'],lift:['虚拟移出','Lift out'],
+  selectGlass:['选择镜片','Choose glass'],seat:['放回','Return'],study:['单独查看','Isolate'],
+  benchNote:['镜片移出仅作结构演示','Virtual separation for study'],
   component:['单件','Part'],partsLabel:['单独查看部件','Isolate component'],
   offline:['离线查看','Offline view'],sourcefile:['Blender 源文件','Blender source']
 }
@@ -69,7 +73,7 @@ const words = {}
 for (const r of records) {
   const o = db.objects[r.id]
   words[r.id] = [r.id,r.system,r.brand,r.model,r.category,r.mount,names[r.system],names[r.brand],
-    r.year,r.film,r.mount==='Fixed'?'固定镜头':'',r.system==='Rollei'?'陆莱禄莱':'',o?.lens].filter(Boolean).map(s=>norm(String(s))).join(' ')
+    r.year,r.film,r.variant,r.mount==='Fixed'?'固定镜头':'',r.system==='Rollei'?'陆莱禄莱':'',o?.lens].filter(Boolean).map(s=>norm(String(s))).join(' ')
 }
 let type = 'all', mode='gallery', id='', seq=[], reverse=false, slide=0, renderKey=0
 let renderer=null, busy=null, generation=0, zoom=1, move=[0,0], moved=false, touch=new Map(), hold=null
@@ -262,7 +266,7 @@ function render(translate=false) {
   const detail=[r.system,tr(r.type)]
   if(r.year)detail.unshift(r.year)
   $('byline').textContent=detail.join('   /   ')
-  $('title').textContent=displayName(r)
+  $('title').textContent=displayName(r).replace(/-(M|R|SL|TL)(?=\s)/g,'‑$1')
   $('presentation').classList.toggle('pending',!o)
   for(const key of ['gallery','note','get'])$(key).hidden=!o
   $('research').hidden=!!o
@@ -373,6 +377,8 @@ function stopViewer() {
   if(renderer){renderer.destroy();renderer=null}
   $('canvases').replaceChildren()
   $('assembly').hidden=true
+  $('bench').hidden=true
+  $('lift').replaceChildren()
   for(const el of $('assembly').children)el.disabled=false
   $('frame').hidden=false
   photo.hidden=false
@@ -429,12 +435,31 @@ function viewGuide() {
   }
   $('guide').textContent=tr(drawer.matches || navigator.maxTouchPoints>0 || matchMedia('(pointer:coarse)').matches ? 'help3d':'helpAlt')
 }
+function glassChoices(menu,assembly){
+  const sets=html('optgroup'),pieces=html('optgroup')
+  sets.label=tr('group')
+  pieces.label=tr('element')
+  for(const [i,keys] of assembly.groups.entries()){
+    const n=i+1
+    const label=lang==='zh'?'第 '+n+' 组':'Group '+n
+    const suffix=keys.map(k=>Number(k.slice(1))).join('·')
+    sets.append(new Option(label+'  ('+suffix+')','G'+n))
+  }
+  for(const p of assembly.parts)if(/^E\d/.test(p.key))pieces.append(new Option(p[lang],p.key))
+  menu.append(sets,pieces)
+}
 function markPart(){
   const mode=renderer.part
   for(const key of ['kit','spread'])buttonState($(key),mode===key)
-  buttonState($('ground'),mode==='ground'||mode==='film')
+  const onRail=mode==='train'||mode.startsWith('train:')
+  buttonState($('ground'),mode==='ground'||mode==='film'||onRail)
+  $('bench').hidden=!onRail
+  if(onRail){
+    $('lift').value=mode.slice(6)
+    $('seat').disabled=!$('lift').value
+  }
   const menu=$('component')
-  menu.value=['kit','spread','ground','film'].includes(mode)?'':mode
+  menu.value=onRail||['kit','spread','ground','film'].includes(mode)?'':mode
   menu.classList.toggle('solo',!!menu.value)
   if(!$('optic').hidden){
     $('optic').value=renderer.optic
@@ -447,6 +472,7 @@ function partControls(){
   if(!parts)return
   const box=$('assembly'), menu=$('component')
   const assembly=db.objects[id].assembly, hood=assembly.kind==='hood'
+  const glass=assembly.kind==='optics'
   const dial=$('optic')
   dial.hidden=!assembly.fittings?.length
   dial.disabled=!!exchange
@@ -462,28 +488,40 @@ function partControls(){
       dial.add(choice)
     }
   }
-  box.setAttribute('aria-label',tr(hood?'hood':'assembly'))
+  box.setAttribute('aria-label',tr(hood?'hood':glass?'optical':'assembly'))
+  box.classList.toggle('glass',glass)
   $('frame').hidden=true
-  $('kit').textContent=tr(hood?'folded':'kit')
+  $('kit').textContent=tr(hood?'folded':glass?'entire':'kit')
   $('spread').textContent=tr(hood?'opened':'spread')
   const door=!!assembly.film_door
-  $('ground').textContent=tr(door?'filmDoor':'ground')
+  $('ground').textContent=tr(door?'filmDoor':glass?'train':'ground')
   if(door){
     const compact=document.createElement('span')
     compact.className='short-door'
     compact.textContent=tr('shortDoor')
     $('ground').append(compact)
   }
-  describe($('ground'),tr(door?'filmPath':'ground'))
-  $('ground').dataset.pose=door?'film':'ground'
-  $('ground').hidden=!(hood||door)
+  describe($('ground'),tr(door?'filmPath':glass?'optical':'ground'))
+  $('ground').dataset.pose=door?'film':glass?'train':'ground'
+  $('ground').hidden=!(hood||door||glass)
   box.classList.toggle('door',door)
   menu.hidden=hood
   const placeholder=new Option(tr('component'),'')
   placeholder.disabled=true
   menu.replaceChildren(placeholder)
   describe(menu,tr('partsLabel'))
-  for(const p of parts)menu.add(new Option(p[lang],p.key))
+  for(const p of parts)if(!glass||!/^E\d/.test(p.key))menu.add(new Option(p[lang],p.key))
+  if(glass){
+    menu.add(new Option(tr('section'),'section'))
+    glassChoices(menu,assembly)
+    $('bench').querySelector('label').textContent=tr('lift')
+    $('bench').setAttribute('aria-label',tr('benchNote'))
+    $('seat').textContent=tr('seat')
+    const pick=$('lift')
+    pick.replaceChildren(new Option(tr('selectGlass'),''))
+    glassChoices(pick,assembly)
+    describe(pick,tr('benchNote'))
+  }
   box.hidden=false
   markPart()
 }
@@ -497,6 +535,8 @@ $('kit').onclick=()=>selectPart('kit')
 $('spread').onclick=()=>selectPart('spread')
 $('ground').onclick=()=>selectPart($('ground').dataset.pose)
 $('component').onchange=e=>selectPart(e.currentTarget.value)
+$('lift').onchange=e=>selectPart(e.currentTarget.value?'train:'+e.currentTarget.value:'train')
+$('seat').onclick=()=>{selectPart('train');$('lift').focus({preventScroll:true})}
 async function loadBytes(info,file,signal) {
   let bytes
   if(file){
@@ -571,7 +611,8 @@ async function load3d(file) {
     $('canvases').append(canvas)
     const obj=db.objects[id], parts=obj.assembly?.parts
     const view=obj.views[slide][0]
-    const initial=!parts?'kit':obj.assembly.film_door?.open_views.includes(view)?'film':obj.assembly.open_views?.includes(view)?
+    const initial=!parts?'kit':obj.assembly.kind==='optics'&&['train','section'].includes(view)?view:
+        obj.assembly.film_door?.open_views.includes(view)?'film':obj.assembly.open_views?.includes(view)?
         (view==='ground'?'ground':'spread'):view==='separated'?'spread':'kit'
     const orbit=await window.cameraOrbit(canvas,raw,byId[id].type==='lens',()=>{
       if(run===generation){setFrame(slide);status(tr('glfail'))}

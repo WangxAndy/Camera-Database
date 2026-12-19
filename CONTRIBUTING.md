@@ -8,7 +8,7 @@ Open an issue with the item ID, revision, part, a link to the relevant variant a
 
 ## Add or update an item
 
-1. Keep each item’s lowercase, hyphenated ID stable. Use `cameras/<id>/` for a camera or `lenses/<id>/` for a standalone lens. Record `type` as `camera` or `lens`. Cameras can use `film` or `digital` in `medium`. Leave unknown or inapplicable fields null. Separate years of announcement, production, evidence and introduction with `date_kind`. Leave unknown dates empty.
+1. Keep each item’s lowercase, hyphenated ID stable. Use `cameras/<id>/` for a camera or `lenses/<id>/` for a standalone lens. Record `type` as `camera` or `lens`. Cameras can use `film` or `digital` in `medium`. Leave unknown or inapplicable fields null. Separate years of announcement, availability, production, evidence and introduction with `date_kind`. Leave unknown dates empty.
 2. Identify the body variant and attached lens. Separate public reference dimensions from measured model bounds. Document errors and estimates. Use distinct IDs for materially different variants.
 3. Include an editable model, GLB, USDZ and corresponding renders. Use metres. Remove machine paths, private metadata, unused data blocks and linked files. Avoid scripts, executable content, unrelated scenes and reference scans. Include maps only when applicable.
 4. Reopen the source and both exchange files. Compare the rest pose, bounding box, triangle counts and contact surfaces. Check glass, visible text and texture orientation in independent viewers. Record the test scope.

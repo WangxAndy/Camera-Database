@@ -9,10 +9,10 @@
 <meta name="theme-color" content="#f6f4ed">
 <title>Camera Database · 相机模型库</title>
 <link rel="icon" href="docs/p/leica-i-a/thumb.webp">
-<link rel="stylesheet" href="docs/gallery.css?v=0.4.0">
-<script src="docs/catalog.js?v=0.4.0" defer></script>
-<script src="docs/orbit.js?v=0.4.0" defer></script>
-<script src="docs/reader.js?v=0.4.0" defer></script>
+<link rel="stylesheet" href="docs/gallery.css?v=0.5.0">
+<script src="docs/catalog.js?v=0.5.0" defer></script>
+<script src="docs/orbit.js?v=0.5.0" defer></script>
+<script src="docs/reader.js?v=0.5.0" defer></script>
 </head>
 <body>
 <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -73,7 +73,7 @@
       </div>
     </div>
     <div class="results" id="results" role="list" tabindex="-1"></div>
-    <div class="index-footer"><a id="getdb" data-text="getdb"></a><small>v0.4.0</small></div>
+    <div class="index-footer"><a id="getdb" data-text="getdb"></a><small>v0.5.0</small></div>
   </aside>
   <article id="exhibit" tabindex="-1">
     <div class="mobile-bar"><button id="pick"><svg><use href="#s-list"/></svg><span data-text="choose"></span></button><span id="mobile-summary"></span></div>
@@ -104,6 +104,10 @@
                 <select id="optic" hidden></select>
               </div>
               <button id="expand" data-label="enlarge"><svg><use href="#s-expand"/></svg></button>
+            </div>
+            <div id="bench" role="group" hidden>
+              <label for="lift"></label><select id="lift"></select>
+              <button id="seat"></button>
             </div>
             <div id="message" role="status" hidden></div>
             <div class="stage-bottom">

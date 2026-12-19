@@ -154,6 +154,30 @@ h1{font:500 clamp(35px,3.42vw,62px)/1.08 var(--serif);letter-spacing:-.042em;tex
   .short-door{font-size:11px}
 }
 .tools button{width:34px;height:36px}
+#bench{position:absolute;left:50%;bottom:max(68px,calc(env(safe-area-inset-bottom) + 76px));transform:translateX(-50%);display:flex;align-items:center;
+  color:white;border-radius:5px;background:#1c1c19c9;backdrop-filter:blur(12px);border:1px solid #ffffff30;
+  white-space:nowrap;font:13px/1.35 var(--sans);padding-left:14px;max-width:calc(100% - 20px)}
+#bench label{color:#f3ebd9;padding-right:9px}
+#bench select{color-scheme:dark;color:#fff;background:none;min-height:40px;padding:0 5px;max-width:138px;min-width:0;cursor:pointer;
+  border:0;border-left:1px solid #ffffff2b;border-radius:0;font:inherit}
+#bench option,#bench optgroup{background:#2f302d;color:white}
+#stage #bench button{font:inherit;border-radius:0 4px 4px 0;padding:0 14px;background:#faf9f2;color:var(--ink);min-height:42px}
+#stage #bench button:hover{background:white;color:#35220e}
+#stage #bench button:disabled{color:#aca99e;background:#ffffff0e;cursor:default}
+#stage #bench :focus-visible{outline-offset:-4px;outline:2px solid #b78c5e}
+@media(max-width:540px){
+  #stage .stage-top:has(#assembly.glass:not([hidden])){gap:4px}
+  #stage #assembly.glass :is(button,#component){min-width:38px;padding:0 5px;font-size:12px}
+  #stage #assembly.glass #component{min-width:60px;max-width:92px;padding-right:1px}
+  #stage #assembly.glass button{flex:none}
+  #bench{bottom:calc(env(safe-area-inset-bottom) + 58px);font-size:12px;padding-left:10px}
+  #stage.expanded #bench{bottom:calc(env(safe-area-inset-bottom) + 75px)}
+}
+@media(max-width:360px){
+  #stage #assembly.glass :is(button,#component){font-size:11px;padding-left:3px;padding-right:3px;min-width:33px}
+  #stage #assembly.glass #component{min-width:45px}
+  #stage .stage-top:has(#assembly.glass:not([hidden])) #expand{width:34px;flex:none}
+}
 #message{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);background:#171915dc;color:white;padding:12px 17px;border-radius:4px;width:max-content;max-width:85%;text-align:center;font:14px/1.5 var(--sans)}
 .strip{display:flex;align-items:center;gap:8px;margin:14px -4px 0;padding:4px 4px 6px;overflow-x:auto;scrollbar-width:thin}
 .strip button{flex:1;min-width:55px;max-width:97px;position:relative;border-radius:2px;overflow:hidden;outline-offset:2px}

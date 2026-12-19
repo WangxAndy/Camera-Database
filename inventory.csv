@@ -193,7 +193,7 @@ leica-digilux,camera,Leica,Leica,Leica Digilux,1998,documented,Fixed,digital,,Di
 leica-m6-ttl,camera,Leica,Leica,Leica M6 TTL,1998,introduced,Leica M,film,135,35 mm rangefinder,,research
 leica-c1,camera,Leica,Leica,Leica C1,1999,introduced,Fixed,film,135,35 mm compact,,research
 leica-digilux-zoom,camera,Leica,Leica,Leica Digilux Zoom,1999,introduced,Fixed,digital,,Digital fixed lens,,research
-leica-digilux-zoom-2000,camera,Leica,Leica,Leica Digilux Zoom 2000,2000,introduced,Fixed,digital,,Digital fixed lens,,research
+leica-digilux-zoom-2000,camera,Leica,Leica,Leica Digilux 4.3,2000,introduced,Fixed,digital,,Digital fixed lens,,research
 leica-digilux-1,camera,Leica,Leica,Leica Digilux 1,2002,introduced,Fixed,digital,,Digital fixed lens,,research
 leica-m7,camera,Leica,Leica,Leica M7,2002,introduced,Leica M,film,135,35 mm rangefinder,,research
 leica-r9,camera,Leica,Leica,Leica R9,2002,production,Leica R,film,135,35 mm SLR,,research
@@ -212,6 +212,7 @@ leica-d-lux-4,camera,Leica,Leica,Leica D-Lux 4,2008,introduced,Fixed,digital,,Di
 leica-m8-2,camera,Leica,Leica,Leica M8.2,2008,introduced,Leica M,digital,,Digital rangefinder,,research
 leica-m9,camera,Leica,Leica,Leica M9,2009,introduced,Leica M,digital,,Digital rangefinder,,research
 leica-s2,camera,Leica,Leica,Leica S2,2009,introduced,Leica S,digital,,Digital SLR,,research
+leica-s2-p,camera,Leica,Leica,Leica S2-P,2009,introduced,Leica S,digital,,Digital SLR,,research
 leica-x1,camera,Leica,Leica,Leica X1,2009,introduced,Fixed,digital,,Digital fixed lens,,research
 leica-d-lux-5,camera,Leica,Leica,Leica D-Lux 5,2010,introduced,Fixed,digital,,Digital fixed lens,,research
 leica-v-lux-2,camera,Leica,Leica,Leica V-Lux 2,2010,introduced,Fixed,digital,,Digital fixed lens,,research
@@ -222,7 +223,9 @@ leica-v-lux-30,camera,Leica,Leica,Leica V-Lux 30,2011,introduced,Fixed,digital,,
 leica-d-lux-6,camera,Leica,Leica,Leica D-Lux 6,2012,introduced,Fixed,digital,,Digital fixed lens,,research
 leica-m-monochrom,camera,Leica,Leica,Leica M Monochrom,2012,introduced,Leica M,digital,,Digital rangefinder,,research
 leica-m-e-220,camera,Leica,Leica,Leica M-E (Typ 220),2012,introduced,Leica M,digital,,Digital rangefinder,,research
+leica-s-typ-006,camera,Leica,Leica,Leica S (Typ 006),2012,announced,Leica S,digital,,Digital SLR,,research
 leica-v-lux-4,camera,Leica,Leica,Leica V-Lux 4,2012,introduced,Fixed,digital,,Digital fixed lens,,research
+leica-v-lux-40,camera,Leica,Leica,Leica V-Lux 40,2012,introduced,Fixed,digital,,Digital fixed lens,,research
 leica-x2,camera,Leica,Leica,Leica X2,2012,introduced,Fixed,digital,,Digital fixed lens,,research
 leica-c-112,camera,Leica,Leica,Leica C (Typ 112),2013,introduced,Fixed,digital,,Digital fixed lens,,research
 leica-m-240,camera,Leica,Leica,Leica M (Typ 240),2013,production,Leica M,digital,,Digital rangefinder,,research
@@ -230,6 +233,7 @@ leica-x-vario,camera,Leica,Leica,Leica X Vario,2013,introduced,Fixed,digital,,Di
 leica-d-lux-109,camera,Leica,Leica,Leica D-Lux (Typ 109),2014,introduced,Fixed,digital,,Digital fixed lens,,research
 leica-m-a,camera,Leica,Leica,Leica M-A (Typ 127),2014,introduced,Leica M,film,135,35 mm rangefinder,,research
 leica-m-p-240,camera,Leica,Leica,Leica M-P (Typ 240),2014,introduced,Leica M,digital,,Digital rangefinder,,research
+leica-s-e-typ-006,camera,Leica,Leica,Leica S-E (Typ 006),2014,available,Leica S,digital,,Digital SLR,,research
 leica-t,camera,Leica,Leica,Leica T (Typ 701),2014,introduced,Leica L,digital,,Digital mirrorless,,research
 leica-v-lux-114,camera,Leica,Leica,Leica V-Lux (Typ 114),2014,introduced,Fixed,digital,,Digital fixed lens,,research
 leica-x-113,camera,Leica,Leica,Leica X (Typ 113),2014,introduced,Fixed,digital,,Digital fixed lens,,research
@@ -237,12 +241,16 @@ leica-x-e,camera,Leica,Leica,Leica X-E,2014,introduced,Fixed,digital,,Digital fi
 leica-m-262,camera,Leica,Leica,Leica M (Typ 262),2015,introduced,Leica M,digital,,Digital rangefinder,,research
 leica-m-monochrom-246,camera,Leica,Leica,Leica M Monochrom (Typ 246),2015,introduced,Leica M,digital,,Digital rangefinder,,research
 leica-q,camera,Leica,Leica,Leica Q (Typ 116),2015,introduced,Fixed,digital,,Digital fixed lens,,research
+leica-s-typ-007,camera,Leica,Leica,Leica S (Typ 007),2015,available,Leica S,digital,,Digital SLR,Photokina 2014,research
 leica-sl,camera,Leica,Leica,Leica SL (Typ 601),2015,introduced,Leica L,digital,,Digital mirrorless,,research
 leica-m-d-262,camera,Leica,Leica,Leica M-D (Typ 262),2016,introduced,Leica M,digital,,Digital rangefinder,,research
 leica-sofort,camera,Leica,Leica,Leica Sofort,2016,introduced,Fixed,film,mini,Instant,,research
+leica-tl,camera,Leica,Leica,Leica TL,2016,introduced,Leica L,digital,,Digital mirrorless,,research
+leica-x-u-113,camera,Leica,Leica,Leica X-U (Typ 113),2016,introduced,Fixed,digital,,Digital fixed lens,,research
 leica-cl-digital,camera,Leica,Leica,Leica CL (2017),2017,introduced,Leica L,digital,,Digital mirrorless,,research
 leica-m10,camera,Leica,Leica,Leica M10,2017,introduced,Leica M,digital,,Digital rangefinder,,research
 leica-tl2,camera,Leica,Leica,Leica TL2,2017,introduced,Leica L,digital,,Digital mirrorless,,research
+leica-c-lux,camera,Leica,Leica,Leica C-Lux,2018,introduced,Fixed,digital,,Digital fixed lens,,research
 leica-d-lux-7,camera,Leica,Leica,Leica D-Lux 7,2018,introduced,Fixed,digital,,Digital fixed lens,,research
 leica-m10-d,camera,Leica,Leica,Leica M10-D,2018,introduced,Leica M,digital,,Digital rangefinder,,research
 leica-m10-p,camera,Leica,Leica,Leica M10-P,2018,introduced,Leica M,digital,,Digital rangefinder,,research
@@ -255,7 +263,7 @@ leica-m10-r,camera,Leica,Leica,Leica M10-R,2020,introduced,Leica M,digital,,Digi
 leica-q2-monochrom,camera,Leica,Leica,Leica Q2 Monochrom,2020,introduced,Fixed,digital,,Digital fixed lens,,research
 leica-s3,camera,Leica,Leica,Leica S3,2020,introduced,Leica S,digital,,Digital SLR,,research
 leica-sl2-s,camera,Leica,Leica,Leica SL2-S,2020,introduced,Leica L,digital,,Digital mirrorless,,research
-leica-m11,camera,Leica,Leica,Leica M11,2022,introduced,Leica M,digital,,Digital rangefinder,,research
+leica-m11,camera,Leica,Leica,Leica M11,2022,introduced,Leica M,digital,,Digital rangefinder,,available
 leica-m6-2022,camera,Leica,Leica,Leica M6 (2022),2022,introduced,Leica M,film,135,35 mm rangefinder,,research
 leica-m11-monochrom,camera,Leica,Leica,Leica M11 Monochrom,2023,introduced,Leica M,digital,,Digital rangefinder,,research
 leica-m11-p,camera,Leica,Leica,Leica M11-P,2023,introduced,Leica M,digital,,Digital rangefinder,,research
@@ -435,29 +443,76 @@ leica-apo-summicron-m-75-2,lens,Leica,Leica,APO-Summicron-M 75 mm ƒ/2 ASPH.,200
 leica-apo-telyt-r-1600-56,lens,Leica,Leica,APO-Telyt-R 1600 mm ƒ/5.6,2006,documented,Leica R,,,Photographic lens,Special commission,research
 leica-elmarit-m-28-28-asph,lens,Leica,Leica,Elmarit-M 28 mm ƒ/2.8 ASPH.,2006,introduced,Leica M,,,Photographic lens,,research
 leica-tri-elmar-m-16-18-21,lens,Leica,Leica,Tri-Elmar-M 16/18/21 mm ƒ/4 ASPH.,2006,introduced,Leica M,,,Photographic lens,,research
+panasonic-leica-d-summilux-25-14,lens,Leica,Panasonic,Leica D Summilux 25 mm ƒ/1.4 ASPH.,2006,announced,Four Thirds,,,Photographic lens,,research
+panasonic-leica-d-vario-elmarit-14-50-28-35,lens,Leica,Panasonic,Leica D Vario-Elmarit 14–50 mm ƒ/2.8–3.5 ASPH. MEGA O.I.S.,2006,announced,Four Thirds,,,Photographic lens,,research
 leica-summarit-m-35-25,lens,Leica,Leica,Summarit-M 35 mm ƒ/2.5,2007,introduced,Leica M,,,Photographic lens,,research
 leica-summarit-m-50-25,lens,Leica,Leica,Summarit-M 50 mm ƒ/2.5,2007,introduced,Leica M,,,Photographic lens,,research
 leica-summarit-m-75-25,lens,Leica,Leica,Summarit-M 75 mm ƒ/2.5,2007,introduced,Leica M,,,Photographic lens,,research
 leica-summarit-m-90-25,lens,Leica,Leica,Summarit-M 90 mm ƒ/2.5,2007,introduced,Leica M,,,Photographic lens,,research
+panasonic-leica-d-vario-elmar-14-150-35-56,lens,Leica,Panasonic,Leica D Vario-Elmar 14–150 mm ƒ/3.5–5.6 ASPH. MEGA O.I.S.,2007,introduced,Four Thirds,,,Photographic lens,,research
+panasonic-leica-d-vario-elmar-14-50-38-56,lens,Leica,Panasonic,Leica D Vario-Elmar 14–50 mm ƒ/3.8–5.6 MEGA O.I.S.,2007,introduced,Four Thirds,,,Photographic lens,,research
 leica-elmar-m-24-38-asph,lens,Leica,Leica,Elmar-M 24 mm ƒ/3.8 ASPH.,2008,introduced,Leica M,,,Photographic lens,,research
 leica-noctilux-m-50-095-asph,lens,Leica,Leica,Noctilux-M 50 mm ƒ/0.95 ASPH.,2008,introduced,Leica M,,,Photographic lens,,research
 leica-summilux-m-21-14-asph,lens,Leica,Leica,Summilux-M 21 mm ƒ/1.4 ASPH.,2008,introduced,Leica M,,,Photographic lens,,research
 leica-summilux-m-24-14-asph,lens,Leica,Leica,Summilux-M 24 mm ƒ/1.4 ASPH.,2008,introduced,Leica M,,,Photographic lens,,research
+leica-apo-elmar-s-180-35,lens,Leica,Leica,APO-Elmar-S 180 mm ƒ/3.5,2009,introduced,Leica S,,,Photographic lens,APO-Tele-Elmar-S (2009),research
+leica-summarit-s-70-25,lens,Leica,Leica,Summarit-S 70 mm ƒ/2.5 ASPH.,2009,introduced,Leica S,,,Photographic lens,,research
 leica-super-elmar-m-18-38,lens,Leica,Leica,Super-Elmar-M 18 mm ƒ/3.8 ASPH.,2009,introduced,Leica M,,,Photographic lens,,research
+leica-apo-macro-summarit-s-120-25,lens,Leica,Leica,APO-Macro-Summarit-S 120 mm ƒ/2.5,2010,available,Leica S,,,Photographic lens,,research
+leica-summarit-s-35-25,lens,Leica,Leica,Summarit-S 35 mm ƒ/2.5 ASPH.,2010,available,Leica S,,,Photographic lens,,research
 leica-summilux-m-35-14-11663,lens,Leica,Leica,Summilux-M 35 mm ƒ/1.4 ASPH. (11663),2010,introduced,Leica M,,,Photographic lens,,research
+leica-elmarit-s-30-28,lens,Leica,Leica,Elmarit-S 30 mm ƒ/2.8 ASPH.,2011,introduced,Leica S,,,Photographic lens,,research
 leica-super-elmar-m-21-34,lens,Leica,Leica,Super-Elmar-M 21 mm ƒ/3.4 ASPH.,2011,introduced,Leica M,,,Photographic lens,,research
+leica-apo-elmar-s-180-35-cs,lens,Leica,Leica,APO-Elmar-S 180 mm ƒ/3.5 CS,2012,announced,Leica S,,,Photographic lens,,research
+leica-apo-macro-summarit-s-120-25-cs,lens,Leica,Leica,APO-Macro-Summarit-S 120 mm ƒ/2.5 CS,2012,announced,Leica S,,,Photographic lens,,research
 leica-apo-summicron-m-50-2,lens,Leica,Leica,APO-Summicron-M 50 mm ƒ/2 ASPH.,2012,introduced,Leica M,,,Photographic lens,,research
+leica-elmarit-s-30-28-cs,lens,Leica,Leica,Elmarit-S 30 mm ƒ/2.8 ASPH. CS,2012,announced,Leica S,,,Photographic lens,,research
+leica-summarit-s-35-25-cs,lens,Leica,Leica,Summarit-S 35 mm ƒ/2.5 ASPH. CS,2012,announced,Leica S,,,Photographic lens,,research
+leica-summarit-s-70-25-cs,lens,Leica,Leica,Summarit-S 70 mm ƒ/2.5 ASPH. CS,2012,announced,Leica S,,,Photographic lens,,research
+leica-super-elmar-s-24-35,lens,Leica,Leica,Super-Elmar-S 24 mm ƒ/3.5 ASPH.,2012,announced,Leica S,,,Photographic lens,,research
+leica-ts-apo-elmar-s-120-56,lens,Leica,Leica,TS-APO-Elmar-S 120 mm ƒ/5.6 ASPH.,2012,announced,Leica S,,,Photographic lens,,research
+leica-vario-elmar-s-30-90-35-56,lens,Leica,Leica,Vario-Elmar-S 30–90 mm ƒ/3.5–5.6 ASPH.,2012,announced,Leica S,,,Photographic lens,,research
+leica-elmarit-s-45-28,lens,Leica,Leica,Elmarit-S 45 mm ƒ/2.8 ASPH.,2013,introduced,Leica S,,,Photographic lens,,research
+leica-elmarit-s-45-28-cs,lens,Leica,Leica,Elmarit-S 45 mm ƒ/2.8 ASPH. CS,2013,introduced,Leica S,,,Photographic lens,,research
+leica-apo-vario-elmar-tl-55-135-35-45,lens,Leica,Leica,APO-Vario-Elmar-TL 55–135 mm ƒ/3.5–4.5 ASPH.,2014,announced,Leica L,,,Photographic lens,APS-C · T → TL,research
 leica-summarit-m-35-24,lens,Leica,Leica,Summarit-M 35 mm ƒ/2.4 ASPH.,2014,introduced,Leica M,,,Photographic lens,,research
 leica-summarit-m-50-24,lens,Leica,Leica,Summarit-M 50 mm ƒ/2.4,2014,introduced,Leica M,,,Photographic lens,,research
 leica-summarit-m-75-24,lens,Leica,Leica,Summarit-M 75 mm ƒ/2.4,2014,introduced,Leica M,,,Photographic lens,,research
 leica-summarit-m-90-24,lens,Leica,Leica,Summarit-M 90 mm ƒ/2.4,2014,introduced,Leica M,,,Photographic lens,,research
+leica-summicron-s-100-2,lens,Leica,Leica,Summicron-S 100 mm ƒ/2 ASPH.,2014,introduced,Leica S,,,Photographic lens,,research
+leica-summicron-tl-23-2,lens,Leica,Leica,Summicron-TL 23 mm ƒ/2 ASPH.,2014,introduced,Leica L,,,Photographic lens,APS-C · T → TL,research
+leica-super-vario-elmar-tl-11-23-35-45,lens,Leica,Leica,Super-Vario-Elmar-TL 11–23 mm ƒ/3.5–4.5 ASPH.,2014,announced,Leica L,,,Photographic lens,APS-C · T → TL,research
+leica-vario-elmar-tl-18-56-35-56,lens,Leica,Leica,Vario-Elmar-TL 18–56 mm ƒ/3.5–5.6 ASPH.,2014,introduced,Leica L,,,Photographic lens,APS-C · T → TL,research
 leica-summilux-m-28-14-asph,lens,Leica,Leica,Summilux-M 28 mm ƒ/1.4 ASPH.,2015,introduced,Leica M,,,Photographic lens,,research
+leica-vario-elmarit-sl-24-90-28-4,lens,Leica,Leica,Vario-Elmarit-SL 24–90 mm ƒ/2.8–4 ASPH.,2015,introduced,Leica L,,,Photographic lens,,research
+leica-apo-macro-elmarit-tl-60-28,lens,Leica,Leica,APO-Macro-Elmarit-TL 60 mm ƒ/2.8 ASPH.,2016,available,Leica L,,,Photographic lens,APS-C,research
+leica-apo-vario-elmarit-sl-90-280-28-4,lens,Leica,Leica,APO-Vario-Elmarit-SL 90–280 mm ƒ/2.8–4,2016,introduced,Leica L,,,Photographic lens,,research
 leica-summaron-m-28-56,lens,Leica,Leica,Summaron-M 28 mm ƒ/5.6,2016,introduced,Leica M,,,Photographic lens,,research
+leica-summilux-sl-50-14-i,lens,Leica,Leica,Summilux-SL 50 mm ƒ/1.4 ASPH. (11180),2016,available,Leica L,,,Photographic lens,E82,research
+leica-summilux-tl-35-14,lens,Leica,Leica,Summilux-TL 35 mm ƒ/1.4 ASPH.,2016,available,Leica L,,,Photographic lens,APS-C,research
+leica-elmarit-tl-18-28,lens,Leica,Leica,Elmarit-TL 18 mm ƒ/2.8 ASPH.,2017,introduced,Leica L,,,Photographic lens,APS-C,research
 leica-noctilux-m-75-125,lens,Leica,Leica,Noctilux-M 75 mm ƒ/1.25 ASPH.,2017,introduced,Leica M,,,Photographic lens,,research
 leica-thambar-m-90-22,lens,Leica,Leica,Thambar-M 90 mm ƒ/2.2,2017,introduced,Leica M,,,Photographic lens,,research
+leica-apo-summicron-sl-75-2,lens,Leica,Leica,APO-Summicron-SL 75 mm ƒ/2 ASPH.,2018,introduced,Leica L,,,Photographic lens,,research
+leica-apo-summicron-sl-90-2,lens,Leica,Leica,APO-Summicron-SL 90 mm ƒ/2 ASPH.,2018,introduced,Leica L,,,Photographic lens,,research
+leica-super-vario-elmar-sl-16-35-35-45,lens,Leica,Leica,Super-Vario-Elmar-SL 16–35 mm ƒ/3.5–4.5 ASPH.,2018,introduced,Leica L,,,Photographic lens,,research
+leica-apo-summicron-sl-35-2,lens,Leica,Leica,APO-Summicron-SL 35 mm ƒ/2 ASPH.,2019,introduced,Leica L,,,Photographic lens,,research
+leica-apo-summicron-sl-50-2,lens,Leica,Leica,APO-Summicron-SL 50 mm ƒ/2 ASPH.,2019,announced,Leica L,,,Photographic lens,,research
+leica-apo-summicron-m-35-2-asph,lens,Leica,Leica,APO-Summicron-M 35 mm ƒ/2 ASPH.,2021,introduced,Leica M,,,Photographic lens,11699,available
+leica-apo-summicron-sl-28-2,lens,Leica,Leica,APO-Summicron-SL 28 mm ƒ/2 ASPH.,2021,introduced,Leica L,,,Photographic lens,,research
+leica-vario-elmarit-sl-24-70-28,lens,Leica,Leica,Vario-Elmarit-SL 24–70 mm ƒ/2.8 ASPH.,2021,introduced,Leica L,,,Photographic lens,,research
 leica-summilux-m-35-14-classic,lens,Leica,Leica,Summilux-M 35 mm ƒ/1.4 Classic,2022,introduced,Leica M,,,Photographic lens,,research
+leica-summicron-sl-35-2,lens,Leica,Leica,Summicron-SL 35 mm ƒ/2 ASPH.,2023,introduced,Leica L,,,Photographic lens,,research
+leica-summicron-sl-50-2,lens,Leica,Leica,Summicron-SL 50 mm ƒ/2 ASPH.,2023,introduced,Leica L,,,Photographic lens,,research
 leica-summilux-m-50-14-asph-2023,lens,Leica,Leica,Summilux-M 50 mm ƒ/1.4 ASPH. (2023),2023,introduced,Leica M,,,Photographic lens,,research
+leica-super-apo-summicron-sl-21-2,lens,Leica,Leica,Super-APO-Summicron-SL 21 mm ƒ/2 ASPH.,2023,introduced,Leica L,,,Photographic lens,,research
+leica-super-vario-elmarit-sl-14-24-28,lens,Leica,Leica,Super-Vario-Elmarit-SL 14–24 mm ƒ/2.8 ASPH.,2023,introduced,Leica L,,,Photographic lens,,research
+leica-vario-elmar-sl-100-400-5-63,lens,Leica,Leica,Vario-Elmar-SL 100–400 mm ƒ/5–6.3,2023,introduced,Leica L,,,Photographic lens,,research
+leica-vario-elmarit-sl-70-200-28,lens,Leica,Leica,Vario-Elmarit-SL 70–200 mm ƒ/2.8 ASPH.,2024,introduced,Leica L,,,Photographic lens,,research
+leica-vario-elmarit-sl-28-70-28,lens,Leica,Leica,Vario-Elmarit-SL 28–70 mm ƒ/2.8 ASPH.,2025,introduced,Leica L,,,Photographic lens,,research
+leica-apo-macro-elmarit-sl-100-28,lens,Leica,Leica,APO-Macro-Elmarit-SL 100 mm ƒ/2.8,2026,announced,Leica L,,,Photographic lens,,research
 leica-noctilux-m-35-12-asph,lens,Leica,Leica,Noctilux-M 35 mm ƒ/1.2 ASPH.,2026,introduced,Leica M,,,Photographic lens,,research
+leica-summilux-sl-50-14-ii,lens,Leica,Leica,Summilux-SL 50 mm ƒ/1.4 ASPH. (11195),2026,announced,Leica L,,,Photographic lens,E67,research
 nikon-35ti,camera,Nikon,Nikon,Nikon 35Ti,1993,introduced,Fixed,film,135,35 mm autofocus compact,,available
 pentax-645,camera,Pentax,Pentax,Pentax 645,1984,introduced,Pentax 645,film,120,Medium format SLR,,available
 rollei-heidoscop,camera,Rollei,Rollei,Heidoscop (45 × 107 mm),1921,introduced,Fixed,plate,45 × 107 mm,Stereo reflex,,research

@@ -1,6 +1,6 @@
 # Data guide · 数据说明
 
-Schema 4 · Edition v0.4.0. Files use UTF-8. CSV includes headers, JSON uses null for an unknown scalar and SQLite uses NULL. Stable IDs survive changes of display name, dates and revision.
+Schema 5 · Edition v0.5.0. Files use UTF-8. CSV includes headers, JSON uses null for an unknown scalar and SQLite uses NULL. Stable IDs survive changes of display name, dates and revision.
 
 ## Queries
 
@@ -14,6 +14,9 @@ WHERE i.mount = 'Leica M' AND a.role = 'exchange' ORDER BY i.year;
 -- Examples pictured on bodies
 SELECT c.model, l.brand, l.model
 FROM pairings p JOIN cameras c ON c.id = p.camera_id JOIN lenses l ON l.id = p.lens_id;
+-- Group structure in order from front to back
+SELECT lens_id, group_no, count(*) AS element_count
+FROM elements GROUP BY lens_id, group_no ORDER BY lens_id, group_no;
 -- Alternate assemblies available in the interactive viewer
 SELECT camera_id, lens_id, depth_mm, triangles FROM fittings ORDER BY camera_id, depth_mm;
 -- Find separately inspectable assemblies and their part counts
@@ -31,6 +34,7 @@ ORDER BY year IS NULL, year, model;
 | assets | One row per object file, render or optional map. 路径相对库根目录，每个文件均附校验值。 |
 | pairings | A combination depicted in the collection. 仅记录展示组合，无法据此判断所有镜头的机械兼容性。 |
 | fittings | Mesh-checked lens alternatives, installation pose and assembled size. 通过表面检查的换镜组合、安装姿态与整机尺寸。 |
+| elements | Optical elements ordered from subject to image, including group membership. 从物方到像方的逐片结构与分组。 |
 | components | Group names, node counts and alternate poses. 部件前缀、节点数量、展示位置和旋转角度。 |
 | citations, sources | Citations covers the register. Sources covers available models. 全部出处与已有模型出处。 |
 
@@ -46,6 +50,7 @@ The lens `brand` gives the catalogued maker or brand. `system` groups related eq
 |---|---|---|
 | introduced | Introduction | 推出 |
 | announced | Announcement | 发表 |
+| available | On sale | 上市记录 |
 | production | Production from | 投产 |
 | documented | Documented | 实物记录 |
 | unknown | Year pending | 年份待核 |
@@ -78,6 +83,16 @@ Use [fittings.csv](fittings.csv) or the SQLite `fittings` table to find alternat
 先隐藏机身文件中以 `Lens__` 开头的对象。将独立镜头作为整体，沿原点绕 X 轴旋转 `rotate_x_deg` 度，再按法兰中心坐标平移。Blender 用 `[x, y, z]`，GLB 用 `[x, z, -y]`，毫米除以 1000 换算成米。分解展示时，额外加上各部件位移。三组尺寸依次记录整机、装配朝向的镜头和分解图，顺序均为宽、深、高。
 
 Checks cover the displayed geometry in the assembled and exploded positions. They cannot establish physical clearance during motion, focus calibration or real-world compatibility. 检查只针对展示姿态的网格表面，无法据此推断装卸路径、对焦校准或实物兼容性。
+
+## Lens elements
+
+For a lens with `assembly.kind = optics`, [elements.csv](elements.csv) and the SQLite `elements` table describe the same groups as `assembly.groups`. Numbering starts at 1 at the subject side. Join `(lens_id, component)` to `components(item_id, component)`. The first object in group 3 has `group_no = 3`, `in_group = 1`. A group can contain a single element. The diaphragm has the prefix `Stop__` and is excluded from the element count.
+
+镜片按物方到像方从 1 起编号。用 `lens_id` 与 `component` 关联分件表。`group_no` 表示第几组，`in_group` 为组内序号，`group_size` 为这一组的片数。光圈使用 `Stop__` 前缀。USDZ 按材质合并网格，逐片使用请选 Blender 或 GLB。
+
+The original optical layout uses the saved node transforms with barrel and hood hidden. To display groups apart, move each one along the lens axis by `display_offset_mm` (JSON `section_gaps_mm`) and use `diaphragm_gap_mm` for the stop. The viewer then turns this assembly sideways about Blender Y by −90° and lifts a selected piece along +Z by `lift_mm`. These distances are layout aids. Reported `section_mm`, `train_mm` and `groups_mm` are extents in the original Blender axes. The complete exploded pose uses only the component table.
+
+隐藏镜筒与遮光罩后可按文件原位置查看。分组视图沿光轴增加组间距，再整体横放。移出的部分沿图面向上平移。分组间距、移出量和粘合面微小留缝仅供展示。原件的光学处方、玻璃牌号与镀膜参数均不能从本库推导。
 
 ## Film door
 

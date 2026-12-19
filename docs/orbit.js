@@ -53,6 +53,8 @@ function glb(raw,imageStart=0) {
     const p=m.pbrMetallicRoughness||{}
     function map(t){return t?imageStart+doc.textures[t.index].source:-1}
     return {
+      glass:m.name==='Satin edge'?2:m.name==='Cement seam'?3:
+        ['AR mint','AR lilac','Lantern','Crown cool','Dense flint'].includes(m.name)?1:0,
       transparent:m.alphaMode==='BLEND',rgba:p.baseColorFactor||[1,1,1,1],metal:p.metallicFactor??1,
       rough:p.roughnessFactor??1,amount:m.normalTexture?.scale??1,
       images:[map(p.baseColorTexture),map(p.metallicRoughnessTexture),map(m.normalTexture)]
@@ -86,7 +88,7 @@ function unpack(raw,parts,mode,swap=null) {
       if(groups.size) {
         const key=node.name?.split('__')[0], part=groups.get(key)
         if(!part)throw Error('part')
-        if(single && key!==mode)continue
+        if(part.hidden||single && key!==mode)continue
         if(spread)poseNode(node,part)
       }
       for(const part of doc.meshes[node.mesh].primitives) {
@@ -140,11 +142,19 @@ function unpack(raw,parts,mode,swap=null) {
   const opaque=solids.filter(list=>list.length).map(batch)
   const count=j
   const blended=glass.map(p=>batch([p]))
+  const span=[0,2,1].map(i=>Math.round(1e6*(max[i]-min[i]))/1000)
+  // Hold the view steady while one element is parked above its own group.
+  // Never use these display bounds to report dimensions or rescale files.
+  const lift=parts?.find(p=>p.rail)?.rail
+  if(lift){
+    min[1]=-.0005*lift[0]
+    max[1]=.0005*lift[0]+.001*lift[1]
+  }
   const center=scale(add(min,max),.5), extent=Math.max(...max.map((n,i)=>n-min[i]))/2
   if(!(extent>0 && extent<1))throw Error('bounds')
   for(let i=0;i<verts.length;i+=8)for(let k=0;k<3;k++)verts[i+k]=(verts[i+k]-center[k])/extent
   return {verts,indices,images,opaque,blended,count,floor:(min[1]-center[1])/extent,
-          span:[0,2,1].map(i=>Math.round(1e6*(max[i]-min[i]))/1000),
+          span,rail:lift?(max[1]-min[1])/(2*extent):0,
           size:max.map((x,i)=>(x-min[i])/extent)}
 }
 
@@ -257,6 +267,8 @@ uniform vec3 enabled;
 uniform sampler2D colour;
 uniform sampler2D metalMap;
 uniform sampler2D grain;
+uniform sampler2D colourBehind;
+uniform float glassFinish;
 const float pi=3.14159265;
 vec3 mappedNormal(vec3 n){
   vec3 p1=dFdx(P),p2=dFdy(P);
@@ -333,6 +345,43 @@ void main(){
   vec3 total=indirect*ambient*(.75+.25*shadow)+direct*(.63+.37*occ);
   total*=mix(.82,1.06,smoothstep(.015,.48,max(total.r,max(total.g,total.b))));
   float alpha=c.a;
+  if(glassFinish>.5){
+    // A single-layer screen-space approximation. The lens elements share an
+    // illustrative index. No measured glass or image formation is implied.
+    float slope=1.-nv;
+    float coat=.028+.88*pow(slope,4.75);
+    vec3 hue=mix(vec3(1.),normalize(c.rgb)*1.65,.38);
+    // Narrow strip lights pick up the edge and optical-axis curvature.
+    float stripe=panel(r,vec3(.24,.118,-1.),vec2(.831,.032),rough*.72);
+    stripe+=.61*panel(r,vec3(-.4,.716,-1.),vec2(.62,.045),rough*.46);
+    float softbox=panel(r,vec3(.86,.38,.53),vec2(.163,.876),rough*.66);
+    float seam=panel(r,vec3(-.7,-.325,-1.),vec2(.84,.047),rough);
+    vec3 refl=studio(r,rough*.42)*hue;
+    refl+=vec3(.854,.941,1.)*stripe*4.1+vec3(1.,.932,.886)*softbox*2.1;
+    refl+=vec3(.641,.846,1.)*seam*1.74;
+    float thickness=clamp(1./(nv+.17),.8,3.1);
+    float smoothFace=float(glassFinish<1.5);
+    vec3 transmitted=refract(-v,n,1./1.515);
+    vec2 uv0=gl_FragCoord.xy/vec2(textureSize(colourBehind,0));
+    vec2 bend=((transmitted+v)*basis).xy/vec2(aspect,1.);
+    vec2 behind=clamp(uv0+bend*min(.19,.145*focal/length(eye-P)),.002,.998);
+    vec3 background=texture(colourBehind,behind).rgb;
+    vec3 transmittance=exp(-vec3(.161,.052,.07)*thickness);
+    vec3 lightThrough=pow(background,vec3(2.2))*transmittance;
+    float edge=1.-smoothFace;
+    float contrast=.54+.46*occ;
+    vec3 scatter=vec3(.046,.082,.085)*(.66+.34*n.y);
+    float highlight=clamp(max(refl.r,max(refl.g,refl.b))*.43,0.,1.);
+    vec3 tint=mix(lightThrough,scatter,.08+edge*.61);
+    vec3 gloss=contrast*(refl*(coat+.094+.056*edge)+.124*direct);
+    // Retain the original tone of the environment on clear faces.
+    vec3 glass=mix(pow(tint,vec3(1./2.2)),film(gloss+.11*tint),clamp(coat+.78*highlight+.073,0.,1.));
+    if(glassFinish>2.5)glass=mix(glass,vec3(.069,.102,.102),.38);
+    float a=mix(.196,.183,edge)+.58*coat+.767*highlight;
+    if(!gl_FrontFacing)a*=.46;
+    pixel=vec4(glass,clamp(a,.079,.921));
+    return;
+  }
   if(c.a<.999) {
     float glow=clamp(max(max(total.r,total.g),total.b),0.,1.);
     alpha=clamp(c.a*(1.+glow*2.2)+.06*pow(1.-nv,3.),0.,.73);
@@ -381,9 +430,34 @@ async function decode(image){
   const img=new Image(),url=URL.createObjectURL(image)
   try {img.src=url;await img.decode();return img} finally {URL.revokeObjectURL(url)}
 }
+// The loose lens stands on its rear face. Turn only the displayed train
+// onto its side. Number the elements from the scene toward the focal plane.
+function opticalPose(assembly,state) {
+  const {parts,groups,lift_mm,section_gaps_mm,diaphragm_gap_mm}=assembly
+  const element=groups.flat(), ladder=state==='train'||state.startsWith('train:')
+  const id=ladder?state.slice(6):state
+  const group=groups.find((_,i)=>id==='G'+(i+1))
+  if(ladder&&id&&!group&&!element.includes(id))throw Error('element')
+  if(!ladder&&!group&&state!=='section')return null
+  const picked=new Set(group||[id])
+  return parts.map(({key})=>{
+    const index=groups.findIndex(row=>row.includes(key))
+    if(!ladder&&group)return {key,hidden:!picked.has(key),offset_mm:[0,0,0]}
+    if(index<0&&key!=='Stop')return {key,hidden:true}
+    const gap=ladder?(index<0?diaphragm_gap_mm:section_gaps_mm[index]):0
+    const up=ladder&&picked.has(key)?lift_mm:0
+    return {key,rotation_deg:[0,-90,0],offset_mm:[-gap,0,up],
+            rail:ladder&&id?[assembly.train_mm[0],lift_mm]:null}
+  })
+}
+function trainView(s){return s==='train'||s.startsWith('train:')}
 function displayMesh(raw,assembly,state,optic=null){
   const parts=assembly?.parts
   if(optic&&!parts?.some(p=>p.key==='Lens'))throw Error('fixed')
+  if(assembly?.kind==='optics'){
+    const placed=opticalPose(assembly,state)
+    if(placed)return unpack(raw,placed,'spread')
+  }
   if(state!=='film')return unpack(raw,parts,state,optic)
   // The rear moves on its own hinge. The lens stays on the body.
   const door=assembly?.film_door
@@ -449,6 +523,16 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit') {
       return t
     }
     const texs=images.map(texture)
+    // A single reusable colour buffer for opaque surfaces behind the glass.
+    const behind=keep('Texture',gl.createTexture())
+    let capturedWidth=1,capturedHeight=1,capture=true
+    const copyFormat=gl.getContextAttributes()?.alpha?gl.RGBA:gl.RGB
+    gl.activeTexture(gl.TEXTURE5)
+    gl.bindTexture(gl.TEXTURE_2D,behind)
+    gl.texImage2D(gl.TEXTURE_2D,0,copyFormat,1,1,0,copyFormat,gl.UNSIGNED_BYTE,null)
+    for(const k of [gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER])gl.texParameteri(gl.TEXTURE_2D,k,gl.LINEAR)
+    for(const k of [gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T])gl.texParameteri(gl.TEXTURE_2D,k,gl.CLAMP_TO_EDGE)
+    objects.use();objects.int('colourBehind',5)
     const light=norm([-.875,1.65,.795]), side=norm(cross([0,1,0],light)),keySpace=[side,cross(light,side),light]
     const shadow=keep('Texture',gl.createTexture()),fb=keep('Framebuffer',gl.createFramebuffer())
     gl.activeTexture(gl.TEXTURE3)
@@ -499,7 +583,12 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit') {
     for(const [k,name] of ['colour','metalMap','grain'].entries())objects.int(name,k)
     let yaw,pitch,zoom,dx,dy,dist,aspect,margin=5.6
     function origin() {
+      if(trainView(mode)||mode==='section')return [-.285,.208]
+      if(lens&&mode==='spread')return [Math.PI+.335,.295]
+      if(lens&&(/^G|^E\d/.test(mode)))return [Math.PI-.527,.36]
       if(lens)return [Math.PI-.51,.627]
+      if(mode==='Battery'||mode==='Card')return [-.493,-.284]
+      if(mode==='spread'&&parts.some(p=>p.key==='Card'))return [-.47,-.351]
       if(mode==='film')return [Math.PI-.036,.175]
       if(mode==='Door')return [-.09,.187]
       if(mode==='ground')return [Math.PI,1.565]
@@ -513,7 +602,8 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit') {
     function fit(height){
       const [rt,up,bk]=basis(...start)
       // Leave the top and bottom controls outside the subject on first open.
-      const vertical=Math.min(.86,Math.max(.56,1-126/height))
+      const vertical=trainView(mode)?Math.min(.83,Math.max(.36,1-186/height)):
+                         Math.min(.86,Math.max(.56,1-126/height))
       let need=1
       const v=g.verts
       for(let i=0;i<v.length;i+=8){
@@ -522,6 +612,13 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit') {
         const h=up[0]*x+up[1]*y+up[2]*z
         const depth=bk[0]*x+bk[1]*y+bk[2]*z
         need=Math.max(need,depth+Math.max(Math.abs(w)/(aspect*.875),Math.abs(h)/vertical)*margin)
+      }
+      if(g.rail){
+        // Cover the extreme raised positions, even when a narrower member is selected.
+        for(const x of [-1,1])for(const y of [-g.rail,g.rail])for(const z of [-g.size[2]/2,g.size[2]/2]){
+          const v=[x,y,z]
+          need=Math.max(need,dot(bk,v)+Math.max(Math.abs(dot(rt,v))/(aspect*.875),Math.abs(dot(up,v))/vertical)*margin)
+        }
       }
       dist=need
     }
@@ -537,7 +634,7 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit') {
       const axes=basis(yaw,pitch)
       const uniforms=p=>{
         p.use();p.mat('basis',axes);p.three('eye',scale(axes[2],dist))
-        p.one('aspect',aspect);p.one('focal',zoom*margin);p.two('slide',[dx,dy])
+        p.one('aspect',aspect);p.one('focal',zoom*margin);p.two('slide',[dx,dy+(trainView(mode)?Math.min(.17,48/r.height):0)])
       }
       gl.viewport(0,0,w,h)
       gl.clear(gl.DEPTH_BUFFER_BIT|gl.COLOR_BUFFER_BIT)
@@ -550,6 +647,7 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit') {
       function paint(b) {
         const m=b.material
         objects.four('base',m.rgba)
+        objects.one('glassFinish',capture?m.glass:0)
         objects.three('parameters',[m.metal,m.rough,m.amount])
         objects.three('enabled',m.images.map(n=>n>=0?1:0))
         for(let i=0;i<3;i++){
@@ -559,6 +657,20 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit') {
         gl.drawElements(gl.TRIANGLES,b.count,gl.UNSIGNED_INT,b.offset)
       }
       for(const cluster of g.opaque)paint(cluster)
+      if(capture&&g.blended.some(b=>b.material.glass)){
+        gl.activeTexture(gl.TEXTURE5)
+        gl.bindTexture(gl.TEXTURE_2D,behind)
+        const resized=capturedWidth!==w||capturedHeight!==h
+        if(resized){
+          gl.texImage2D(gl.TEXTURE_2D,0,copyFormat,w,h,0,copyFormat,gl.UNSIGNED_BYTE,null)
+          capturedWidth=w;capturedHeight=h
+        }
+        gl.copyTexSubImage2D(gl.TEXTURE_2D,0,0,0,0,0,w,h)
+        // The onscreen buffer can be RGB-only. If the browser refuses a
+        // copy, retain the portable material and keep the controls working.
+        if(resized&&gl.getError()!==gl.NO_ERROR)capture=false
+        canvas.dataset.transmission=capture?'screen':'material'
+      }
       gl.enable(gl.BLEND)
       gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA)
       gl.depthMask(false)
@@ -578,16 +690,18 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit') {
       dx=Math.min(lim,Math.max(-lim,x));dy=Math.min(lim,Math.max(-lim,y))
     }
     defaults();draw()
-    if(gl.getError()!==gl.NO_ERROR)throw Error('webgl')
+    const initError=gl.getError()
+    if(initError!==gl.NO_ERROR){console.error('Orbit startup GL error',initError);throw Error('webgl')}
     return {destroy,redraw,
       get part(){return mode},
       select(key){
         if(!parts||key===mode||dead)return
         try{
+          const preserving=trainView(mode)&&trainView(key)
           g=geometry(key,swap)
           mode=key;start=origin()
           upload();illuminate()
-          dist=0;defaults()
+          dist=0;if(!preserving)defaults()
           cancelAnimationFrame(frame);draw()
           if(gl.getError()!==gl.NO_ERROR)throw Error('webgl')
         }catch(_){fail()}
