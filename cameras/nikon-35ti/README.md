@@ -1,38 +1,32 @@
-[All models · 全部机型](../../README.md)　/　1993　/　35 mm autofocus compact
-
 # Nikon 35Ti
 
-银色钛金属外观与 Nikkor 35 mm ƒ/2.8<br>
+Introduction / 推出 1993  ·  Fixed  ·  [3D ↗](https://wangxandy.github.io/Camera-Database/#nikon-35ti)
+
+![Nikon 35Ti](front.jpg)
+
 Titanium finish and a four-hand instrument cluster. The indicators are static.
 
-![Nikon 35Ti, studio render](front.jpg)
+银色钛金属外观与 Nikkor 35 mm ƒ/2.8
 
-[nikon-35ti.blend](nikon-35ti.blend) (6.39 MiB) · [nikon-35ti.glb](nikon-35ti.glb) (8.93 MiB) · [nikon-35ti.usdz](nikon-35ti.usdz) (11.33 MiB)
+[BLEND](nikon-35ti.blend) · [GLB](nikon-35ti.glb) · [USDZ](nikon-35ti.usdz)
 
-| Rear · 背面 | Top · 机顶 |
-| --- | --- |
-| ![Rear](back.jpg) | ![Top](crown.jpg) |
+## Dimensions · 尺寸
 
-| Four-hand display · 四针表盘 | Mode switch · 模式环 |
-| --- | --- |
-| ![Four-hand display](register.jpg) | ![Mode switch](advance.jpg) |
+Blender XYZ  121.216 × 49.249 × 66.122 mm  ·  457 objects  ·  125,483 triangles
 
-## Object record · 模型数据
+Bounds include the fitted lens and projecting controls. The body faces −Y in Blender and +Z in GLB.
 
-| Field | Value |
-| --- | --- |
-| Stable ID | `nikon-35ti` |
-| Film | 135 |
-| Mounted lens | Nikkor 35 mm ƒ/2.8 |
-| Nominal body width · 机身参考宽度 | 118 mm |
-| Model width × depth × height · 含镜头及突出部件 | 121.22 × 49.25 × 66.12 mm |
-| Editable parts · 可编辑部件 | 457 |
-| Triangles · 三角面 | 125,483 |
-| Asset revision | 0.1.0 |
+外包尺寸包含镜头与凸出部件。Blender 中机身朝 −Y，GLB 中朝 +Z。
 
-[USDZ occlusion](contact.png) · [Ground shadow](floor.png) · [Axes, scale and texture setup](../../README.md#use-a-model--取用模型)
+## Studio renders · 渲染图
 
-## References · 参考资料
+- [Front · 正面](front.jpg)
+- [Rear · 背面](back.jpg)
+- [Top · 机顶](crown.jpg)
+- [Four-hand display · 四针表盘](register.jpg)
+- [Mode switch · 模式环](advance.jpg)
+
+## Reference links · 参考页面
 
 - [History · imaging.nikon.com](https://imaging.nikon.com/imaging/information/products_history/1990/)
 - [Dimensions or variant · www.mir.com.my](https://www.mir.com.my/rb/photography/companies/nikon/htmls/models/compact-images/Nikon35Ti28Ti/Html/spec28Ti35TiQD.htm)
@@ -40,7 +34,10 @@ Titanium finish and a four-hand instrument cluster. The indicators are static.
 - [Reference views · commons.wikimedia.org](https://commons.wikimedia.org/wiki/File:Nikon_35Ti_top_view_20100506.jpg)
 - [Reference views · phillipreeve.net](https://phillipreeve.net/blog/analogue-adventures-part-43-nikon-35ti/)
 
-These pages informed the reconstruction. Their images are excluded. Dimensions of the digital model describe the geometry only.<br>
-上述页面用于核对外观，原图未随库分发。几何尺寸来自数字模型，不能用于实物制造。
+## Credit · 署名
 
-[Nikon 35Ti • Camera Database](https://github.com/WangxAndy/Camera-Database/tree/main/cameras/nikon-35ti) by WangxAndy · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [Credits](../../ATTRIBUTION.md)
+[Nikon 35Ti](https://github.com/WangxAndy/Camera-Database/tree/v0.2.0/cameras/nikon-35ti), WangxAndy, Camera Database, asset v0.1.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+
+Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
+
+依据照片和文献，以 AI 辅助 Blender 建模。尺寸、刻字和材质含有估算。

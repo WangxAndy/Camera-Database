@@ -1,38 +1,32 @@
-[All models · 全部机型](../../README.md)　/　1984　/　Medium format SLR
-
 # Pentax 645
 
-初代 645 与 SMC Pentax-A 645 75 mm ƒ/2.8<br>
+Introduction / 推出 1984  ·  Pentax 645  ·  [3D ↗](https://wangxandy.github.io/Camera-Database/#pentax-645)
+
+![Pentax 645](front.jpg)
+
 First-generation body with motor drive, a deep handgrip and a 120 film insert.
 
-![Pentax 645, studio render](front.jpg)
+初代 645 与 SMC Pentax-A 645 75 mm ƒ/2.8
 
-[pentax-645.blend](pentax-645.blend) (6.73 MiB) · [pentax-645.glb](pentax-645.glb) (11.57 MiB) · [pentax-645.usdz](pentax-645.usdz) (15.19 MiB)
+[BLEND](pentax-645.blend) · [GLB](pentax-645.glb) · [USDZ](pentax-645.usdz)
 
-| Rear · 背面 | Top · 机顶 |
-| --- | --- |
-| ![Rear](back.jpg) | ![Top](crown.jpg) |
+## Dimensions · 尺寸
 
-| Shutter release · 握柄快门 | Film insert lock · 片盒锁 |
-| --- | --- |
-| ![Shutter release](advance.jpg) | ![Film insert lock](holder.jpg) |
+Blender XYZ  153.054 × 158.365 × 110.721 mm  ·  417 objects  ·  202,446 triangles
 
-## Object record · 模型数据
+Bounds include the fitted lens and projecting controls. The body faces −Y in Blender and +Z in GLB.
 
-| Field | Value |
-| --- | --- |
-| Stable ID | `pentax-645` |
-| Film | 120 |
-| Mounted lens | SMC Pentax-A 645 75 mm ƒ/2.8 |
-| Nominal body width · 机身参考宽度 | 147 mm |
-| Model width × depth × height · 含镜头及突出部件 | 153.05 × 158.37 × 110.72 mm |
-| Editable parts · 可编辑部件 | 417 |
-| Triangles · 三角面 | 202,446 |
-| Asset revision | 0.1.0 |
+外包尺寸包含镜头与凸出部件。Blender 中机身朝 −Y，GLB 中朝 +Z。
 
-[USDZ occlusion](contact.png) · [Ground shadow](floor.png) · [Axes, scale and texture setup](../../README.md#use-a-model--取用模型)
+## Studio renders · 渲染图
 
-## References · 参考资料
+- [Front · 正面](front.jpg)
+- [Rear · 背面](back.jpg)
+- [Top · 机顶](crown.jpg)
+- [Shutter release · 握柄快门](advance.jpg)
+- [Film insert lock · 片盒锁](holder.jpg)
+
+## Reference links · 参考页面
 
 - [History · www.ricoh-imaging.co.jp](https://www.ricoh-imaging.co.jp/japan/pentax/pentaxhistory/archives/cameras/pentax_645.html)
 - [Dimensions or variant · emulsive.org](https://emulsive.org/reviews/camera-reviews/pentax-camera-reviews/my-journey-with-the-pentax-645)
@@ -40,7 +34,10 @@ First-generation body with motor drive, a deep handgrip and a 120 film insert.
 - [Reference views · commons.wikimedia.org](https://commons.wikimedia.org/wiki/File:Pentax_645_%2810250849023%29.jpg)
 - [Reference views · filmsupply.club](https://filmsupply.club/products/pentax-645-with-75mm-f-2-9)
 
-These pages informed the reconstruction. Their images are excluded. Dimensions of the digital model describe the geometry only.<br>
-上述页面用于核对外观，原图未随库分发。几何尺寸来自数字模型，不能用于实物制造。
+## Credit · 署名
 
-[Pentax 645 • Camera Database](https://github.com/WangxAndy/Camera-Database/tree/main/cameras/pentax-645) by WangxAndy · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [Credits](../../ATTRIBUTION.md)
+[Pentax 645](https://github.com/WangxAndy/Camera-Database/tree/v0.2.0/cameras/pentax-645), WangxAndy, Camera Database, asset v0.1.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+
+Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
+
+依据照片和文献，以 AI 辅助 Blender 建模。尺寸、刻字和材质含有估算。

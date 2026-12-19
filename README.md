@@ -1,46 +1,61 @@
 # Camera Database · 相机模型库
 
-Six film cameras from 1954 to 1998. Each camera has an editable Blender scene, portable GLB, spatial USDZ, two optional maps and five studio views. All six were reconstructed from photographs. Dimensions and markings are approximate.
+[**Explore in 3D · 打开三维展柜**](https://wangxandy.github.io/Camera-Database/)  /  [Download · 下载](https://github.com/WangxAndy/Camera-Database/releases/tag/v0.2.0)  /  [CC BY-SA 4.0](ATTRIBUTION.md)
 
-六台胶片相机，横跨 1954 至 1998 年。点击机身查看五个角度和细节，下载整个仓库后可离线打开 [index.html](index.html)。这些模型依据实物照片重建，尺寸和刻字有估算成分。
+<a href="https://wangxandy.github.io/Camera-Database/#leica-i-a"><img src="cameras/leica-i-a/front.jpg" width="32%" alt="Leica I (Model A)"></a><a href="https://wangxandy.github.io/Camera-Database/#rollei-rolleiflex-original"><img src="cameras/rollei-rolleiflex-original/front.jpg" width="32%" alt="Rolleiflex Original 4.5"></a><a href="https://wangxandy.github.io/Camera-Database/#hasselblad-1600f"><img src="cameras/hasselblad-1600f/front.jpg" width="32%" alt="Hasselblad 1600F"></a>
 
-| Studio view | Year | Camera and lens | Files |
-| --- | --- | --- | --- |
-| [<img alt="Leica M3" src="cameras/leica-m3/front.jpg" width="172">](cameras/leica-m3/) | 1954 | **[Leica M3](cameras/leica-m3/)**<br>Summicron 5 cm ƒ/2 | [BLEND](cameras/leica-m3/leica-m3.blend) · [GLB](cameras/leica-m3/leica-m3.glb) · [USDZ](cameras/leica-m3/leica-m3.usdz) |
-| [<img alt="Rollei 35" src="cameras/rollei-35/front.jpg" width="172">](cameras/rollei-35/) | 1966 | **[Rollei 35](cameras/rollei-35/)**<br>Tessar 40 mm ƒ/3.5 | [BLEND](cameras/rollei-35/rollei-35.blend) · [GLB](cameras/rollei-35/rollei-35.glb) · [USDZ](cameras/rollei-35/rollei-35.usdz) |
-| [<img alt="Leica M6" src="cameras/leica-m6/front.jpg" width="172">](cameras/leica-m6/) | 1984 | **[Leica M6](cameras/leica-m6/)**<br>Summicron-M 50 mm ƒ/2 | [BLEND](cameras/leica-m6/leica-m6.blend) · [GLB](cameras/leica-m6/leica-m6.glb) · [USDZ](cameras/leica-m6/leica-m6.usdz) |
-| [<img alt="Pentax 645" src="cameras/pentax-645/front.jpg" width="172">](cameras/pentax-645/) | 1984 | **[Pentax 645](cameras/pentax-645/)**<br>SMC Pentax-A 645 75 mm ƒ/2.8 | [BLEND](cameras/pentax-645/pentax-645.blend) · [GLB](cameras/pentax-645/pentax-645.glb) · [USDZ](cameras/pentax-645/pentax-645.usdz) |
-| [<img alt="Nikon 35Ti" src="cameras/nikon-35ti/front.jpg" width="172">](cameras/nikon-35ti/) | 1993 | **[Nikon 35Ti](cameras/nikon-35ti/)**<br>Nikkor 35 mm ƒ/2.8 | [BLEND](cameras/nikon-35ti/nikon-35ti.blend) · [GLB](cameras/nikon-35ti/nikon-35ti.glb) · [USDZ](cameras/nikon-35ti/nikon-35ti.usdz) |
-| [<img alt="Hasselblad XPan" src="cameras/hasselblad-xpan/front.jpg" width="172">](cameras/hasselblad-xpan/) | 1998 | **[Hasselblad XPan](cameras/hasselblad-xpan/)**<br>45 mm ƒ/4 | [BLEND](cameras/hasselblad-xpan/hasselblad-xpan.blend) · [GLB](cameras/hasselblad-xpan/hasselblad-xpan.glb) · [USDZ](cameras/hasselblad-xpan/hasselblad-xpan.usdz) |
+**9 cameras and 5 standalone lenses** in Blender, GLB and USDZ. Browse the studio renders or turn a model around in the browser. Each reconstruction is based on photographs, with approximate dimensions, engraving and glass.
 
-## Use a model · 取用模型
+**9 台相机与 5 支独立镜头**。可看多角度渲染图、在线旋转模型，或下载 Blender、GLB 与 USDZ。模型按实物照片和文献重建，尺寸、刻字和玻璃曲面含估算。
 
-- **BLEND** — Open the editable file in Blender 5.2.5 LTS or a compatible version. Textures are packed. Add your own light and render camera. The lens faces −Y, with Z up.
-- **GLB** — Import the self-contained glTF 2.0 file into a viewer or engine. The lens faces +Z, with Y up. The body and lens are at rest.
-- **USDZ** — Preview on a compatible Apple device or import into a spatial scene. Y is up. The geometry is batched by material. This file does not include an application or gesture controls.
-- **Scale** — All three use metres. The bounds in the catalogue include the lens and protrusions. The nominal body width is a separate reference dimension.
-- **Maps** — Apply `contact.png` as scalar occlusion only to the USDZ `body_` materials on UV channel 1 (second UV set). Skip it for GLB and Blender. `floor.png` stores shadow opacity in alpha. Centre it on a 400 × 400 mm receiver under the bounding box with the top of the image toward the camera back.
+## By system · 按系统浏览
 
-编辑部件请用 BLEND，通用交换请用 GLB，空间预览请用 USDZ。三者单位均为米。皮革和金属纹理由程序生成，影棚和灯光需自行设置。外形尺寸包含镜头、背带耳等突出部分。附带的机身遮蔽贴图只适配 USDZ 的第二套 UV，桌面阴影按 400 毫米见方使用。
+[Hasselblad](systems/hasselblad.md)  /  [Leica](systems/leica.md)  /  [Nikon](systems/nikon.md)  /  [Pentax](systems/pentax.md)  /  [Rollei](systems/rollei.md)
 
-## Query the collection · 检索
+The historical index includes **303 camera and 295 lens records**. Only rows marked **3D** have files. The index follows the camera system, then the maker of the lens, the mount and the year. Undated records appear last. Coverage is partial.
 
-[JSON manifest](catalog.json) · [CSV spreadsheet](catalog.csv) · [SQLite database](catalog.sqlite3) · [File hashes](SHA256SUMS)
+历史目录共有 **598 条**记录，涵盖 303 款机身与 295 款镜头。带 **3D** 的条目已有模型。系统与镜头品牌分别记录，例如哈苏 1600F 下可找到柯达 Ektar。年份无可靠依据时留空。目录仍在补充。
 
-```sh
-sqlite3 -header -column catalog.sqlite3 \
-  "SELECT introduced, model, path FROM cameras JOIN assets ON id = item_id WHERE role = 'spatial' ORDER BY introduced, model"
-shasum -a 256 -c SHA256SUMS
+## Models · 可下载模型
+
+| Year · 年份 | Type · 类别 | Model · 型号 | Mount · 卡口 | Files · 文件 |
+|---|---|---|---|---|
+| 1925 | Camera · 机身 | [Leica I (Model A)](cameras/leica-i-a/) | Fixed | [3D](https://wangxandy.github.io/Camera-Database/#leica-i-a) · [GLB](cameras/leica-i-a/leica-i-a.glb) · [USDZ](cameras/leica-i-a/leica-i-a.usdz) · [Blender](cameras/leica-i-a/leica-i-a.blend) |
+| 1929 | Camera · 机身 | [Rolleiflex Original 4.5](cameras/rollei-rolleiflex-original/) | Fixed | [3D](https://wangxandy.github.io/Camera-Database/#rollei-rolleiflex-original) · [GLB](cameras/rollei-rolleiflex-original/rollei-rolleiflex-original.glb) · [USDZ](cameras/rollei-rolleiflex-original/rollei-rolleiflex-original.usdz) · [Blender](cameras/rollei-rolleiflex-original/rollei-rolleiflex-original.blend) |
+| 1948 | Camera · 机身 | [Hasselblad 1600F](cameras/hasselblad-1600f/) | Hasselblad 1600F/1000F | [3D](https://wangxandy.github.io/Camera-Database/#hasselblad-1600f) · [GLB](cameras/hasselblad-1600f/hasselblad-1600f.glb) · [USDZ](cameras/hasselblad-1600f/hasselblad-1600f.usdz) · [Blender](cameras/hasselblad-1600f/hasselblad-1600f.blend) |
+| 1949 | Lens · 镜头 | [Kodak Ektar 80 mm ƒ/2.8](lenses/kodak-ektar-80-28-hasselblad/) | Hasselblad 1600F/1000F | [3D](https://wangxandy.github.io/Camera-Database/#kodak-ektar-80-28-hasselblad) · [GLB](lenses/kodak-ektar-80-28-hasselblad/kodak-ektar-80-28-hasselblad.glb) · [USDZ](lenses/kodak-ektar-80-28-hasselblad/kodak-ektar-80-28-hasselblad.usdz) · [Blender](lenses/kodak-ektar-80-28-hasselblad/kodak-ektar-80-28-hasselblad.blend) |
+| 1954 | Camera · 机身 | [Leica M3](cameras/leica-m3/) | Leica M | [3D](https://wangxandy.github.io/Camera-Database/#leica-m3) · [GLB](cameras/leica-m3/leica-m3.glb) · [USDZ](cameras/leica-m3/leica-m3.usdz) · [Blender](cameras/leica-m3/leica-m3.blend) |
+| 1954 | Lens · 镜头 | [Leica Summicron 5 cm ƒ/2 (Collapsible)](lenses/leica-summicron-5cm-2-collapsible-m/) | Leica M | [3D](https://wangxandy.github.io/Camera-Database/#leica-summicron-5cm-2-collapsible-m) · [GLB](lenses/leica-summicron-5cm-2-collapsible-m/leica-summicron-5cm-2-collapsible-m.glb) · [USDZ](lenses/leica-summicron-5cm-2-collapsible-m/leica-summicron-5cm-2-collapsible-m.usdz) · [Blender](lenses/leica-summicron-5cm-2-collapsible-m/leica-summicron-5cm-2-collapsible-m.blend) |
+| 1966 | Camera · 机身 | [Rollei 35](cameras/rollei-35/) | Fixed | [3D](https://wangxandy.github.io/Camera-Database/#rollei-35) · [GLB](cameras/rollei-35/rollei-35.glb) · [USDZ](cameras/rollei-35/rollei-35.usdz) · [Blender](cameras/rollei-35/rollei-35.blend) |
+| 1974 | Lens · 镜头 | [Rollei-HFT Planar 50 mm ƒ/1.8](lenses/rollei-hft-planar-50-18-qbm/) | Rollei QBM | [3D](https://wangxandy.github.io/Camera-Database/#rollei-hft-planar-50-18-qbm) · [GLB](lenses/rollei-hft-planar-50-18-qbm/rollei-hft-planar-50-18-qbm.glb) · [USDZ](lenses/rollei-hft-planar-50-18-qbm/rollei-hft-planar-50-18-qbm.usdz) · [Blender](lenses/rollei-hft-planar-50-18-qbm/rollei-hft-planar-50-18-qbm.blend) |
+| 1979 | Lens · 镜头 | [Leica Summicron-M 50 mm ƒ/2 IV](lenses/leica-summicron-m-50-2-iv/) | Leica M | [3D](https://wangxandy.github.io/Camera-Database/#leica-summicron-m-50-2-iv) · [GLB](lenses/leica-summicron-m-50-2-iv/leica-summicron-m-50-2-iv.glb) · [USDZ](lenses/leica-summicron-m-50-2-iv/leica-summicron-m-50-2-iv.usdz) · [Blender](lenses/leica-summicron-m-50-2-iv/leica-summicron-m-50-2-iv.blend) |
+| 1984 | Camera · 机身 | [Leica M6](cameras/leica-m6/) | Leica M | [3D](https://wangxandy.github.io/Camera-Database/#leica-m6) · [GLB](cameras/leica-m6/leica-m6.glb) · [USDZ](cameras/leica-m6/leica-m6.usdz) · [Blender](cameras/leica-m6/leica-m6.blend) |
+| 1984 | Camera · 机身 | [Pentax 645](cameras/pentax-645/) | Pentax 645 | [3D](https://wangxandy.github.io/Camera-Database/#pentax-645) · [GLB](cameras/pentax-645/pentax-645.glb) · [USDZ](cameras/pentax-645/pentax-645.usdz) · [Blender](cameras/pentax-645/pentax-645.blend) |
+| 1993 | Camera · 机身 | [Nikon 35Ti](cameras/nikon-35ti/) | Fixed | [3D](https://wangxandy.github.io/Camera-Database/#nikon-35ti) · [GLB](cameras/nikon-35ti/nikon-35ti.glb) · [USDZ](cameras/nikon-35ti/nikon-35ti.usdz) · [Blender](cameras/nikon-35ti/nikon-35ti.blend) |
+| 1998 | Camera · 机身 | [Hasselblad XPan](cameras/hasselblad-xpan/) | Hasselblad XPan | [3D](https://wangxandy.github.io/Camera-Database/#hasselblad-xpan) · [GLB](cameras/hasselblad-xpan/hasselblad-xpan.glb) · [USDZ](cameras/hasselblad-xpan/hasselblad-xpan.usdz) · [Blender](cameras/hasselblad-xpan/hasselblad-xpan.blend) |
+| 1998 | Lens · 镜头 | [Hasselblad XPan 45 mm ƒ/4](lenses/hasselblad-xpan-45-4/) | Hasselblad XPan | [3D](https://wangxandy.github.io/Camera-Database/#hasselblad-xpan-45-4) · [GLB](lenses/hasselblad-xpan-45-4/hasselblad-xpan-45-4.glb) · [USDZ](lenses/hasselblad-xpan-45-4/hasselblad-xpan-45-4.usdz) · [Blender](lenses/hasselblad-xpan-45-4/hasselblad-xpan-45-4.blend) |
+
+## Get the data · 数据
+
+| Selection · 范围 | Files · 文件 |
+|---|---|
+| Models with geometry · 已有模型 | [JSON](catalog.json) · [CSV](catalog.csv) |
+| Full index · 型号目录 | [JSON](inventory.json) · [CSV](inventory.csv) · [Citations](citations.csv) |
+| Relational database · 关系数据库 | [SQLite](catalog.sqlite3) · [Schema](SCHEMA.md) |
+| Integrity · 文件校验 | [SHA-256](SHA256SUMS) |
+
+```sql
+SELECT year, brand, model, mount, status
+FROM timeline WHERE system = 'Hasselblad' AND type = 'lens'
+ORDER BY year IS NULL, year, model;
 ```
 
-The stable `id` joins an item to its files and sources. `introduced` is the introduction year of the model. `revision` tracks the asset version. Bounds use Blender world axes in millimetres (width, depth, height). `triangles` is the evaluated geometry count. `assets` includes SHA-256 digests, byte sizes and relative paths. The preview images are Cycles renders. Appearance varies with lighting and material support.
+After extracting the repository, open [index.html](index.html) for offline stills and search. For local 3D, choose the matching GLB in the viewer or serve the extracted directory on loopback. All files use metres. Keep the source and credit with any copies.
 
-数据库可按品牌、年代、画幅和文件类型检索。`items` 保存条目，`assets` 关联文件，`sources` 记录公开参考页。镜头目前随整机提供。独立镜头及数码相机可沿用同一标识规则，详见 [贡献说明](CONTRIBUTING.md)。
+解压仓库后打开 [index.html](index.html)，无需联网即可浏览、检索和查看渲染图。离线旋转时，按提示选择对应 GLB。若使用本地网页服务器，请从解压目录启动并通过本机地址访问根目录。模型单位为米。
 
-## Credit · 署名
+[Attribution · 署名](ATTRIBUTION.md)  /  [Contribute · 参与维护](CONTRIBUTING.md)  /  [Corrections · 指正](https://github.com/WangxAndy/Camera-Database/issues)
 
-[Camera Database](https://github.com/WangxAndy/Camera-Database) by WangxAndy · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [License text](LICENSE) · [Attribution and limits](ATTRIBUTION.md)
+An independent, AI-assisted reconstruction project by WangxAndy. No reference photographs, manufacturer CAD or measured optical performance data are offered as part of these models.
 
-Commercial reuse is allowed under the license. Credit the author, link to the license, identify your changes and share published adaptations under the same or a compatible license. Brand names and marks identify the subjects. No manufacturer affiliation is implied.
-
-原创部分允许商用。再发布时请署名、附上许可链接、注明改动，并按相同或兼容的许可分享改编作品。商标、品牌和外部参考资料的权利另计。
+WangxAndy 独立制作，建模过程使用 AI 辅助。参考照片只提供出处。外观模型不用于推断光学处方、镜头成像质量或机械装配公差。

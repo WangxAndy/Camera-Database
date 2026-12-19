@@ -1,46 +1,46 @@
-[All models · 全部机型](../../README.md)　/　1998　/　Dual-format rangefinder
-
 # Hasselblad XPan
 
-初代黑色宽幅机身与 45 mm ƒ/4<br>
+Introduction / 推出 1998  ·  Hasselblad XPan  ·  [3D ↗](https://wangxandy.github.io/Camera-Database/#hasselblad-xpan)
+
+![Hasselblad XPan](front.jpg)
+
 First-generation body with 24 × 36 and 24 × 65 mm formats. Both strap slots are open.
 
-![Hasselblad XPan, studio render](front.jpg)
+初代黑色宽幅机身与 45 mm ƒ/4
 
-[hasselblad-xpan.blend](hasselblad-xpan.blend) (6.63 MiB) · [hasselblad-xpan.glb](hasselblad-xpan.glb) (10.74 MiB) · [hasselblad-xpan.usdz](hasselblad-xpan.usdz) (14.12 MiB)
+[BLEND](hasselblad-xpan.blend) · [GLB](hasselblad-xpan.glb) · [USDZ](hasselblad-xpan.usdz)
 
-| Rear · 背面 | Top · 机顶 |
-| --- | --- |
-| ![Rear](back.jpg) | ![Top](crown.jpg) |
+**Shown together · 同组展品**  [Hasselblad XPan 45 mm ƒ/4](https://wangxandy.github.io/Camera-Database/#hasselblad-xpan-45-4)
 
-| Curved grip lug · 握把侧弧形耳 | Straight lug and screw · 直孔与螺钉 |
-| --- | --- |
-| ![Curved grip lug](grip.jpg) | ![Straight lug and screw](socket.jpg) |
+## Dimensions · 尺寸
 
-## Object record · 模型数据
+Blender XYZ  175.073 × 93.434 × 82.264 mm  ·  431 objects  ·  180,575 triangles
 
-| Field | Value |
-| --- | --- |
-| Stable ID | `hasselblad-xpan` |
-| Film | 135 |
-| Mounted lens | 45 mm ƒ/4 |
-| Nominal body width · 机身参考宽度 | 166 mm |
-| Model width × depth × height · 含镜头及突出部件 | 175.07 × 93.43 × 82.26 mm |
-| Editable parts · 可编辑部件 | 431 |
-| Triangles · 三角面 | 180,575 |
-| Asset revision | 0.1.0 |
+Bounds include the fitted lens and projecting controls. The body faces −Y in Blender and +Z in GLB.
 
-[USDZ occlusion](contact.png) · [Ground shadow](floor.png) · [Axes, scale and texture setup](../../README.md#use-a-model--取用模型)
+外包尺寸包含镜头与凸出部件。Blender 中机身朝 −Y，GLB 中朝 +Z。
 
-## References · 参考资料
+## Studio renders · 渲染图
+
+- [Front · 正面](front.jpg)
+- [Rear · 背面](back.jpg)
+- [Top · 机顶](crown.jpg)
+- [Curved grip lug · 握把侧弧形耳](grip.jpg)
+- [Straight lug and screw · 直孔与螺钉](socket.jpg)
+
+## Reference links · 参考页面
 
 - [History · www.hasselblad.com](https://www.hasselblad.com/about/history/xpan/)
 - [Dimensions or variant · www.manualslib.com](https://www.manualslib.com/guide/3613315/hasselblad-xpan-manual.html)
 - [Reference views · www.leitz-auction.com](https://www.leitz-auction.com/en/Hasselblad-Xpan-45mm/A03984)
 - [Reference views · mikeeckman.com](https://mikeeckman.com/2020/02/hasselblad-xpan-1998/)
 - [Reference views · www.profilmdirect.co.uk](https://www.profilmdirect.co.uk/hasselblad-xpan-35mm-rangefinder-film-camera-body-and-45mm-f4-lens-5185-p.asp)
+- [Reference views · www.leitz-auction.com](https://www.leitz-auction.com/en/Hasselblad-Xpan-Set/AI-24-29340)
 
-These pages informed the reconstruction. Their images are excluded. Dimensions of the digital model describe the geometry only.<br>
-上述页面用于核对外观，原图未随库分发。几何尺寸来自数字模型，不能用于实物制造。
+## Credit · 署名
 
-[Hasselblad XPan • Camera Database](https://github.com/WangxAndy/Camera-Database/tree/main/cameras/hasselblad-xpan) by WangxAndy · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [Credits](../../ATTRIBUTION.md)
+[Hasselblad XPan](https://github.com/WangxAndy/Camera-Database/tree/v0.2.0/cameras/hasselblad-xpan), WangxAndy, Camera Database, asset v0.1.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+
+Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
+
+依据照片和文献，以 AI 辅助 Blender 建模。尺寸、刻字和材质含有估算。

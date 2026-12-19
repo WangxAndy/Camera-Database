@@ -1,0 +1,599 @@
+id,type,system,brand,model,year,date_kind,mount,medium,film,category,variant,status
+hasselblad-hk-7,camera,Hasselblad,Hasselblad,Hasselblad HK-7,1941,production,Hasselblad HK-7,film,,Aerial camera,,research
+hasselblad-ska4,camera,Hasselblad,Hasselblad,Hasselblad SKa4,1942,documented,Historical fitting,film,,Aerial / specialist,,research
+hasselblad-ideal,camera,Hasselblad,Hasselblad,Hasselblad Ideal,1943,prototype,Historical fitting,film,,Aerial / specialist,,research
+hasselblad-mk-80,camera,Hasselblad,Hasselblad,Hasselblad MK 80,1943,production,Historical fitting,film,,Aerial / specialist,,research
+hasselblad-ska5,camera,Hasselblad,Hasselblad,Hasselblad SKa5,1943,production,Historical fitting,film,,Aerial / specialist,,research
+hasselblad-1600f,camera,Hasselblad,Hasselblad,Hasselblad 1600F,1948,announced,Hasselblad 1600F/1000F,film,120,6×6 SLR,,available
+hasselblad-1000f,camera,Hasselblad,Hasselblad,Hasselblad 1000F,1952,production,Hasselblad 1600F/1000F,film,120,6×6 SLR,,research
+hasselblad-swa,camera,Hasselblad,Hasselblad,Hasselblad SWA,1954,production,Fixed,film,120,6×6 superwide,,research
+hasselblad-sw,camera,Hasselblad,Hasselblad,Hasselblad SW,1956,production,Fixed,film,120,6×6 superwide,,research
+hasselblad-500c,camera,Hasselblad,Hasselblad,Hasselblad 500C,1957,introduced,Hasselblad V,film,120,6×6 SLR,,research
+hasselblad-swc,camera,Hasselblad,Hasselblad,Hasselblad SWC,1959,production,Fixed,film,120,6×6 superwide,,research
+hasselblad-500el,camera,Hasselblad,Hasselblad,Hasselblad 500EL,1965,introduced,Hasselblad V,film,120,6×6 SLR,,research
+hasselblad-500cm,camera,Hasselblad,Hasselblad,Hasselblad 500C/M,1970,introduced,Hasselblad V,film,120,6×6 SLR,,research
+hasselblad-500elm,camera,Hasselblad,Hasselblad,Hasselblad 500EL/M,1970,production,Hasselblad V,film,120,6×6 SLR,,research
+hasselblad-2000fc,camera,Hasselblad,Hasselblad,Hasselblad 2000FC,1977,production,Hasselblad V,film,120,6×6 SLR,,research
+hasselblad-swcm,camera,Hasselblad,Hasselblad,Hasselblad SWC/M,1980,production,Fixed,film,120,6×6 superwide,,research
+hasselblad-2000fcm,camera,Hasselblad,Hasselblad,Hasselblad 2000FC/M,1981,production,Hasselblad V,film,120,6×6 SLR,,research
+hasselblad-2000fcw,camera,Hasselblad,Hasselblad,Hasselblad 2000FCW,1984,production,Hasselblad V,film,120,6×6 SLR,,research
+hasselblad-500elx,camera,Hasselblad,Hasselblad,Hasselblad 500ELX,1984,production,Hasselblad V,film,120,6×6 SLR,,research
+hasselblad-2003fcw,camera,Hasselblad,Hasselblad,Hasselblad 2003FCW,1988,production,Hasselblad V,film,120,6×6 SLR,,research
+hasselblad-503cx,camera,Hasselblad,Hasselblad,Hasselblad 503CX,1988,production,Hasselblad V,film,120,6×6 SLR,,research
+hasselblad-553elx,camera,Hasselblad,Hasselblad,Hasselblad 553ELX,1988,production,Hasselblad V,film,120,6×6 SLR,,research
+hasselblad-903-swc,camera,Hasselblad,Hasselblad,Hasselblad 903 SWC,1988,production,Fixed,film,120,6×6 superwide,,research
+hasselblad-500-classic,camera,Hasselblad,Hasselblad,Hasselblad 500 Classic,1989,production,Hasselblad V,film,120,6×6 SLR,,research
+hasselblad-205tcc,camera,Hasselblad,Hasselblad,Hasselblad 205TCC,1991,production,Hasselblad V,film,120,6×6 SLR,,research
+hasselblad-201f,camera,Hasselblad,Hasselblad,Hasselblad 201F,1994,production,Hasselblad V,film,120,6×6 SLR,,research
+hasselblad-203fe,camera,Hasselblad,Hasselblad,Hasselblad 203FE,1994,production,Hasselblad V,film,120,6×6 SLR,,research
+hasselblad-501c,camera,Hasselblad,Hasselblad,Hasselblad 501C,1994,production,Hasselblad V,film,120,6×6 SLR,,research
+hasselblad-503cxi,camera,Hasselblad,Hasselblad,Hasselblad 503CXi,1994,production,Hasselblad V,film,120,6×6 SLR,,research
+hasselblad-205fcc,camera,Hasselblad,Hasselblad,Hasselblad 205FCC,1995,production,Hasselblad V,film,120,6×6 SLR,,research
+hasselblad-flexbody,camera,Hasselblad,Hasselblad,Hasselblad FlexBody,1995,production,Hasselblad V,film,120,Technical camera,,research
+hasselblad-503cw,camera,Hasselblad,Hasselblad,Hasselblad 503CW,1996,production,Hasselblad V,film,120,6×6 SLR,,research
+hasselblad-501cm,camera,Hasselblad,Hasselblad,Hasselblad 501CM,1997,production,Hasselblad V,film,120,6×6 SLR,,research
+hasselblad-arcbody,camera,Hasselblad,Hasselblad,Hasselblad ArcBody,1997,production,Hasselblad ArcBody,film,120,Technical camera,,research
+hasselblad-202fa,camera,Hasselblad,Hasselblad,Hasselblad 202FA,1998,production,Hasselblad V,film,120,6×6 SLR,,research
+hasselblad-555eld,camera,Hasselblad,Hasselblad,Hasselblad 555ELD,1998,production,Hasselblad V,film,120,6×6 SLR,,research
+hasselblad-xpan,camera,Hasselblad,Hasselblad,Hasselblad XPan,1998,introduced,Hasselblad XPan,film,135,Panoramic rangefinder,,available
+hasselblad-905-swc,camera,Hasselblad,Hasselblad,Hasselblad 905 SWC,2001,production,Fixed,film,120,6×6 superwide,,research
+hasselblad-h1,camera,Hasselblad,Hasselblad,Hasselblad H1,2002,introduced,Hasselblad H,modular,120 / 220,Modular 645 SLR,,research
+hasselblad-xpan-ii,camera,Hasselblad,Hasselblad,Hasselblad XPan II,2003,introduced,Hasselblad XPan,film,135,Panoramic rangefinder,,research
+hasselblad-h1d,camera,Hasselblad,Hasselblad,Hasselblad H1D,2004,introduced,Hasselblad H,digital,,Digital SLR,,research
+hasselblad-h2,camera,Hasselblad,Hasselblad,Hasselblad H2,2005,introduced,Hasselblad H,modular,120 / 220,Modular 645 SLR,,research
+hasselblad-h2d,camera,Hasselblad,Hasselblad,Hasselblad H2D,2005,introduced,Hasselblad H,digital,,Digital SLR,,research
+hasselblad-h3d,camera,Hasselblad,Hasselblad,Hasselblad H3D,2006,family,Hasselblad H,digital,,Digital SLR,,research
+hasselblad-h2f,camera,Hasselblad,Hasselblad,Hasselblad H2F,2007,introduced,Hasselblad H,modular,120 / 220,Modular 645 SLR,,research
+hasselblad-h3d-ii,camera,Hasselblad,Hasselblad,Hasselblad H3DII,2007,family,Hasselblad H,digital,,Digital SLR,,research
+hasselblad-h4d,camera,Hasselblad,Hasselblad,Hasselblad H4D,2009,family,Hasselblad H,digital,,Digital SLR,,research
+hasselblad-h4x,camera,Hasselblad,Hasselblad,Hasselblad H4X,2011,introduced,Hasselblad H,modular,120 / 220,Modular 645 SLR,,research
+hasselblad-h5d,camera,Hasselblad,Hasselblad,Hasselblad H5D,2012,family,Hasselblad H,digital,,Digital SLR,,research
+hasselblad-h5x,camera,Hasselblad,Hasselblad,Hasselblad H5X,2014,introduced,Hasselblad H,modular,120 / 220,Modular 645 SLR,,research
+hasselblad-h6d,camera,Hasselblad,Hasselblad,Hasselblad H6D,2016,family,Hasselblad H,digital,,Digital SLR,,research
+hasselblad-x1d-50c,camera,Hasselblad,Hasselblad,Hasselblad X1D-50c,2016,introduced,Hasselblad X,digital,,Digital mirrorless,,research
+hasselblad-h6x,camera,Hasselblad,Hasselblad,Hasselblad H6X,2017,introduced,Hasselblad H,modular,120 / 220,Modular 645 SLR,,research
+hasselblad-h6d-400c-ms,camera,Hasselblad,Hasselblad,Hasselblad H6D-400c MS,2018,introduced,Hasselblad H,digital,,Digital SLR,,research
+hasselblad-907x-special,camera,Hasselblad,Hasselblad,Hasselblad 907X Special Edition,2019,announced,Hasselblad X,digital,,Digital mirrorless,,research
+hasselblad-x1d-ii-50c,camera,Hasselblad,Hasselblad,Hasselblad X1D II 50C,2019,introduced,Hasselblad X,digital,,Digital mirrorless,,research
+hasselblad-907x-50c,camera,Hasselblad,Hasselblad,Hasselblad 907X 50C,2020,introduced,Hasselblad X,digital,,Digital mirrorless,,research
+hasselblad-x2d-100c,camera,Hasselblad,Hasselblad,Hasselblad X2D 100C,2022,introduced,Hasselblad X,digital,,Digital mirrorless,,research
+hasselblad-907x-cfv-100c,camera,Hasselblad,Hasselblad,Hasselblad 907X & CFV 100C,2024,introduced,Hasselblad X,digital,,Digital mirrorless,,research
+hasselblad-x2d-ii-100c,camera,Hasselblad,Hasselblad,Hasselblad X2D II 100C,2025,introduced,Hasselblad X,digital,,Digital mirrorless,,research
+kodak-ektar-80-28-hasselblad,lens,Hasselblad,Kodak,Ektar 80 mm ƒ/2.8,1949,documented,Hasselblad 1600F/1000F,,,Photographic lens,,available
+zeiss-planar-c-80-28,lens,Hasselblad,Zeiss,Planar C 80 mm ƒ/2.8,1957,introduced,Hasselblad V,,,Photographic lens,,research
+zeiss-f-distagon-c-30-35,lens,Hasselblad,Zeiss,F-Distagon C T* 30 mm ƒ/3.5,1973,introduced,Hasselblad V,,,Photographic lens,,research
+zeiss-tele-tessar-c-350-56,lens,Hasselblad,Zeiss,Tele-Tessar C T* 350 mm ƒ/5.6,1973,introduced,Hasselblad V,,,Photographic lens,,research
+zeiss-planar-c-t-80-28,lens,Hasselblad,Zeiss,Planar C T* 80 mm ƒ/2.8,1974,circa,Hasselblad V,,,Photographic lens,,research
+zeiss-planar-cf-80-28,lens,Hasselblad,Zeiss,Planar CF 80 mm ƒ/2.8,1982,introduced,Hasselblad V,,,Photographic lens,,research
+hasselblad-xpan-45-4,lens,Hasselblad,Hasselblad,XPan 45 mm ƒ/4,1998,introduced,Hasselblad XPan,,,Photographic lens,,available
+hasselblad-xpan-90-4,lens,Hasselblad,Hasselblad,XPan 90 mm ƒ/4,1998,introduced,Hasselblad XPan,,,Photographic lens,,research
+zeiss-planar-cfe-80-28,lens,Hasselblad,Zeiss,Planar CFE 80 mm ƒ/2.8,1998,introduced,Hasselblad V,,,Photographic lens,,research
+hasselblad-xpan-30-56,lens,Hasselblad,Hasselblad,XPan 30 mm ƒ/5.6,1999,announced,Hasselblad XPan,,,Photographic lens,,research
+hasselblad-hc-150-32,lens,Hasselblad,Hasselblad,HC 150 mm ƒ/3.2,2002,introduced,Hasselblad H,,,Photographic lens,,research
+hasselblad-hc-35-35,lens,Hasselblad,Hasselblad,HC 35 mm ƒ/3.5,2002,introduced,Hasselblad H,,,Photographic lens,,research
+hasselblad-hc-50-110,lens,Hasselblad,Hasselblad,HC 50–110 mm ƒ/3.5–4.5,2002,introduced,Hasselblad H,,,Photographic lens,,research
+hasselblad-hc-80-28,lens,Hasselblad,Hasselblad,HC 80 mm ƒ/2.8,2002,introduced,Hasselblad H,,,Photographic lens,,research
+hasselblad-hc-210-4,lens,Hasselblad,Hasselblad,HC 210 mm ƒ/4,2003,introduced,Hasselblad H,,,Photographic lens,,research
+hasselblad-hc-50-35,lens,Hasselblad,Hasselblad,HC 50 mm ƒ/3.5,2003,introduced,Hasselblad H,,,Photographic lens,,research
+hasselblad-hc-100-22,lens,Hasselblad,Hasselblad,HC 100 mm ƒ/2.2,2004,introduced,Hasselblad H,,,Photographic lens,,research
+hasselblad-hc-macro-120-4,lens,Hasselblad,Hasselblad,HC Macro 120 mm ƒ/4,2004,introduced,Hasselblad H,,,Photographic lens,,research
+hasselblad-hcd-28-4,lens,Hasselblad,Hasselblad,HCD 28 mm ƒ/4,2006,introduced,Hasselblad H,,,Photographic lens,,research
+hasselblad-hcd-35-90,lens,Hasselblad,Hasselblad,HCD 35–90 mm ƒ/4–5.6,2008,introduced,Hasselblad H,,,Photographic lens,,research
+hasselblad-hc-50-35-ii,lens,Hasselblad,Hasselblad,HC 50 mm ƒ/3.5 II,2010,introduced,Hasselblad H,,,Photographic lens,,research
+hasselblad-hc-macro-120-4-ii,lens,Hasselblad,Hasselblad,HC Macro 120 mm ƒ/4 II,2010,introduced,Hasselblad H,,,Photographic lens,,research
+hasselblad-hcd-24-48,lens,Hasselblad,Hasselblad,HCD 24 mm ƒ/4.8,2012,introduced,Hasselblad H,,,Photographic lens,,research
+hasselblad-xcd-30-35,lens,Hasselblad,Hasselblad,XCD 30 mm ƒ/3.5,2016,announced,Hasselblad X,,,Photographic lens,,research
+hasselblad-xcd-45-35,lens,Hasselblad,Hasselblad,XCD 45 mm ƒ/3.5,2016,announced,Hasselblad X,,,Photographic lens,,research
+hasselblad-xcd-90-32,lens,Hasselblad,Hasselblad,XCD 90 mm ƒ/3.2,2016,announced,Hasselblad X,,,Photographic lens,,research
+hasselblad-xcd-120-35,lens,Hasselblad,Hasselblad,XCD Macro 120 mm ƒ/3.5,2017,announced,Hasselblad X,,,Photographic lens,,research
+hasselblad-xcd-135-28,lens,Hasselblad,Hasselblad,XCD 135 mm ƒ/2.8,2018,announced,Hasselblad X,,,Photographic lens,,research
+hasselblad-xcd-21-4,lens,Hasselblad,Hasselblad,XCD 21 mm ƒ/4,2018,introduced,Hasselblad X,,,Photographic lens,,research
+hasselblad-xcd-65-28,lens,Hasselblad,Hasselblad,XCD 65 mm ƒ/2.8,2018,announced,Hasselblad X,,,Photographic lens,,research
+hasselblad-xcd-80-19,lens,Hasselblad,Hasselblad,XCD 80 mm ƒ/1.9,2018,announced,Hasselblad X,,,Photographic lens,,research
+hasselblad-xcd-35-75-35-45,lens,Hasselblad,Hasselblad,XCD 35–75 mm ƒ/3.5–4.5,2019,announced,Hasselblad X,,,Photographic lens,,research
+hasselblad-xcd-45p-4,lens,Hasselblad,Hasselblad,XCD 45P ƒ/4,2020,introduced,Hasselblad X,,,Photographic lens,,research
+hasselblad-xcd-38v-25,lens,Hasselblad,Hasselblad,XCD 38V ƒ/2.5,2022,announced,Hasselblad X,,,Photographic lens,,research
+hasselblad-xcd-55v-25,lens,Hasselblad,Hasselblad,XCD 55V ƒ/2.5,2022,announced,Hasselblad X,,,Photographic lens,,research
+hasselblad-xcd-90v-25,lens,Hasselblad,Hasselblad,XCD 90V ƒ/2.5,2022,announced,Hasselblad X,,,Photographic lens,,research
+hasselblad-xcd-28p-4,lens,Hasselblad,Hasselblad,XCD 28P ƒ/4,2023,introduced,Hasselblad X,,,Photographic lens,,research
+hasselblad-xcd-20-35e-32-45,lens,Hasselblad,Hasselblad,XCD 20–35E ƒ/3.2–4.5,2024,introduced,Hasselblad X,,,Photographic lens,,research
+hasselblad-xcd-25v-25,lens,Hasselblad,Hasselblad,XCD 25V ƒ/2.5,2024,introduced,Hasselblad X,,,Photographic lens,,research
+hasselblad-xcd-75p-34,lens,Hasselblad,Hasselblad,XCD 75P ƒ/3.4,2024,introduced,Hasselblad X,,,Photographic lens,,research
+hasselblad-xcd-35-100e-28-4,lens,Hasselblad,Hasselblad,XCD 35–100E ƒ/2.8–4,2025,introduced,Hasselblad X,,,Photographic lens,,research
+hasselblad-xcd-65e-17,lens,Hasselblad,Hasselblad,XCD 65E ƒ/1.7,2026,introduced,Hasselblad X,,,Photographic lens,,research
+hasselblad-hc-150-32-n,lens,Hasselblad,Hasselblad,HC 150 mm ƒ/3.2 N,,unknown,Hasselblad H,,,Photographic lens,,research
+hasselblad-hc-300-45,lens,Hasselblad,Hasselblad,HC 300 mm ƒ/4.5,,unknown,Hasselblad H,,,Photographic lens,,research
+kodak-ektar-135-35-hasselblad,lens,Hasselblad,Kodak,Ektar 135 mm ƒ/3.5,,unknown,Hasselblad 1600F/1000F,,,Photographic lens,,research
+zeiss-distagon-60-56-early,lens,Hasselblad,Zeiss,Distagon 60 mm ƒ/5.6,,unknown,Hasselblad 1600F/1000F,,,Photographic lens,,research
+zeiss-distagon-c-40-4,lens,Hasselblad,Zeiss,Distagon C 40 mm ƒ/4,,unknown,Hasselblad V,,,Photographic lens,,research
+zeiss-distagon-c-50-4,lens,Hasselblad,Zeiss,Distagon C 50 mm ƒ/4,,unknown,Hasselblad V,,,Photographic lens,,research
+zeiss-distagon-c-60-4,lens,Hasselblad,Zeiss,Distagon C 60 mm ƒ/4,,unknown,Hasselblad V,,,Photographic lens,,research
+zeiss-distagon-c-60-35,lens,Hasselblad,Zeiss,Distagon C T* 60 mm ƒ/3.5,,unknown,Hasselblad V,,,Photographic lens,,research
+zeiss-planar-c-100-35,lens,Hasselblad,Zeiss,Planar C 100 mm ƒ/3.5,,unknown,Hasselblad V,,,Photographic lens,,research
+zeiss-s-planar-c-120-56,lens,Hasselblad,Zeiss,S-Planar C 120 mm ƒ/5.6,,unknown,Hasselblad V,,,Photographic lens,,research
+zeiss-s-planar-c-135-56,lens,Hasselblad,Zeiss,S-Planar C 135 mm ƒ/5.6,,unknown,Hasselblad V,,,Photographic lens,,research
+zeiss-sonnar-135-35-early,lens,Hasselblad,Zeiss,Sonnar 135 mm ƒ/3.5,,unknown,Hasselblad 1600F/1000F,,,Photographic lens,,research
+zeiss-sonnar-250-4-early,lens,Hasselblad,Zeiss,Sonnar 250 mm ƒ/4,,unknown,Hasselblad 1600F/1000F,,,Photographic lens,,research
+zeiss-sonnar-250-56-early,lens,Hasselblad,Zeiss,Sonnar 250 mm ƒ/5.6,,unknown,Hasselblad 1600F/1000F,,,Photographic lens,,research
+zeiss-sonnar-c-150-4,lens,Hasselblad,Zeiss,Sonnar C 150 mm ƒ/4,,unknown,Hasselblad V,,,Photographic lens,,research
+zeiss-sonnar-c-250-56,lens,Hasselblad,Zeiss,Sonnar C 250 mm ƒ/5.6,,unknown,Hasselblad V,,,Photographic lens,,research
+zeiss-sonnar-superachromat-c-250-56,lens,Hasselblad,Zeiss,Sonnar-Superachromat C 250 mm ƒ/5.6,,unknown,Hasselblad V,,,Photographic lens,,research
+zeiss-tele-tessar-c-500-8,lens,Hasselblad,Zeiss,Tele-Tessar C 500 mm ƒ/8,,unknown,Hasselblad V,,,Photographic lens,,research
+zeiss-tessar-80-28-early,lens,Hasselblad,Zeiss,Tessar 80 mm ƒ/2.8,,unknown,Hasselblad 1600F/1000F,,,Photographic lens,,research
+zeiss-uv-sonnar-c-105-43,lens,Hasselblad,Zeiss,UV-Sonnar C 105 mm ƒ/4.3,,unknown,Hasselblad V,,,Photographic lens,,research
+leica-ur,camera,Leica,Leica,Ur-Leica,1914,prototype,Fixed,film,135,35 mm viewfinder,1913–14,research
+leica-0-series,camera,Leica,Leica,Leica 0-Series,1923,prototype,Fixed,film,135,35 mm viewfinder,,research
+leica-i-a,camera,Leica,Leica,Leica I (Model A),1925,introduced,Fixed,film,135,35 mm viewfinder,,available
+leica-i-b,camera,Leica,Leica,Leica I (Model B) Compur,1926,production,Fixed,film,135,35 mm viewfinder,,research
+leica-i-c,camera,Leica,Leica,Leica I (Model C),1930,introduced,Leica early screw,film,135,35 mm viewfinder,Non-standardized,research
+leica-ii,camera,Leica,Leica,Leica II (Model D),1932,introduced,Leica LTM,film,135,35 mm rangefinder,,research
+leica-standard,camera,Leica,Leica,Leica Standard (Model E),1932,introduced,Leica LTM,film,135,35 mm viewfinder,,research
+leica-iii,camera,Leica,Leica,Leica III (Model F),1933,introduced,Leica LTM,film,135,35 mm rangefinder,,research
+leica-reporter-ff,camera,Leica,Leica,Leica 250 Reporter FF,1934,production,Leica LTM,film,135,35 mm rangefinder,,research
+leica-reporter-gg,camera,Leica,Leica,Leica 250 Reporter GG,1935,production,Leica LTM,film,135,35 mm rangefinder,,research
+leica-iiia,camera,Leica,Leica,Leica IIIa (Model G),1935,introduced,Leica LTM,film,135,35 mm rangefinder,,research
+leica-iiib,camera,Leica,Leica,Leica IIIb,1938,introduced,Leica LTM,film,135,35 mm rangefinder,,research
+leica-iiic,camera,Leica,Leica,Leica IIIc,1940,introduced,Leica LTM,film,135,35 mm rangefinder,,research
+leica-iiid,camera,Leica,Leica,Leica IIId,1940,production,Leica LTM,film,135,35 mm rangefinder,,research
+leica-iic,camera,Leica,Leica,Leica IIc,1948,production,Leica LTM,film,135,35 mm rangefinder,,research
+leica-ic,camera,Leica,Leica,Leica Ic,1949,production,Leica LTM,film,135,Finderless 35 mm,,research
+leica-iiif,camera,Leica,Leica,Leica IIIf,1950,introduced,Leica LTM,film,135,35 mm rangefinder,,research
+leica-iif,camera,Leica,Leica,Leica IIf,1951,introduced,Leica LTM,film,135,35 mm rangefinder,,research
+leica-if,camera,Leica,Leica,Leica If,1951,production,Leica LTM,film,135,Finderless 35 mm,,research
+leica-m3,camera,Leica,Leica,Leica M3,1954,introduced,Leica M,film,135,35 mm rangefinder,,available
+leica-iiig,camera,Leica,Leica,Leica IIIg,1956,production,Leica LTM,film,135,35 mm rangefinder,,research
+leica-mp-1956,camera,Leica,Leica,Leica MP (1956),1956,introduced,Leica M,film,135,35 mm rangefinder,,research
+leica-ig,camera,Leica,Leica,Leica Ig,1957,production,Leica LTM,film,135,Finderless 35 mm,,research
+leica-m2,camera,Leica,Leica,Leica M2,1957,production,Leica M,film,135,35 mm rangefinder,,research
+leica-mp2,camera,Leica,Leica,Leica MP2,1958,prototype,Leica M,film,135,35 mm rangefinder,,research
+leica-m1,camera,Leica,Leica,Leica M1,1959,introduced,Leica M,film,135,35 mm viewfinder,,research
+leica-md,camera,Leica,Leica,Leica MD,1964,documented,Leica M,film,135,Finderless 35 mm,,research
+leica-leicaflex,camera,Leica,Leica,Leicaflex,1964,production,Leica R,film,135,35 mm SLR,,research
+leica-m2-mot,camera,Leica,Leica,Leica M2-MOT,1966,production,Leica M,film,135,35 mm rangefinder,,research
+leica-mda,camera,Leica,Leica,Leica MDa,1966,production,Leica M,film,135,Finderless 35 mm,,research
+leica-m4,camera,Leica,Leica,Leica M4,1967,introduced,Leica M,film,135,35 mm rangefinder,,research
+leica-m4-mot,camera,Leica,Leica,Leica M4-MOT,1968,documented,Leica M,film,135,35 mm rangefinder,,research
+leica-leicaflex-sl,camera,Leica,Leica,Leicaflex SL,1968,production,Leica R,film,135,35 mm SLR,,research
+leica-m2-r,camera,Leica,Leica,Leica M2-R,1969,production,Leica M,film,135,35 mm rangefinder,,research
+leica-m5,camera,Leica,Leica,Leica M5,1971,introduced,Leica M,film,135,35 mm rangefinder,,research
+leica-ke-7a,camera,Leica,Leica,Leica KE-7A,1972,documented,Leica M,film,135,35 mm rangefinder,,research
+leica-leicaflex-sl2,camera,Leica,Leica,Leicaflex SL2,1974,production,Leica R,film,135,35 mm SLR,,research
+leica-r3,camera,Leica,Leica,Leica R3,1976,production,Leica R,film,135,35 mm SLR,,research
+leica-m4-2,camera,Leica,Leica,Leica M4-2,1978,production,Leica M,film,135,35 mm rangefinder,,research
+leica-m4-p,camera,Leica,Leica,Leica M4-P,1980,production,Leica M,film,135,35 mm rangefinder,,research
+leica-md-2,camera,Leica,Leica,Leica MD-2,1980,production,Leica M,film,135,Finderless 35 mm,,research
+leica-r4,camera,Leica,Leica,Leica R4,1980,production,Leica R,film,135,35 mm SLR,,research
+leica-r4s,camera,Leica,Leica,Leica R4s,1983,production,Leica R,film,135,35 mm SLR,,research
+leica-m6,camera,Leica,Leica,Leica M6,1984,introduced,Leica M,film,135,35 mm rangefinder,,available
+leica-r5,camera,Leica,Leica,Leica R5,1986,production,Leica R,film,135,35 mm SLR,,research
+leica-r6,camera,Leica,Leica,Leica R6,1988,production,Leica R,film,135,35 mm SLR,,research
+leica-af-c1,camera,Leica,Leica,Leica AF-C1,1989,introduced,Fixed,film,135,35 mm compact,,research
+leica-r-e,camera,Leica,Leica,Leica R-E,1990,production,Leica R,film,135,35 mm SLR,,research
+leica-r6-2,camera,Leica,Leica,Leica R6.2,1992,production,Leica R,film,135,35 mm SLR,,research
+leica-r7,camera,Leica,Leica,Leica R7,1992,production,Leica R,film,135,35 mm SLR,,research
+leica-r8,camera,Leica,Leica,Leica R8,1996,production,Leica R,film,135,35 mm SLR,,research
+leica-digilux,camera,Leica,Leica,Leica Digilux,1998,documented,Fixed,digital,,Digital fixed lens,,research
+leica-m6-ttl,camera,Leica,Leica,Leica M6 TTL,1998,introduced,Leica M,film,135,35 mm rangefinder,,research
+leica-c1,camera,Leica,Leica,Leica C1,1999,introduced,Fixed,film,135,35 mm compact,,research
+leica-digilux-zoom,camera,Leica,Leica,Leica Digilux Zoom,1999,introduced,Fixed,digital,,Digital fixed lens,,research
+leica-digilux-zoom-2000,camera,Leica,Leica,Leica Digilux Zoom 2000,2000,introduced,Fixed,digital,,Digital fixed lens,,research
+leica-digilux-1,camera,Leica,Leica,Leica Digilux 1,2002,introduced,Fixed,digital,,Digital fixed lens,,research
+leica-m7,camera,Leica,Leica,Leica M7,2002,introduced,Leica M,film,135,35 mm rangefinder,,research
+leica-r9,camera,Leica,Leica,Leica R9,2002,production,Leica R,film,135,35 mm SLR,,research
+leica-d-lux,camera,Leica,Leica,Leica D-Lux,2003,introduced,Fixed,digital,,Digital fixed lens,,research
+leica-digilux-2,camera,Leica,Leica,Leica Digilux 2,2003,announced,Fixed,digital,,Digital fixed lens,,research
+leica-mp-2003,camera,Leica,Leica,Leica MP (2003),2003,introduced,Leica M,film,135,35 mm rangefinder,,research
+leica-d-lux-2,camera,Leica,Leica,Leica D-Lux 2,2005,introduced,Fixed,digital,,Digital fixed lens,,research
+leica-c-lux-1,camera,Leica,Leica,Leica C-Lux 1,2006,introduced,Fixed,digital,,Digital fixed lens,,research
+leica-d-lux-3,camera,Leica,Leica,Leica D-Lux 3,2006,introduced,Fixed,digital,,Digital fixed lens,,research
+leica-digilux-3,camera,Leica,Leica,Leica Digilux 3,2006,introduced,Four Thirds,digital,,Digital SLR,,research
+leica-m8,camera,Leica,Leica,Leica M8,2006,introduced,Leica M,digital,,Digital rangefinder,,research
+leica-v-lux-1,camera,Leica,Leica,Leica V-Lux 1,2006,introduced,Fixed,digital,,Digital fixed lens,,research
+leica-c-lux-2,camera,Leica,Leica,Leica C-Lux 2,2007,introduced,Fixed,digital,,Digital fixed lens,,research
+leica-c-lux-3,camera,Leica,Leica,Leica C-Lux 3,2008,introduced,Fixed,digital,,Digital fixed lens,,research
+leica-d-lux-4,camera,Leica,Leica,Leica D-Lux 4,2008,introduced,Fixed,digital,,Digital fixed lens,,research
+leica-m8-2,camera,Leica,Leica,Leica M8.2,2008,introduced,Leica M,digital,,Digital rangefinder,,research
+leica-m9,camera,Leica,Leica,Leica M9,2009,introduced,Leica M,digital,,Digital rangefinder,,research
+leica-s2,camera,Leica,Leica,Leica S2,2009,introduced,Leica S,digital,,Digital SLR,,research
+leica-x1,camera,Leica,Leica,Leica X1,2009,introduced,Fixed,digital,,Digital fixed lens,,research
+leica-d-lux-5,camera,Leica,Leica,Leica D-Lux 5,2010,introduced,Fixed,digital,,Digital fixed lens,,research
+leica-v-lux-2,camera,Leica,Leica,Leica V-Lux 2,2010,introduced,Fixed,digital,,Digital fixed lens,,research
+leica-v-lux-20,camera,Leica,Leica,Leica V-Lux 20,2010,introduced,Fixed,digital,,Digital fixed lens,,research
+leica-m9-p,camera,Leica,Leica,Leica M9-P,2011,introduced,Leica M,digital,,Digital rangefinder,,research
+leica-v-lux-3,camera,Leica,Leica,Leica V-Lux 3,2011,introduced,Fixed,digital,,Digital fixed lens,,research
+leica-v-lux-30,camera,Leica,Leica,Leica V-Lux 30,2011,introduced,Fixed,digital,,Digital fixed lens,,research
+leica-d-lux-6,camera,Leica,Leica,Leica D-Lux 6,2012,introduced,Fixed,digital,,Digital fixed lens,,research
+leica-m-monochrom,camera,Leica,Leica,Leica M Monochrom,2012,introduced,Leica M,digital,,Digital rangefinder,,research
+leica-m-e-220,camera,Leica,Leica,Leica M-E (Typ 220),2012,introduced,Leica M,digital,,Digital rangefinder,,research
+leica-v-lux-4,camera,Leica,Leica,Leica V-Lux 4,2012,introduced,Fixed,digital,,Digital fixed lens,,research
+leica-x2,camera,Leica,Leica,Leica X2,2012,introduced,Fixed,digital,,Digital fixed lens,,research
+leica-c-112,camera,Leica,Leica,Leica C (Typ 112),2013,introduced,Fixed,digital,,Digital fixed lens,,research
+leica-m-240,camera,Leica,Leica,Leica M (Typ 240),2013,production,Leica M,digital,,Digital rangefinder,,research
+leica-x-vario,camera,Leica,Leica,Leica X Vario,2013,introduced,Fixed,digital,,Digital fixed lens,,research
+leica-d-lux-109,camera,Leica,Leica,Leica D-Lux (Typ 109),2014,introduced,Fixed,digital,,Digital fixed lens,,research
+leica-m-a,camera,Leica,Leica,Leica M-A (Typ 127),2014,introduced,Leica M,film,135,35 mm rangefinder,,research
+leica-m-p-240,camera,Leica,Leica,Leica M-P (Typ 240),2014,introduced,Leica M,digital,,Digital rangefinder,,research
+leica-t,camera,Leica,Leica,Leica T (Typ 701),2014,introduced,Leica L,digital,,Digital mirrorless,,research
+leica-v-lux-114,camera,Leica,Leica,Leica V-Lux (Typ 114),2014,introduced,Fixed,digital,,Digital fixed lens,,research
+leica-x-113,camera,Leica,Leica,Leica X (Typ 113),2014,introduced,Fixed,digital,,Digital fixed lens,,research
+leica-x-e,camera,Leica,Leica,Leica X-E,2014,introduced,Fixed,digital,,Digital fixed lens,,research
+leica-m-262,camera,Leica,Leica,Leica M (Typ 262),2015,introduced,Leica M,digital,,Digital rangefinder,,research
+leica-m-monochrom-246,camera,Leica,Leica,Leica M Monochrom (Typ 246),2015,introduced,Leica M,digital,,Digital rangefinder,,research
+leica-q,camera,Leica,Leica,Leica Q (Typ 116),2015,introduced,Fixed,digital,,Digital fixed lens,,research
+leica-sl,camera,Leica,Leica,Leica SL (Typ 601),2015,introduced,Leica L,digital,,Digital mirrorless,,research
+leica-m-d-262,camera,Leica,Leica,Leica M-D (Typ 262),2016,introduced,Leica M,digital,,Digital rangefinder,,research
+leica-sofort,camera,Leica,Leica,Leica Sofort,2016,introduced,Fixed,film,mini,Instant,,research
+leica-cl-digital,camera,Leica,Leica,Leica CL (2017),2017,introduced,Leica L,digital,,Digital mirrorless,,research
+leica-m10,camera,Leica,Leica,Leica M10,2017,introduced,Leica M,digital,,Digital rangefinder,,research
+leica-tl2,camera,Leica,Leica,Leica TL2,2017,introduced,Leica L,digital,,Digital mirrorless,,research
+leica-d-lux-7,camera,Leica,Leica,Leica D-Lux 7,2018,introduced,Fixed,digital,,Digital fixed lens,,research
+leica-m10-d,camera,Leica,Leica,Leica M10-D,2018,introduced,Leica M,digital,,Digital rangefinder,,research
+leica-m10-p,camera,Leica,Leica,Leica M10-P,2018,introduced,Leica M,digital,,Digital rangefinder,,research
+leica-m-e-240,camera,Leica,Leica,Leica M-E (Typ 240),2019,introduced,Leica M,digital,,Digital rangefinder,,research
+leica-q2,camera,Leica,Leica,Leica Q2,2019,introduced,Fixed,digital,,Digital fixed lens,,research
+leica-sl2,camera,Leica,Leica,Leica SL2,2019,introduced,Leica L,digital,,Digital mirrorless,,research
+leica-v-lux-5,camera,Leica,Leica,Leica V-Lux 5,2019,introduced,Fixed,digital,,Digital fixed lens,,research
+leica-m10-monochrom,camera,Leica,Leica,Leica M10 Monochrom,2020,introduced,Leica M,digital,,Digital rangefinder,,research
+leica-m10-r,camera,Leica,Leica,Leica M10-R,2020,introduced,Leica M,digital,,Digital rangefinder,,research
+leica-q2-monochrom,camera,Leica,Leica,Leica Q2 Monochrom,2020,introduced,Fixed,digital,,Digital fixed lens,,research
+leica-s3,camera,Leica,Leica,Leica S3,2020,introduced,Leica S,digital,,Digital SLR,,research
+leica-sl2-s,camera,Leica,Leica,Leica SL2-S,2020,introduced,Leica L,digital,,Digital mirrorless,,research
+leica-m11,camera,Leica,Leica,Leica M11,2022,introduced,Leica M,digital,,Digital rangefinder,,research
+leica-m6-2022,camera,Leica,Leica,Leica M6 (2022),2022,introduced,Leica M,film,135,35 mm rangefinder,,research
+leica-m11-monochrom,camera,Leica,Leica,Leica M11 Monochrom,2023,introduced,Leica M,digital,,Digital rangefinder,,research
+leica-m11-p,camera,Leica,Leica,Leica M11-P,2023,introduced,Leica M,digital,,Digital rangefinder,,research
+leica-q3,camera,Leica,Leica,Leica Q3,2023,introduced,Fixed,digital,,Digital fixed lens,,research
+leica-sofort-2,camera,Leica,Leica,Leica Sofort 2,2023,introduced,Fixed,hybrid,mini,Hybrid instant,,research
+leica-d-lux-8,camera,Leica,Leica,Leica D-Lux 8,2024,introduced,Fixed,digital,,Digital fixed lens,,research
+leica-m11-d,camera,Leica,Leica,Leica M11-D,2024,introduced,Leica M,digital,,Digital rangefinder,,research
+leica-q3-43,camera,Leica,Leica,Leica Q3 43,2024,introduced,Fixed,digital,,Digital fixed lens,,research
+leica-sl3,camera,Leica,Leica,Leica SL3,2024,introduced,Leica L,digital,,Digital mirrorless,,research
+leica-m-ev1,camera,Leica,Leica,Leica M EV1,2025,introduced,Leica M,digital,,Digital mirrorless,,research
+leica-q3-monochrom,camera,Leica,Leica,Leica Q3 Monochrom,2025,introduced,Fixed,digital,,Digital fixed lens,,research
+leica-sl3-s,camera,Leica,Leica,Leica SL3-S,2025,introduced,Leica L,digital,,Digital mirrorless,,research
+leica-q3-43-monochrom,camera,Leica,Leica,Leica Q3 43 Monochrom,2026,introduced,Fixed,digital,,Digital fixed lens,,research
+leica-sl3-p,camera,Leica,Leica,Leica SL3-P,2026,introduced,Leica L,digital,,Digital mirrorless,,research
+leica-elmar-50-35-m,lens,Leica,Leica,Elmar 5 cm ƒ/3.5,1954,introduced,Leica M,,,Photographic lens,,research
+leica-elmar-90-4-i-m,lens,Leica,Leica,Elmar 9 cm ƒ/4 I,1954,introduced,Leica M,,,Photographic lens,,research
+leica-summicron-5cm-2-collapsible-m,lens,Leica,Leica,Summicron 5 cm ƒ/2 (Collapsible),1954,introduced,Leica M,,,Photographic lens,,available
+leica-summicron-50-2-dr-m,lens,Leica,Leica,Summicron 50 mm ƒ/2 II Dual Range,1956,announced,Leica M,,,Photographic lens,,research
+leica-summicron-50-2-rigid-m,lens,Leica,Leica,Summicron 50 mm ƒ/2 II Rigid,1956,announced,Leica M,,,Photographic lens,,research
+leica-elmar-50-28-m,lens,Leica,Leica,Elmar 5 cm ƒ/2.8,1957,introduced,Leica M,,,Photographic lens,,research
+leica-summicron-90-2-i-m,lens,Leica,Leica,Summicron 9 cm ƒ/2 I,1957,introduced,Leica M,,,Photographic lens,,research
+leica-summaron-35-28-m,lens,Leica,Leica,Summaron 35 mm ƒ/2.8,1958,introduced,Leica M,,,Photographic lens,,research
+leica-summicron-35-2-i-m,lens,Leica,Leica,Summicron 35 mm ƒ/2 I,1958,introduced,Leica M,,,Photographic lens,,research
+leica-super-angulon-21-4-m,lens,Leica,Leica,Super-Angulon 21 mm ƒ/4,1958,introduced,Leica M,,,Photographic lens,,research
+leica-elmarit-90-28-m,lens,Leica,Leica,Elmarit 90 mm ƒ/2.8,1959,introduced,Leica M,,,Photographic lens,,research
+leica-summilux-50-14-i-m,lens,Leica,Leica,Summilux 50 mm ƒ/1.4 I,1959,introduced,Leica M,,,Photographic lens,,research
+leica-elmar-135-4-m,lens,Leica,Leica,Elmar 135 mm ƒ/4,1960,introduced,Leica M,,,Photographic lens,,research
+leica-summilux-35-14-i-m,lens,Leica,Leica,Summilux 35 mm ƒ/1.4 I,1961,introduced,Leica M,,,Photographic lens,,research
+leica-summilux-50-14-ii-m,lens,Leica,Leica,Summilux 50 mm ƒ/1.4 II,1961,introduced,Leica M,,,Photographic lens,,research
+leica-elmarit-135-28-i-m,lens,Leica,Leica,Elmarit 135 mm ƒ/2.8 I,1963,introduced,Leica M,,,Photographic lens,,research
+leica-summicron-90-2-ii-m,lens,Leica,Leica,Summicron 90 mm ƒ/2 II,1963,introduced,Leica M,,,Photographic lens,,research
+leica-super-angulon-21-34-m,lens,Leica,Leica,Super-Angulon 21 mm ƒ/3.4,1963,introduced,Leica M,,,Photographic lens,,research
+leica-elmar-90-4-iii-m,lens,Leica,Leica,Elmar 90 mm ƒ/4 III,1964,introduced,Leica M,,,Photographic lens,,research
+leica-elmarit-135-28-ii-m,lens,Leica,Leica,Elmarit 135 mm ƒ/2.8 II,1964,introduced,Leica M,,,Photographic lens,,research
+leica-elmarit-r-135-28-i,lens,Leica,Leica,Elmarit-R 135 mm ƒ/2.8 I,1964,production,Leica R,,,Photographic lens,,research
+leica-elmarit-r-35-28-i,lens,Leica,Leica,Elmarit-R 35 mm ƒ/2.8 I,1964,production,Leica R,,,Photographic lens,,research
+leica-elmarit-r-90-28-i,lens,Leica,Leica,Elmarit-R 90 mm ƒ/2.8 I,1964,production,Leica R,,,Photographic lens,,research
+leica-summicron-r-50-20-i,lens,Leica,Leica,Summicron-R 50 mm ƒ/2.0 I,1964,production,Leica R,,,Photographic lens,,research
+leica-tele-elmarit-90-28-m,lens,Leica,Leica,Tele-Elmarit 90 mm ƒ/2.8,1964,introduced,Leica M,,,Photographic lens,,research
+leica-elmarit-28-28-i-m,lens,Leica,Leica,Elmarit 28 mm ƒ/2.8 I,1965,introduced,Leica M,,,Photographic lens,,research
+leica-tele-elmar-135-4-m,lens,Leica,Leica,Tele-Elmar 135 mm ƒ/4,1965,introduced,Leica M,,,Photographic lens,,research
+leica-noctilux-50-12-m,lens,Leica,Leica,Noctilux 50 mm ƒ/1.2,1966,introduced,Leica M,,,Photographic lens,,research
+leica-summilux-35-14-ii-m,lens,Leica,Leica,Summilux 35 mm ƒ/1.4 II,1967,introduced,Leica M,,,Photographic lens,,research
+leica-elmarit-r-135-28-ii,lens,Leica,Leica,Elmarit-R 135 mm ƒ/2.8 II,1968,production,Leica R,,,Photographic lens,,research
+leica-elmarit-r-180-28-i,lens,Leica,Leica,Elmarit-R 180 mm ƒ/2.8 I,1968,production,Leica R,,,Photographic lens,,research
+leica-summicron-35-2-ii-m,lens,Leica,Leica,Summicron 35 mm ƒ/2 II,1969,introduced,Leica M,,,Photographic lens,,research
+leica-summicron-50-2-iii-m,lens,Leica,Leica,Summicron 50 mm ƒ/2 III,1969,introduced,Leica M,,,Photographic lens,,research
+leica-summilux-r-50-14-i,lens,Leica,Leica,Summilux-R 50 mm ƒ/1.4 I,1969,production,Leica R,,,Photographic lens,,research
+leica-summicron-35-2-iii-m,lens,Leica,Leica,Summicron 35 mm ƒ/2 III,1971,introduced,Leica M,,,Photographic lens,,research
+leica-elcan-50-2-m,lens,Leica,Leica,Elcan 50 mm ƒ/2,1972,introduced,Leica M,,,Photographic lens,,research
+leica-elmarit-28-28-ii-m,lens,Leica,Leica,Elmarit 28 mm ƒ/2.8 II,1972,introduced,Leica M,,,Photographic lens,,research
+leica-macro-elmarit-r-60-28,lens,Leica,Leica,Macro-Elmarit-R 60 mm ƒ/2.8,1972,production,Leica R,,,Photographic lens,,research
+leica-elmarit-r-35-28-ii,lens,Leica,Leica,Elmarit-R 35 mm ƒ/2.8 II,1974,production,Leica R,,,Photographic lens,,research
+leica-tele-elmarit-m-90-28,lens,Leica,Leica,Tele-Elmarit-M 90 mm ƒ/2.8,1974,introduced,Leica M,,,Photographic lens,,research
+leica-elmarit-m-135-28-iii,lens,Leica,Leica,Elmarit-M 135 mm ƒ/2.8 III,1976,introduced,Leica M,,,Photographic lens,,research
+leica-noctilux-m-50-1,lens,Leica,Leica,Noctilux-M 50 mm ƒ/1,1976,introduced,Leica M,,,Photographic lens,,research
+leica-summicron-r-50-20-ii,lens,Leica,Leica,Summicron-R 50 mm ƒ/2.0 II,1976,production,Leica R,,,Photographic lens,,research
+leica-elmarit-r-90-28-ii,lens,Leica,Leica,Elmarit-R 90 mm ƒ/2.8 II,1977,production,Leica R,,,Photographic lens,,research
+leica-elmarit-m-28-28-iii,lens,Leica,Leica,Elmarit-M 28 mm ƒ/2.8 III,1979,introduced,Leica M,,,Photographic lens,,research
+leica-elmarit-r-35-28-iii,lens,Leica,Leica,Elmarit-R 35 mm ƒ/2.8 III,1979,production,Leica R,,,Photographic lens,,research
+leica-summicron-m-35-2-iv,lens,Leica,Leica,Summicron-M 35 mm ƒ/2 IV,1979,introduced,Leica M,,,Photographic lens,,research
+leica-summicron-m-50-2-iv,lens,Leica,Leica,Summicron-M 50 mm ƒ/2 IV,1979,introduced,Leica M,,,Photographic lens,,available
+leica-summilux-r-50-14-ii,lens,Leica,Leica,Summilux-R 50 mm ƒ/1.4 II,1979,production,Leica R,,,Photographic lens,,research
+leica-elmarit-m-21-28,lens,Leica,Leica,Elmarit-M 21 mm ƒ/2.8,1980,introduced,Leica M,,,Photographic lens,,research
+leica-elmarit-r-180-28-ii,lens,Leica,Leica,Elmarit-R 180 mm ƒ/2.8 II,1980,production,Leica R,,,Photographic lens,,research
+leica-summilux-m-75-14,lens,Leica,Leica,Summilux-M 75 mm ƒ/1.4,1980,introduced,Leica M,,,Photographic lens,,research
+leica-summicron-m-90-2-iii,lens,Leica,Leica,Summicron-M 90 mm ƒ/2 III,1982,introduced,Leica M,,,Photographic lens,,research
+leica-elmarit-m-90-28,lens,Leica,Leica,Elmarit-M 90 mm ƒ/2.8,1990,introduced,Leica M,,,Photographic lens,,research
+leica-summilux-m-35-14-aspherical,lens,Leica,Leica,Summilux-M 35 mm ƒ/1.4 Aspherical,1991,introduced,Leica M,,,Photographic lens,,research
+leica-elmarit-m-28-28-iv,lens,Leica,Leica,Elmarit-M 28 mm ƒ/2.8 IV,1992,introduced,Leica M,,,Photographic lens,,research
+leica-summilux-m-50-14-iii,lens,Leica,Leica,Summilux-M 50 mm ƒ/1.4 III,1992,introduced,Leica M,,,Photographic lens,,research
+leica-elmar-m-50-28,lens,Leica,Leica,Elmar-M 50 mm ƒ/2.8,1994,introduced,Leica M,,,Photographic lens,,research
+leica-summicron-m-50-2-v,lens,Leica,Leica,Summicron-M 50 mm ƒ/2 V,1994,introduced,Leica M,,,Photographic lens,,research
+leica-summilux-m-35-14-11874,lens,Leica,Leica,Summilux-M 35 mm ƒ/1.4 ASPH. (11874),1994,introduced,Leica M,,,Photographic lens,,research
+leica-elmarit-m-21-28-asph,lens,Leica,Leica,Elmarit-M 21 mm ƒ/2.8 ASPH.,1997,introduced,Leica M,,,Photographic lens,,research
+leica-summicron-m-35-2-asph,lens,Leica,Leica,Summicron-M 35 mm ƒ/2 ASPH.,1997,introduced,Leica M,,,Photographic lens,,research
+leica-apo-summicron-m-90-2-asph,lens,Leica,Leica,APO-Summicron-M 90 mm ƒ/2 ASPH.,1998,introduced,Leica M,,,Photographic lens,,research
+leica-apo-telyt-m-135-34,lens,Leica,Leica,APO-Telyt-M 135 mm ƒ/3.4,1998,introduced,Leica M,,,Photographic lens,,research
+leica-elmarit-m-24-28-asph,lens,Leica,Leica,Elmarit-M 24 mm ƒ/2.8 ASPH.,1998,introduced,Leica M,,,Photographic lens,,research
+leica-tri-elmar-m-28-35-50,lens,Leica,Leica,Tri-Elmar-M 28/35/50 mm ƒ/4 ASPH.,1998,introduced,Leica M,,,Photographic lens,,research
+leica-summicron-m-28-2-asph,lens,Leica,Leica,Summicron-M 28 mm ƒ/2 ASPH.,2000,introduced,Leica M,,,Photographic lens,,research
+leica-macro-elmar-m-90-4,lens,Leica,Leica,Macro-Elmar-M 90 mm ƒ/4,2004,introduced,Leica M,,,Photographic lens,,research
+leica-summilux-m-50-14-asph,lens,Leica,Leica,Summilux-M 50 mm ƒ/1.4 ASPH.,2004,introduced,Leica M,,,Photographic lens,,research
+leica-apo-summicron-m-75-2,lens,Leica,Leica,APO-Summicron-M 75 mm ƒ/2 ASPH.,2005,introduced,Leica M,,,Photographic lens,,research
+leica-elmarit-m-28-28-asph,lens,Leica,Leica,Elmarit-M 28 mm ƒ/2.8 ASPH.,2006,introduced,Leica M,,,Photographic lens,,research
+leica-tri-elmar-m-16-18-21,lens,Leica,Leica,Tri-Elmar-M 16/18/21 mm ƒ/4 ASPH.,2006,introduced,Leica M,,,Photographic lens,,research
+leica-summarit-m-35-25,lens,Leica,Leica,Summarit-M 35 mm ƒ/2.5,2007,introduced,Leica M,,,Photographic lens,,research
+leica-summarit-m-50-25,lens,Leica,Leica,Summarit-M 50 mm ƒ/2.5,2007,introduced,Leica M,,,Photographic lens,,research
+leica-summarit-m-75-25,lens,Leica,Leica,Summarit-M 75 mm ƒ/2.5,2007,introduced,Leica M,,,Photographic lens,,research
+leica-summarit-m-90-25,lens,Leica,Leica,Summarit-M 90 mm ƒ/2.5,2007,introduced,Leica M,,,Photographic lens,,research
+leica-elmar-m-24-38-asph,lens,Leica,Leica,Elmar-M 24 mm ƒ/3.8 ASPH.,2008,introduced,Leica M,,,Photographic lens,,research
+leica-noctilux-m-50-095-asph,lens,Leica,Leica,Noctilux-M 50 mm ƒ/0.95 ASPH.,2008,introduced,Leica M,,,Photographic lens,,research
+leica-summilux-m-21-14-asph,lens,Leica,Leica,Summilux-M 21 mm ƒ/1.4 ASPH.,2008,introduced,Leica M,,,Photographic lens,,research
+leica-summilux-m-24-14-asph,lens,Leica,Leica,Summilux-M 24 mm ƒ/1.4 ASPH.,2008,introduced,Leica M,,,Photographic lens,,research
+leica-super-elmar-m-18-38,lens,Leica,Leica,Super-Elmar-M 18 mm ƒ/3.8 ASPH.,2009,introduced,Leica M,,,Photographic lens,,research
+leica-summilux-m-35-14-11663,lens,Leica,Leica,Summilux-M 35 mm ƒ/1.4 ASPH. (11663),2010,introduced,Leica M,,,Photographic lens,,research
+leica-super-elmar-m-21-34,lens,Leica,Leica,Super-Elmar-M 21 mm ƒ/3.4 ASPH.,2011,introduced,Leica M,,,Photographic lens,,research
+leica-apo-summicron-m-50-2,lens,Leica,Leica,APO-Summicron-M 50 mm ƒ/2 ASPH.,2012,introduced,Leica M,,,Photographic lens,,research
+leica-summarit-m-35-24,lens,Leica,Leica,Summarit-M 35 mm ƒ/2.4 ASPH.,2014,introduced,Leica M,,,Photographic lens,,research
+leica-summarit-m-50-24,lens,Leica,Leica,Summarit-M 50 mm ƒ/2.4,2014,introduced,Leica M,,,Photographic lens,,research
+leica-summarit-m-75-24,lens,Leica,Leica,Summarit-M 75 mm ƒ/2.4,2014,introduced,Leica M,,,Photographic lens,,research
+leica-summarit-m-90-24,lens,Leica,Leica,Summarit-M 90 mm ƒ/2.4,2014,introduced,Leica M,,,Photographic lens,,research
+leica-summilux-m-28-14-asph,lens,Leica,Leica,Summilux-M 28 mm ƒ/1.4 ASPH.,2015,introduced,Leica M,,,Photographic lens,,research
+leica-summaron-m-28-56,lens,Leica,Leica,Summaron-M 28 mm ƒ/5.6,2016,introduced,Leica M,,,Photographic lens,,research
+leica-noctilux-m-75-125,lens,Leica,Leica,Noctilux-M 75 mm ƒ/1.25 ASPH.,2017,introduced,Leica M,,,Photographic lens,,research
+leica-thambar-m-90-22,lens,Leica,Leica,Thambar-M 90 mm ƒ/2.2,2017,introduced,Leica M,,,Photographic lens,,research
+leica-summilux-m-35-14-classic,lens,Leica,Leica,Summilux-M 35 mm ƒ/1.4 Classic,2022,introduced,Leica M,,,Photographic lens,,research
+leica-summilux-m-50-14-asph-2023,lens,Leica,Leica,Summilux-M 50 mm ƒ/1.4 ASPH. (2023),2023,introduced,Leica M,,,Photographic lens,,research
+leica-noctilux-m-35-12-asph,lens,Leica,Leica,Noctilux-M 35 mm ƒ/1.2 ASPH.,2026,introduced,Leica M,,,Photographic lens,,research
+leica-apo-elmarit-r-180-28-i,lens,Leica,Leica,APO-Elmarit-R 180 mm ƒ/2.8 I,,unknown,Leica R,,,Photographic lens,,research
+leica-apo-elmarit-r-180-28-ii,lens,Leica,Leica,APO-Elmarit-R 180 mm ƒ/2.8 II,,unknown,Leica R,,,Photographic lens,,research
+leica-apo-macro-elmarit-r-100-28,lens,Leica,Leica,APO-Macro-Elmarit-R 100 mm ƒ/2.8,,unknown,Leica R,,,Photographic lens,,research
+leica-apo-summicron-r-180-2,lens,Leica,Leica,APO-Summicron-R 180 mm ƒ/2,,unknown,Leica R,,,Photographic lens,,research
+leica-apo-summicron-r-90-2,lens,Leica,Leica,APO-Summicron-R 90 mm ƒ/2,,unknown,Leica R,,,Photographic lens,,research
+leica-apo-telyt-r-180-34,lens,Leica,Leica,APO-Telyt-R 180 mm ƒ/3.4,,unknown,Leica R,,,Photographic lens,,research
+leica-apo-telyt-r-280-28,lens,Leica,Leica,APO-Telyt-R 280 mm ƒ/2.8,,unknown,Leica R,,,Photographic lens,,research
+leica-apo-telyt-r-280-28-module,lens,Leica,Leica,APO-Telyt-R 280 mm ƒ/2.8 Module,,unknown,Leica R,,,Photographic lens,,research
+leica-apo-telyt-r-280-4,lens,Leica,Leica,APO-Telyt-R 280 mm ƒ/4,,unknown,Leica R,,,Photographic lens,,research
+leica-apo-telyt-r-400-28,lens,Leica,Leica,APO-Telyt-R 400 mm ƒ/2.8,,unknown,Leica R,,,Photographic lens,,research
+leica-apo-telyt-r-400-28-module,lens,Leica,Leica,APO-Telyt-R 400 mm ƒ/2.8 Module,,unknown,Leica R,,,Photographic lens,,research
+leica-apo-telyt-r-400-4-module,lens,Leica,Leica,APO-Telyt-R 400 mm ƒ/4 Module,,unknown,Leica R,,,Photographic lens,,research
+leica-apo-telyt-r-560-4-module,lens,Leica,Leica,APO-Telyt-R 560 mm ƒ/4 Module,,unknown,Leica R,,,Photographic lens,,research
+leica-apo-telyt-r-560-56-module,lens,Leica,Leica,APO-Telyt-R 560 mm ƒ/5.6 Module,,unknown,Leica R,,,Photographic lens,,research
+leica-apo-telyt-r-800-56-module,lens,Leica,Leica,APO-Telyt-R 800 mm ƒ/5.6 Module,,unknown,Leica R,,,Photographic lens,,research
+leica-elcan-r-180-34,lens,Leica,Leica,Elcan-R 180 mm ƒ/3.4,,unknown,Leica R,,,Photographic lens,,research
+leica-elcan-r-75-2,lens,Leica,Leica,Elcan-R 75 mm ƒ/2,,unknown,Leica R,,,Photographic lens,,research
+leica-elmar-r-180-4,lens,Leica,Leica,Elmar-R 180 mm ƒ/4,,unknown,Leica R,,,Photographic lens,,research
+leica-elmarit-r-19-28-i,lens,Leica,Leica,Elmarit-R 19 mm ƒ/2.8 I,,unknown,Leica R,,,Photographic lens,,research
+leica-elmarit-r-19-28-ii,lens,Leica,Leica,Elmarit-R 19 mm ƒ/2.8 II,,unknown,Leica R,,,Photographic lens,,research
+leica-elmarit-r-24-28,lens,Leica,Leica,Elmarit-R 24 mm ƒ/2.8,,unknown,Leica R,,,Photographic lens,,research
+leica-elmarit-r-28-28-i,lens,Leica,Leica,Elmarit-R 28 mm ƒ/2.8 I,,unknown,Leica R,,,Photographic lens,,research
+leica-elmarit-r-28-28-ii,lens,Leica,Leica,Elmarit-R 28 mm ƒ/2.8 II,,unknown,Leica R,,,Photographic lens,,research
+leica-fisheye-elmarit-r-16-28,lens,Leica,Leica,Fisheye-Elmarit-R 16 mm ƒ/2.8,,unknown,Leica R,,,Photographic lens,,research
+leica-mr-telyt-r-500-8,lens,Leica,Leica,MR-Telyt-R 500 mm ƒ/8,,unknown,Leica R,,,Photographic lens,,research
+leica-macro-elmar-r-100-4,lens,Leica,Leica,Macro-Elmar-R 100 mm ƒ/4,,unknown,Leica R,,,Photographic lens,,research
+leica-pc-super-angulon-r-28-28,lens,Leica,Leica,PC-Super-Angulon-R 28 mm ƒ/2.8,,unknown,Leica R,,,Photographic lens,,research
+leica-summicron-r-35-2-i,lens,Leica,Leica,Summicron-R 35 mm ƒ/2 I,,unknown,Leica R,,,Photographic lens,,research
+leica-summicron-r-35-2-ii,lens,Leica,Leica,Summicron-R 35 mm ƒ/2 II,,unknown,Leica R,,,Photographic lens,,research
+leica-summicron-r-90-2,lens,Leica,Leica,Summicron-R 90 mm ƒ/2,,unknown,Leica R,,,Photographic lens,,research
+leica-summilux-r-35-14,lens,Leica,Leica,Summilux-R 35 mm ƒ/1.4,,unknown,Leica R,,,Photographic lens,,research
+leica-summilux-r-80-14,lens,Leica,Leica,Summilux-R 80 mm ƒ/1.4,,unknown,Leica R,,,Photographic lens,,research
+leica-super-angulon-r-21-34,lens,Leica,Leica,Super-Angulon-R 21 mm ƒ/3.4,,unknown,Leica R,,,Photographic lens,,research
+leica-super-angulon-r-21-4,lens,Leica,Leica,Super-Angulon-R 21 mm ƒ/4,,unknown,Leica R,,,Photographic lens,,research
+leica-super-elmar-r-15-35,lens,Leica,Leica,Super-Elmar-R 15 mm ƒ/3.5,,unknown,Leica R,,,Photographic lens,,research
+leica-super-elmarit-r-15-28-asph,lens,Leica,Leica,Super-Elmarit-R 15 mm ƒ/2.8 ASPH.,,unknown,Leica R,,,Photographic lens,,research
+leica-telyt-400-68,lens,Leica,Leica,Telyt 400 mm ƒ/6.8,,unknown,Leica R,,,Photographic lens,,research
+leica-telyt-r-250-4-i,lens,Leica,Leica,Telyt-R 250 mm ƒ/4 I,,unknown,Leica R,,,Photographic lens,,research
+leica-telyt-r-250-4-ii,lens,Leica,Leica,Telyt-R 250 mm ƒ/4 II,,unknown,Leica R,,,Photographic lens,,research
+leica-telyt-r-350-48,lens,Leica,Leica,Telyt-R 350 mm ƒ/4.8,,unknown,Leica R,,,Photographic lens,,research
+leica-telyt-r-560-68,lens,Leica,Leica,Telyt-R 560 mm ƒ/6.8,,unknown,Leica R,,,Photographic lens,,research
+leica-telyt-s-800-63,lens,Leica,Leica,Telyt-S 800 mm ƒ/6.3,,unknown,Leica R,,,Photographic lens,,research
+leica-vario-apo-elmarit-r-70-180-28,lens,Leica,Leica,Vario-APO-Elmarit-R 70–180 mm ƒ/2.8,,unknown,Leica R,,,Photographic lens,,research
+leica-vario-elmar-r-105-280-42,lens,Leica,Leica,Vario-Elmar-R 105–280 mm ƒ/4.2,,unknown,Leica R,,,Photographic lens,,research
+leica-vario-elmar-r-21-35-35-40-asph,lens,Leica,Leica,Vario-Elmar-R 21–35 mm ƒ/3.5–4.0 ASPH.,,unknown,Leica R,,,Photographic lens,,research
+leica-vario-elmar-r-28-70-35-45,lens,Leica,Leica,Vario-Elmar-R 28–70 mm ƒ/3.5–4.5,,unknown,Leica R,,,Photographic lens,,research
+leica-vario-elmar-r-35-70-35,lens,Leica,Leica,Vario-Elmar-R 35–70 mm ƒ/3.5,,unknown,Leica R,,,Photographic lens,,research
+leica-vario-elmar-r-35-70-4,lens,Leica,Leica,Vario-Elmar-R 35–70 mm ƒ/4,,unknown,Leica R,,,Photographic lens,,research
+leica-vario-elmar-r-70-210-4,lens,Leica,Leica,Vario-Elmar-R 70–210 mm ƒ/4,,unknown,Leica R,,,Photographic lens,,research
+leica-vario-elmar-r-75-200-45,lens,Leica,Leica,Vario-Elmar-R 75–200 mm ƒ/4.5,,unknown,Leica R,,,Photographic lens,,research
+leica-vario-elmar-r-80-200-4,lens,Leica,Leica,Vario-Elmar-R 80–200 mm ƒ/4,,unknown,Leica R,,,Photographic lens,,research
+leica-vario-elmar-r-80-200-45,lens,Leica,Leica,Vario-Elmar-R 80–200 mm ƒ/4.5,,unknown,Leica R,,,Photographic lens,,research
+leica-vario-elmarit-r-28-90-28-45-asph,lens,Leica,Leica,Vario-Elmarit-R 28–90 mm ƒ/2.8–4.5 ASPH.,,unknown,Leica R,,,Photographic lens,,research
+leica-vario-elmarit-r-35-70-28-asph,lens,Leica,Leica,Vario-Elmarit-R 35–70 mm ƒ/2.8 ASPH.,,unknown,Leica R,,,Photographic lens,,research
+nikon-35ti,camera,Nikon,Nikon,Nikon 35Ti,1993,introduced,Fixed,film,135,35 mm autofocus compact,,available
+pentax-645,camera,Pentax,Pentax,Pentax 645,1984,introduced,Pentax 645,film,120,Medium format SLR,,available
+rollei-heidoscop,camera,Rollei,Rollei,Heidoscop (45 × 107 mm),1921,introduced,Fixed,plate,45 × 107 mm,Stereo reflex,,research
+rollei-rolleidoscop-117,camera,Rollei,Rollei,Rolleidoscop (117),1926,introduced,Fixed,film,117,Stereo reflex,,research
+rollei-rolleiflex-prototype,camera,Rollei,Rollei,Rolleiflex prototype,1928,prototype,Fixed,film,117,6×6 TLR,,research
+rollei-rolleiflex-original-38,camera,Rollei,Rollei,Rolleiflex Original 3.8,1929,production,Fixed,film,117,6×6 TLR,,research
+rollei-rolleiflex-original,camera,Rollei,Rollei,Rolleiflex Original 4.5,1929,introduced,Fixed,film,117,6×6 TLR,,available
+rollei-rolleiflex-44-1,camera,Rollei,Rollei,Rolleiflex 4×4 (Model 1),1931,production,Fixed,film,127,4×4 TLR,,research
+rollei-rolleiflex-standard-38,camera,Rollei,Rollei,Rolleiflex Standard 3.8,1932,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleiflex-standard-45,camera,Rollei,Rollei,Rolleiflex Standard 4.5,1932,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleicord-i-1,camera,Rollei,Rollei,Rolleicord I (Art Deco),1933,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleiflex-44-2,camera,Rollei,Rollei,Rolleiflex 4×4 (Model 2),1933,production,Fixed,film,127,4×4 TLR,,research
+rollei-rolleicord-i-2,camera,Rollei,Rollei,Rolleicord I (Model 2),1934,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleiflex-44-3,camera,Rollei,Rollei,Rolleiflex 4×4 (Model 3),1934,production,Fixed,film,127,4×4 TLR,,research
+rollei-rolleiflex-standard-35,camera,Rollei,Rollei,Rolleiflex Standard 3.5,1934,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleiflex-standard-rapid,camera,Rollei,Rollei,Rolleiflex Standard 3.5 Compur-Rapid,1935,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleicord-ii-1,camera,Rollei,Rollei,Rolleicord II (Model 1),1936,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleicord-ia-1,camera,Rollei,Rollei,Rolleicord Ia (Model 1),1936,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleicord-ii-2,camera,Rollei,Rollei,Rolleicord II (Model 2),1937,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleicord-ia-2,camera,Rollei,Rollei,Rolleicord Ia (Model 2),1937,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleiflex-automat-1,camera,Rollei,Rollei,Rolleiflex Automat 1,1937,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleicord-ii-3,camera,Rollei,Rollei,Rolleicord II (Model 3),1938,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleicord-ia-3,camera,Rollei,Rollei,Rolleicord Ia (Model 3),1938,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleiflex-44-4,camera,Rollei,Rollei,Rolleiflex 4×4 (Model 4),1938,production,Fixed,film,127,4×4 TLR,,research
+rollei-rolleiflex-automat-2,camera,Rollei,Rollei,Rolleiflex Automat 2,1938,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleicord-ii-4,camera,Rollei,Rollei,Rolleicord II (Model 4),1939,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleiflex-automat-3,camera,Rollei,Rollei,Rolleiflex Automat 3,1939,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleiflex-new-standard,camera,Rollei,Rollei,Rolleiflex Standard Neu,1939,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleiflex-44-war,camera,Rollei,Rollei,Rolleiflex 4×4 (Kriegsmodell),1941,production,Fixed,film,127,4×4 TLR,,research
+rollei-rolleicord-ii-5,camera,Rollei,Rollei,Rolleicord II (Model 5),1947,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleicord-ii-6,camera,Rollei,Rollei,Rolleicord II (Model 6),1949,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleiflex-28a,camera,Rollei,Rollei,Rolleiflex 2.8 A,1949,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleiflex-x,camera,Rollei,Rollei,Rolleiflex Automat X,1949,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleicord-iii,camera,Rollei,Rollei,Rolleicord III,1950,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleiflex-35a,camera,Rollei,Rollei,Rolleiflex 3.5 A (MX),1951,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleiflex-28b,camera,Rollei,Rollei,Rolleiflex 2.8 B,1952,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleiflex-28c,camera,Rollei,Rollei,Rolleiflex 2.8 C,1952,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleicord-iv,camera,Rollei,Rollei,Rolleicord IV,1953,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleicord-v,camera,Rollei,Rollei,Rolleicord V,1954,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleiflex-35b,camera,Rollei,Rollei,Rolleiflex 3.5 B (MX-EVS),1954,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleiflex-28d,camera,Rollei,Rollei,Rolleiflex 2.8 D,1955,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleiflex-28e,camera,Rollei,Rollei,Rolleiflex 2.8 E,1956,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleiflex-35c,camera,Rollei,Rollei,Rolleiflex 3.5 C (3.5 E),1956,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleicord-va-1,camera,Rollei,Rollei,Rolleicord Va (Model 1),1957,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleiflex-44-grey,camera,Rollei,Rollei,Rolleiflex 4×4 Grey,1957,production,Fixed,film,127,4×4 TLR,,research
+rollei-rolleicord-va-2,camera,Rollei,Rollei,Rolleicord Va (Model 2),1958,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleiflex-35f,camera,Rollei,Rollei,Rolleiflex 3.5 F,1958,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleiflex-t-1,camera,Rollei,Rollei,Rolleiflex T (Model 1),1958,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleiflex-28e2,camera,Rollei,Rollei,Rolleiflex 2.8 E2,1959,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleiflex-35e2,camera,Rollei,Rollei,Rolleiflex 3.5 E2,1959,production,Fixed,film,120,6×6 TLR,,research
+rollei-tele-rolleiflex-1,camera,Rollei,Rollei,Tele-Rolleiflex (Model 1),1959,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleiflex-28f,camera,Rollei,Rollei,Rolleiflex 2.8 F,1960,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleimagic,camera,Rollei,Rollei,Rolleimagic,1960,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleiflex-35e3,camera,Rollei,Rollei,Rolleiflex 3.5 E3,1961,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleiflex-t-2,camera,Rollei,Rollei,Rolleiflex T (Model 2),1961,production,Fixed,film,120,6×6 TLR,,research
+rollei-wide-rolleiflex-1,camera,Rollei,Rollei,Wide-Angle Rolleiflex (Model 1),1961,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleicord-vb-1,camera,Rollei,Rollei,Rolleicord Vb (Model 1),1962,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleiflex-28e3,camera,Rollei,Rollei,Rolleiflex 2.8 E3,1962,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleimagic-ii,camera,Rollei,Rollei,Rolleimagic II,1962,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleiflex-44-black,camera,Rollei,Rollei,Rolleiflex 4×4 Black,1963,production,Fixed,film,127,4×4 TLR,,research
+rollei-35-prototype,camera,Rollei,Rollei,Rollei 35 prototype,1965,prototype,Fixed,film,135,35 mm compact,,research
+rollei-wide-rolleiflex-2,camera,Rollei,Rollei,Wide-Angle Rolleiflex (Model 2),1965,production,Fixed,film,120,6×6 TLR,,research
+rollei-35,camera,Rollei,Rollei,Rollei 35,1966,introduced,Fixed,film,135,35 mm compact,,available
+rollei-rolleicord-vb-2,camera,Rollei,Rollei,Rolleicord Vb (Model 2),1966,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleiflex-sl66,camera,Rollei,Rollei,Rolleiflex SL66,1966,introduced,Rollei SL66,film,120 / 220,6×6 SLR,,research
+rollei-rolleiflex-t-3,camera,Rollei,Rollei,Rolleiflex T (Model 3),1966,production,Fixed,film,120,6×6 TLR,,research
+rollei-tele-rolleiflex-2,camera,Rollei,Rollei,Tele-Rolleiflex (Model 2),1966,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleiflex-sl26,camera,Rollei,Rollei,Rolleiflex SL26,1968,production,Rollei SL26,film,126,126 SLR,,research
+rollei-b35,camera,Rollei,Rollei,Rollei B35,1969,introduced,Fixed,film,135,35 mm compact,,research
+rollei-c35,camera,Rollei,Rollei,Rollei C35,1969,introduced,Fixed,film,135,35 mm compact,,research
+rollei-rolleiflex-sl35,camera,Rollei,Rollei,Rolleiflex SL35,1970,production,Rollei QBM,film,135,35 mm SLR,,research
+rollei-35-s,camera,Rollei,Rollei,Rollei 35 S,1974,production,Fixed,film,135,35 mm compact,,research
+rollei-35-t,camera,Rollei,Rollei,Rollei 35 T,1974,production,Fixed,film,135,35 mm compact,,research
+rollei-rolleiflex-sl350,camera,Rollei,Rollei,Rolleiflex SL350,1974,production,Rollei QBM,film,135,35 mm SLR,,research
+rollei-rolleiflex-sl35m,camera,Rollei,Rollei,Rolleiflex SL35 M,1976,production,Rollei QBM,film,135,35 mm SLR,,research
+rollei-rolleiflex-sl35me,camera,Rollei,Rollei,Rolleiflex SL35 ME,1976,production,Rollei QBM,film,135,35 mm SLR,,research
+rollei-rolleiflex-slx,camera,Rollei,Rollei,Rolleiflex SLX,1976,production,Rollei 6000,film,120 / 220,6×6 SLR,,research
+rollei-35-led,camera,Rollei,Rollei,Rollei 35 LED,1978,introduced,Fixed,film,135,35 mm compact,,research
+rollei-rolleiflex-sl35e,camera,Rollei,Rollei,Rolleiflex SL35 E,1978,production,Rollei QBM,film,135,35 mm SLR,,research
+rollei-rolleiflex-slx-2,camera,Rollei,Rollei,Rolleiflex SLX (Model 2),1978,production,Rollei 6000,film,120 / 220,6×6 SLR,,research
+rollei-35-se,camera,Rollei,Rollei,Rollei 35 SE,1979,production,Fixed,film,135,35 mm compact,,research
+rollei-35-te,camera,Rollei,Rollei,Rollei 35 TE,1979,production,Fixed,film,135,35 mm compact,,research
+rollei-rolleiflex-sl2000f,camera,Rollei,Rollei,Rolleiflex SL2000 F,1981,production,Rollei QBM,film,135,35 mm SLR,,research
+rollei-rolleiflex-sl66e,camera,Rollei,Rollei,Rolleiflex SL66 E,1982,production,Rollei SL66,film,120 / 220,6×6 SLR,,research
+rollei-rolleiflex-28f-aurum,camera,Rollei,Rollei,Rolleiflex 2.8 F Aurum,1983,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleiflex-28f-platin,camera,Rollei,Rollei,Rolleiflex 2.8 F Platin,1984,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleiflex-3003,camera,Rollei,Rollei,Rolleiflex 3003,1984,production,Rollei QBM,film,135,35 mm SLR,,research
+rollei-rolleiflex-6006,camera,Rollei,Rollei,Rolleiflex 6006,1984,production,Rollei 6000,film,120 / 220,6×6 SLR,,research
+rollei-rolleiflex-3001,camera,Rollei,Rollei,Rolleiflex 3001,1986,production,Rollei QBM,film,135,35 mm SLR,,research
+rollei-rolleiflex-6002,camera,Rollei,Rollei,Rolleiflex 6002,1986,production,Rollei 6000,film,120 / 220,6×6 SLR,,research
+rollei-rolleiflex-sl66se,camera,Rollei,Rollei,Rolleiflex SL66 SE,1986,production,Rollei SL66,film,120 / 220,6×6 SLR,,research
+rollei-rolleiflex-sl66se-exclusive,camera,Rollei,Rollei,Rolleiflex SL66 SE Exclusive Professional,1986,production,Rollei SL66,film,120 / 220,6×6 SLR,,research
+rollei-rolleiflex-sl66x,camera,Rollei,Rollei,Rolleiflex SL66 X,1986,production,Rollei SL66,film,120 / 220,6×6 SLR,,research
+rollei-rolleiflex-28gx,camera,Rollei,Rollei,Rolleiflex 2.8 GX,1987,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleiflex-6008-pro,camera,Rollei,Rollei,Rolleiflex 6008 Professional,1988,production,Rollei 6000,film,120 / 220,6×6 SLR,,research
+rollei-rolleiflex-6006-2,camera,Rollei,Rollei,Rolleiflex 6006 (Model 2),1989,production,Rollei 6000,film,120 / 220,6×6 SLR,,research
+rollei-35-classic,camera,Rollei,Rollei,Rollei 35 Classic,1990,introduced,Fixed,film,135,35 mm compact,,research
+rollei-rolleiflex-6008-src,camera,Rollei,Rollei,Rolleiflex 6008 Professional SRC 1000,1993,production,Rollei 6000,film,120 / 220,6×6 SLR,,research
+rollei-rolleiflex-6003-src,camera,Rollei,Rollei,Rolleiflex 6003 SRC 1000,1994,production,Rollei 6000,film,120 / 220,6×6 SLR,,research
+rollei-rolleiflex-28gx-2,camera,Rollei,Rollei,Rolleiflex 2.8 GX (Model 2),1995,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleiflex-6008-integral,camera,Rollei,Rollei,Rolleiflex 6008 Integral,1995,production,Rollei 6000,film,120 / 220,6×6 SLR,,research
+rollei-rolleiflex-6003-pro,camera,Rollei,Rollei,Rolleiflex 6003 Professional,1996,production,Rollei 6000,film,120 / 220,6×6 SLR,,research
+rollei-rolleiflex-6008-e,camera,Rollei,Rollei,Rolleiflex 6008 E,1997,production,Rollei 6000,film,120 / 220,6×6 SLR,,research
+rollei-rolleiflex-6001-pro,camera,Rollei,Rollei,Rolleiflex 6001 Professional,1998,production,Rollei 6000,film,120 / 220,6×6 SLR,,research
+rollei-rolleiflex-28fx,camera,Rollei,Rollei,Rolleiflex 2.8 FX,2002,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleiflex-40fw,camera,Rollei,Rollei,Rolleiflex 4.0 FW,2002,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleiflex-6008-af,camera,Rollei,Rollei,Rolleiflex 6008 AF,2002,production,Rollei 6000,film,120 / 220,6×6 SLR,,research
+rollei-rolleiflex-6008-integral-2,camera,Rollei,Rollei,Rolleiflex 6008 Integral 2,2002,production,Rollei 6000,film,120 / 220,6×6 SLR,,research
+rollei-rolleiflex-40ft,camera,Rollei,Rollei,Rolleiflex 4.0 FT,2007,production,Fixed,film,120,6×6 TLR,,research
+rollei-rolleiflex-28fx-n,camera,Rollei,Rollei,Rolleiflex 2.8 FX-N,2012,production,Fixed,film,120,6×6 TLR,,research
+rollei-35af,camera,Rollei,Rollei,Rollei 35AF,2024,introduced,Fixed,film,135,35 mm compact,,research
+zeiss-distagon-50-4-sl66,lens,Rollei,Zeiss,Distagon 50 mm ƒ/4,1966,production,Rollei SL66,,,Photographic lens,,research
+zeiss-mirotar-1000-56-sl66,lens,Rollei,Zeiss,Mirotar 1000 mm ƒ/5.6,1966,production,Rollei SL66,,,Photographic lens,,research
+zeiss-planar-80-28-sl66,lens,Rollei,Zeiss,Planar 80 mm ƒ/2.8,1966,production,Rollei SL66,,,Photographic lens,,research
+zeiss-s-planar-120-56-sl66,lens,Rollei,Zeiss,S-Planar 120 mm ƒ/5.6,1966,production,Rollei SL66,,,Photographic lens,,research
+zeiss-sonnar-150-4-sl66,lens,Rollei,Zeiss,Sonnar 150 mm ƒ/4,1966,production,Rollei SL66,,,Photographic lens,,research
+zeiss-sonnar-250-56-sl66,lens,Rollei,Zeiss,Sonnar 250 mm ƒ/5.6,1966,production,Rollei SL66,,,Photographic lens,,research
+zeiss-tele-tessar-500-56-sl66,lens,Rollei,Zeiss,Tele-Tessar 500 mm ƒ/5.6,1967,production,Rollei SL66,,,Photographic lens,,research
+zeiss-distagon-40-4-sl66,lens,Rollei,Zeiss,Distagon 40 mm ƒ/4,1968,production,Rollei SL66,,,Photographic lens,,research
+zeiss-distagon-25-28-qbm,lens,Rollei,Zeiss,Distagon 25 mm ƒ/2.8,1970,production,Rollei QBM,,,Photographic lens,,research
+zeiss-distagon-80-4-sl66,lens,Rollei,Zeiss,Distagon 80 mm ƒ/4 (leaf shutter),1970,production,Rollei SL66,,,Photographic lens,,research
+zeiss-planar-50-18-qbm,lens,Rollei,Zeiss,Planar 50 mm ƒ/1.8,1970,production,Rollei QBM,,,Photographic lens,,research
+zeiss-sonnar-150-4-ls-sl66,lens,Rollei,Zeiss,Sonnar 150 mm ƒ/4 (leaf shutter),1970,production,Rollei SL66,,,Photographic lens,,research
+zeiss-sonnar-85-28-qbm,lens,Rollei,Zeiss,Sonnar 85 mm ƒ/2.8,1970,production,Rollei QBM,,,Photographic lens,,research
+zeiss-tele-tessar-1000-8-sl66,lens,Rollei,Zeiss,Tele-Tessar 1000 mm ƒ/8,1970,production,Rollei SL66,,,Photographic lens,,research
+zeiss-tele-tessar-135-4-qbm,lens,Rollei,Zeiss,Tele-Tessar 135 mm ƒ/4,1970,production,Rollei QBM,,,Photographic lens,,research
+zeiss-tele-tessar-200-4-qbm,lens,Rollei,Zeiss,Tele-Tessar 200 mm ƒ/4,1970,production,Rollei QBM,,,Photographic lens,,research
+zeiss-distagon-18-4-qbm,lens,Rollei,Zeiss,Distagon 18 mm ƒ/4,1972,production,Rollei QBM,,,Photographic lens,,research
+zeiss-f-distagon-16-28-qbm,lens,Rollei,Zeiss,F-Distagon 16 mm ƒ/2.8,1972,production,Rollei QBM,,,Photographic lens,,research
+zeiss-planar-50-14-qbm,lens,Rollei,Zeiss,Planar 50 mm ƒ/1.4,1972,production,Rollei QBM,,,Photographic lens,,research
+zeiss-distagon-15-35-qbm,lens,Rollei,Zeiss,Distagon 15 mm ƒ/3.5,1973,production,Rollei QBM,,,Photographic lens,,research
+zeiss-distagon-35-28-qbm,lens,Rollei,Zeiss,Distagon 35 mm ƒ/2.8,1973,production,Rollei QBM,,,Photographic lens,,research
+zeiss-f-distagon-30-35-sl66,lens,Rollei,Zeiss,F-Distagon 30 mm ƒ/3.5,1973,production,Rollei SL66,,,Photographic lens,,research
+zeiss-planar-85-14-qbm,lens,Rollei,Zeiss,Planar 85 mm ƒ/1.4,1973,production,Rollei QBM,,,Photographic lens,,research
+zeiss-sonnar-135-28-qbm,lens,Rollei,Zeiss,Sonnar 135 mm ƒ/2.8,1973,production,Rollei QBM,,,Photographic lens,,research
+rollei-hft-planar-50-18-qbm,lens,Rollei,Rollei,Rollei-HFT Planar 50 mm ƒ/1.8,1974,family,Rollei QBM,,,Photographic lens,,available
+zeiss-mirotar-1000-56-qbm,lens,Rollei,Zeiss,Mirotar 1000 mm ƒ/5.6,1981,production,Rollei QBM,,,Photographic lens,,research
+zeiss-mirotar-500-45-qbm,lens,Rollei,Zeiss,Mirotar 500 mm ƒ/4.5,1981,production,Rollei QBM,,,Photographic lens,,research
+zeiss-distagon-28-2-qbm,lens,Rollei,Zeiss,Distagon 28 mm ƒ/2,1982,production,Rollei QBM,,,Photographic lens,,research
+zeiss-distagon-35-14-qbm,lens,Rollei,Zeiss,Distagon 35 mm ƒ/1.4,1982,production,Rollei QBM,,,Photographic lens,,research
+zeiss-makro-planar-60-28-qbm,lens,Rollei,Zeiss,Makro-Planar 60 mm ƒ/2.8,1983,production,Rollei QBM,,,Photographic lens,,research
+zeiss-tele-tessar-1000-8-qbm,lens,Rollei,Zeiss,Tele-Tessar 1000 mm ƒ/8,1983,production,Rollei QBM,,,Photographic lens,,research
+rollei-pcs-rolleigon-75-45-sl66,lens,Rollei,Rollei,PCS-Rolleigon 75 mm ƒ/4.5,1984,production,Rollei SL66,,,Photographic lens,,research
+zeiss-distagon-60-35-sl66,lens,Rollei,Zeiss,Distagon 60 mm ƒ/3.5,1984,production,Rollei SL66,,,Photographic lens,,research
+zeiss-distagon-40-4-fle-sl66,lens,Rollei,Zeiss,Distagon 40 mm ƒ/4 FLE,1986,production,Rollei SL66,,,Photographic lens,,research
+zeiss-makro-planar-120-4-sl66,lens,Rollei,Zeiss,Makro-Planar 120 mm ƒ/4,1989,production,Rollei SL66,,,Photographic lens,,research
+rollei-af-apogon-80-28-hft-6000,lens,Rollei,Rollei,AF Apogon 80 mm ƒ/2.8 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+rollei-af-tele-apogon-150-4-hft-6000,lens,Rollei,Rollei,AF Tele-Apogon 150 mm ƒ/4 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+rollei-afd-apogon-80-28-hft-6000,lens,Rollei,Rollei,AFD Apogon 80 mm ƒ/2.8 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+rollei-afd-tele-apogon-150-4-hft-6000,lens,Rollei,Rollei,AFD Tele-Apogon 150 mm ƒ/4 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+rollei-apogon-80-28-hft-6000,lens,Rollei,Rollei,Apogon 80 mm ƒ/2.8 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+rollei-makro-apogon-120-4-hft-6000,lens,Rollei,Rollei,Makro-Apogon 120 mm ƒ/4 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+rollei-rolleigon-150-4-hft-6000,lens,Rollei,Rollei,Rolleigon 150 mm ƒ/4 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+rollei-rolleigon-50-4-hft-6000,lens,Rollei,Rollei,Rolleigon 50 mm ƒ/4 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+rollei-rolleigon-80-28-hft-6000,lens,Rollei,Rollei,Rolleigon 80 mm ƒ/2.8 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+schneider-kreuznach-af-super-angulon-50-28-hft-6000,lens,Rollei,Schneider-Kreuznach,AF Super-Angulon 50 mm ƒ/2.8 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+schneider-kreuznach-af-tele-xenar-150-4-hft-6000,lens,Rollei,Schneider-Kreuznach,AF Tele-Xenar 150 mm ƒ/4 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+schneider-kreuznach-af-tele-xenar-180-28-hft-6000,lens,Rollei,Schneider-Kreuznach,AF Tele-Xenar 180 mm ƒ/2.8 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+schneider-kreuznach-af-variogon-60-140-46-hft-6000,lens,Rollei,Schneider-Kreuznach,AF Variogon 60–140 mm ƒ/4.6 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+schneider-kreuznach-af-xenotar-80-28-hft-6000,lens,Rollei,Schneider-Kreuznach,AF Xenotar 80 mm ƒ/2.8 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+schneider-kreuznach-afd-super-angulon-50-28-hft-6000,lens,Rollei,Schneider-Kreuznach,AFD Super-Angulon 50 mm ƒ/2.8 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+schneider-kreuznach-afd-tele-xenar-150-4-hft-6000,lens,Rollei,Schneider-Kreuznach,AFD Tele-Xenar 150 mm ƒ/4 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+schneider-kreuznach-afd-tele-xenar-180-28-hft-6000,lens,Rollei,Schneider-Kreuznach,AFD Tele-Xenar 180 mm ƒ/2.8 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+schneider-kreuznach-afd-variogon-60-140-46-hft-6000,lens,Rollei,Schneider-Kreuznach,AFD Variogon 60–140 mm ƒ/4.6 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+schneider-kreuznach-afd-xenotar-80-28-hft-6000,lens,Rollei,Schneider-Kreuznach,AFD Xenotar 80 mm ƒ/2.8 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+schneider-kreuznach-apo-symmar-150-46-makro-hft-6000,lens,Rollei,Schneider-Kreuznach,Apo-Symmar 150 mm ƒ/4.6 Makro HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+schneider-kreuznach-apo-symmar-makro-90-4-hft-6000,lens,Rollei,Schneider-Kreuznach,Apo-Symmar Makro 90 mm ƒ/4 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+schneider-kreuznach-apo-tele-xenar-300-4-hft-6000,lens,Rollei,Schneider-Kreuznach,Apo-Tele-Xenar 300 mm ƒ/4 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+schneider-kreuznach-curtagon-60-35-hft-6000,lens,Rollei,Schneider-Kreuznach,Curtagon 60 mm ƒ/3.5 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+schneider-kreuznach-pcs-super-angulon-55-45-hft-6000,lens,Rollei,Schneider-Kreuznach,PCS Super-Angulon 55 mm ƒ/4.5 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+schneider-kreuznach-pcs-super-angulon-55-45-mc-6000,lens,Rollei,Schneider-Kreuznach,PCS Super-Angulon 55 mm ƒ/4.5 MC,,unknown,Rollei 6000,,,Photographic lens,,research
+schneider-kreuznach-super-angulon-40-35-hft-6000,lens,Rollei,Schneider-Kreuznach,Super-Angulon 40 mm ƒ/3.5 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+schneider-kreuznach-super-angulon-50-28-hft-6000,lens,Rollei,Schneider-Kreuznach,Super-Angulon 50 mm ƒ/2.8 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+schneider-kreuznach-tele-xenar-150-4-hft-6000,lens,Rollei,Schneider-Kreuznach,Tele-Xenar 150 mm ƒ/4 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+schneider-kreuznach-tele-xenar-180-28-hft-6000,lens,Rollei,Schneider-Kreuznach,Tele-Xenar 180 mm ƒ/2.8 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+schneider-kreuznach-variogon-140-280-56-hft-6000,lens,Rollei,Schneider-Kreuznach,Variogon 140–280 mm ƒ/5.6 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+schneider-kreuznach-variogon-75-150-45-hft-6000,lens,Rollei,Schneider-Kreuznach,Variogon 75–150 mm ƒ/4.5 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+schneider-kreuznach-xenotar-80-2-hft-6000,lens,Rollei,Schneider-Kreuznach,Xenotar 80 mm ƒ/2 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+schneider-kreuznach-xenotar-80-28-hft-6000,lens,Rollei,Schneider-Kreuznach,Xenotar 80 mm ƒ/2.8 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+zeiss-distagon-40-4-hft-6000,lens,Rollei,Zeiss,Distagon 40 mm ƒ/4 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+zeiss-distagon-40-4-hft-fle-6000,lens,Rollei,Zeiss,Distagon 40 mm ƒ/4 HFT FLE,,unknown,Rollei 6000,,,Photographic lens,,research
+zeiss-distagon-50-4-hft-6000,lens,Rollei,Zeiss,Distagon 50 mm ƒ/4 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+zeiss-distagon-50-4-hft-fle-6000,lens,Rollei,Zeiss,Distagon 50 mm ƒ/4 HFT FLE,,unknown,Rollei 6000,,,Photographic lens,,research
+zeiss-distagon-60-35-hft-6000,lens,Rollei,Zeiss,Distagon 60 mm ƒ/3.5 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+zeiss-f-distagon-30-35-hft-6000,lens,Rollei,Zeiss,F-Distagon 30 mm ƒ/3.5 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+zeiss-makro-planar-120-4-hft-6000,lens,Rollei,Zeiss,Makro-Planar 120 mm ƒ/4 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+zeiss-planar-110-2-hft-6000,lens,Rollei,Zeiss,Planar 110 mm ƒ/2 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+zeiss-planar-80-28-hft-6000,lens,Rollei,Zeiss,Planar 80 mm ƒ/2.8 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+zeiss-s-planar-120-56-hft-6000,lens,Rollei,Zeiss,S-Planar 120 mm ƒ/5.6 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+zeiss-sonnar-150-4-hft-6000,lens,Rollei,Zeiss,Sonnar 150 mm ƒ/4 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+zeiss-sonnar-250-56-hft-6000,lens,Rollei,Zeiss,Sonnar 250 mm ƒ/5.6 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+zeiss-tele-apotessar-500-8-hft-6000,lens,Rollei,Zeiss,Tele-Apotessar 500 mm ƒ/8 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+zeiss-tele-tessar-1000-8-hft-6000,lens,Rollei,Zeiss,Tele-Tessar 1000 mm ƒ/8 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+zeiss-tele-tessar-350-56-hft-6000,lens,Rollei,Zeiss,Tele-Tessar 350 mm ƒ/5.6 HFT,,unknown,Rollei 6000,,,Photographic lens,,research
+zeiss-tele-tessar-500-8-hft-6000,lens,Rollei,Zeiss,Tele-Tessar 500 mm ƒ/8 HFT,,unknown,Rollei 6000,,,Photographic lens,,research

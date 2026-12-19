@@ -1,38 +1,32 @@
-[All models · 全部机型](../../README.md)　/　1966　/　35 mm compact
-
 # Rollei 35
 
-银色机身与 Tessar 40 mm ƒ/3.5<br>
+Introduction / 推出 1966  ·  Fixed  ·  [3D ↗](https://wangxandy.github.io/Camera-Database/#rollei-35)
+
+![Rollei 35](front.jpg)
+
 Silver body, left-hand advance lever and twin front dials. The lens is extended.
 
-![Rollei 35, studio render](front.jpg)
+银色机身与 Tessar 40 mm ƒ/3.5
 
-[rollei-35.blend](rollei-35.blend) (6.33 MiB) · [rollei-35.glb](rollei-35.glb) (10.51 MiB) · [rollei-35.usdz](rollei-35.usdz) (13.66 MiB)
+[BLEND](rollei-35.blend) · [GLB](rollei-35.glb) · [USDZ](rollei-35.usdz)
 
-| Rear · 背面 | Top · 机顶 |
-| --- | --- |
-| ![Rear](back.jpg) | ![Top](crown.jpg) |
+## Dimensions · 尺寸
 
-| Left-hand advance · 左手过片 | Base rewind · 底部回卷 |
-| --- | --- |
-| ![Left-hand advance](advance.jpg) | ![Base rewind](return.jpg) |
+Blender XYZ  99.335 × 62.258 × 65.636 mm  ·  397 objects  ·  162,029 triangles
 
-## Object record · 模型数据
+Bounds include the fitted lens and projecting controls. The body faces −Y in Blender and +Z in GLB.
 
-| Field | Value |
-| --- | --- |
-| Stable ID | `rollei-35` |
-| Film | 135 |
-| Mounted lens | Tessar 40 mm ƒ/3.5 |
-| Nominal body width · 机身参考宽度 | 97 mm |
-| Model width × depth × height · 含镜头及突出部件 | 99.33 × 62.26 × 65.64 mm |
-| Editable parts · 可编辑部件 | 397 |
-| Triangles · 三角面 | 162,029 |
-| Asset revision | 0.1.0 |
+外包尺寸包含镜头与凸出部件。Blender 中机身朝 −Y，GLB 中朝 +Z。
 
-[USDZ occlusion](contact.png) · [Ground shadow](floor.png) · [Axes, scale and texture setup](../../README.md#use-a-model--取用模型)
+## Studio renders · 渲染图
 
-## References · 参考资料
+- [Front · 正面](front.jpg)
+- [Rear · 背面](back.jpg)
+- [Top · 机顶](crown.jpg)
+- [Left-hand advance · 左手过片](advance.jpg)
+- [Base rewind · 底部回卷](return.jpg)
+
+## Reference links · 参考页面
 
 - [History · rollei35.rolleigraphy.eu](https://rollei35.rolleigraphy.eu/rollei35numbers.php)
 - [Dimensions or variant · www.submin.com](https://www.submin.com/35mm/collection/rollei/cameras/35.htm)
@@ -40,7 +34,10 @@ Silver body, left-hand advance lever and twin front dials. The lens is extended.
 - [Reference views · www.leitz-auction.com](https://www.leitz-auction.com/en/Rollei-35-Rollei-Compur-Gossen-Zeiss/A00251)
 - [Reference views · vintagecameralab.com](https://vintagecameralab.com/rollei-35/)
 
-These pages informed the reconstruction. Their images are excluded. Dimensions of the digital model describe the geometry only.<br>
-上述页面用于核对外观，原图未随库分发。几何尺寸来自数字模型，不能用于实物制造。
+## Credit · 署名
 
-[Rollei 35 • Camera Database](https://github.com/WangxAndy/Camera-Database/tree/main/cameras/rollei-35) by WangxAndy · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [Credits](../../ATTRIBUTION.md)
+[Rollei 35](https://github.com/WangxAndy/Camera-Database/tree/v0.2.0/cameras/rollei-35), WangxAndy, Camera Database, asset v0.1.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+
+Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
+
+依据照片和文献，以 AI 辅助 Blender 建模。尺寸、刻字和材质含有估算。

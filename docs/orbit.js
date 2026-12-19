@@ -1,0 +1,514 @@
+/* Orbit viewer for Camera Database. Supports the self-contained, static GLB
+   subset exported by the collection. No external runtime or image service.
+   Public GLB coordinates are metres, +Y up. Normalisation is display only. */
+(() => {
+'use strict'
+const add=(a,b)=>a.map((v,i)=>v+b[i])
+const scale=(a,b)=>a.map(v=>v*b)
+const dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2]
+const cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]]
+const norm=a=>scale(a,1/(Math.hypot(...a)||1))
+const basis=(a,e)=>{
+  const s=Math.sin(a),c=Math.cos(a),r=[c,0,-s],z=[s*Math.cos(e),Math.sin(e),c*Math.cos(e)]
+  return [r,cross(z,r),z]
+}
+function unpack(raw) {
+  const d=new DataView(raw),int=at=>d.getUint32(at,true)
+  if (int(0)!==0x46546c67 || int(4)!==2 || int(8)!==raw.byteLength || int(16)!==0x4e4f534a)throw Error('header')
+  const size=int(12), offset=28+size
+  const doc=JSON.parse(new TextDecoder().decode(new Uint8Array(raw,20,size)))
+  if(int(24+size)!==0x004e4942||doc.buffers.length!==1||doc.buffers[0].uri||doc.nodes.length>5000)throw Error('buffer')
+  const sizes={VEC2:2,VEC3:3,VEC4:4,SCALAR:1},types={5121:Uint8Array,5123:Uint16Array,5125:Uint32Array,5126:Float32Array}
+  function read(i) {
+    const v=doc.accessors[i], b=doc.bufferViews[v.bufferView],Type=types[v.componentType]
+    if(b.byteStride||v.sparse||b.buffer||!Type)throw Error('format')
+    return new Type(raw,offset+(b.byteOffset||0)+(v.byteOffset||0),v.count*sizes[v.type])
+  }
+  const images=(doc.images||[]).map(o=>{
+    if(o.mimeType!=='image/png'||o.uri)throw Error('image')
+    const v=doc.bufferViews[o.bufferView]
+    return new Blob([new Uint8Array(raw,offset+(v.byteOffset||0),v.byteLength)],{type:o.mimeType})
+  })
+  const materials=doc.materials.map(m=>{
+    const p=m.pbrMetallicRoughness||{}
+    function map(t){return t?doc.textures[t.index].source:-1}
+    return {
+      transparent:m.alphaMode==='BLEND',rgba:p.baseColorFactor||[1,1,1,1],metal:p.metallicFactor??1,
+      rough:p.roughnessFactor??1,amount:m.normalTexture?.scale??1,
+      images:[map(p.baseColorTexture),map(p.metallicRoughnessTexture),map(m.normalTexture)]
+    }
+  })
+  const solids=materials.map(()=>[]),glass=[]
+  let nv=0,ni=0
+  for (const node of doc.nodes) {
+    if(node.children||node.matrix||node.skin)throw Error('hierarchy')
+    for(const part of doc.meshes[node.mesh].primitives) {
+      if((part.mode??4)!==4)throw Error('indices')
+      const a=part.attributes
+      const p={node,pos:read(a.POSITION),nor:read(a.NORMAL),uv:a.TEXCOORD_0===undefined?null:read(a.TEXCOORD_0),ix:read(part.indices),material:part.material}
+      const m=materials[part.material]
+      if(m.transparent)glass.push(p)
+      else solids[part.material].push(p)
+      nv+=p.pos.length/3
+      ni+=p.ix.length
+    }
+  }
+  if(nv>3200000 || ni>4800000 || ni%3)throw Error('size')
+  const verts=new Float32Array(nv*8),indices=new Uint32Array(ni),min=[Infinity,Infinity,Infinity],max=min.map(n=>-n)
+  let v=0,j=0
+  function batch(pieces) {
+    const mesh={offset:j*4,material:materials[pieces[0].material],center:[0,0,0]}
+    const first=v,start=j
+    for(const p of pieces) {
+      const [x,y,z,w]=p.node.rotation||[0,0,0,1]
+      const [a,b,c]=p.node.scale||[1,1,1],t=p.node.translation||[0,0,0]
+      const r0=1-2*(y*y+z*z),r1=2*(x*y-w*z),r2=2*(x*z+w*y)
+      const r3=2*(x*y+w*z),r4=1-2*(x*x+z*z),r5=2*(y*z-w*x)
+      const r6=2*(x*z-w*y),r7=2*(y*z+w*x),r8=1-2*(x*x+y*y)
+      for(const i of p.ix)indices[j++]=i+v
+      for(let i=0,k=0;i<p.pos.length;i+=3,k+=2){
+        const u=p.pos[i]*a,h=p.pos[i+1]*b,l=p.pos[i+2]*c
+        const nx=p.nor[i]/a,ny=p.nor[i+1]/b,nz=p.nor[i+2]/c
+        const mag=Math.hypot(nx,ny,nz)||1
+        const o=8*v++
+        verts[o]=r0*u+r1*h+r2*l+t[0]
+        verts[o+1]=r3*u+r4*h+r5*l+t[1]
+        verts[o+2]=r6*u+r7*h+r8*l+t[2]
+        verts[o+3]=(r0*nx+r1*ny+r2*nz)/mag
+        verts[o+4]=(r3*nx+r4*ny+r5*nz)/mag
+        verts[o+5]=(r6*nx+r7*ny+r8*nz)/mag
+        if(p.uv){verts[o+6]=p.uv[k];verts[o+7]=p.uv[k+1]}
+        for(let f=0;f<3;f++){
+          const value=verts[o+f]
+          min[f]=Math.min(value,min[f]);max[f]=Math.max(value,max[f])
+          mesh.center[f]+=value
+        }
+      }
+    }
+    mesh.center=scale(mesh.center,1/(v-first))
+    mesh.count=j-start
+    return mesh
+  }
+  const opaque=solids.filter(list=>list.length).map(batch)
+  const count=j
+  const blended=glass.map(p=>batch([p]))
+  const center=scale(add(min,max),.5), extent=Math.max(...max.map((n,i)=>n-min[i]))/2
+  if(!(extent>0 && extent<1))throw Error('bounds')
+  for(let i=0;i<verts.length;i+=8)for(let k=0;k<3;k++)verts[i+k]=(verts[i+k]-center[k])/extent
+  return {verts,indices,images,opaque,blended,count,floor:(min[1]-center[1])/extent,
+          size:max.map((x,i)=>(x-min[i])/extent)}
+}
+
+const library=`#version 300 es
+precision highp float;
+precision highp sampler2D;
+uniform mat3 keySpace;
+uniform mat3 basis;
+uniform vec3 eye;
+uniform float aspect;
+uniform float focal;
+uniform vec2 slide;
+uniform float floorY;
+`
+const objectVS=library+`
+layout(location=0) in vec3 position;
+layout(location=1) in vec3 normal;
+layout(location=2) in vec2 coords;
+out vec3 P,N;
+out vec2 uv;
+void main(){
+  P=position;N=normal;uv=coords;
+  vec3 q=(P-eye)*basis;
+  float w=-q.z;
+  vec2 xy=q.xy*focal/vec2(aspect,1.)+slide*w;
+  gl_Position=vec4(xy,w*1.03389831-1.01694915,w);
+}`
+const lightVS=library+`
+layout(location=0) in vec3 position;
+void main(){vec3 q=position*keySpace;gl_Position=vec4(q.xy/1.87,-q.z/3.0,1.0);}`
+const plainFS=library+'void main(){}'
+const skyVS=library+`
+out vec2 screen;
+void main(){
+  vec2 p=vec2(gl_VertexID==1?3.:-1.,gl_VertexID==2?3.:-1.);
+  screen=p;gl_Position=vec4(p,0.,1.);
+}`
+const lightRead=`
+uniform sampler2D depthField;
+float lit(vec3 pos,float filterWidth,float bias){
+  vec3 p=pos*keySpace;
+  vec2 st=p.xy*(.5/1.87)+.5;
+  if(min(st.x,st.y)<0.||max(st.x,st.y)>1.)return 1.;
+  float d=.5-p.z/6.-bias;
+  float t=0.;
+  for(int i=0;i<12;i++){
+    float a=float(i)*2.39996;
+    vec2 delta=vec2(cos(a),sin(a))*sqrt((float(i)+.5)/12.)*filterWidth;
+    float s=texture(depthField,st+delta).r;
+    t+=smoothstep(-.00016,.00016,s-d);
+  }
+  return t/12.;
+}
+`
+const backgroundFS=library+lightRead+`
+in vec2 screen;
+out vec4 pixel;
+uniform vec3 span;
+void main(){
+  vec3 ray=basis*vec3((screen-slide)*vec2(aspect,1.)/focal,-1.);
+  float t=(floorY-eye.y)/ray.y;
+  float grad=.5+.5*screen.y;
+  vec3 c=mix(vec3(.448,.418,.39),vec3(.65,.634,.621),grad);
+  c+=.045*exp(-dot(screen+vec2(-.45,.08),screen+vec2(-.45,.08))*1.26);
+  c-=.027*dot(screen,screen);
+  if(t>0. && eye.y>floorY && ray.y<0.){
+    vec3 p=eye+ray*t;
+    vec2 v=p.xz/max(span.xz*.55,vec2(.27));
+    float fade=smoothstep(.02,.29,(eye.y-floorY))*(1.-smoothstep(1.65,3.65,length(p.xz)));
+    float ambient=exp(-dot(v,v)*1.68);
+    float shadow=lit(p,.0058,.0001)*.46+lit(p,.028,.001)*.54;
+    c*=1.-fade*(.4*ambient+.21*(1.-shadow));
+  }
+  pixel=vec4(c,1.);
+}`
+const objectFS=library+lightRead+`
+in vec3 P,N;
+in vec2 uv;
+out vec4 pixel;
+// A static depth atlas covers sixteen solid angles. Reuse it for every camera
+// position, so the space behind knobs and inside filter rings stays shaded.
+uniform highp sampler2DShadow blockers;
+uniform mat3 directions[16];
+float visibility(vec3 p,vec3 n) {
+  float visible=0.,sum=0.;
+  vec3 q=p+n*.0049;
+  for(int i=0;i<16;i++){
+    mat3 view=directions[i];
+    float w=max(0.,dot(view[2],n));
+    if(w>.001){
+      vec3 t=q*view;
+      vec2 tile=vec2(i%4,i/4);
+      vec2 uv=(.5+tile+t.xy*(.5/1.87))*.25;
+      float z=.5-t.z/6.-.00029;
+      vec2 stepX=vec2(.00036,.00022),stepY=vec2(-stepX.y,stepX.x);
+      float a=texture(blockers,vec3(uv,z))*.42;
+      a+=texture(blockers,vec3(uv+stepX,z))*.145;
+      a+=texture(blockers,vec3(uv-stepX,z))*.145;
+      a+=texture(blockers,vec3(uv+stepY,z))*.145;
+      a+=texture(blockers,vec3(uv-stepY,z))*.145;
+      visible+=a*w;
+      sum+=w;
+    }
+  }
+  return clamp(visible/max(.0001,sum),0.,1.);
+}
+uniform vec4 base;
+uniform vec3 parameters;
+uniform vec3 enabled;
+uniform sampler2D colour;
+uniform sampler2D metalMap;
+uniform sampler2D grain;
+const float pi=3.14159265;
+vec3 mappedNormal(vec3 n){
+  vec3 p1=dFdx(P),p2=dFdy(P);
+  vec2 t1=dFdx(uv),t2=dFdy(uv);
+  vec3 p=cross(p2,n),q=cross(n,p1);
+  vec3 T=p*t1.x+q*t2.x,B=p*t1.y+q*t2.y;
+  float scale=1./sqrt(max(max(dot(T,T),dot(B,B)),1.e-16));
+  vec3 z=texture(grain,uv).xyz*2.-1.;
+  return normalize(n*z.z+(T*z.x+B*z.y)*scale*parameters.z);
+}
+float panel(vec3 r,vec3 direction,vec2 extent,float rough){
+  vec3 n=normalize(direction);
+  vec3 u=normalize(cross(vec3(0.,1.,0.),n)),v=cross(n,u);
+  float side=dot(r,n);
+  if(side<0.)return 0.;
+  vec2 q=abs(vec2(dot(r,u),dot(r,v)))/max(.05,side);
+  float k=.009+rough*rough*.94;
+  vec2 w=1.-smoothstep(extent-vec2(min(k,.26)),extent+vec2(k),q);
+  return w.x*w.y;
+}
+vec3 studio(vec3 r,float rough) {
+  vec3 sky=mix(vec3(.092,.083,.072),vec3(.24,.265,.302),.5+.5*r.y);
+  sky+=vec3(.21,.208,.204)*max(0.,r.y);
+  sky+=vec3(.084,.078,.067)*smoothstep(.04,.35,-r.y);
+  sky*=.38+.62*smoothstep(.06,.38,abs(r.y));
+  sky+=vec3(.28,.273,.253)*smoothstep(.03,.72,r.x)*smoothstep(.13,.76,r.y);
+  vec3 boxes=vec3(3.47,3.26,2.97)*panel(r,vec3(-.98,1.28,.46),vec2(.56,.398),rough);
+  boxes+=vec3(2.02,2.12,2.47)*panel(r,vec3(.89,.2,-.74),vec2(.206,1.24),rough);
+  boxes+=vec3(1.08,1.12,1.28)*panel(r,vec3(.55,.19,.96),vec2(.178,.73),rough);
+  boxes+=vec3(2.76,2.71,2.52)*panel(r,vec3(-.19,.74,-1.),vec2(.857,.145),rough);
+  boxes+=vec3(1.86,1.75,1.49)*panel(r,vec3(-.82,-.104,.86),vec2(.054,.52),rough);
+  return mix(sky,vec3(.214),rough*.61) + boxes*(1.-rough*.87);
+}
+vec3 lobe(vec3 n,vec3 v,vec3 l,vec3 color,vec3 f0,vec3 diffuse,float rough) {
+  vec3 h=normalize(v+l);
+  float a2=pow(max(.22,rough),4.);
+  float m=max(0.,dot(n,h)),den=m*m*(a2-1.)+1.;
+  float D=a2/(pi*den*den);
+  float nl=max(dot(n,l),0.),nv=max(.022,dot(n,v));
+  vec3 F=f0+(1.-f0)*pow(1.-max(dot(h,v),0.),5.);
+  float k=(rough+1.)*(rough+1.)*.125;
+  float V=.25/(mix(nv,1.,k)*mix(nl,1.,k));
+  return (diffuse*(1.-F)/pi+D*V*F)*nl*color;
+}
+vec3 film(vec3 a) {
+  a=max(vec3(0.),a);
+  vec3 y=a*(1.+a*.13)/(a+.98);
+  return pow(clamp(y,0.,1.),vec3(1./2.2));
+}
+void main(){
+  vec3 v=normalize(eye-P);
+  vec3 n=dot(N,N)>.00001?normalize(N):normalize(cross(dFdx(P),dFdy(P)));
+  if(dot(n,v)<0.)n=-n;
+  if(enabled.z>.5)n=mappedNormal(n);
+  vec4 c=base;
+  if(enabled.x>.5)c.rgb*=pow(texture(colour,uv).rgb,vec3(2.2));
+  vec2 mr=parameters.xy;
+  if(enabled.y>.5)mr*=texture(metalMap,uv).bg;
+  float metal=mr.x,rough=clamp(mr.y,.037,1.);
+  float nv=max(.001,dot(n,v));
+  vec3 r=reflect(-v,n);
+  vec3 f0=mix(vec3(.04),c.rgb,metal);
+  vec3 f=f0+(max(vec3(1.-rough),f0)-f0)*pow(1.-nv,5.);
+  vec3 diffuse=c.rgb*(1.-metal);
+  vec3 light=keySpace[2];
+  float shadow=lit(P,.00165,.00026+.00031*(1.-max(0.,dot(light,n))));
+  float occ=visibility(P,n);
+  float ambient=(.73+.27*smoothstep(.0,.24,P.y-floorY))*(.27+.73*occ);
+  vec3 indirect=studio(r,rough)*f*(1.-rough*.26);
+  indirect+=diffuse*(vec3(.255,.25,.24)+n.y*.075);
+  vec3 direct=lobe(n,v,light,vec3(2.36,2.21,2.02),f0,diffuse,rough)*(.15+.85*shadow);
+  direct+=lobe(n,v,normalize(vec3(.88,.58,-.61)),vec3(.84,.92,1.04),f0,diffuse,rough);
+  direct+=lobe(n,v,normalize(vec3(.39,.24,.99)),vec3(.39,.394,.421),f0,diffuse,rough);
+  vec3 total=indirect*ambient*(.75+.25*shadow)+direct*(.63+.37*occ);
+  total*=mix(.82,1.06,smoothstep(.015,.48,max(total.r,max(total.g,total.b))));
+  float alpha=c.a;
+  if(c.a<.999) {
+    float glow=clamp(max(max(total.r,total.g),total.b),0.,1.);
+    alpha=clamp(c.a*(1.+glow*2.2)+.06*pow(1.-nv,3.),0.,.73);
+    total*=1.14;
+  }
+  pixel=vec4(film(total),alpha);
+}`
+
+function init(gl){
+  function shader(type,src){
+    const sh=gl.createShader(type)
+    gl.shaderSource(sh,src);gl.compileShader(sh)
+    if(!gl.getShaderParameter(sh,gl.COMPILE_STATUS)){
+      console.error(gl.getShaderInfoLog(sh));gl.deleteShader(sh);throw Error('webgl')
+    }
+    return sh
+  }
+  return (vertex,fragment)=>{
+    const pipe=gl.createProgram()
+    for(const s of [shader(gl.VERTEX_SHADER,vertex),shader(gl.FRAGMENT_SHADER,fragment)]){
+      gl.attachShader(pipe,s);gl.deleteShader(s)
+    }
+    gl.linkProgram(pipe)
+    if(!gl.getProgramParameter(pipe,gl.LINK_STATUS)){
+      console.error(gl.getProgramInfoLog(pipe));gl.deleteProgram(pipe);throw Error('webgl')
+    }
+    const names=new Map()
+    function uniform(key){
+      if(!names.has(key)) names.set(key,gl.getUniformLocation(pipe,key))
+      return names.get(key)
+    }
+    return {pipe,use:()=>gl.useProgram(pipe),
+      one:(k,x)=>gl.uniform1f(uniform(k),x),
+      int:(k,x)=>gl.uniform1i(uniform(k),x),
+      two:(k,v)=>gl.uniform2fv(uniform(k),v),
+      three:(k,v)=>gl.uniform3fv(uniform(k),v),
+      four:(k,v)=>gl.uniform4fv(uniform(k),v),
+      mat:(k,v)=>gl.uniformMatrix3fv(uniform(k),false,v.flat())
+    }
+  }
+}
+async function decode(image){
+  if(globalThis.createImageBitmap){
+    try{return await createImageBitmap(image,{premultiplyAlpha:'none',colorSpaceConversion:'none'})}catch(_){}
+  }
+  const img=new Image(),url=URL.createObjectURL(image)
+  try {img.src=url;await img.decode();return img} finally {URL.revokeObjectURL(url)}
+}
+async function open(canvas,raw,lens,fail) {
+  const g=unpack(raw)
+  const images=await Promise.all(g.images.map(decode))
+  const gl=canvas.getContext('webgl2',{alpha:false,depth:true,antialias:true,powerPreference:'low-power',preserveDrawingBuffer:true})
+  if(!gl)throw Error('webgl')
+  let dead=false,frame=0
+  const dispose=[]
+  function keep(type,value) {dispose.push(()=>gl['delete'+type](value));return value}
+  function lost(e){e.preventDefault();if(!dead)fail()}
+  canvas.addEventListener('webglcontextlost',lost,false)
+  function destroy() {
+    if(dead)return
+    dead=true
+    cancelAnimationFrame(frame)
+    canvas.removeEventListener('webglcontextlost',lost)
+    for(const fn of dispose.reverse())fn()
+    gl.getExtension('WEBGL_lose_context')?.loseContext()
+    canvas.remove()
+  }
+  try {
+    const create=init(gl)
+    const objects=create(objectVS,objectFS),background=create(skyVS,backgroundFS),caster=create(lightVS,plainFS)
+    for(const p of [objects,background,caster])keep('Program',p.pipe)
+    const atlas=keep('VertexArray',gl.createVertexArray())
+    gl.bindVertexArray(atlas)
+    function upload(type,data){
+      const buf=keep('Buffer',gl.createBuffer())
+      gl.bindBuffer(type,buf);gl.bufferData(type,data,gl.STATIC_DRAW)
+    }
+    upload(gl.ARRAY_BUFFER,g.verts)
+    upload(gl.ELEMENT_ARRAY_BUFFER,g.indices)
+    for(const [loc,size,offset] of [[0,3,0],[1,3,12],[2,2,24]]){
+      gl.enableVertexAttribArray(loc);gl.vertexAttribPointer(loc,size,gl.FLOAT,false,32,offset)
+    }
+    const ext=gl.getExtension('EXT_texture_filter_anisotropic')
+    gl.pixelStorei(gl.UNPACK_COLORSPACE_CONVERSION_WEBGL,gl.NONE)
+    const texs=images.map(im=>{
+      const t=keep('Texture',gl.createTexture())
+      gl.bindTexture(gl.TEXTURE_2D,t)
+      gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,im)
+      gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR)
+      if(ext)gl.texParameterf(gl.TEXTURE_2D,ext.TEXTURE_MAX_ANISOTROPY_EXT,Math.min(4,gl.getParameter(ext.MAX_TEXTURE_MAX_ANISOTROPY_EXT)))
+      gl.generateMipmap(gl.TEXTURE_2D)
+      im.close?.()
+      return t
+    })
+    const light=norm([-.875,1.65,.795]), side=norm(cross([0,1,0],light)),keySpace=[side,cross(light,side),light]
+    const shadow=keep('Texture',gl.createTexture()),fb=keep('Framebuffer',gl.createFramebuffer())
+    gl.activeTexture(gl.TEXTURE3)
+    gl.bindTexture(gl.TEXTURE_2D,shadow)
+    const size=Math.min(2048,gl.getParameter(gl.MAX_TEXTURE_SIZE))
+    gl.texImage2D(gl.TEXTURE_2D,0,gl.DEPTH_COMPONENT24,size,size,0,gl.DEPTH_COMPONENT,gl.UNSIGNED_INT,null)
+    for(const p of [gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER])gl.texParameteri(gl.TEXTURE_2D,p,gl.NEAREST)
+    for(const p of [gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T])gl.texParameteri(gl.TEXTURE_2D,p,gl.CLAMP_TO_EDGE)
+    gl.bindFramebuffer(gl.FRAMEBUFFER,fb)
+    gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.DEPTH_ATTACHMENT,gl.TEXTURE_2D,shadow,0)
+    gl.drawBuffers([gl.NONE]);gl.readBuffer(gl.NONE)
+    if(gl.checkFramebufferStatus(gl.FRAMEBUFFER)!==gl.FRAMEBUFFER_COMPLETE)throw Error('webgl')
+    caster.use();caster.mat('keySpace',keySpace)
+    gl.viewport(0,0,size,size)
+    gl.enable(gl.DEPTH_TEST)
+    gl.clear(gl.DEPTH_BUFFER_BIT)
+    gl.drawElements(gl.TRIANGLES,g.count,gl.UNSIGNED_INT,0)
+    // The depth buffer is generated once per mesh. No render loop while idle.
+    const dome=keep('Texture',gl.createTexture())
+    gl.activeTexture(gl.TEXTURE4)
+    gl.bindTexture(gl.TEXTURE_2D,dome)
+    gl.texImage2D(gl.TEXTURE_2D,0,gl.DEPTH_COMPONENT24,size,size,0,gl.DEPTH_COMPONENT,gl.UNSIGNED_INT,null)
+    for(const p of [gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER])gl.texParameteri(gl.TEXTURE_2D,p,gl.LINEAR)
+    for(const p of [gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T])gl.texParameteri(gl.TEXTURE_2D,p,gl.CLAMP_TO_EDGE)
+    gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_COMPARE_MODE,gl.COMPARE_REF_TO_TEXTURE)
+    gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_COMPARE_FUNC,gl.LEQUAL)
+    gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.DEPTH_ATTACHMENT,gl.TEXTURE_2D,dome,0)
+    if(gl.checkFramebufferStatus(gl.FRAMEBUFFER)!==gl.FRAMEBUFFER_COMPLETE)throw Error('webgl')
+    gl.clear(gl.DEPTH_BUFFER_BIT)
+    const directions=[],step=size/4
+    for(let i=0;i<16;i++){
+      const view=basis(i*2.399963+.28,Math.asin(1-(i+.5)/8))
+      directions.push(...view)
+      caster.mat('keySpace',view)
+      gl.viewport(i%4*step,Math.floor(i/4)*step,step,step)
+      gl.drawElements(gl.TRIANGLES,g.count,gl.UNSIGNED_INT,0)
+    }
+    objects.use();objects.mat('directions[0]',directions);objects.int('blockers',4)
+    gl.bindFramebuffer(gl.FRAMEBUFFER,null)
+    for(const p of [objects,background]){
+      p.use();p.mat('keySpace',keySpace);p.one('floorY',g.floor-.001);p.int('depthField',3)
+    }
+    background.three('span',g.size)
+    objects.use()
+    for(const [k,name] of ['colour','metalMap','grain'].entries())objects.int(name,k)
+    let yaw,pitch,zoom,dx,dy,dist,aspect,margin=5.6
+    const start=lens?[Math.PI-.51,.627]:[-.428,.291]
+    function fit(){
+      const [rt,up,bk]=basis(...start)
+      const radius=1/.85
+      let need=1
+      const v=g.verts
+      for(let i=0;i<v.length;i+=8){
+        const x=v[i],y=v[i+1],z=v[i+2]
+        const w=rt[0]*x+rt[1]*y+rt[2]*z
+        const h=up[0]*x+up[1]*y+up[2]*z
+        const depth=bk[0]*x+bk[1]*y+bk[2]*z
+        need=Math.max(need,depth+Math.max(Math.abs(w)/aspect,Math.abs(h))*margin*radius)
+      }
+      dist=need
+    }
+    function draw() {
+      frame=0
+      if(dead || !canvas.isConnected)return
+      const r=canvas.getBoundingClientRect()
+      const ratio=Math.min(2,window.devicePixelRatio||1,2100/Math.max(r.width,r.height))
+      const w=Math.max(1,Math.round(r.width*ratio)),h=Math.max(1,Math.round(r.height*ratio))
+      if(canvas.width!==w || canvas.height!==h || !dist){
+        canvas.width=w;canvas.height=h;aspect=w/h;fit()
+      }
+      const axes=basis(yaw,pitch)
+      const uniforms=p=>{
+        p.use();p.mat('basis',axes);p.three('eye',scale(axes[2],dist))
+        p.one('aspect',aspect);p.one('focal',zoom*margin);p.two('slide',[dx,dy])
+      }
+      gl.viewport(0,0,w,h)
+      gl.clear(gl.DEPTH_BUFFER_BIT|gl.COLOR_BUFFER_BIT)
+      gl.bindVertexArray(null)
+      gl.disable(gl.DEPTH_TEST);gl.disable(gl.BLEND)
+      uniforms(background);gl.drawArrays(gl.TRIANGLES,0,3)
+      gl.enable(gl.DEPTH_TEST)
+      gl.bindVertexArray(atlas)
+      uniforms(objects)
+      function paint(b) {
+        const m=b.material
+        objects.four('base',m.rgba)
+        objects.three('parameters',[m.metal,m.rough,m.amount])
+        objects.three('enabled',m.images.map(n=>n>=0?1:0))
+        for(let i=0;i<3;i++){
+          gl.activeTexture(gl.TEXTURE0+i)
+          gl.bindTexture(gl.TEXTURE_2D,texs[Math.max(0,m.images[i])])
+        }
+        gl.drawElements(gl.TRIANGLES,b.count,gl.UNSIGNED_INT,b.offset)
+      }
+      for(const cluster of g.opaque)paint(cluster)
+      gl.enable(gl.BLEND)
+      gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA)
+      gl.depthMask(false)
+      g.blended.sort((a,b)=>dot(a.center,axes[2])-dot(b.center,axes[2]))
+      for(const part of g.blended)paint(part)
+      gl.depthMask(true)
+      gl.disable(gl.BLEND)
+      canvas.dataset.triangles=String(g.indices.length/3)
+    }
+    function redraw(){if(!dead&&!frame)frame=requestAnimationFrame(draw)}
+    function defaults(){yaw=start[0];pitch=start[1];zoom=1;dx=dy=0}
+    function move(x,y){
+      const lim=Math.min(10,zoom*.82)
+      dx=Math.min(lim,Math.max(-lim,x));dy=Math.min(lim,Math.max(-lim,y))
+    }
+    defaults();draw()
+    if(gl.getError()!==gl.NO_ERROR)throw Error('webgl')
+    return {destroy,redraw,
+      reset(){defaults();redraw()},
+      turn(x,y){
+        const k=Math.PI/Math.max(260,Math.min(840,canvas.clientWidth))
+        yaw-=x*k;pitch=Math.min(1.569,Math.max(-1.569,pitch+y*k))
+        redraw()
+      },
+      pan(x,y){
+        move(dx+2*x/canvas.clientWidth,dy-2*y/canvas.clientHeight)
+        redraw()
+      },
+      adjust(factor,anchor=[0,0]){
+        const old=zoom
+        zoom=Math.max(.55,Math.min(7,zoom*factor))
+        const x=2*anchor[0]/canvas.clientWidth,y=-2*anchor[1]/canvas.clientHeight
+        move(x+(dx-x)*zoom/old,y+(dy-y)*zoom/old);redraw()
+      }
+    }
+  }catch(e){destroy();throw e}
+}
+window.cameraOrbit=open
+})()

@@ -1,11 +1,776 @@
 {
-  "schema_version": 1,
-  "revision": "0.1.0",
+  "schema_version": 2,
+  "revision": "0.2.0",
   "source": "https://github.com/WangxAndy/Camera-Database",
   "author": "WangxAndy",
   "license": "CC-BY-SA-4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "items": [
+    {
+      "id": "leica-i-a",
+      "type": "camera",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Leica I (Model A)",
+      "year": 1925,
+      "date_kind": "introduced",
+      "mount": "Fixed",
+      "medium": "film",
+      "film": "135",
+      "category": "35 mm viewfinder",
+      "variant": null,
+      "references": [
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Leica-I-Mod.-A-Elmar/A01806"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Leica-I-Mod.-A-Elmar/A00965"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Leica-I-Mod.-A-Elmar/A02296"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-US/photography/100-years/the-history-of-the-leica-I"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://kameramuseum.de/objekte/leitz-leica-i-a/"
+        }
+      ],
+      "introduced": 1925,
+      "geometry": {
+        "kind": "photo-referenced reconstruction",
+        "source_blender": "5.2.5 LTS",
+        "parts": 373,
+        "triangles": 179583,
+        "xyz_bounds_mm": {
+          "min": [
+            -66.13,
+            -47.472,
+            -0.242
+          ],
+          "max": [
+            66.08,
+            15.858,
+            59.375
+          ],
+          "size": [
+            132.21,
+            63.33,
+            59.617
+          ]
+        }
+      },
+      "revision": "0.2.0",
+      "author": "WangxAndy",
+      "license": "CC-BY-SA-4.0",
+      "assets": [
+        {
+          "role": "source",
+          "path": "cameras/leica-i-a/leica-i-a.blend",
+          "bytes": 7074815,
+          "sha256": "f2125019c927faa20b119c15054c5d534c47bbe1271f6627b5cfacea5a9c5d7f",
+          "up_axis": "Z",
+          "unit": "m"
+        },
+        {
+          "role": "exchange",
+          "path": "cameras/leica-i-a/leica-i-a.glb",
+          "bytes": 12026504,
+          "sha256": "b2058a8b91ad699e18ee696ab7bd534d39e0cfbc2ab17aa46fbe942ddcd8929e",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "spatial",
+          "path": "cameras/leica-i-a/leica-i-a.usdz",
+          "bytes": 13907073,
+          "sha256": "430483206eb394f452f39d3bcc0a851e2f05a08530155527ce5e96e89188b13c",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/leica-i-a/front.jpg",
+          "bytes": 322694,
+          "sha256": "6be4f20af16469f172e805b8c43874694d1e6389492572d9f22098013a98da6e",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "front",
+          "title": "Front",
+          "title_zh": "正面"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/leica-i-a/back.jpg",
+          "bytes": 316541,
+          "sha256": "9c188b345c1d200333bae1cc0e7e95a3c40a068994c4455637bd8c73fe90748a",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "back",
+          "title": "Rear",
+          "title_zh": "背面"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/leica-i-a/crown.jpg",
+          "bytes": 188831,
+          "sha256": "48354e4aceae0f7e7861ea1e2e7265f740b0e263c16c2fb00f48ec4d3348a34c",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "crown",
+          "title": "Top",
+          "title_zh": "机顶"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/leica-i-a/base.jpg",
+          "bytes": 188959,
+          "sha256": "e8b9f51904e704bc1ae6d64026f5508d0eb6ad0b655ad7b7cdf40ce2cb3b0aab",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "base",
+          "title": "Bottom",
+          "title_zh": "底部"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/leica-i-a/elmar.jpg",
+          "bytes": 481435,
+          "sha256": "39eb4c4bd1e3e677e07e63646bbb729555c2869e7cf2b32ce70c74a2782dcf22",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "elmar",
+          "title": "Elmar",
+          "title_zh": "镜筒"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/leica-i-a/transport.jpg",
+          "bytes": 334249,
+          "sha256": "c1072f8f23d599902da82fdda2cd00fdc6651141c956b998a0dadcea14726239",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "transport",
+          "title": "Transport",
+          "title_zh": "过片机构"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/leica-i-a/finder.jpg",
+          "bytes": 283608,
+          "sha256": "5b522f30502d458c2019313c0dea856b8f0844f76edb549f76a846dcf8fb1730",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "finder",
+          "title": "Viewfinder",
+          "title_zh": "取景器"
+        }
+      ],
+      "description": "A nickel Elmar on the 1928 configuration. The curved infinity lock runs along the front of the body below the mushroom-shaped release.",
+      "description_zh": "以 1928 年实物为参照，镀镍 Elmar 伸出。沿着机身正面的弧形无穷远锁扣往上看，可见蘑菇形快门钮。",
+      "lens": "Elmar 5 cm ƒ/3.5",
+      "nominal_body_width_mm": 132,
+      "focal_mm": null,
+      "aperture_max": null,
+      "specimen": 1928,
+      "assembly": null
+    },
+    {
+      "id": "rollei-rolleiflex-original",
+      "type": "camera",
+      "brand": "Rollei",
+      "system": "Rollei",
+      "model": "Rolleiflex Original 4.5",
+      "year": 1929,
+      "date_kind": "introduced",
+      "mount": "Fixed",
+      "medium": "film",
+      "film": "117",
+      "category": "6×6 TLR",
+      "variant": null,
+      "references": [
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Rolleiflex-I-Original-Tessar-4.5-7.5cm/AI-20220121-1128-41423"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Rolleiflex-6x6-1929-Tapeten-Rollei/AI-31-35219"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://alysvintagecameraalley.com/2024/01/17/the-original-rolleiflex/amp/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://tlr.rolleigraphy.org/tlr66rolleiflex.php"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://tlr.rolleigraphy.eu/snprewar.php"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8204206/rolleiflex-camera-twin-lens-reflex-camera"
+        }
+      ],
+      "introduced": 1929,
+      "geometry": {
+        "kind": "photo-referenced reconstruction",
+        "source_blender": "5.2.5 LTS",
+        "parts": 451,
+        "triangles": 283599,
+        "xyz_bounds_mm": {
+          "min": [
+            -46.218,
+            -53.215,
+            -0.563
+          ],
+          "max": [
+            40.98,
+            36.251,
+            131.206
+          ],
+          "size": [
+            87.198,
+            89.466,
+            131.769
+          ]
+        }
+      },
+      "revision": "0.2.0",
+      "author": "WangxAndy",
+      "license": "CC-BY-SA-4.0",
+      "assets": [
+        {
+          "role": "source",
+          "path": "cameras/rollei-rolleiflex-original/rollei-rolleiflex-original.blend",
+          "bytes": 7945766,
+          "sha256": "0f79417514778635252c75e09d7993cff255a3f506f4e7fb1ccf28197298b8ee",
+          "up_axis": "Z",
+          "unit": "m"
+        },
+        {
+          "role": "exchange",
+          "path": "cameras/rollei-rolleiflex-original/rollei-rolleiflex-original.glb",
+          "bytes": 16512056,
+          "sha256": "40f5f254c5116ff795759f472f0e89165ccb6e60f3c09e37c24d6068200f35be",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "spatial",
+          "path": "cameras/rollei-rolleiflex-original/rollei-rolleiflex-original.usdz",
+          "bytes": 19130222,
+          "sha256": "35f6e66c588431476b1f7110015de1f2668f667c1e0713f5ee0b5447ad7d78dd",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-original/front.jpg",
+          "bytes": 281031,
+          "sha256": "78b6b186c6c153ec319ebef89f24e16cce710c2e7600724b95ba826f12b15c0e",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "front",
+          "title": "Front",
+          "title_zh": "正面"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-original/back.jpg",
+          "bytes": 271142,
+          "sha256": "1c1f5008505f74475ddc5097f4873f60dd1e8102e5e7c8c18e8171365917e416",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "back",
+          "title": "Rear",
+          "title_zh": "背面"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-original/crown.jpg",
+          "bytes": 363584,
+          "sha256": "5fbb160d48b6c21f760885a252ae32bdce81b04698c25e6e28a24ced61d82e78",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "crown",
+          "title": "Top",
+          "title_zh": "机顶"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-original/base.jpg",
+          "bytes": 258968,
+          "sha256": "a617f15fc5a2a9c08d3777fb8a9849c64c8b9957d5b0a8df68c91d35af6051ae",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "base",
+          "title": "Bottom",
+          "title_zh": "底部"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-original/cells.jpg",
+          "bytes": 453203,
+          "sha256": "9df41d057a2d32527ce63f7adb06192789aac8032825a924f16be1febfa25b76",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "cells",
+          "title": "Twin lenses",
+          "title_zh": "双镜头"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-original/hood.jpg",
+          "bytes": 365109,
+          "sha256": "a841195443544d585d800ef6e089a06d342b1c168639b7822b9006243ed9d4b3",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "hood",
+          "title": "Hood",
+          "title_zh": "取景罩"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-original/shutter.jpg",
+          "bytes": 497551,
+          "sha256": "56b5be4d764c0c43adf4ef6a298c5d424d435a55c3377b5cf9b4db05d55aca92",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "shutter",
+          "title": "Shutter",
+          "title_zh": "快门"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-original/wind.jpg",
+          "bytes": 388014,
+          "sha256": "5207bfbe7bd33df92a7b7cdfa1de75c085acbe808b3979800c6a01da3d48f2e1",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "wind",
+          "title": "Film advance",
+          "title_zh": "卷片轮"
+        }
+      ],
+      "description": "The small winding knob and the red inspection window belong to the early 117-film camera. The upper lens serves the finder, the lower one exposes the film.",
+      "description_zh": "117 胶卷时代的小卷片钮和背部红窗。上方镜头取景，下方 Tessar 负责曝光。",
+      "lens": "Heidoscop-Anastigmat 75 mm ƒ/3.1 · Tessar 75 mm ƒ/4.5",
+      "nominal_body_width_mm": null,
+      "focal_mm": null,
+      "aperture_max": null,
+      "specimen": 1929,
+      "assembly": null
+    },
+    {
+      "id": "hasselblad-1600f",
+      "type": "camera",
+      "brand": "Hasselblad",
+      "system": "Hasselblad",
+      "model": "Hasselblad 1600F",
+      "year": 1948,
+      "date_kind": "announced",
+      "mount": "Hasselblad 1600F/1000F",
+      "medium": "film",
+      "film": "120",
+      "category": "6×6 SLR",
+      "variant": null,
+      "references": [
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Hasselblad-1600F/A00822"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Hasselblad-1600F-2.8-80mm-Ektar/AI-31-35646"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.dancuny.com/camera-collecting-blog/2024/11/12/hasselblad-1600f-camera"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://cardinalcameraused.com/products/kodak-ektar-80mm-f2-8-standard-lens-for-hasselblad-1600f-1000"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.hasselblad.com/inspiration/stories/the-very-first-hasselblad-1600f/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/reviews/camera-reviews/hasselblad-camera-reviews/the-hasselblad-v-system-master-guide-overview"
+        }
+      ],
+      "introduced": 1948,
+      "geometry": {
+        "kind": "photo-referenced reconstruction",
+        "source_blender": "5.2.5 LTS",
+        "parts": 570,
+        "triangles": 271083,
+        "xyz_bounds_mm": {
+          "min": [
+            -61.093,
+            -85.174,
+            -0.351
+          ],
+          "max": [
+            50.373,
+            82.49,
+            102.681
+          ],
+          "size": [
+            111.466,
+            167.664,
+            103.032
+          ]
+        }
+      },
+      "revision": "0.2.0",
+      "author": "WangxAndy",
+      "license": "CC-BY-SA-4.0",
+      "assets": [
+        {
+          "role": "source",
+          "path": "cameras/hasselblad-1600f/hasselblad-1600f.blend",
+          "bytes": 7456716,
+          "sha256": "6a9668dc78963e3220f9c311004ae0912ad2ffea7c150123bbee22a253209781",
+          "up_axis": "Z",
+          "unit": "m"
+        },
+        {
+          "role": "exchange",
+          "path": "cameras/hasselblad-1600f/hasselblad-1600f.glb",
+          "bytes": 14499220,
+          "sha256": "a80d9cbb108de4acf6a01e42bc8387a3cc0ba1019c277e7b0300acedcaec9747",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "spatial",
+          "path": "cameras/hasselblad-1600f/hasselblad-1600f.usdz",
+          "bytes": 18077656,
+          "sha256": "13cba589283f5bd5426fa1de1988636bbfb05b3b9c08edf0c3f718817235dd1a",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-1600f/front.jpg",
+          "bytes": 320645,
+          "sha256": "ecabd3cf7259425baf5b63dabc7c4d57d9f62cc4e5ed59c9e3fbe1cf1ea67a1a",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "front",
+          "title": "Front",
+          "title_zh": "正面"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-1600f/back.jpg",
+          "bytes": 355836,
+          "sha256": "8d181f61b3b9eb93532d2e3bea1dea13ec6f2a92c872038945c844c819b89ed1",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "back",
+          "title": "Rear",
+          "title_zh": "背面"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-1600f/crown.jpg",
+          "bytes": 288266,
+          "sha256": "965d2a35d6933b8712595439e5cda46c57e0fe6003a3120c067fa48499be28f7",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "crown",
+          "title": "Top",
+          "title_zh": "机顶"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-1600f/base.jpg",
+          "bytes": 323850,
+          "sha256": "c2dafa6a1b5dc4d6abfca7c07866da2010eeaacc0e61531f1254dc92b762c903",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "base",
+          "title": "Bottom",
+          "title_zh": "底部"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-1600f/register.jpg",
+          "bytes": 519111,
+          "sha256": "ff52f8122b239ca0f34247665510458015ccbcb7e31f2439594b29139b23c510",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "register",
+          "title": "Film back",
+          "title_zh": "胶卷后背"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-1600f/wind.jpg",
+          "bytes": 521461,
+          "sha256": "159cbaedfe92cdd00400db958c91d3b9cf64d9e6beb78ec55bd003f81efc3e8a",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "wind",
+          "title": "Film advance",
+          "title_zh": "卷片轮"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-1600f/optics.jpg",
+          "bytes": 402443,
+          "sha256": "ac8491efe31512dc46af577b59a5678ac34179a209e8a3ab06ba0774d0b3d412",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "optics",
+          "title": "Front assembly",
+          "title_zh": "前镜组"
+        }
+      ],
+      "description": "A 1950 configuration with a black winding drum and a metric Ektar. The closed hood, dark slide and roll-film magazine are separate parts.",
+      "description_zh": "以 1950 年套机为参照，保留黑色卷片轮和米制 Ektar。折叠取景罩、插板与胶卷后背可在源文件中分别查看。",
+      "lens": "Kodak Ektar 80 mm ƒ/2.8",
+      "nominal_body_width_mm": null,
+      "focal_mm": null,
+      "aperture_max": null,
+      "specimen": 1950,
+      "assembly": {
+        "lens_id": "kodak-ektar-80-28-hasselblad",
+        "blender_flange_mm": [
+          0,
+          -44.7,
+          46.71
+        ],
+        "rotate_x_deg": 90
+      }
+    },
+    {
+      "id": "kodak-ektar-80-28-hasselblad",
+      "type": "lens",
+      "brand": "Kodak",
+      "system": "Hasselblad",
+      "model": "Ektar 80 mm ƒ/2.8",
+      "year": 1949,
+      "date_kind": "documented",
+      "mount": "Hasselblad 1600F/1000F",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Hasselblad-1600F/A00822"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.dancuny.com/camera-collecting-blog/2024/11/12/hasselblad-1600f-camera"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://cardinalcameraused.com/products/kodak-ektar-80mm-f2-8-standard-lens-for-hasselblad-1600f-1000"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://earlyphotography.co.uk/site/entry_C613.html"
+        }
+      ],
+      "introduced": null,
+      "geometry": {
+        "kind": "photo-referenced reconstruction",
+        "source_blender": "5.2.5 LTS",
+        "parts": 319,
+        "triangles": 150216,
+        "xyz_bounds_mm": {
+          "min": [
+            -35.075,
+            -35.064,
+            -9.524
+          ],
+          "max": [
+            35.013,
+            35.064,
+            40.474
+          ],
+          "size": [
+            70.088,
+            70.129,
+            49.998
+          ]
+        }
+      },
+      "revision": "0.2.0",
+      "author": "WangxAndy",
+      "license": "CC-BY-SA-4.0",
+      "assets": [
+        {
+          "role": "source",
+          "path": "lenses/kodak-ektar-80-28-hasselblad/kodak-ektar-80-28-hasselblad.blend",
+          "bytes": 1763378,
+          "sha256": "d54bd372c44c519829a64452341c019bd9146f46e9eac0a3a15ac4b64e1452f4",
+          "up_axis": "Z",
+          "unit": "m"
+        },
+        {
+          "role": "exchange",
+          "path": "lenses/kodak-ektar-80-28-hasselblad/kodak-ektar-80-28-hasselblad.glb",
+          "bytes": 5336812,
+          "sha256": "35fa99c9ab2efbd69e2a739344a14c6b7199933687b595fa759c15e2fdb32459",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "spatial",
+          "path": "lenses/kodak-ektar-80-28-hasselblad/kodak-ektar-80-28-hasselblad.usdz",
+          "bytes": 7509119,
+          "sha256": "d8a085b5ce09c1777f1ce4b6551a2e13ff0c3db45a0a74ded8fbbc4468bcd50e",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/kodak-ektar-80-28-hasselblad/front.jpg",
+          "bytes": 254207,
+          "sha256": "c614fe22b07243c0806af839c9c84f6734282711a6a8ba4b18ba0cc7a5b16b5a",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "front",
+          "title": "Front",
+          "title_zh": "正面"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/kodak-ektar-80-28-hasselblad/back.jpg",
+          "bytes": 218049,
+          "sha256": "5515c8ae0078028cb25f2c98ffc995a6eec12733c5d51b514c686ca1e60db368",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "back",
+          "title": "Rear quarter",
+          "title_zh": "背面斜视"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/kodak-ektar-80-28-hasselblad/crown.jpg",
+          "bytes": 246493,
+          "sha256": "66afd97743eafcb1c8effd9b710a90edc92e24519e36f5876646a10c5e0385fd",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "crown",
+          "title": "Front element",
+          "title_zh": "前组"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/kodak-ektar-80-28-hasselblad/barrel.jpg",
+          "bytes": 270925,
+          "sha256": "c53cfcc2d245ccd8ba4092f47d1ce8c892e8f4b5e0579ce7974847daf1351ea4",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "barrel",
+          "title": "Barrel",
+          "title_zh": "镜筒"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/kodak-ektar-80-28-hasselblad/mark.jpg",
+          "bytes": 256934,
+          "sha256": "674ea83fb8dc670442b2c57ac7fb4b35226d2ec7a37c66160a2a93970ffca5c6",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "mark",
+          "title": "Engraving",
+          "title_zh": "铭刻"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/kodak-ektar-80-28-hasselblad/iris.jpg",
+          "bytes": 334919,
+          "sha256": "74acb266789fb484d0878935a0bc00f58fa54f610551595b8c0cb2f902e82d4b",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "iris",
+          "title": "Diaphragm",
+          "title_zh": "光圈"
+        }
+      ],
+      "description": "The metric focusing scale faces the photographer. Turn the model over to see the rear fitting of the 1600F and 1000F system.",
+      "description_zh": "对焦环采用米制刻度，翻到底部可见 1600F 和 1000F 系统的早期卡口。",
+      "lens": null,
+      "nominal_body_width_mm": null,
+      "focal_mm": 80,
+      "aperture_max": 2.8,
+      "specimen": 1950,
+      "assembly": null,
+      "datum": "flange"
+    },
     {
       "id": "leica-m3",
       "type": "camera",
@@ -65,6 +830,14 @@
         {
           "title": "Reference views",
           "url": "https://commons.wikimedia.org/wiki/File:Leica_M3_camera_with_50mm_F2_lens_by_Pcs34560_20100211.jpg"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-GB/press-images/iconic-leica-products"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-line/leica-m-system"
         }
       ],
       "assets": [
@@ -177,7 +950,176 @@
           "title": "Rewind knob",
           "title_zh": "直立倒片钮"
         }
-      ]
+      ],
+      "system": "Leica",
+      "mount": "Leica M",
+      "date_kind": "introduced",
+      "year": 1954,
+      "variant": null
+    },
+    {
+      "id": "leica-summicron-5cm-2-collapsible-m",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Summicron 5 cm ƒ/2 (Collapsible)",
+      "year": 1954,
+      "date_kind": "introduced",
+      "mount": "Leica M",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Summicron-2-5cm-SOOIC-M-no.920981/A03973"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.summichronica.com/bayonet-mount-lenses-50mm"
+        }
+      ],
+      "introduced": 1954,
+      "geometry": {
+        "kind": "photo-referenced reconstruction",
+        "source_blender": "5.2.5 LTS",
+        "parts": 295,
+        "triangles": 173603,
+        "xyz_bounds_mm": {
+          "min": [
+            -25.169,
+            -24.57,
+            -6.594
+          ],
+          "max": [
+            24.57,
+            24.57,
+            47.245
+          ],
+          "size": [
+            49.739,
+            49.14,
+            53.839
+          ]
+        }
+      },
+      "revision": "0.2.0",
+      "author": "WangxAndy",
+      "license": "CC-BY-SA-4.0",
+      "assets": [
+        {
+          "role": "source",
+          "path": "lenses/leica-summicron-5cm-2-collapsible-m/leica-summicron-5cm-2-collapsible-m.blend",
+          "bytes": 2418520,
+          "sha256": "b212f15d8bd6bd8e17fbb9eff017a333c39ab9b8923d9d2cf3dd4abd65c29d87",
+          "up_axis": "Z",
+          "unit": "m"
+        },
+        {
+          "role": "exchange",
+          "path": "lenses/leica-summicron-5cm-2-collapsible-m/leica-summicron-5cm-2-collapsible-m.glb",
+          "bytes": 6485624,
+          "sha256": "a7858f1e7f93a3b3c7bca85c669ecddb5ae0f6b3fc75a0e0bf85be3d7f761e77",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "spatial",
+          "path": "lenses/leica-summicron-5cm-2-collapsible-m/leica-summicron-5cm-2-collapsible-m.usdz",
+          "bytes": 9203259,
+          "sha256": "ed591f252e90c816b5d71c8c810a141dae36d1fe82f63eec9d782ca94b7a3b47",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/leica-summicron-5cm-2-collapsible-m/front.jpg",
+          "bytes": 240531,
+          "sha256": "953ebc9974569e3772fe4ed02c76d626d2ec2ab053de3d94ccb0f624ffd08442",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "front",
+          "title": "Front",
+          "title_zh": "正面"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/leica-summicron-5cm-2-collapsible-m/back.jpg",
+          "bytes": 215607,
+          "sha256": "23a9ed6fa4763fe9a4e4f5dd3a71c4fba9710314b13064b24dfb6a8dbbfffcfd",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "back",
+          "title": "Rear quarter",
+          "title_zh": "背面斜视"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/leica-summicron-5cm-2-collapsible-m/crown.jpg",
+          "bytes": 227129,
+          "sha256": "87b0ea7ed18f8818fe9ae0564072d2f2d2c14c9845adf21c96dc9edb33cce167",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "crown",
+          "title": "Front element",
+          "title_zh": "前组"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/leica-summicron-5cm-2-collapsible-m/base.jpg",
+          "bytes": 200281,
+          "sha256": "ce38aee9f89f375e4f7d962035ab5d1e88d5765cf86484c2c43ef724c38aab35",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "base",
+          "title": "Rear fitting",
+          "title_zh": "后卡口"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/leica-summicron-5cm-2-collapsible-m/barrel.jpg",
+          "bytes": 222259,
+          "sha256": "7098111738b6fb07583c54eeb1a79c8e44841b6b42f9eb8612374230d7455e58",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "barrel",
+          "title": "Barrel",
+          "title_zh": "镜筒"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/leica-summicron-5cm-2-collapsible-m/tab.jpg",
+          "bytes": 228595,
+          "sha256": "a0d9a5231b57b65e5540cddb8bb401c592c48fe8e1287d3b0079f5715dbb14b2",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "tab",
+          "title": "Focus tab",
+          "title_zh": "对焦拨片"
+        }
+      ],
+      "description": "Shown extended. The sliding tube clears the scalloped socket. The release button is set into the infinity catch.",
+      "description_zh": "镜筒展开，可见伸缩套筒与底座之间的间隙，以及无穷远锁扣上的释放钮。",
+      "lens": null,
+      "nominal_body_width_mm": null,
+      "focal_mm": 50,
+      "aperture_max": 2,
+      "specimen": null,
+      "assembly": null,
+      "datum": "flange"
     },
     {
       "id": "rollei-35",
@@ -350,7 +1292,364 @@
           "title": "Base rewind",
           "title_zh": "底部回卷"
         }
-      ]
+      ],
+      "system": "Rollei",
+      "mount": "Fixed",
+      "date_kind": "introduced",
+      "year": 1966,
+      "variant": null
+    },
+    {
+      "id": "rollei-hft-planar-50-18-qbm",
+      "type": "lens",
+      "brand": "Rollei",
+      "system": "Rollei",
+      "model": "Rollei-HFT Planar 50 mm ƒ/1.8",
+      "year": 1974,
+      "date_kind": "family",
+      "mount": "Rollei QBM",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Reference views",
+          "url": "https://www.vintagecameragear.com/en/product/rollei-hft-planar-18-50-mm-objektiv-lens-qbm-anschluss-mount-91571/"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://kamerastore.com/en-sg/products/rollei-50mm-f1-8-planar-hft-rollei-qbm-t162683?variant=55558440485197"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://kamerastore.com/en-sg/products/rollei-50mm-f1-8-planar-hft-rollei-qbm-t118558"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://klassik-cameras.de/Rollei_QBM_Zeiss_dt_old.html"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://japb.net/theory/lensmounts/rollei-qbm/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/rollei-qbm-planar-50mm-f18/"
+        }
+      ],
+      "introduced": null,
+      "geometry": {
+        "kind": "photo-referenced reconstruction",
+        "source_blender": "5.2.5 LTS",
+        "parts": 214,
+        "triangles": 126548,
+        "xyz_bounds_mm": {
+          "min": [
+            -30.893,
+            -30.904,
+            -7.877
+          ],
+          "max": [
+            30.893,
+            30.904,
+            46.991
+          ],
+          "size": [
+            61.785,
+            61.807,
+            54.869
+          ]
+        }
+      },
+      "revision": "0.2.0",
+      "author": "WangxAndy",
+      "license": "CC-BY-SA-4.0",
+      "assets": [
+        {
+          "role": "source",
+          "path": "lenses/rollei-hft-planar-50-18-qbm/rollei-hft-planar-50-18-qbm.blend",
+          "bytes": 2256732,
+          "sha256": "0cd778bdde0c129d10c163d76916165f34e23888747f5f5181318de9498e6893",
+          "up_axis": "Z",
+          "unit": "m"
+        },
+        {
+          "role": "exchange",
+          "path": "lenses/rollei-hft-planar-50-18-qbm/rollei-hft-planar-50-18-qbm.glb",
+          "bytes": 5519092,
+          "sha256": "5845cbf2cac9e77d09740923df33ffe82617b863cb446de545a23d8aef2d1de5",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "spatial",
+          "path": "lenses/rollei-hft-planar-50-18-qbm/rollei-hft-planar-50-18-qbm.usdz",
+          "bytes": 7046634,
+          "sha256": "ec2e2955403cdd082706ec308c6346683eee38c44de3b8c0eda2dbba7e348a42",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/rollei-hft-planar-50-18-qbm/front.jpg",
+          "bytes": 251821,
+          "sha256": "3b0a0f1251584c1fcee87cf81646bfa93c561443f4e5c7fc26a9e1ca0dea78a5",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "front",
+          "title": "Front",
+          "title_zh": "正面"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/rollei-hft-planar-50-18-qbm/back.jpg",
+          "bytes": 204898,
+          "sha256": "810da18f0f88bd81247ccd499928869df63fa63ddba434fd363fd75c82d48eb4",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "back",
+          "title": "Rear quarter",
+          "title_zh": "背面斜视"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/rollei-hft-planar-50-18-qbm/crown.jpg",
+          "bytes": 216575,
+          "sha256": "9523838f445b9e5f311fdf3b7549928a2e9371066adbfa7aa1265c6935fb7091",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "crown",
+          "title": "Front element",
+          "title_zh": "前组"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/rollei-hft-planar-50-18-qbm/base.jpg",
+          "bytes": 218465,
+          "sha256": "dd64d2b48d68627ba7ea05e96021aee4e4fbe61e8918e204f0286c2bb31dc560",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "base",
+          "title": "Rear fitting",
+          "title_zh": "后卡口"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/rollei-hft-planar-50-18-qbm/barrel.jpg",
+          "bytes": 272677,
+          "sha256": "b22f45854788e269b2449893d3a3b144a7a08405e6491b6f5b24c23ca02ffa0b",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "barrel",
+          "title": "Barrel",
+          "title_zh": "镜筒"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/rollei-hft-planar-50-18-qbm/index.jpg",
+          "bytes": 272058,
+          "sha256": "ff2d91ba980c460c98a932729785a0d0bef2610a902f0aee786bae78fb0c1c5d",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "index",
+          "title": "Focusing scale",
+          "title_zh": "对焦刻度"
+        }
+      ],
+      "description": "A later Singapore barrel with two rows of controls. The moulded pyramids, aperture pin and three bayonet tabs are modelled individually.",
+      "description_zh": "按后期新加坡版双胶圈镜筒制作，刻画橡胶菱纹、光圈联动针和三段卡口。",
+      "lens": null,
+      "nominal_body_width_mm": null,
+      "focal_mm": 50,
+      "aperture_max": 1.8,
+      "specimen": null,
+      "assembly": null,
+      "datum": "flange"
+    },
+    {
+      "id": "leica-summicron-m-50-2-iv",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Summicron-M 50 mm ƒ/2 IV",
+      "year": 1979,
+      "date_kind": "introduced",
+      "mount": "Leica M",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Reference views",
+          "url": "https://kamerastore.com/en-us/products/leica-50mm-f2-summicron-m-type-iv-black-11819-leica-m-t128947"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-kit/leica-m-catalog"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://kamerastore.com/en-ca/products/leica-50mm-f2-summicron-m-type-iv"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.summichronica.com/bayonet-mount-lenses-50mm"
+        }
+      ],
+      "introduced": 1979,
+      "geometry": {
+        "kind": "photo-referenced reconstruction",
+        "source_blender": "5.2.5 LTS",
+        "parts": 285,
+        "triangles": 169813,
+        "xyz_bounds_mm": {
+          "min": [
+            -28.205,
+            -25.28,
+            -8.537
+          ],
+          "max": [
+            24.708,
+            24.602,
+            42.75
+          ],
+          "size": [
+            52.913,
+            49.882,
+            51.287
+          ]
+        }
+      },
+      "revision": "0.2.0",
+      "author": "WangxAndy",
+      "license": "CC-BY-SA-4.0",
+      "assets": [
+        {
+          "role": "source",
+          "path": "lenses/leica-summicron-m-50-2-iv/leica-summicron-m-50-2-iv.blend",
+          "bytes": 2450457,
+          "sha256": "438f284501b9ea3c17846a1f1f892e6976649c7fd809f9db9894cc07cf923ae5",
+          "up_axis": "Z",
+          "unit": "m"
+        },
+        {
+          "role": "exchange",
+          "path": "lenses/leica-summicron-m-50-2-iv/leica-summicron-m-50-2-iv.glb",
+          "bytes": 6375376,
+          "sha256": "8452de5bfda51c8f6c184cf9e7191320f24ba40d62ced5b1ee06d35dab74e569",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "spatial",
+          "path": "lenses/leica-summicron-m-50-2-iv/leica-summicron-m-50-2-iv.usdz",
+          "bytes": 9028916,
+          "sha256": "ca263640ad9769c79250013958d545362c7d490a22f1c98191a8509b4c416e58",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/leica-summicron-m-50-2-iv/front.jpg",
+          "bytes": 225719,
+          "sha256": "43feaf04158e4c9724b5c9a5c463a9b5260ea4aacc8b6b6998b3e26a9b79a121",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "front",
+          "title": "Front",
+          "title_zh": "正面"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/leica-summicron-m-50-2-iv/back.jpg",
+          "bytes": 190020,
+          "sha256": "97f0a3a1d6faf28779d9f2ff9e01d5aef711d8ff78cf5ac1b5eabe1712d87663",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "back",
+          "title": "Rear quarter",
+          "title_zh": "背面斜视"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/leica-summicron-m-50-2-iv/crown.jpg",
+          "bytes": 210496,
+          "sha256": "3ce89349058a169c1ab1bf5de63caba5d8703dcdf90acedd5bca59bed2ebeccd",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "crown",
+          "title": "Front element",
+          "title_zh": "前组"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/leica-summicron-m-50-2-iv/base.jpg",
+          "bytes": 196706,
+          "sha256": "cdffd61530eee18882c9125ac9e431cb87f5bc59ed873882cb84eeaf0a31fcc6",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "base",
+          "title": "Rear fitting",
+          "title_zh": "后卡口"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/leica-summicron-m-50-2-iv/barrel.jpg",
+          "bytes": 205584,
+          "sha256": "d1dccb4b3fd1f9e232fe447387a2c82ee374f989b5572be069765ce8d5a7618e",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "barrel",
+          "title": "Barrel",
+          "title_zh": "镜筒"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/leica-summicron-m-50-2-iv/tab.jpg",
+          "bytes": 192058,
+          "sha256": "99ee2c2d5bcb788289a93f468f8d2aa7ae07871c29f957f546db61c2ecebcd12",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "tab",
+          "title": "Focus tab",
+          "title_zh": "对焦拨片"
+        }
+      ],
+      "description": "The Canadian version of the tabbed 11819 has a curved finger rest. The rear view shows the recessed glass and raised rangefinder cam.",
+      "description_zh": "按加拿大版 11819 制作。对焦拨片内凹，后组镜片低于黄铜色的测距联动环。",
+      "lens": null,
+      "nominal_body_width_mm": null,
+      "focal_mm": 50,
+      "aperture_max": 2,
+      "specimen": null,
+      "assembly": null,
+      "datum": "flange"
     },
     {
       "id": "leica-m6",
@@ -411,6 +1710,14 @@
         {
           "title": "Reference views",
           "url": "https://www.leitz-auction.com/en/Leica-M6-black-10404-First-Year/AI-40-40227"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leica-camera.com/en-GB/press-images/iconic-leica-products"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://apotelyt.com/camera-line/leica-m-system"
         }
       ],
       "assets": [
@@ -523,7 +1830,12 @@
           "title": "Film advance",
           "title_zh": "过片扳手"
         }
-      ]
+      ],
+      "system": "Leica",
+      "mount": "Leica M",
+      "date_kind": "introduced",
+      "year": 1984,
+      "variant": null
     },
     {
       "id": "pentax-645",
@@ -696,7 +2008,12 @@
           "title": "Film insert lock",
           "title_zh": "片盒锁"
         }
-      ]
+      ],
+      "system": "Pentax",
+      "mount": "Pentax 645",
+      "date_kind": "introduced",
+      "year": 1984,
+      "variant": null
     },
     {
       "id": "nikon-35ti",
@@ -869,7 +2186,12 @@
           "title": "Mode switch",
           "title_zh": "模式环"
         }
-      ]
+      ],
+      "system": "Nikon",
+      "mount": "Fixed",
+      "date_kind": "introduced",
+      "year": 1993,
+      "variant": null
     },
     {
       "id": "hasselblad-xpan",
@@ -930,6 +2252,10 @@
         {
           "title": "Reference views",
           "url": "https://www.profilmdirect.co.uk/hasselblad-xpan-35mm-rangefinder-film-camera-body-and-45mm-f4-lens-5185-p.asp"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Hasselblad-Xpan-Set/AI-24-29340"
         }
       ],
       "assets": [
@@ -1042,7 +2368,202 @@
           "title": "Straight lug and screw",
           "title_zh": "直孔与螺钉"
         }
-      ]
+      ],
+      "system": "Hasselblad",
+      "mount": "Hasselblad XPan",
+      "date_kind": "introduced",
+      "year": 1998,
+      "variant": null
+    },
+    {
+      "id": "hasselblad-xpan-45-4",
+      "type": "lens",
+      "brand": "Hasselblad",
+      "system": "Hasselblad",
+      "model": "XPan 45 mm ƒ/4",
+      "year": 1998,
+      "date_kind": "introduced",
+      "mount": "Hasselblad XPan",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Reference views",
+          "url": "https://fotohandeldelfshaven.nl/product/hasselblad-45mm-f-4-lens-for-xpan-incl-hood-center-filter-and-case/"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Hasselblad-Xpan-Set/AI-24-29340"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Hasselblad-Xpan/AI-19-12506"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.hasselblad.com/about/history/xpan/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://mikeeckman.com/2020/02/hasselblad-xpan-1998/"
+        }
+      ],
+      "introduced": 1998,
+      "geometry": {
+        "kind": "photo-referenced reconstruction",
+        "source_blender": "5.2.5 LTS",
+        "parts": 195,
+        "triangles": 172068,
+        "xyz_bounds_mm": {
+          "min": [
+            -30.0,
+            -29.477,
+            -5.766
+          ],
+          "max": [
+            30.0,
+            29.477,
+            47.365
+          ],
+          "size": [
+            60.0,
+            58.954,
+            53.131
+          ]
+        }
+      },
+      "revision": "0.2.0",
+      "author": "WangxAndy",
+      "license": "CC-BY-SA-4.0",
+      "assets": [
+        {
+          "role": "source",
+          "path": "lenses/hasselblad-xpan-45-4/hasselblad-xpan-45-4.blend",
+          "bytes": 1780040,
+          "sha256": "a4ee863146e51df5910bde00da4b2b01e055022dd6e07495c3fccc4ace1d7f81",
+          "up_axis": "Z",
+          "unit": "m"
+        },
+        {
+          "role": "exchange",
+          "path": "lenses/hasselblad-xpan-45-4/hasselblad-xpan-45-4.glb",
+          "bytes": 5501420,
+          "sha256": "e9a9e8b98a814f89f16b1512d5b6f9caf91027055c5614081693c4fa665e7f4f",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "spatial",
+          "path": "lenses/hasselblad-xpan-45-4/hasselblad-xpan-45-4.usdz",
+          "bytes": 8260993,
+          "sha256": "1995f2b05e4efd2669396f8b174aa6212164f21f7fba37fac56a88b9b1732bba",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/hasselblad-xpan-45-4/front.jpg",
+          "bytes": 225181,
+          "sha256": "803c7a4b228ee2ac4a47b35b86fac99d0f444e1590a96786409d23f8e996d021",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "front",
+          "title": "Front",
+          "title_zh": "正面"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/hasselblad-xpan-45-4/back.jpg",
+          "bytes": 202903,
+          "sha256": "952d239b7bf65d8f9069687b06f0443775e86fbcea18d1ff0f98b364533cf845",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "back",
+          "title": "Rear quarter",
+          "title_zh": "背面斜视"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/hasselblad-xpan-45-4/crown.jpg",
+          "bytes": 195889,
+          "sha256": "b864f76ea9bd8c448a74d69655d5f16ac6361ee6b2c11df4899e172b5263f0fb",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "crown",
+          "title": "Front element",
+          "title_zh": "前组"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/hasselblad-xpan-45-4/base.jpg",
+          "bytes": 205620,
+          "sha256": "2370ab8610981dbb2ce1133da3aca9816d45515f7909c22dd70a6908d31fb20d",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "base",
+          "title": "Rear fitting",
+          "title_zh": "后卡口"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/hasselblad-xpan-45-4/barrel.jpg",
+          "bytes": 216726,
+          "sha256": "9f4ba6e705440835980809fa6c6fe11539ec5b26144b8721d1726c8c32be8e0d",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "barrel",
+          "title": "Barrel",
+          "title_zh": "镜筒"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/hasselblad-xpan-45-4/mount.jpg",
+          "bytes": 246324,
+          "sha256": "fc42fcfd630be8e726e18e2b9acfaf88cd1e9ad68e8959d6e30e9a2389845214",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "mount",
+          "title": "Mount",
+          "title_zh": "卡口"
+        }
+      ],
+      "description": "A 45 mm panoramic lens without its detachable hood. The hood seats on three short rails outside the filter thread.",
+      "description_zh": "拆下遮光罩的 45 mm 宽幅镜头。滤镜螺纹外侧保留三段遮光罩卡槽，后组可从背面查看。",
+      "lens": null,
+      "nominal_body_width_mm": null,
+      "focal_mm": 45,
+      "aperture_max": 4,
+      "specimen": null,
+      "assembly": null,
+      "datum": "flange"
     }
-  ]
+  ],
+  "pairings": {
+    "leica-m3": [
+      "leica-summicron-5cm-2-collapsible-m"
+    ],
+    "leica-m6": [
+      "leica-summicron-m-50-2-iv"
+    ],
+    "hasselblad-1600f": [
+      "kodak-ektar-80-28-hasselblad"
+    ],
+    "hasselblad-xpan": [
+      "hasselblad-xpan-45-4"
+    ]
+  }
 }

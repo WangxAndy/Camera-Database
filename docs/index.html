@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-Hans" data-place="site">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob: https://raw.githubusercontent.com; connect-src 'self' https://raw.githubusercontent.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Explore camera and lens models in 3D. Browse the register by year, system, brand, and lens mount. 相机与镜头三维模型库。">
+<meta name="theme-color" content="#f6f4ed">
+<title>Camera Database · 相机模型库</title>
+<link rel="icon" href="p/leica-i-a/thumb.webp">
+<link rel="stylesheet" href="gallery.css">
+<script src="catalog.js" defer></script>
+<script src="orbit.js" defer></script>
+<script src="reader.js" defer></script>
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="s-mark" viewBox="0 0 48 48"><circle cx="24" cy="24" r="21"/><g>
+<path d="M20 17.072h23.824" transform="rotate(0 24 24)"/>
+<path d="M20 17.072h23.824" transform="rotate(60 24 24)"/>
+<path d="M20 17.072h23.824" transform="rotate(120 24 24)"/>
+<path d="M20 17.072h23.824" transform="rotate(180 24 24)"/>
+<path d="M20 17.072h23.824" transform="rotate(240 24 24)"/>
+<path d="M20 17.072h23.824" transform="rotate(300 24 24)"/></g><circle cx="24" cy="24" r="3.5" fill="#ae4326" stroke="none"/></symbol>
+<symbol id="s-search" viewBox="0 0 24 24"><circle cx="10.3" cy="10.3" r="6.8"/><path d="m15.6 15.6 5.1 5.1"/></symbol>
+<symbol id="s-open" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="s-cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zm0 10 9-5m-9 5L3 7m9 5v10"/></symbol>
+<symbol id="s-down" viewBox="0 0 24 24"><path d="M12 3v13l-5-5m5 5 5-5M4 18v3h16v-3"/></symbol>
+<symbol id="s-expand" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></symbol>
+<symbol id="s-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+<symbol id="s-back" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+<symbol id="s-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="s-reset" viewBox="0 0 24 24"><path d="M4 11a8 8 0 1 1 1 6M4 5v6h6"/></symbol>
+<symbol id="s-sort" viewBox="0 0 24 24"><path d="M7 4v16l-4-4m4 4 4-4M17 20V4l4 4m-4-4-4 4"/></symbol>
+<symbol id="s-film" viewBox="0 0 24 24"><path d="M2 5h20v14H2zM6 5v14m12-14v14M2 10h4m-4 4h4m12-4h4m-4 4h4"/></symbol>
+<symbol id="s-list" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+<symbol id="s-link" viewBox="0 0 24 24"><path d="m9 15 6-6m-2-3 2-2a4 4 0 1 1 6 6l-4 4a4 4 0 0 1-5.6 0M11 18l-2 2a4 4 0 1 1-6-6l4-4a4 4 0 0 1 5.6 0"/></symbol>
+<symbol id="s-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+<symbol id="s-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+</svg>
+<a class="skip" href="#exhibit" data-text="skip">跳到展品</a>
+<header>
+  <button class="wordmark" id="home" aria-label="Camera Database">
+    <svg aria-hidden="true"><use href="#s-mark"/></svg>
+    <span>Camera Database<small data-text="subline">相机模型库</small></span>
+  </button>
+  <nav aria-label="Collection">
+    <button id="exhibitions"><span data-text="gallery">展柜</span><small id="pieces"></small></button>
+    <button id="chronology"><span data-text="register">年代目录</span><small id="total"></small></button>
+  </nav>
+  <div class="utilities">
+    <button id="locale">EN</button>
+    <a id="repo" href="https://github.com/WangxAndy/Camera-Database" rel="noreferrer" target="_blank">GitHub<svg><use href="#s-open"/></svg></a>
+  </div>
+</header>
+<noscript>Enable JavaScript for the viewer. <a href="https://github.com/WangxAndy/Camera-Database#readme">使用静态目录浏览模型</a></noscript>
+<main>
+  <aside id="index">
+    <div class="filters">
+      <div class="mobile-top"><strong data-text="choose"></strong><button id="done" data-label="done"><svg><use href="#s-close"/></svg></button></div>
+      <div class="category">
+        <button data-kind="all" data-text="all"></button><button data-kind="camera" data-text="camera"></button><button data-kind="lens" data-text="lens"></button>
+      </div>
+      <label class="search"><svg><use href="#s-search"/></svg><input id="query" type="search" spellcheck="false" autocomplete="off"></label>
+      <div class="facets">
+        <select id="system" data-label="system"></select><select id="era" data-label="era"></select>
+        <select id="maker" data-label="brand"></select><select id="mount" data-label="mount"></select>
+      </div>
+      <div class="count"><span id="summary" aria-live="polite"></span>
+        <button id="reset" data-text="clear" hidden></button>
+        <button id="order"><span></span><svg><use href="#s-sort"/></svg></button>
+      </div>
+    </div>
+    <div class="results" id="results" role="list" tabindex="-1"></div>
+    <div class="index-footer"><a id="getdb" data-text="getdb"></a><small>v0.2.0</small></div>
+  </aside>
+  <article id="exhibit" tabindex="-1">
+    <div class="mobile-bar"><button id="pick"><svg><use href="#s-list"/></svg><span data-text="choose"></span></button><span id="mobile-summary"></span></div>
+    <div id="empty" hidden><h1 data-text="none"></h1><button id="clearAll" data-text="clear"></button></div>
+    <section id="record">
+      <div class="headline">
+        <div><div class="kicker" id="byline"></div><h1 id="title"></h1></div>
+        <div class="turn">
+          <button id="previous" data-label="prev"><svg><use href="#s-back"/></svg></button>
+          <span id="position"></span>
+          <button id="next" data-label="next"><svg><use href="#s-next"/></svg></button>
+        </div>
+      </div>
+      <div class="presentation" id="presentation">
+        <div id="gallery">
+          <figure id="stage" tabindex="0">
+            <div class="surface" id="surface">
+              <img id="mainPhoto" alt="" draggable="false" fetchpriority="high">
+              <div id="canvases"></div>
+            </div>
+            <div class="stage-top">
+              <span class="caption" id="frame"></span>
+              <button id="expand" data-label="enlarge"><svg><use href="#s-expand"/></svg></button>
+            </div>
+            <div id="message" role="status" hidden></div>
+            <div class="stage-bottom">
+              <button id="orbit" class="launch"></button>
+              <div class="tools" id="tools">
+                <button id="minus" data-label="smaller"><svg><use href="#s-minus"/></svg></button>
+                <button id="center" data-label="restore"><svg><use href="#s-reset"/></svg></button>
+                <button id="plus" data-label="bigger"><svg><use href="#s-plus"/></svg></button>
+              </div>
+            </div>
+          </figure>
+          <input id="glb" type="file" accept=".glb,model/gltf-binary" hidden>
+          <div class="strip" id="strip" aria-label="Views"></div>
+          <div class="guide"><span id="guide"></span><a id="full" target="_blank" rel="noreferrer"></a></div>
+        </div>
+        <div class="details">
+          <div id="research" hidden><h2 data-text="research"></h2><p data-text="researchNote"></p></div>
+          <p id="note"></p>
+          <dl id="fields"></dl>
+          <div id="get">
+            <h2 data-text="download"></h2>
+            <div id="files"></div>
+            <div class="license"><a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a><span id="revision"></span></div>
+          </div>
+          <section id="other"><h2 data-text="together"></h2><div id="pairs"></div></section>
+          <details id="references"><summary data-text="sources"></summary><div id="refs"></div></details>
+          <div class="sharing"><button id="share" data-text="link"></button><a id="report" data-text="report" target="_blank" rel="noreferrer"></a></div>
+        </div>
+      </div>
+      <footer><p data-text="notice"></p><a id="credit" href="https://github.com/WangxAndy/Camera-Database/blob/main/ATTRIBUTION.md" target="_blank" rel="noreferrer">WangxAndy · CC BY-SA 4.0</a></footer>
+    </section>
+  </article>
+</main>
+</body>
+</html>
