@@ -8,7 +8,7 @@ The small winding knob and the red inspection window belong to the early 117-fil
 
 117 胶卷时代的小卷片钮和背部红窗。上方镜头取景，下方 Tessar 负责曝光。
 
-[BLEND](rollei-rolleiflex-original.blend) · [GLB](rollei-rolleiflex-original.glb) · [USDZ](rollei-rolleiflex-original.usdz)
+[ZIP · 整包](https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/rollei-rolleiflex-original-0.6.0.zip) · [BLEND](rollei-rolleiflex-original.blend) · [GLB](rollei-rolleiflex-original.glb) · [USDZ](rollei-rolleiflex-original.usdz)
 
 ## Dimensions · 尺寸
 
@@ -40,7 +40,7 @@ Bounds include the fitted lens and projecting controls. The body faces −Y in B
 
 ## Credit · 署名
 
-[Rolleiflex Original 4.5](https://github.com/WangxAndy/Camera-Database/tree/v0.6.0/cameras/rollei-rolleiflex-original), WangxAndy, Camera Database, asset v0.2.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Rolleiflex Original 4.5](https://github.com/WangxAndy/Camera-Database/tree/v0.7.0/cameras/rollei-rolleiflex-original), WangxAndy, Camera Database, asset v0.2.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

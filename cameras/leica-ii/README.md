@@ -8,7 +8,7 @@ A bright chrome 1934 example with separate rangefinder and viewing windows, a pr
 
 以 1934 年亮铬版为参照。测距与取景分窗，快门盘有弧形凸肩。取下同套 Elmar 可见联动滚轮和布帘快门。
 
-[BLEND](leica-ii.blend) · [GLB](leica-ii.glb) · [USDZ](leica-ii.usdz)
+[ZIP · 整包](https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/leica-ii-0.6.0.zip) · [BLEND](leica-ii.blend) · [GLB](leica-ii.glb) · [USDZ](leica-ii.usdz)
 
 **Shown together · 同组展品**  [Leica Elmar 50 mm ƒ/3.5 (coupled)](https://wangxandy.github.io/Camera-Database/#leica-elmar-50-35-ltm) · [Leica Elmar 9 cm ƒ/4 (fat)](https://wangxandy.github.io/Camera-Database/#leica-elmar-90-4-ltm-fat)
 
@@ -74,7 +74,7 @@ The camera files include **Leica Elmar 50 mm ƒ/3.5 (coupled)**. In **View 3D**,
 
 ## Credit · 署名
 
-[Leica II (Model D)](https://github.com/WangxAndy/Camera-Database/tree/v0.6.0/cameras/leica-ii), WangxAndy, Camera Database, asset v0.3.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Leica II (Model D)](https://github.com/WangxAndy/Camera-Database/tree/v0.7.0/cameras/leica-ii), WangxAndy, Camera Database, asset v0.3.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

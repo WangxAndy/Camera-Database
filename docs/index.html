@@ -9,10 +9,10 @@
 <meta name="theme-color" content="#f6f4ed">
 <title>Camera Database · 相机模型库</title>
 <link rel="icon" href="p/leica-i-a/thumb.webp">
-<link rel="stylesheet" href="gallery.css?v=0.6.0">
-<script src="catalog.js?v=0.6.0" defer></script>
-<script src="orbit.js?v=0.6.0" defer></script>
-<script src="reader.js?v=0.6.0" defer></script>
+<link rel="stylesheet" href="gallery.css?v=0.7.0">
+<script src="catalog.js?v=0.7.0" defer></script>
+<script src="orbit.js?v=0.7.0" defer></script>
+<script src="reader.js?v=0.7.0" defer></script>
 </head>
 <body>
 <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -73,7 +73,7 @@
       </div>
     </div>
     <div class="results" id="results" role="list" tabindex="-1"></div>
-    <div class="index-footer"><a id="getdb" data-text="getdb"></a><small>v0.6.0</small></div>
+    <div class="index-footer"><a id="getdb" data-text="getdb"></a><small>v0.7.0</small></div>
   </aside>
   <article id="exhibit" tabindex="-1">
     <div class="mobile-bar"><button id="pick"><svg><use href="#s-list"/></svg><span data-text="choose"></span></button><span id="mobile-summary"></span></div>
@@ -111,6 +111,14 @@
               <input type="range" id="controlRange" min="0" max="100" step="1" value="0">
               <button type="button" id="notch" hidden></button>
               <button type="button" id="moved"></button>
+            </div>
+            <div id="bellows" role="group" hidden>
+              <label for="draw"><span data-text="extension"></span> <b id="mm"></b></label>
+              <input type="range" id="draw" min="0" max="50" step="0.5" value="0">
+              <button type="button" id="reverse" aria-pressed="false" data-text="reverse"></button>
+              <label for="incline"><span data-text="incline"></span> <b id="deg"></b></label>
+              <input type="range" id="incline" min="-8" max="8" step="0.1" value="0">
+              <button type="button" id="neutral" data-text="neutral"></button>
             </div>
             <div id="bench" role="group" hidden>
               <label for="lift"></label><select id="lift"></select>

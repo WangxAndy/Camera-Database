@@ -8,7 +8,7 @@ First-generation body with motor drive, a deep handgrip and a 120 film insert.
 
 初代 645 与 SMC Pentax-A 645 75 mm ƒ/2.8
 
-[BLEND](pentax-645.blend) · [GLB](pentax-645.glb) · [USDZ](pentax-645.usdz)
+[ZIP · 整包](https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/pentax-645-0.6.0.zip) · [BLEND](pentax-645.blend) · [GLB](pentax-645.glb) · [USDZ](pentax-645.usdz)
 
 ## Dimensions · 尺寸
 
@@ -36,7 +36,7 @@ Bounds include the fitted lens and projecting controls. The body faces −Y in B
 
 ## Credit · 署名
 
-[Pentax 645](https://github.com/WangxAndy/Camera-Database/tree/v0.6.0/cameras/pentax-645), WangxAndy, Camera Database, asset v0.1.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Pentax 645](https://github.com/WangxAndy/Camera-Database/tree/v0.7.0/cameras/pentax-645), WangxAndy, Camera Database, asset v0.1.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

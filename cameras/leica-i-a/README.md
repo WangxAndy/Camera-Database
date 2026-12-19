@@ -8,7 +8,7 @@ A nickel Elmar on the 1928 configuration. The curved infinity lock runs along th
 
 以 1928 年实物为参照，镀镍 Elmar 伸出。沿着机身正面的弧形无穷远锁扣往上看，可见蘑菇形快门钮。
 
-[BLEND](leica-i-a.blend) · [GLB](leica-i-a.glb) · [USDZ](leica-i-a.usdz)
+[ZIP · 整包](https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/leica-i-a-0.6.0.zip) · [BLEND](leica-i-a.blend) · [GLB](leica-i-a.glb) · [USDZ](leica-i-a.usdz)
 
 ## Dimensions · 尺寸
 
@@ -38,7 +38,7 @@ Bounds include the fitted lens and projecting controls. The body faces −Y in B
 
 ## Credit · 署名
 
-[Leica I (Model A)](https://github.com/WangxAndy/Camera-Database/tree/v0.6.0/cameras/leica-i-a), WangxAndy, Camera Database, asset v0.4.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Leica I (Model A)](https://github.com/WangxAndy/Camera-Database/tree/v0.7.0/cameras/leica-i-a), WangxAndy, Camera Database, asset v0.4.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

@@ -111,7 +111,13 @@ function unpack(raw,parts,mode,swap=null,motion=null) {
     const mesh={offset:j*4,material:materials[pieces[0].material],center:[0,0,0]}
     const first=v,start=j
     for(const p of pieces) {
-      if(mobile&&p.node.name.startsWith(motion.key+'__'))mobile.fill(1,v,v+p.pos.length/3)
+      if(mobile){
+        const key=p.node.name.split('__')[0]
+        const flag=motion.type==='bellows'?
+          key===motion.key?4:key===motion.lens?3:key===motion.carrier?2:0:key===motion.key?1:0
+        if(flag)mobile.fill(flag,v,v+p.pos.length/3)
+        mesh.flag=flag
+      }
       const [x,y,z,w]=p.node.rotation||[0,0,0,1]
       const [a,b,c]=p.node.scale||[1,1,1],t=p.node.translation||[0,0,0]
       const r0=1-2*(y*y+z*z),r1=2*(x*y-w*z),r2=2*(x*z+w*y)
@@ -152,8 +158,12 @@ function unpack(raw,parts,mode,swap=null,motion=null) {
     min[1]=-.0005*lift[0]
     max[1]=.0005*lift[0]+.001*lift[1]
   }
+  // Allow room along the optical axis for both mounting directions. The
+  // dimensions above always describe the unloaded file, not this frame.
+  if(motion?.type==='bellows')max[2]+=.001*(motion.stroke_mm+motion.reverse_seat_mm*.5)
   const center=scale(add(min,max),.5), extent=Math.max(...max.map((n,i)=>n-min[i]))/2
   if(!(extent>0 && extent<1))throw Error('bounds')
+  for(const b of blended)b.sortCenter=b.center.map((n,i)=>(n-center[i])/extent)
   for(let i=0;i<verts.length;i+=8)for(let k=0;k<3;k++)verts[i+k]=(verts[i+k]-center[k])/extent
   return {verts,indices,images,opaque,blended,count,mobile,extent,center,floor:(min[1]-center[1])/extent,
           span,rail:lift?(max[1]-min[1])/(2*extent):0,
@@ -171,14 +181,35 @@ uniform float focal;
 uniform vec2 slide;
 uniform float floorY;
 `
-// Share one rigid transform between the model, direct shadow and ambient maps.
-// Only normals of the moving part turn. Translations never affect normals.
+// Use exactly the same vertex motion for the model and both shadow passes.
+// Flags 2, 3 and 4 select the SL66 carrier, reversible lens and cloth.
 const mechanism=`
 layout(location=3) in float moving;
 uniform vec3 travel;
 uniform mat3 hinge;
-vec3 placed(vec3 p){return moving>.5 ? hinge*p+travel : p;}
-vec3 turned(vec3 v){return moving>.5 ? hinge*v : v;}
+uniform vec4 collars;
+uniform float reversedLens;
+vec3 tip(vec3 p){return hinge*vec3(p.xy,collars.x)+travel;}
+float blendWeight(float depth){return (depth-collars.y)/(collars.x-collars.y);}
+vec3 placed(vec3 p){
+  if(moving<.5)return p;
+  if(moving>3.5)return mix(vec3(p.xy,collars.y),tip(p),blendWeight(p.z));
+  if(moving>2.5 && reversedLens>.5)p.xz=collars.zw-p.xz;
+  return hinge*p+travel;
+}
+vec3 turned(vec3 v,vec3 p){
+  if(moving<.5)return v;
+  if(moving>3.5){
+    // The cloth stretches at one end and is fixed at the other. Use
+    // the cofactor matrix of this same ruled surface for its normal.
+    vec2 u=mix(vec2(1.,0.),hinge[1].yz,blendWeight(p.z));
+    vec2 w=(tip(p).yz-vec2(p.y,collars.y))/(collars.x-collars.y);
+    return normalize(vec3((u.x*w.y-u.y*w.x)*v.x,
+                          w.y*v.y-u.y*v.z,u.x*v.z-w.x*v.y));
+  }
+  if(moving>2.5 && reversedLens>.5)v.xz=-v.xz;
+  return hinge*v;
+}
 `
 const objectVS=library+mechanism+`
 layout(location=0) in vec3 position;
@@ -187,7 +218,7 @@ layout(location=2) in vec2 coords;
 out vec3 P,N;
 out vec2 uv;
 void main(){
-  P=placed(position);N=turned(normal);uv=coords;
+  P=placed(position);N=turned(normal,position);uv=coords;
   vec3 q=(P-eye)*basis;
   float w=-q.z;
   vec2 xy=q.xy*focal/vec2(aspect,1.)+slide*w;
@@ -491,7 +522,40 @@ function travelVector(motion,extent,amount){
   const [x,y,z]=motion.offset_mm
   return scale([x,z,-y],.001*amount/extent)
 }
+function limits(m,value){
+  const [e=0,a=0,r=false]=Array.isArray(value)?value:[]
+  const extension=Math.min(m.stroke_mm,Math.max(0,Number.isFinite(e)?e:0))
+  const limit=m.tilt_deg*Math.min(1,extension/m.full_tilt_mm)
+  return [extension,Math.min(limit,Math.max(-limit,Number.isFinite(a)?a:0)),r===true]
+}
+function railTransform(m,g,value){
+  const [e,a,r]=limits(m,value)
+  const k=.001/g.extent, [x,y,z]=scale(g.center,1/g.extent)
+  const h=k*m.pivot_mm[2]-y, axis=-k*m.pivot_mm[1]-z
+  const rad=-a*Math.PI/180,c=Math.cos(rad),s=Math.sin(rad)
+  // Coordinates are normalised glTF. The front collar and board translate
+  // forward before tilting. Turn an inverted lens about its front seat.
+  return {hinge:[[1,0,0],[0,c,s],[0,-s,c]],
+    travel:[0,h*(1-c)+s*(axis-k*e),axis*(1-c)-h*s+c*k*e],
+    collars:[-k*m.front_y_mm-z,-k*m.rear_y_mm-z,-2*x,k*(m.reverse_seat_mm-2*m.mount_y_mm)-2*z],
+    reversedLens:r?1:0}
+}
+// Same map as the vertex shader. Use it for viewport fitting and for
+// comparison with measured Blender points in the distribution tests.
+function railPoint(p,flag,pose){
+  const {hinge,travel,collars,reversedLens}=pose
+  const [front,rear,xx,zz]=collars
+  if(flag===0)return p
+  let [x,y,z]=p
+  const t=flag===4?(z-rear)/(front-rear):1
+  if(flag===4)z=front
+  if(flag===3&&reversedLens){x=xx-x;z=zz-z}
+  const h=y*hinge[1][1]+z*hinge[2][1]+travel[1]
+  const depth=y*hinge[1][2]+z*hinge[2][2]+travel[2]
+  return [x,y+(h-y)*t,rear+(depth-rear)*t]
+}
 function movement(motion,g,amount){
+  if(g.mobile&&motion.type==='bellows')return railTransform(motion,g,amount)
   const identity=[[1,0,0],[0,1,0],[0,0,1]]
   if(!g.mobile||!amount)return {hinge:identity,travel:[0,0,0]}
   if(motion.type==='clutch')return {hinge:identity,travel:travelVector(motion,g.extent,amount)}
@@ -507,7 +571,8 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit',initialMoti
   const parts=assembly?.parts
   const geometry=(state,optic)=>displayMesh(raw,assembly,state,optic)
   let mode=initial,swap=null,g=geometry(mode,null)
-  let amount=initialMotion,changed=false,settle=true
+  const bellows=assembly?.motion?.type==='bellows'
+  let amount=bellows?limits(assembly.motion,initialMotion):initialMotion,changed=false,settle=true
   if(!parts)raw=null
   const images=await Promise.all(g.images.map(decode))
   const gl=canvas.getContext('webgl2',{alpha:false,depth:true,antialias:true,powerPreference:'low-power',preserveDrawingBuffer:true})
@@ -600,9 +665,12 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit',initialMoti
     gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_COMPARE_MODE,gl.COMPARE_REF_TO_TEXTURE)
     gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_COMPARE_FUNC,gl.LEQUAL)
     function illuminate(fast=false){
-      const {hinge,travel}=movement(assembly?.motion,g,amount)
+      const pose=movement(assembly?.motion,g,amount)
+      const {hinge,travel}=pose
+      for(const b of g.blended)b.placed=bellows&&g.mobile?railPoint(b.sortCenter,b.flag,pose):b.sortCenter
       for(const program of [objects,caster]){
         program.use();program.three('travel',travel);program.mat('hinge',hinge)
+        program.four('collars',pose.collars||[1,0,0,0]);program.one('reversedLens',pose.reversedLens||0)
       }
       gl.bindVertexArray(atlas)
       gl.bindFramebuffer(gl.FRAMEBUFFER,fb)
@@ -643,6 +711,10 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit',initialMoti
       if(trainView(mode)||mode==='section')return [-.285,.208]
       if(lens&&mode==='spread')return [Math.PI+.335,.295]
       if(lens&&(/^G|^E\d/.test(mode)))return [Math.PI-.527,.36]
+      if(g.mobile&&bellows)return [.994,.226]
+      if(bellows&&mode==='spread')return [-1.013,.467]
+      if(mode==='Crank')return [-1.14,.39]
+      if(mode==='Board')return [.359,.171]
       if(g.mobile&&assembly.motion.type==='tilt')return [Math.PI-.713,.433]
       if(mode==='Display')return [Math.PI-.164,.154]
       if(g.mobile)return [Math.PI-.097,.189]
@@ -663,7 +735,8 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit',initialMoti
     function fit(height){
       const [rt,up,bk]=basis(...start)
       // Leave the top and bottom controls outside the subject on first open.
-      const vertical=(trainView(mode)||g.mobile)?Math.min(.83,Math.max(.36,1-186/height)):
+      const vertical=(bellows&&g.mobile)?Math.min(.81,Math.max(.27,1-239/height)):
+                         (trainView(mode)||g.mobile)?Math.min(.83,Math.max(.36,1-186/height)):
                          Math.min(.86,Math.max(.56,1-126/height))
       let need=1
       const v=g.verts
@@ -688,6 +761,21 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit',initialMoti
           }
         }
       }
+      if(g.mobile&&assembly.motion.type==='bellows'){
+        // Frame the front and rear seats at both extremes without a zoom
+        // jump during a drag. The cloth stays between body and standard.
+        const m=assembly.motion
+        for(const r of [false,true])for(const angle of [-m.tilt_deg,0,m.tilt_deg]){
+          const pose=railTransform(m,g,[m.stroke_mm,angle,r])
+          for(let i=0;i<g.mobile.length;i++){
+            const flag=g.mobile[i]
+            if(flag!==3&&(r||flag!==2))continue
+            const q=railPoint([v[i*8],v[i*8+1],v[i*8+2]],flag,pose)
+            const w=Math.abs(dot(rt,q)),h=Math.abs(dot(up,q))
+            need=Math.max(need,dot(bk,q)+Math.max(w/(aspect*.875),h/vertical)*margin)
+          }
+        }
+      }
       if(g.rail){
         // Cover the extreme raised positions, even when a narrower member is selected.
         for(const x of [-1,1])for(const y of [-g.rail,g.rail])for(const z of [-g.size[2]/2,g.size[2]/2]){
@@ -702,7 +790,7 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit',initialMoti
       if(dead || !canvas.isConnected)return
       if(changed){illuminate(!settle);changed=false}
       const r=canvas.getBoundingClientRect()
-      const ratio=Math.min(2,window.devicePixelRatio||1,2100/Math.max(r.width,r.height))
+      const ratio=Math.min(2,Math.max(1.5,window.devicePixelRatio||1),2100/Math.max(r.width,r.height))
       const w=Math.max(1,Math.round(r.width*ratio)),h=Math.max(1,Math.round(r.height*ratio))
       if(canvas.width!==w || canvas.height!==h || !dist){
         canvas.width=w;canvas.height=h;aspect=w/h;fit(r.height)
@@ -711,7 +799,7 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit',initialMoti
       const uniforms=p=>{
         p.use();p.mat('basis',axes);p.three('eye',scale(axes[2],dist))
         const tilt=g.mobile&&assembly.motion.type==='tilt'
-        const lift=tilt?Math.min(.184,92/r.height):(trainView(mode)||g.mobile)?Math.min(.17,48/r.height):0
+        const lift=g.mobile&&bellows?Math.min(.315,98/r.height):tilt?Math.min(.184,92/r.height):(trainView(mode)||g.mobile)?Math.min(.17,48/r.height):0
         p.one('aspect',aspect);p.one('focal',zoom*margin);p.two('slide',[dx,dy+lift])
       }
       gl.viewport(0,0,w,h)
@@ -752,7 +840,7 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit',initialMoti
       gl.enable(gl.BLEND)
       gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA)
       gl.depthMask(false)
-      g.blended.sort((a,b)=>dot(a.center,axes[2])-dot(b.center,axes[2]))
+      g.blended.sort((a,b)=>dot(a.placed,axes[2])-dot(b.placed,axes[2]))
       for(const part of g.blended)paint(part)
       gl.depthMask(true)
       gl.disable(gl.BLEND)
@@ -760,7 +848,8 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit',initialMoti
       canvas.dataset.part=mode
       canvas.dataset.optic=swap?.id||assembly?.lens_id||''
       canvas.dataset.span=g.span.join(',')
-      if(g.mobile)canvas.dataset.travel=String(Math.round(amount*(assembly.motion.angle_deg||100)))
+      if(g.mobile&&bellows)canvas.dataset.travel=JSON.stringify(amount)
+      else if(g.mobile)canvas.dataset.travel=String(Math.round(amount*(assembly.motion.angle_deg||100)))
       else delete canvas.dataset.travel
     }
     function redraw(){if(!dead&&!frame)frame=requestAnimationFrame(draw)}
@@ -776,8 +865,8 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit',initialMoti
       get part(){return mode},
       get position(){return amount},
       movePart(value,final=true){
-        if(!g.mobile||dead||!Number.isFinite(value))return
-        amount=Math.min(1,Math.max(0,value))
+        if(!g.mobile||dead||(!bellows&&!Number.isFinite(value)))return
+        amount=bellows?limits(assembly.motion,value):Math.min(1,Math.max(0,value))
         changed=true;settle=final
         // Coalesce slider drags. Render a chosen stop or the last value now,
         // even in a WebKit view which throttles animation callbacks.
@@ -850,6 +939,6 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit',initialMoti
     }
   }catch(e){destroy();throw e}
 }
-if(typeof module==='object'&&module.exports)module.exports={displayMesh,travelVector,movement}
+if(typeof module==='object'&&module.exports)module.exports={displayMesh,travelVector,movement,limits,railPoint,mechanism}
 else window.cameraOrbit=open
 })()

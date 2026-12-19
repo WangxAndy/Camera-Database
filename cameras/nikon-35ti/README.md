@@ -8,7 +8,7 @@ Titanium finish and a four-hand instrument cluster. The indicators are static.
 
 银色钛金属外观与 Nikkor 35 mm ƒ/2.8
 
-[BLEND](nikon-35ti.blend) · [GLB](nikon-35ti.glb) · [USDZ](nikon-35ti.usdz)
+[ZIP · 整包](https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/nikon-35ti-0.6.0.zip) · [BLEND](nikon-35ti.blend) · [GLB](nikon-35ti.glb) · [USDZ](nikon-35ti.usdz)
 
 ## Dimensions · 尺寸
 
@@ -36,7 +36,7 @@ Bounds include the fitted lens and projecting controls. The body faces −Y in B
 
 ## Credit · 署名
 
-[Nikon 35Ti](https://github.com/WangxAndy/Camera-Database/tree/v0.6.0/cameras/nikon-35ti), WangxAndy, Camera Database, asset v0.1.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Nikon 35Ti](https://github.com/WangxAndy/Camera-Database/tree/v0.7.0/cameras/nikon-35ti), WangxAndy, Camera Database, asset v0.1.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

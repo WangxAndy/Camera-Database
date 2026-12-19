@@ -8,7 +8,7 @@ Early chrome body with a double-stroke advance lever and collapsible lens.
 
 银色早期机身与伸缩式 Summicron 5 cm ƒ/2
 
-[BLEND](leica-m3.blend) · [GLB](leica-m3.glb) · [USDZ](leica-m3.usdz)
+[ZIP · 整包](https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/leica-m3-0.6.0.zip) · [BLEND](leica-m3.blend) · [GLB](leica-m3.glb) · [USDZ](leica-m3.usdz)
 
 **Shown together · 同组展品**  [Leica Summicron 5 cm ƒ/2 (Collapsible)](https://wangxandy.github.io/Camera-Database/#leica-summicron-5cm-2-collapsible-m)
 
@@ -40,7 +40,7 @@ Bounds include the fitted lens and projecting controls. The body faces −Y in B
 
 ## Credit · 署名
 
-[Leica M3](https://github.com/WangxAndy/Camera-Database/tree/v0.6.0/cameras/leica-m3), WangxAndy, Camera Database, asset v0.1.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Leica M3](https://github.com/WangxAndy/Camera-Database/tree/v0.7.0/cameras/leica-m3), WangxAndy, Camera Database, asset v0.1.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

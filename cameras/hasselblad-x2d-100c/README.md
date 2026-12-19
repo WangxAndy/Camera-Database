@@ -8,7 +8,7 @@ Tilt the rear screen to 40° or 70°, then isolate the body to see the mount and
 
 将屏幕翻到 40° 或 70°，再单看机身，观察卡口与 43.8 × 32.9 毫米的传感器。转轴、电池仓、屏幕读数和内部结构按实物资料示意。
 
-[BLEND](hasselblad-x2d-100c.blend) · [GLB](hasselblad-x2d-100c.glb) · [USDZ](hasselblad-x2d-100c.usdz)
+[ZIP · 整包](https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/hasselblad-x2d-100c-0.6.0.zip) · [BLEND](hasselblad-x2d-100c.blend) · [GLB](hasselblad-x2d-100c.glb) · [USDZ](hasselblad-x2d-100c.usdz)
 
 **Shown together · 同组展品**  [Hasselblad XCD 55V ƒ/2.5](https://wangxandy.github.io/Camera-Database/#hasselblad-xcd-55v-25)
 
@@ -77,7 +77,7 @@ In **View 3D**, try **40°** and **70°** or drag the control. **0°** seats the
 
 ## Credit · 署名
 
-[Hasselblad X2D 100C](https://github.com/WangxAndy/Camera-Database/tree/v0.6.0/cameras/hasselblad-x2d-100c), WangxAndy, Camera Database, asset v0.6.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Hasselblad X2D 100C](https://github.com/WangxAndy/Camera-Database/tree/v0.7.0/cameras/hasselblad-x2d-100c), WangxAndy, Camera Database, asset v0.6.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

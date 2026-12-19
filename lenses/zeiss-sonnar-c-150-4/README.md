@@ -8,7 +8,7 @@ Satin chrome and a distance scale in feet. The aperture and shutter speed share 
 
 银色镜筒，英尺刻度。光圈环与快门环由拨片联动。翻到背面，可见圆角方形的后口和上弦轴。
 
-[BLEND](zeiss-sonnar-c-150-4.blend) · [GLB](zeiss-sonnar-c-150-4.glb) · [USDZ](zeiss-sonnar-c-150-4.usdz)
+[ZIP · 整包](https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/zeiss-sonnar-c-150-4-0.6.0.zip) · [BLEND](zeiss-sonnar-c-150-4.blend) · [GLB](zeiss-sonnar-c-150-4.glb) · [USDZ](zeiss-sonnar-c-150-4.usdz)
 
 **Shown together · 同组展品**  [Hasselblad 500C/M](https://wangxandy.github.io/Camera-Database/#hasselblad-500cm)
 
@@ -44,7 +44,7 @@ The flange centre is the origin. The optical axis faces +Z in Blender and +Y in 
 
 ## Credit · 署名
 
-[Zeiss Sonnar C 150 mm ƒ/4](https://github.com/WangxAndy/Camera-Database/tree/v0.6.0/lenses/zeiss-sonnar-c-150-4), WangxAndy, Camera Database, asset v0.4.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Zeiss Sonnar C 150 mm ƒ/4](https://github.com/WangxAndy/Camera-Database/tree/v0.7.0/lenses/zeiss-sonnar-c-150-4), WangxAndy, Camera Database, asset v0.4.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

@@ -8,7 +8,7 @@ Silver body, left-hand advance lever and twin front dials. The lens is extended.
 
 银色机身与 Tessar 40 mm ƒ/3.5
 
-[BLEND](rollei-35.blend) · [GLB](rollei-35.glb) · [USDZ](rollei-35.usdz)
+[ZIP · 整包](https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/rollei-35-0.6.0.zip) · [BLEND](rollei-35.blend) · [GLB](rollei-35.glb) · [USDZ](rollei-35.usdz)
 
 ## Dimensions · 尺寸
 
@@ -36,7 +36,7 @@ Bounds include the fitted lens and projecting controls. The body faces −Y in B
 
 ## Credit · 署名
 
-[Rollei 35](https://github.com/WangxAndy/Camera-Database/tree/v0.6.0/cameras/rollei-35), WangxAndy, Camera Database, asset v0.1.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Rollei 35](https://github.com/WangxAndy/Camera-Database/tree/v0.7.0/cameras/rollei-35), WangxAndy, Camera Database, asset v0.1.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

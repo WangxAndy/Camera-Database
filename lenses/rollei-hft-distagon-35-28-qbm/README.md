@@ -8,7 +8,7 @@ The later rubber-ring version. The museum front view sets the engraving directio
 
 按后期双胶圈版本建模。前环刻字朝向参考德国相机博物馆的藏品，两段握环的宽度和双排刻度按侧面照定位。前片较平，藏在 49 mm 滤镜螺纹下方。
 
-[BLEND](rollei-hft-distagon-35-28-qbm.blend) · [GLB](rollei-hft-distagon-35-28-qbm.glb) · [USDZ](rollei-hft-distagon-35-28-qbm.usdz)
+[ZIP · 整包](https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/rollei-hft-distagon-35-28-qbm-0.6.0.zip) · [BLEND](rollei-hft-distagon-35-28-qbm.blend) · [GLB](rollei-hft-distagon-35-28-qbm.glb) · [USDZ](rollei-hft-distagon-35-28-qbm.usdz)
 
 **Shown together · 同组展品**  [Rolleiflex SL35](https://wangxandy.github.io/Camera-Database/#rollei-rolleiflex-sl35)
 
@@ -42,7 +42,7 @@ The flange centre is the origin. The optical axis faces +Z in Blender and +Y in 
 
 ## Credit · 署名
 
-[Rollei-HFT Distagon 35 mm ƒ/2.8](https://github.com/WangxAndy/Camera-Database/tree/v0.6.0/lenses/rollei-hft-distagon-35-28-qbm), WangxAndy, Camera Database, asset v0.4.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Rollei-HFT Distagon 35 mm ƒ/2.8](https://github.com/WangxAndy/Camera-Database/tree/v0.7.0/lenses/rollei-hft-distagon-35-28-qbm), WangxAndy, Camera Database, asset v0.4.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

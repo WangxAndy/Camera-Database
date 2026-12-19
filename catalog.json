@@ -1,6 +1,6 @@
 {
-  "schema_version": 5,
-  "revision": "0.6.0",
+  "schema_version": 6,
+  "revision": "0.7.0",
   "source": "https://github.com/WangxAndy/Camera-Database",
   "author": "WangxAndy",
   "license": "CC-BY-SA-4.0",
@@ -192,7 +192,13 @@
       "focal_mm": null,
       "aperture_max": null,
       "specimen": 1928,
-      "assembly": null
+      "assembly": null,
+      "downloads": {
+        "zip": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/leica-i-a-0.6.0.zip",
+        "blend": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/leica-i-a/leica-i-a.blend",
+        "glb": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/leica-i-a/leica-i-a.glb",
+        "usdz": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/leica-i-a/leica-i-a.usdz"
+      }
     },
     {
       "id": "rollei-rolleiflex-original",
@@ -397,7 +403,13 @@
       "focal_mm": null,
       "aperture_max": null,
       "specimen": 1929,
-      "assembly": null
+      "assembly": null,
+      "downloads": {
+        "zip": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/rollei-rolleiflex-original-0.6.0.zip",
+        "blend": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/rollei-rolleiflex-original/rollei-rolleiflex-original.blend",
+        "glb": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/rollei-rolleiflex-original/rollei-rolleiflex-original.glb",
+        "usdz": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/rollei-rolleiflex-original/rollei-rolleiflex-original.usdz"
+      }
     },
     {
       "id": "leica-elmar-90-4-ltm-fat",
@@ -616,7 +628,13 @@
       "aperture_max": 4,
       "specimen": null,
       "assembly": null,
-      "datum": "flange"
+      "datum": "flange",
+      "downloads": {
+        "zip": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/leica-elmar-90-4-ltm-fat-0.6.0.zip",
+        "blend": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/leica-elmar-90-4-ltm-fat/leica-elmar-90-4-ltm-fat.blend",
+        "glb": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/leica-elmar-90-4-ltm-fat/leica-elmar-90-4-ltm-fat.glb",
+        "usdz": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/leica-elmar-90-4-ltm-fat/leica-elmar-90-4-ltm-fat.usdz"
+      }
     },
     {
       "id": "leica-elmar-50-35-ltm",
@@ -829,7 +847,13 @@
       "aperture_max": 3.5,
       "specimen": 1934,
       "assembly": null,
-      "datum": "flange"
+      "datum": "flange",
+      "downloads": {
+        "zip": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/leica-elmar-50-35-ltm-0.6.0.zip",
+        "blend": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/leica-elmar-50-35-ltm/leica-elmar-50-35-ltm.blend",
+        "glb": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/leica-elmar-50-35-ltm/leica-elmar-50-35-ltm.glb",
+        "usdz": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/leica-elmar-50-35-ltm/leica-elmar-50-35-ltm.usdz"
+      }
     },
     {
       "id": "leica-ii",
@@ -1152,6 +1176,12 @@
             "triangles": 547357
           }
         ]
+      },
+      "downloads": {
+        "zip": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/leica-ii-0.6.0.zip",
+        "blend": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/leica-ii/leica-ii.blend",
+        "glb": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/leica-ii/leica-ii.glb",
+        "usdz": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/leica-ii/leica-ii.usdz"
       }
     },
     {
@@ -1352,6 +1382,12 @@
           46.71
         ],
         "rotate_x_deg": 90
+      },
+      "downloads": {
+        "zip": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/hasselblad-1600f-0.6.0.zip",
+        "blend": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/hasselblad-1600f/hasselblad-1600f.blend",
+        "glb": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/hasselblad-1600f/hasselblad-1600f.glb",
+        "usdz": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/hasselblad-1600f/hasselblad-1600f.usdz"
       }
     },
     {
@@ -1524,7 +1560,13 @@
       "aperture_max": 2.8,
       "specimen": 1950,
       "assembly": null,
-      "datum": "flange"
+      "datum": "flange",
+      "downloads": {
+        "zip": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/kodak-ektar-80-28-hasselblad-0.6.0.zip",
+        "blend": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/kodak-ektar-80-28-hasselblad/kodak-ektar-80-28-hasselblad.blend",
+        "glb": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/kodak-ektar-80-28-hasselblad/kodak-ektar-80-28-hasselblad.glb",
+        "usdz": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/kodak-ektar-80-28-hasselblad/kodak-ektar-80-28-hasselblad.usdz"
+      }
     },
     {
       "id": "leica-m3",
@@ -1710,7 +1752,13 @@
       "mount": "Leica M",
       "date_kind": "introduced",
       "year": 1954,
-      "variant": null
+      "variant": null,
+      "downloads": {
+        "zip": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/leica-m3-0.6.0.zip",
+        "blend": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/leica-m3/leica-m3.blend",
+        "glb": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/leica-m3/leica-m3.glb",
+        "usdz": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/leica-m3/leica-m3.usdz"
+      }
     },
     {
       "id": "leica-summicron-5cm-2-collapsible-m",
@@ -1874,7 +1922,13 @@
       "aperture_max": 2,
       "specimen": null,
       "assembly": null,
-      "datum": "flange"
+      "datum": "flange",
+      "downloads": {
+        "zip": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/leica-summicron-5cm-2-collapsible-m-0.6.0.zip",
+        "blend": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/leica-summicron-5cm-2-collapsible-m/leica-summicron-5cm-2-collapsible-m.blend",
+        "glb": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/leica-summicron-5cm-2-collapsible-m/leica-summicron-5cm-2-collapsible-m.glb",
+        "usdz": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/leica-summicron-5cm-2-collapsible-m/leica-summicron-5cm-2-collapsible-m.usdz"
+      }
     },
     {
       "id": "zeiss-sonnar-c-150-4",
@@ -2097,7 +2151,13 @@
       "aperture_max": 4,
       "specimen": null,
       "assembly": null,
-      "datum": "flange"
+      "datum": "flange",
+      "downloads": {
+        "zip": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/zeiss-sonnar-c-150-4-0.6.0.zip",
+        "blend": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/zeiss-sonnar-c-150-4/zeiss-sonnar-c-150-4.blend",
+        "glb": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/zeiss-sonnar-c-150-4/zeiss-sonnar-c-150-4.glb",
+        "usdz": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/zeiss-sonnar-c-150-4/zeiss-sonnar-c-150-4.usdz"
+      }
     },
     {
       "id": "rollei-rolleiflex-28f",
@@ -2507,6 +2567,12 @@
           103.698,
           200.83
         ]
+      },
+      "downloads": {
+        "zip": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/rollei-rolleiflex-28f-0.6.0.zip",
+        "blend": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/rollei-rolleiflex-28f/rollei-rolleiflex-28f.blend",
+        "glb": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/rollei-rolleiflex-28f/rollei-rolleiflex-28f.glb",
+        "usdz": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/rollei-rolleiflex-28f/rollei-rolleiflex-28f.usdz"
       }
     },
     {
@@ -2685,7 +2751,971 @@
       "mount": "Fixed",
       "date_kind": "introduced",
       "year": 1966,
-      "variant": null
+      "variant": null,
+      "downloads": {
+        "zip": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/rollei-35-0.6.0.zip",
+        "blend": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/rollei-35/rollei-35.blend",
+        "glb": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/rollei-35/rollei-35.glb",
+        "usdz": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/rollei-35/rollei-35.usdz"
+      }
+    },
+    {
+      "id": "rollei-rolleiflex-sl66",
+      "type": "camera",
+      "brand": "Rollei",
+      "system": "Rollei",
+      "model": "Rolleiflex SL66",
+      "year": 1966,
+      "date_kind": "introduced",
+      "mount": "Rollei SL66",
+      "medium": "film",
+      "film": "120 / 220",
+      "category": "6×6 SLR",
+      "variant": null,
+      "references": [
+        {
+          "title": "Reference views",
+          "url": "https://www.dancuny.com/camera-collecting-blog/2026/2/25/rolleiflex-sl66"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://emulsive.org/reviews/camera-reviews/camera-review-the-rolleiflex-sl66-by-dave-varo"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://ausgeknipst.de/en/blogs/questions-and-answers/rolleiflex-sl66-sl66e-sl66x-sl66se-modell-erkennen"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.biggscameraused.com/carl-zeiss-planar-80mm-f28-lens-for-rolleiflex-sl6.html"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://fotohandeldelfshaven.nl/product/rollei-carl-zeiss-planar-80mm-f-2-8-for-sl66/"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://mediajoy.co.jp/01_classic-camera/sl66.html"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://sl66.rolleigraphy.eu/sl66cameras.php"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://sl66.rolleigraphy.eu/download/RolleiflexSL66.pdf"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://thelensdb.com/systems/rolleiflex-sl66"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/Rolleiflex_SL66"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/Lens_mount"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://sl66.rolleigraphy.eu/sl66chart.php"
+        }
+      ],
+      "introduced": 1966,
+      "geometry": {
+        "kind": "photo-referenced reconstruction",
+        "source_blender": "5.2.5 LTS",
+        "parts": 1125,
+        "triangles": 590269,
+        "xyz_bounds_mm": {
+          "min": [
+            -68.287,
+            -82.0,
+            0.0
+          ],
+          "max": [
+            77.427,
+            91.015,
+            114.16
+          ],
+          "size": [
+            145.715,
+            173.015,
+            114.16
+          ]
+        }
+      },
+      "revision": "0.7.0",
+      "author": "WangxAndy",
+      "license": "CC-BY-SA-4.0",
+      "assets": [
+        {
+          "role": "source",
+          "path": "cameras/rollei-rolleiflex-sl66/rollei-rolleiflex-sl66.blend",
+          "bytes": 9219233,
+          "sha256": "403d7cbb76d3654fd57cb03beafa100b4528e927996255fac00476d329476c7d",
+          "up_axis": "Z",
+          "unit": "m",
+          "download_url": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.7.0/rollei-rolleiflex-sl66.blend"
+        },
+        {
+          "role": "exchange",
+          "path": "cameras/rollei-rolleiflex-sl66/rollei-rolleiflex-sl66.glb",
+          "bytes": 24511148,
+          "sha256": "107b3a63118ead1bfa442cd39700dfad4917ecc7e06ceb4a01234c1dbeb261ac",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "spatial",
+          "path": "cameras/rollei-rolleiflex-sl66/rollei-rolleiflex-sl66.usdz",
+          "bytes": 32653022,
+          "sha256": "8e9b2d4e555bd66dc7b102fb50ff9d24256b0046b0b081f6e61eade5884642ee",
+          "up_axis": "Y",
+          "unit": "m",
+          "download_url": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.7.0/rollei-rolleiflex-sl66.usdz"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-sl66/front.jpg",
+          "bytes": 320081,
+          "sha256": "a94f38aa57f6c32943a489416c2864e2d3a9c7e8b197e7aaeb293020e2470c99",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "front",
+          "title": "Front",
+          "title_zh": "正面"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-sl66/side.jpg",
+          "bytes": 372620,
+          "sha256": "c704b358a57ecbd263420dd05d71af1a28a1289f2b3bd3fd78b07dd3b0f70653",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "side",
+          "title": "Side",
+          "title_zh": "侧面"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-sl66/head.jpg",
+          "bytes": 284007,
+          "sha256": "c6f3080f233fb70a96c2d2a42c24b85f350daac35b50b876d91369c3c48e7e5b",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "head",
+          "title": "Elevation",
+          "title_zh": "正视"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-sl66/back.jpg",
+          "bytes": 349350,
+          "sha256": "a7d2b9b1835c8b7fb75be55de2dca6ca96263451f22156041e9d4f4cdb41856f",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "back",
+          "title": "Rear",
+          "title_zh": "背面"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-sl66/crown.jpg",
+          "bytes": 221618,
+          "sha256": "7734c51d9c2ab5af34db28d5c39f494d861a1467af9dc34944b2965d33e2c1f7",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "crown",
+          "title": "Top",
+          "title_zh": "机顶"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-sl66/base.jpg",
+          "bytes": 240326,
+          "sha256": "bf06dd8c1e0c34d43dcd26b4d3a88c0e1652f4dfc42a19392ae8d73917bcd7fc",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "base",
+          "title": "Bottom",
+          "title_zh": "底部"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-sl66/extended.jpg",
+          "bytes": 357864,
+          "sha256": "8395d944f09976f3795d7a12f7501b0ae6190b6551abee03d0d0a270edcfd4b6",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "extended",
+          "title": "Full extension",
+          "title_zh": "皮腔伸出"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-sl66/swing.jpg",
+          "bytes": 346445,
+          "sha256": "9f5e6c6c634bfa5b909752b6bdcba6272749708fdeb08d346507e9f2f27b3f7d",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "swing",
+          "title": "Rise · 8°",
+          "title_zh": "上仰 8°"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-sl66/decline.jpg",
+          "bytes": 346392,
+          "sha256": "575a5f1278210373bda85a45275cfd995774d96e2c192e725c4ea58380564923",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "decline",
+          "title": "Dip · 8°",
+          "title_zh": "下俯 8°"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-sl66/reverse.jpg",
+          "bytes": 254149,
+          "sha256": "e74460671ebfa237f2f6c59fdeaeb5d07bb7bcf1c394c03763fb2e7f5e9ac242",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "reverse",
+          "title": "Reversed lens",
+          "title_zh": "镜头反装"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-sl66/ruler.jpg",
+          "bytes": 340976,
+          "sha256": "ad77be98cdd926fbb4658bb855f77aeda2157f00c6949affa85d4b72bbbf340c",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "ruler",
+          "title": "Extension scale",
+          "title_zh": "伸长刻度"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-sl66/wind.jpg",
+          "bytes": 476113,
+          "sha256": "6802c19914be3f71df8fbbbbb0e8715e577785122556cfbc6281caed921f89ec",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "wind",
+          "title": "Film advance",
+          "title_zh": "卷片轮"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-sl66/crank.jpg",
+          "bytes": 435409,
+          "sha256": "d9208c65d0464e1dda6a79a9a2fe0285b0f7af6109ec1c63f9174d87047f2be7",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "crank",
+          "title": "Crank extended",
+          "title_zh": "展开卷片摇柄"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-sl66/distance.jpg",
+          "bytes": 726923,
+          "sha256": "57b1ec36998b203da185a5cc1103d88df4ce8055a1f2d1414cc96cb1249326af",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "distance",
+          "title": "Distance scale",
+          "title_zh": "距离刻度"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-sl66/throat.jpg",
+          "bytes": 241069,
+          "sha256": "ae89646efbd8bd5c17ae90a16bb6bdd3d010f264e2426fb23aa7519bf32c7265",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "throat",
+          "title": "Body mount",
+          "title_zh": "机身卡口"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-sl66/register.jpg",
+          "bytes": 339857,
+          "sha256": "9940c482b24bd8b46ac20376a09152531b1c5cdb1c8ee877728db13638f50910",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "register",
+          "title": "Film back",
+          "title_zh": "胶卷后背"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-sl66/ground.jpg",
+          "bytes": 247079,
+          "sha256": "f34e34bcca4ea062fa697b478f7a840df992603af4d35809fc385d325ed9fb04",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "ground",
+          "title": "Focusing screen",
+          "title_zh": "对焦屏"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-sl66/separated.jpg",
+          "bytes": 237380,
+          "sha256": "5c46ec3f264074f7367faf7dd0778ec6a63288addd4a585669c963e1a5e94df2",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "separated",
+          "title": "Exploded view",
+          "title_zh": "分解视图"
+        }
+      ],
+      "description": "Draw out the eight folds to 50 mm, tilt the standard up or down and reverse the Planar for a close look at the rear cell. The 8° limit is documented. The pivot, intermediate stops and clearances are estimated. Open the parts view to unfold the crank.",
+      "description_zh": "将八折皮腔拉到 50 毫米，俯仰镜头座，再反装 Planar 观察后镜组。分解时卷片摇柄随之展开。实物的最大俯仰角为上下各 8°，模型的转轴、中间限位与装配间隙为估计值。",
+      "lens": "Planar 2,8/80",
+      "nominal_body_width_mm": null,
+      "focal_mm": null,
+      "aperture_max": null,
+      "specimen": 1966,
+      "assembly": {
+        "lens_id": "zeiss-planar-80-28-sl66",
+        "blender_flange_mm": [
+          0,
+          -55,
+          54
+        ],
+        "rotate_x_deg": 90,
+        "parts": [
+          {
+            "key": "Body",
+            "en": "Body",
+            "zh": "机身",
+            "offset_mm": [
+              0,
+              0,
+              0
+            ],
+            "nodes": 555,
+            "triangles": 189260
+          },
+          {
+            "key": "Lens",
+            "en": "Planar 80 mm",
+            "zh": "Planar 80 毫米",
+            "offset_mm": [
+              0,
+              -87,
+              0
+            ],
+            "nodes": 306,
+            "triangles": 290797
+          },
+          {
+            "key": "Board",
+            "en": "Lens board",
+            "zh": "镜头座",
+            "offset_mm": [
+              0,
+              -31,
+              0
+            ],
+            "nodes": 174,
+            "triangles": 52066
+          },
+          {
+            "key": "Bellows",
+            "en": "Bellows",
+            "zh": "皮腔",
+            "offset_mm": [
+              0,
+              -11,
+              0
+            ],
+            "nodes": 1,
+            "triangles": 10488
+          },
+          {
+            "key": "Back",
+            "en": "Film magazine",
+            "zh": "片盒",
+            "offset_mm": [
+              0,
+              66,
+              0
+            ],
+            "nodes": 57,
+            "triangles": 33298
+          },
+          {
+            "key": "Finder",
+            "en": "Folding finder",
+            "zh": "折叠取景器",
+            "offset_mm": [
+              0,
+              0,
+              58
+            ],
+            "nodes": 23,
+            "triangles": 6980
+          },
+          {
+            "key": "Crank",
+            "en": "Film crank",
+            "zh": "卷片摇柄",
+            "offset_mm": [
+              -133.164,
+              -15.518,
+              0
+            ],
+            "rotation_deg": [
+              0,
+              0,
+              180
+            ],
+            "nodes": 9,
+            "triangles": 7380
+          }
+        ],
+        "motion": {
+          "type": "bellows",
+          "key": "Bellows",
+          "carrier": "Board",
+          "lens": "Lens",
+          "pivot_mm": [
+            0,
+            -35.175,
+            54
+          ],
+          "front_y_mm": -40.235,
+          "rear_y_mm": -35.508,
+          "stroke_mm": 50,
+          "tilt_deg": 8,
+          "full_tilt_mm": 10,
+          "reverse_seat_mm": 27.132,
+          "folds": 8,
+          "views": {
+            "extended": [
+              50,
+              0,
+              false
+            ],
+            "swing": [
+              37,
+              8,
+              false
+            ],
+            "reverse": [
+              23,
+              0,
+              true
+            ],
+            "ruler": [
+              50,
+              0,
+              false
+            ],
+            "decline": [
+              37,
+              -8,
+              false
+            ]
+          },
+          "mount_y_mm": -55
+        }
+      },
+      "downloads": {
+        "zip": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.7.0/rollei-rolleiflex-sl66-0.7.0.zip",
+        "blend": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.7.0/rollei-rolleiflex-sl66.blend",
+        "glb": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.7.0/cameras/rollei-rolleiflex-sl66/rollei-rolleiflex-sl66.glb",
+        "usdz": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.7.0/rollei-rolleiflex-sl66.usdz"
+      }
+    },
+    {
+      "id": "zeiss-planar-80-28-sl66",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Rollei",
+      "model": "Planar 80 mm ƒ/2.8",
+      "year": 1966,
+      "date_kind": "production",
+      "mount": "Rollei SL66",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "Single coating · silver aperture ring · Bay VI",
+      "references": [
+        {
+          "title": "Reference views",
+          "url": "https://www.biggscameraused.com/carl-zeiss-planar-80mm-f28-lens-for-rolleiflex-sl6.html"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://fotohandeldelfshaven.nl/product/rollei-carl-zeiss-planar-80mm-f-2-8-for-sl66/"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.dancuny.com/camera-collecting-blog/2026/2/25/rolleiflex-sl66"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://emulsive.org/reviews/camera-reviews/camera-review-the-rolleiflex-sl66-by-dave-varo"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://mediajoy.co.jp/01_classic-camera/sl66.html"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://sl66.rolleigraphy.eu/sl66lenses.php"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://sl66.rolleigraphy.eu/sl66cameras.php"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/rollei-sl66-planar-80mm-f28/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://kamerastore.com/en-us/products/carl-zeiss-80mm-f2-8-planar-rollei-sl66-t152816"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://sl66.rolleigraphy.eu/download/RolleiflexSL66.pdf"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://thelensdb.com/systems/rolleiflex-sl66"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/Lens_mount"
+        }
+      ],
+      "introduced": null,
+      "geometry": {
+        "kind": "photo-referenced reconstruction",
+        "source_blender": "5.2.5 LTS",
+        "parts": 306,
+        "triangles": 290797,
+        "xyz_bounds_mm": {
+          "min": [
+            -39.498,
+            -39.498,
+            -36.0
+          ],
+          "max": [
+            39.498,
+            39.46,
+            27.0
+          ],
+          "size": [
+            78.996,
+            78.958,
+            63.0
+          ]
+        }
+      },
+      "revision": "0.7.0",
+      "author": "WangxAndy",
+      "license": "CC-BY-SA-4.0",
+      "assets": [
+        {
+          "role": "source",
+          "path": "lenses/zeiss-planar-80-28-sl66/zeiss-planar-80-28-sl66.blend",
+          "bytes": 2632492,
+          "sha256": "cea00c97ef47017fe8aff44bf1d4b80b66defbac6287bc5f6179d5259c668774",
+          "up_axis": "Z",
+          "unit": "m",
+          "download_url": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.7.0/zeiss-planar-80-28-sl66.blend"
+        },
+        {
+          "role": "exchange",
+          "path": "lenses/zeiss-planar-80-28-sl66/zeiss-planar-80-28-sl66.glb",
+          "bytes": 9497024,
+          "sha256": "7c77d9a4e721ace5ee048e35c4510fd1f1f657991d4cbf61f7001e39ae2d7e03",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "spatial",
+          "path": "lenses/zeiss-planar-80-28-sl66/zeiss-planar-80-28-sl66.usdz",
+          "bytes": 13822386,
+          "sha256": "8571eefbc087b78b2e397bdc15bbcfc2afe01e9e8a2c815c1c59c4ec1efb52e5",
+          "up_axis": "Y",
+          "unit": "m",
+          "download_url": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.7.0/zeiss-planar-80-28-sl66.usdz"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/zeiss-planar-80-28-sl66/front.jpg",
+          "bytes": 260651,
+          "sha256": "5bb0ed06236e4ddc76cec3c8bea98f184cb7e3ef15f25093a54518e9534d1819",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "front",
+          "title": "Front",
+          "title_zh": "正面"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/zeiss-planar-80-28-sl66/barrel.jpg",
+          "bytes": 239908,
+          "sha256": "f6e410b9e23bdaa37ac022e7eb0c667eeaedbb9084b0005a20e92b07ed1aa999",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "barrel",
+          "title": "Barrel",
+          "title_zh": "镜筒"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/zeiss-planar-80-28-sl66/mark.jpg",
+          "bytes": 288562,
+          "sha256": "f8a0c0b5926360581bcec10ef6a7b5c671650a981ca5b506c6e5d3810b7158d3",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "mark",
+          "title": "Engraving",
+          "title_zh": "铭刻"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/zeiss-planar-80-28-sl66/crown.jpg",
+          "bytes": 258304,
+          "sha256": "70ede566374791aca90a8d7f434036a2f4294e25d70bd489d8a542e097e3b2eb",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "crown",
+          "title": "Front element",
+          "title_zh": "前组"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/zeiss-planar-80-28-sl66/back.jpg",
+          "bytes": 174572,
+          "sha256": "b251f2953f6a4de12a132ddbd81c0c59f9ab1c09cd430b2c0bed960343212bfe",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "back",
+          "title": "Rear quarter",
+          "title_zh": "背面斜视"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/zeiss-planar-80-28-sl66/mount.jpg",
+          "bytes": 261581,
+          "sha256": "9e253e0084bcd6d98e903b340e74e822a246384b90cfaa1cd19fd2d2ae9d5dfb",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "mount",
+          "title": "Mount",
+          "title_zh": "卡口"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/zeiss-planar-80-28-sl66/base.jpg",
+          "bytes": 198221,
+          "sha256": "ec1b764907323964f43e31129b3dd4404d42563da3a5600e195966c8d95da6fc",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "base",
+          "title": "Rear fitting",
+          "title_zh": "后卡口"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/zeiss-planar-80-28-sl66/section.jpg",
+          "bytes": 149873,
+          "sha256": "60a6bff3071495b6cf6ac28c2d3442a42b36e314c53dc46150504f3562c5ceca",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "section",
+          "title": "Optical train",
+          "title_zh": "镜组"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/zeiss-planar-80-28-sl66/train.jpg",
+          "bytes": 134715,
+          "sha256": "f5faa4ba00435e84260c7d8d28c5cbc0840f74ef71ec4efdcfa970fd451e6d6d",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "train",
+          "title": "Lens groups",
+          "title_zh": "光学分组"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/zeiss-planar-80-28-sl66/separated.jpg",
+          "bytes": 240421,
+          "sha256": "bd3baa19f6237215430781cd39663ccc31b5e28af234ce02e8c79d51f542cdce",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "separated",
+          "title": "Exploded view",
+          "title_zh": "分解视图"
+        }
+      ],
+      "description": "Silver aperture ring and recessed engraving of the first SL66 Planar. Its front bayonet also fits the bellows for reverse mounting. Seven elements in five groups are documented. The group boundaries, curvatures and lug profiles are visual estimates.",
+      "description_zh": "初代 SL66 标头的银色光圈环与内圈铭文。前卡口也能接入皮腔，用于反装近摄。说明书记载五组七片，分组边界、玻璃曲面和卡爪形状按图示意。",
+      "lens": null,
+      "nominal_body_width_mm": null,
+      "focal_mm": 80,
+      "aperture_max": 2.8,
+      "specimen": null,
+      "assembly": {
+        "kind": "optics",
+        "parts": [
+          {
+            "key": "Body",
+            "en": "Barrel",
+            "zh": "镜筒",
+            "offset_mm": [
+              -32,
+              0,
+              0
+            ],
+            "nodes": 259,
+            "triangles": 210787
+          },
+          {
+            "key": "Stop",
+            "en": "Diaphragm",
+            "zh": "光圈",
+            "offset_mm": [
+              32,
+              0,
+              22
+            ],
+            "nodes": 23,
+            "triangles": 11802
+          },
+          {
+            "key": "E01",
+            "en": "Element 1",
+            "zh": "第 1 片",
+            "offset_mm": [
+              32,
+              0,
+              38
+            ],
+            "nodes": 4,
+            "triangles": 10416
+          },
+          {
+            "key": "E02",
+            "en": "Element 2",
+            "zh": "第 2 片",
+            "offset_mm": [
+              32,
+              0,
+              30
+            ],
+            "nodes": 3,
+            "triangles": 9240
+          },
+          {
+            "key": "E03",
+            "en": "Element 3",
+            "zh": "第 3 片",
+            "offset_mm": [
+              32,
+              0,
+              30
+            ],
+            "nodes": 3,
+            "triangles": 9240
+          },
+          {
+            "key": "E04",
+            "en": "Element 4",
+            "zh": "第 4 片",
+            "offset_mm": [
+              32,
+              0,
+              14
+            ],
+            "nodes": 3,
+            "triangles": 9240
+          },
+          {
+            "key": "E05",
+            "en": "Element 5",
+            "zh": "第 5 片",
+            "offset_mm": [
+              32,
+              0,
+              14
+            ],
+            "nodes": 3,
+            "triangles": 9240
+          },
+          {
+            "key": "E06",
+            "en": "Element 6",
+            "zh": "第 6 片",
+            "offset_mm": [
+              32,
+              0,
+              6
+            ],
+            "nodes": 4,
+            "triangles": 10416
+          },
+          {
+            "key": "E07",
+            "en": "Element 7",
+            "zh": "第 7 片",
+            "offset_mm": [
+              32,
+              0,
+              -1
+            ],
+            "nodes": 4,
+            "triangles": 10416
+          }
+        ],
+        "groups": [
+          [
+            "E01"
+          ],
+          [
+            "E02",
+            "E03"
+          ],
+          [
+            "E04",
+            "E05"
+          ],
+          [
+            "E06"
+          ],
+          [
+            "E07"
+          ]
+        ],
+        "section_gaps_mm": [
+          39,
+          31,
+          15,
+          7,
+          0
+        ],
+        "diaphragm_gap_mm": 23,
+        "lift_mm": 43,
+        "section_mm": [
+          35.4,
+          35.4,
+          49.101
+        ],
+        "train_mm": [
+          35.4,
+          35.4,
+          88.101
+        ],
+        "spread_mm": [
+          121.1976,
+          78.9578,
+          88.288
+        ],
+        "groups_mm": [
+          [
+            35.4,
+            35.4,
+            6.8102
+          ],
+          [
+            33.074,
+            33.074,
+            12.4504
+          ],
+          [
+            29.122,
+            29.122,
+            12.8737
+          ],
+          [
+            29.374,
+            29.374,
+            6.2035
+          ],
+          [
+            31.27,
+            31.27,
+            9.1201
+          ]
+        ]
+      },
+      "datum": "flange",
+      "downloads": {
+        "zip": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.7.0/zeiss-planar-80-28-sl66-0.7.0.zip",
+        "blend": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.7.0/zeiss-planar-80-28-sl66.blend",
+        "glb": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.7.0/lenses/zeiss-planar-80-28-sl66/zeiss-planar-80-28-sl66.glb",
+        "usdz": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.7.0/zeiss-planar-80-28-sl66.usdz"
+      }
     },
     {
       "id": "hasselblad-500cm",
@@ -3011,6 +4041,12 @@
             "triangles": 506461
           }
         ]
+      },
+      "downloads": {
+        "zip": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/hasselblad-500cm-0.6.0.zip",
+        "blend": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/hasselblad-500cm/hasselblad-500cm.blend",
+        "glb": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/hasselblad-500cm/hasselblad-500cm.glb",
+        "usdz": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/hasselblad-500cm/hasselblad-500cm.usdz"
       }
     },
     {
@@ -3400,6 +4436,12 @@
             ]
           }
         ]
+      },
+      "downloads": {
+        "zip": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/rollei-rolleiflex-sl35-0.6.0.zip",
+        "blend": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/rollei-rolleiflex-sl35/rollei-rolleiflex-sl35.blend",
+        "glb": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/rollei-rolleiflex-sl35/rollei-rolleiflex-sl35.glb",
+        "usdz": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/rollei-rolleiflex-sl35/rollei-rolleiflex-sl35.usdz"
       }
     },
     {
@@ -3614,7 +4656,13 @@
       "aperture_max": 2.8,
       "specimen": null,
       "assembly": null,
-      "datum": "flange"
+      "datum": "flange",
+      "downloads": {
+        "zip": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/zeiss-planar-c-t-80-28-0.6.0.zip",
+        "blend": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/zeiss-planar-c-t-80-28/zeiss-planar-c-t-80-28.blend",
+        "glb": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/zeiss-planar-c-t-80-28/zeiss-planar-c-t-80-28.glb",
+        "usdz": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/zeiss-planar-c-t-80-28/zeiss-planar-c-t-80-28.usdz"
+      }
     },
     {
       "id": "rollei-hft-distagon-35-28-qbm",
@@ -3811,7 +4859,13 @@
       "aperture_max": 2.8,
       "specimen": null,
       "assembly": null,
-      "datum": "flange"
+      "datum": "flange",
+      "downloads": {
+        "zip": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/rollei-hft-distagon-35-28-qbm-0.6.0.zip",
+        "blend": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/rollei-hft-distagon-35-28-qbm/rollei-hft-distagon-35-28-qbm.blend",
+        "glb": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/rollei-hft-distagon-35-28-qbm/rollei-hft-distagon-35-28-qbm.glb",
+        "usdz": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/rollei-hft-distagon-35-28-qbm/rollei-hft-distagon-35-28-qbm.usdz"
+      }
     },
     {
       "id": "rollei-hft-planar-50-18-qbm",
@@ -3995,7 +5049,13 @@
       "aperture_max": 1.8,
       "specimen": null,
       "assembly": null,
-      "datum": "flange"
+      "datum": "flange",
+      "downloads": {
+        "zip": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/rollei-hft-planar-50-18-qbm-0.6.0.zip",
+        "blend": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/rollei-hft-planar-50-18-qbm/rollei-hft-planar-50-18-qbm.blend",
+        "glb": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/rollei-hft-planar-50-18-qbm/rollei-hft-planar-50-18-qbm.glb",
+        "usdz": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/rollei-hft-planar-50-18-qbm/rollei-hft-planar-50-18-qbm.usdz"
+      }
     },
     {
       "id": "leica-summicron-m-50-2-iv",
@@ -4167,7 +5227,13 @@
       "aperture_max": 2,
       "specimen": null,
       "assembly": null,
-      "datum": "flange"
+      "datum": "flange",
+      "downloads": {
+        "zip": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/leica-summicron-m-50-2-iv-0.6.0.zip",
+        "blend": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/leica-summicron-m-50-2-iv/leica-summicron-m-50-2-iv.blend",
+        "glb": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/leica-summicron-m-50-2-iv/leica-summicron-m-50-2-iv.glb",
+        "usdz": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/leica-summicron-m-50-2-iv/leica-summicron-m-50-2-iv.usdz"
+      }
     },
     {
       "id": "leica-m6",
@@ -4353,7 +5419,13 @@
       "mount": "Leica M",
       "date_kind": "introduced",
       "year": 1984,
-      "variant": null
+      "variant": null,
+      "downloads": {
+        "zip": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/leica-m6-0.6.0.zip",
+        "blend": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/leica-m6/leica-m6.blend",
+        "glb": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/leica-m6/leica-m6.glb",
+        "usdz": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/leica-m6/leica-m6.usdz"
+      }
     },
     {
       "id": "pentax-645",
@@ -4531,7 +5603,13 @@
       "mount": "Pentax 645",
       "date_kind": "introduced",
       "year": 1984,
-      "variant": null
+      "variant": null,
+      "downloads": {
+        "zip": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/pentax-645-0.6.0.zip",
+        "blend": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/pentax-645/pentax-645.blend",
+        "glb": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/pentax-645/pentax-645.glb",
+        "usdz": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/pentax-645/pentax-645.usdz"
+      }
     },
     {
       "id": "nikon-35ti",
@@ -4709,7 +5787,13 @@
       "mount": "Fixed",
       "date_kind": "introduced",
       "year": 1993,
-      "variant": null
+      "variant": null,
+      "downloads": {
+        "zip": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/nikon-35ti-0.6.0.zip",
+        "blend": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/nikon-35ti/nikon-35ti.blend",
+        "glb": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/nikon-35ti/nikon-35ti.glb",
+        "usdz": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/nikon-35ti/nikon-35ti.usdz"
+      }
     },
     {
       "id": "hasselblad-xpan",
@@ -4891,7 +5975,13 @@
       "mount": "Hasselblad XPan",
       "date_kind": "introduced",
       "year": 1998,
-      "variant": null
+      "variant": null,
+      "downloads": {
+        "zip": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/hasselblad-xpan-0.6.0.zip",
+        "blend": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/hasselblad-xpan/hasselblad-xpan.blend",
+        "glb": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/hasselblad-xpan/hasselblad-xpan.glb",
+        "usdz": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/hasselblad-xpan/hasselblad-xpan.usdz"
+      }
     },
     {
       "id": "hasselblad-xpan-45-4",
@@ -5067,7 +6157,13 @@
       "aperture_max": 4,
       "specimen": null,
       "assembly": null,
-      "datum": "flange"
+      "datum": "flange",
+      "downloads": {
+        "zip": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/hasselblad-xpan-45-4-0.6.0.zip",
+        "blend": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/hasselblad-xpan-45-4/hasselblad-xpan-45-4.blend",
+        "glb": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/hasselblad-xpan-45-4/hasselblad-xpan-45-4.glb",
+        "usdz": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/hasselblad-xpan-45-4/hasselblad-xpan-45-4.usdz"
+      }
     },
     {
       "id": "leica-apo-summicron-m-35-2-asph",
@@ -5541,7 +6637,13 @@
           ]
         ]
       },
-      "datum": "flange"
+      "datum": "flange",
+      "downloads": {
+        "zip": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/leica-apo-summicron-m-35-2-asph-0.6.0.zip",
+        "blend": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/leica-apo-summicron-m-35-2-asph/leica-apo-summicron-m-35-2-asph.blend",
+        "glb": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/leica-apo-summicron-m-35-2-asph/leica-apo-summicron-m-35-2-asph.glb",
+        "usdz": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/leica-apo-summicron-m-35-2-asph/leica-apo-summicron-m-35-2-asph.usdz"
+      }
     },
     {
       "id": "hasselblad-x2d-100c",
@@ -5922,6 +7024,12 @@
             "raised": 70
           }
         }
+      },
+      "downloads": {
+        "zip": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/hasselblad-x2d-100c-0.6.0.zip",
+        "blend": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/hasselblad-x2d-100c/hasselblad-x2d-100c.blend",
+        "glb": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/hasselblad-x2d-100c/hasselblad-x2d-100c.glb",
+        "usdz": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/hasselblad-x2d-100c/hasselblad-x2d-100c.usdz"
       }
     },
     {
@@ -6438,7 +7546,13 @@
           -6.27
         ]
       },
-      "datum": "flange"
+      "datum": "flange",
+      "downloads": {
+        "zip": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/hasselblad-xcd-55v-25-0.6.0.zip",
+        "blend": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/hasselblad-xcd-55v-25/hasselblad-xcd-55v-25.blend",
+        "glb": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/hasselblad-xcd-55v-25/hasselblad-xcd-55v-25.glb",
+        "usdz": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/lenses/hasselblad-xcd-55v-25/hasselblad-xcd-55v-25.usdz"
+      }
     },
     {
       "id": "leica-m11",
@@ -6808,6 +7922,12 @@
             "triangles": 383851
           }
         ]
+      },
+      "downloads": {
+        "zip": "https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/leica-m11-0.6.0.zip",
+        "blend": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/leica-m11/leica-m11.blend",
+        "glb": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/leica-m11/leica-m11.glb",
+        "usdz": "https://raw.githubusercontent.com/WangxAndy/Camera-Database/v0.6.0/cameras/leica-m11/leica-m11.usdz"
       }
     }
   ],
@@ -6842,6 +7962,9 @@
     ],
     "hasselblad-x2d-100c": [
       "hasselblad-xcd-55v-25"
+    ],
+    "rollei-rolleiflex-sl66": [
+      "zeiss-planar-80-28-sl66"
     ]
   }
 }

@@ -8,7 +8,7 @@ A 1950 configuration with a black winding drum and a metric Ektar. The closed ho
 
 以 1950 年套机为参照，保留黑色卷片轮和米制 Ektar。折叠取景罩、插板与胶卷后背可在源文件中分别查看。
 
-[BLEND](hasselblad-1600f.blend) · [GLB](hasselblad-1600f.glb) · [USDZ](hasselblad-1600f.usdz)
+[ZIP · 整包](https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/hasselblad-1600f-0.6.0.zip) · [BLEND](hasselblad-1600f.blend) · [GLB](hasselblad-1600f.glb) · [USDZ](hasselblad-1600f.usdz)
 
 **Shown together · 同组展品**  [Kodak Ektar 80 mm ƒ/2.8](https://wangxandy.github.io/Camera-Database/#kodak-ektar-80-28-hasselblad)
 
@@ -41,7 +41,7 @@ Bounds include the fitted lens and projecting controls. The body faces −Y in B
 
 ## Credit · 署名
 
-[Hasselblad 1600F](https://github.com/WangxAndy/Camera-Database/tree/v0.6.0/cameras/hasselblad-1600f), WangxAndy, Camera Database, asset v0.2.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Hasselblad 1600F](https://github.com/WangxAndy/Camera-Database/tree/v0.7.0/cameras/hasselblad-1600f), WangxAndy, Camera Database, asset v0.2.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

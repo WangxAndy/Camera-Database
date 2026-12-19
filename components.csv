@@ -48,3 +48,19 @@ rollei-rolleiflex-28f,Rear,Rear sight,后取景窗,26,16720,0.0,-102.789,163.94,
 rollei-rolleiflex-sl35,Body,Body,机身,427,193228,0.0,0.0,0.0,0.0,0.0,0.0
 rollei-rolleiflex-sl35,Door,Film door,后盖,18,9368,0.0,0.0,0.0,0.0,0.0,0.0
 rollei-rolleiflex-sl35,Lens,Lens,镜头,222,128951,0.0,-61.0,0.0,0.0,0.0,0.0
+rollei-rolleiflex-sl66,Back,Film magazine,片盒,57,33298,0.0,66.0,0.0,0.0,0.0,0.0
+rollei-rolleiflex-sl66,Bellows,Bellows,皮腔,1,10488,0.0,-11.0,0.0,0.0,0.0,0.0
+rollei-rolleiflex-sl66,Board,Lens board,镜头座,174,52066,0.0,-31.0,0.0,0.0,0.0,0.0
+rollei-rolleiflex-sl66,Body,Body,机身,555,189260,0.0,0.0,0.0,0.0,0.0,0.0
+rollei-rolleiflex-sl66,Crank,Film crank,卷片摇柄,9,7380,-133.164,-15.518,0.0,0.0,0.0,180.0
+rollei-rolleiflex-sl66,Finder,Folding finder,折叠取景器,23,6980,0.0,0.0,58.0,0.0,0.0,0.0
+rollei-rolleiflex-sl66,Lens,Planar 80 mm,Planar 80 毫米,306,290797,0.0,-87.0,0.0,0.0,0.0,0.0
+zeiss-planar-80-28-sl66,Body,Barrel,镜筒,259,210787,-32.0,0.0,0.0,0.0,0.0,0.0
+zeiss-planar-80-28-sl66,E01,Element 1,第 1 片,4,10416,32.0,0.0,38.0,0.0,0.0,0.0
+zeiss-planar-80-28-sl66,E02,Element 2,第 2 片,3,9240,32.0,0.0,30.0,0.0,0.0,0.0
+zeiss-planar-80-28-sl66,E03,Element 3,第 3 片,3,9240,32.0,0.0,30.0,0.0,0.0,0.0
+zeiss-planar-80-28-sl66,E04,Element 4,第 4 片,3,9240,32.0,0.0,14.0,0.0,0.0,0.0
+zeiss-planar-80-28-sl66,E05,Element 5,第 5 片,3,9240,32.0,0.0,14.0,0.0,0.0,0.0
+zeiss-planar-80-28-sl66,E06,Element 6,第 6 片,4,10416,32.0,0.0,6.0,0.0,0.0,0.0
+zeiss-planar-80-28-sl66,E07,Element 7,第 7 片,4,10416,32.0,0.0,-1.0,0.0,0.0,0.0
+zeiss-planar-80-28-sl66,Stop,Diaphragm,光圈,23,11802,32.0,0.0,22.0,0.0,0.0,0.0

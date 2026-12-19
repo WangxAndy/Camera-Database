@@ -1,10 +1,13 @@
 # Data guide · 数据说明
 
-Schema 5 · Edition v0.6.0. Files use UTF-8. CSV includes headers, JSON uses null for an unknown scalar and SQLite uses NULL. Stable IDs survive changes of display name, dates and revision.
+Schema 6 · Edition v0.7.0. Files use UTF-8. CSV includes headers, JSON uses null for an unknown scalar and SQLite uses NULL. Stable IDs survive changes of display name, dates and revision.
 
 ## Queries
 
 ```sql
+-- Pinned downloads for every SL66 model
+SELECT i.year, i.model, d.zip, d.blend FROM items i
+JOIN downloads d ON d.item_id=i.id WHERE i.mount = 'Rollei SL66' ORDER BY i.year, i.id;
 -- Available bodies in one system
 SELECT year, model, id FROM cameras WHERE system = 'Leica' ORDER BY year, id;
 -- Standalone files by fitting
@@ -31,12 +34,17 @@ ORDER BY year IS NULL, year, model;
 |---|---|
 | inventory, timeline | Every indexed variant including incomplete research. 型号与年代，缺年排在最后。 |
 | items, cameras, lenses | Only downloadable models. 仅可下载模型。 |
-| assets | One row per object file, render or optional map. 路径相对库根目录，每个文件均附校验值。 |
+| assets | Each logical path, size and SHA-256. Use downloads to locate binaries. 每个文件的逻辑路径、字节数和校验值。 |
+| downloads | Permanent model links for GLB, Blender, USDZ and ZIP. 各型号对应的模型下载地址。 |
 | pairings | A combination depicted in the collection. 仅记录展示组合，无法据此判断所有镜头的机械兼容性。 |
 | fittings | Mesh-checked lens alternatives, installation pose and assembled size. 通过表面检查的换镜组合、安装姿态与整机尺寸。 |
 | elements | Optical elements ordered from subject to image, including group membership. 从物方到像方的逐片结构与分组。 |
 | components | Group names, node counts and alternate poses. 部件前缀、节点数量、展示位置和旋转角度。 |
 | citations, sources | Citations covers the register. Sources covers available models. 全部出处与已有模型出处。 |
+
+Schema 6 adds `downloads` in SQLite, JSON and CSV. The ZIP link pins the last model revision, with v0.6.0 as the baseline for older models. For a JSON asset with `download_url`, use that URL. Other paths are relative to the repository root. Each model ZIP is self-contained. Its metadata uses local filenames. The repository checksum list covers the checked-in files. The release checksum list covers the new packages and individual files in that release.
+
+下载表里的 ZIP 按模型修订版本固定，早期型号统一指向 v0.6.0。JSON 文件项若有 `download_url`，用该链接取文件。其余路径相对仓库根目录。单件 ZIP 解压后的元数据使用包内文件名。仓库和发布页各有独立校验表。
 
 The lens `brand` gives the catalogued maker or brand. `system` groups related equipment under the host camera maker. `mount` gives the nominal family. Coupling, coverage and shutter variants still need checking. `Fixed` denotes an integral lens. Some entries group several mechanical revisions or finishes of one model.
 
@@ -96,9 +104,17 @@ The original optical layout uses the saved node transforms with barrel and hood 
 
 ## Moving parts · 可动部件
 
-An optional `assembly.motion` in the JSON catalogue describes a demonstration from the assembled pose. Apply it only to nodes starting with `key` followed by two underscores. In a `clutch`, interpolate the Blender translation from zero to `offset_mm`. In a `tilt`, rotate about the X axis through `pivot_mm` from zero to `angle_deg`. The photographed positions correspond to `stops_deg`. A positive angle tilts the screen up. The separate exploded pose still uses the component table.
+An optional `assembly.motion` in the JSON catalogue describes a demonstration from the assembled pose. For the clutch and screen, apply it only to nodes starting with `key` followed by two underscores. In a `clutch`, interpolate the Blender translation from zero to `offset_mm`. In a `tilt`, rotate about the X axis through `pivot_mm` from zero to `angle_deg`. The photographed positions correspond to `stops_deg`. A positive angle tilts the screen up. The separate exploded pose still uses the component table.
 
-用 `assembly.motion` 从整机原位演示运动。只操作以 `key` 加两个下划线开头的节点。对焦环按 `offset_mm` 平移，翻折屏绕穿过 `pivot_mm` 的 X 轴向上转动，单位为毫米和度。`stops_deg` 给出包含闭合位置的档位。分解图单独采用分件表的坐标。
+用 `assembly.motion` 从整机原位演示运动。对焦环和翻折屏的运动只作用于以 `key` 加两个下划线开头的节点。对焦环按 `offset_mm` 平移，翻折屏绕穿过 `pivot_mm` 的 X 轴向上转动，单位为毫米和度。`stops_deg` 给出包含闭合位置的档位。分解图单独采用分件表的坐标。
+
+### Bellows · 皮腔
+
+For `bellows`, `views` gives [extension in mm, upward angle in degrees, reversed]. Start with unposed Blender world coordinates in mm. Positive extension moves the `carrier` and `lens` towards −Y before rotating both around X through `pivot_mm` by the negative angle. In reverse mounting, first send lens vertices (x,y,z) to (−x, 2 × `mount_y_mm` − `reverse_seat_mm` − y, z). The standard stays upright at infinity. Limit the absolute angle to `tilt_deg` × min(1, extension / `full_tilt_mm`). The interpolation is illustrative.
+
+For the fabric group `key`, keep the rear edge fixed and move the front edge with the carrier. For each neutral (x,y,z), set t = (`rear_y_mm` − y) / (`rear_y_mm` − `front_y_mm`). Interpolate between (x,`rear_y_mm`,z) and the transformed (x,`front_y_mm`,z) using t. Apply the inverse transpose of the local deformation gradient to normals, or regenerate them on the moved mesh. The two mounting states are discrete. The workflow omits disengaging the bayonet, operating the diaphragm and focusing the projected image.
+
+皮腔视图记录伸长量、上仰角和是否反装。镜头与前座先沿 −Y 移动，再绕横轴转动。反装时，先翻转镜头并用前卡口定位。皮腔后缘固定，前缘跟随前座，逐顶点按原始纵向位置插值。中间限位曲线只用于演示。数据库提供两种安装位置，未模拟拆装过程、光圈联动或成像。
 
 ## Film door
 

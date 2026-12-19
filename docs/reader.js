@@ -24,7 +24,7 @@ const word = {
   size:['模型外包尺寸','Bounds'],width:['机身标称宽度','Body width'],lensName:['配套镜头','Fitted lens'],film:['胶卷','Film'],
   example:['参照实物','Reference'],fullPhoto:['查看原图 ↗','Full size ↗'],focal:['焦距','Focal length'],speed:['最大光圈','Max aperture'],
   surfaces:['三角面','Triangles'],lensMaker:['镜头品牌','Lens maker'],
-  download:['下载模型','Download model'],together:['搭配展出','Shown together'],sources:['参考资料','Sources'],
+  bundle:['整包下载','Model kit'],download:['下载模型','Download model'],together:['搭配展出','Shown together'],sources:['参考资料','Sources'],
   link:['复制条目链接','Copy link'],copied:['已复制','Copied'],report:['反馈细节 ↗','Suggest a correction ↗'],
   research:['已有资料，模型待制作','Indexed, awaiting a model'],
   researchNote:['可在下方查阅资料来源。切到三维展柜，只看可以下载的模型。','Open the sources below for this entry. The gallery shows the models available to download.'],
@@ -49,6 +49,9 @@ const word = {
   optical:['光学结构','Lens construction'],entire:['整镜','Lens'],train:['镜组','Glass'],
   section:['原位镜组','In place'],group:['整组','Groups'],element:['单片','Elements'],lift:['虚拟移出','Lift out'],
   selectGlass:['选择镜片','Choose glass'],seat:['放回','Return'],study:['单独查看','Isolate'],
+  extension:['皮腔','Draw'],incline:['俯仰','Tilt'],standard:['皮腔与镜头座','Bellows and standard'],
+  reverse:['反装','Reverse'],reverseLabel:['反装镜头','Reverse lens'],neutral:['复位','Reset'],
+  extendFirst:['先拉开皮腔','Extend the bellows first'],seatBoard:['收起皮腔并正装镜头','Retract bellows and seat lens normally'],
   rearScreen:['翻折屏','Rear screen'],tilt:['翻屏','Tilt'],foldDisplay:['合上屏幕','Close screen'],tiltDisplay:['翻起屏幕','Tilt screen'],
   ring:['对焦环','Focus ring'],manual:['手动对焦','Manual focus'],automatic:['自动对焦','Autofocus'],
   benchNote:['镜片移出仅作结构演示','Virtual separation for study'],
@@ -291,13 +294,17 @@ function render(translate=false) {
         ' · '+db.objects[o.assembly.lens_id].focal_mm+' mm '+tr('stock'):'')
     $('files').replaceChildren()
     for(const [ext,caption] of [['glb','GLB'],['usdz','USDZ'],['blend',tr('sourcefile')]]) {
-      const [path,size]=o.files[ext]
-      const a=link(caption,asset(path),false)
+      const [path,size,,released]=o.files[ext]
+      const a=link(caption,released||asset(path),false)
       a.download=path.split('/').pop()
       a.title=path+' · SHA-256 '+o.files[ext][2]
       a.append(html('small',(size/1048576).toFixed(1)+' MiB'),icon('down'))
       $('files').append(a)
     }
+    const bundle=link(tr('bundle'),o.downloads.zip,false)
+    bundle.download=o.downloads.zip.split('/').pop()
+    bundle.append(html('small','ZIP'),icon('down'))
+    $('files').append(bundle)
     $('revision').textContent='v'+o.revision
     const also=[...(db.pairs[id]||[]), ...Object.keys(db.pairs).filter(k=>db.pairs[k].includes(id))]
     $('other').hidden=!also.length
@@ -381,6 +388,7 @@ function stopViewer() {
   $('assembly').hidden=true
   $('bench').hidden=true
   $('mechanism').hidden=true
+  $('bellows').hidden=true
   $('lift').replaceChildren()
   for(const el of $('assembly').children)el.disabled=false
   $('frame').hidden=false
@@ -476,6 +484,44 @@ $('notch').onclick=()=>{
 $('controlRange').oninput=e=>drive(e.target.valueAsNumber/Number(e.target.max),false)
 $('controlRange').onchange=e=>drive(e.target.valueAsNumber/Number(e.target.max),true)
 $('controlRange').onpointercancel=$('controlRange').onchange
+function bellowsPanel(){
+  const [e,a,r]=renderer.position
+  const m=db.objects[id].assembly.motion
+  const draw=$('draw'),incline=$('incline')
+  const stop=Number((m.tilt_deg*Math.min(e/m.full_tilt_mm,1)).toFixed(2))
+  describe($('bellows'),tr('standard'))
+  draw.max=m.stroke_mm
+  draw.value=e
+  incline.min=-(stop||m.tilt_deg)
+  incline.max=stop||m.tilt_deg
+  incline.value=a
+  incline.disabled=!stop
+  const mm=e+' mm',deg=(a>0?'+':'')+Number(a.toFixed(2))+'°'
+  $('mm').textContent=mm
+  $('deg').textContent=deg
+  describe(draw,tr('extension'))
+  describe(incline,tr(stop?'incline':'extendFirst'))
+  incline.labels[0].title=incline.title
+  draw.setAttribute('aria-valuetext',mm)
+  incline.setAttribute('aria-valuetext',deg)
+  buttonState($('reverse'),r)
+  describe($('reverse'),tr('reverseLabel'))
+  describe($('neutral'),tr('seatBoard'))
+  $('neutral').disabled=!e&&!a&&!r
+}
+function adjustBoard(key,final){
+  if(!renderer||$('bellows').hidden||exchange)return
+  const [e,a,r]=renderer.position
+  const state=key==='neutral'?[0,0,false]:
+    [key==='draw'?$('draw').valueAsNumber:e,key==='incline'?$('incline').valueAsNumber:a,key==='reverse'?!r:r]
+  renderer.movePart(state,final)
+  if(renderer)bellowsPanel()
+}
+for(const key of ['draw','incline']){
+  $(key).oninput=()=>adjustBoard(key,false)
+  $(key).onchange=$(key).onpointercancel=()=>adjustBoard(key,true)
+}
+for(const key of ['reverse','neutral'])$(key).onclick=()=>adjustBoard(key,true)
 function markPart(){
   const mode=renderer.part
   for(const key of ['kit','spread'])buttonState($(key),mode===key)
@@ -483,7 +529,10 @@ function markPart(){
   buttonState($('ground'),mode==='ground'||mode==='film'||onRail)
   $('bench').hidden=!onRail
   const mechanism=db.objects[id].assembly.motion
-  $('mechanism').hidden=!mechanism||mode!=='kit'
+  const isBellows=mechanism?.type==='bellows'
+  $('bellows').hidden=!isBellows||mode!=='kit'
+  if(!$('bellows').hidden)bellowsPanel()
+  $('mechanism').hidden=!mechanism||isBellows||mode!=='kit'
   if(!$('mechanism').hidden){
     const tilt=mechanism.type==='tilt'
     const name=tr(tilt?'rearScreen':'ring')
@@ -663,7 +712,8 @@ async function load3d(file) {
         obj.assembly.film_door?.open_views.includes(view)?'film':obj.assembly.open_views?.includes(view)?
         (view==='ground'?'ground':'spread'):view==='separated'?'spread':'kit'
     const control=obj.assembly?.motion
-    const amount=control?.type==='tilt'?(control.views[view]||0)/control.angle_deg:view===control?.view?1:0
+    const amount=control?.type==='bellows'?control.views[view]||[0,0,false]:
+      control?.type==='tilt'?(control.views[view]||0)/control.angle_deg:view===control?.view?1:0
     const orbit=await window.cameraOrbit(canvas,raw,byId[id].type==='lens',()=>{
       if(run===generation){setFrame(slide);status(tr('glfail'))}
     },obj.assembly,initial,amount)

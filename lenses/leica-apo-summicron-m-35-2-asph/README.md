@@ -8,7 +8,7 @@ The 11699 and its removable 12477 hood. Hide the barrel to see ten elements in f
 
 2021 年的 11699 及可取下的 12477 遮光罩。隐藏镜筒，可查看五组十片玻璃和十一枚光圈叶片。各片轮廓按公开剖面估算，单片拆分仅供观察。
 
-[BLEND](leica-apo-summicron-m-35-2-asph.blend) · [GLB](leica-apo-summicron-m-35-2-asph.glb) · [USDZ](leica-apo-summicron-m-35-2-asph.usdz)
+[ZIP · 整包](https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/leica-apo-summicron-m-35-2-asph-0.6.0.zip) · [BLEND](leica-apo-summicron-m-35-2-asph.blend) · [GLB](leica-apo-summicron-m-35-2-asph.glb) · [USDZ](leica-apo-summicron-m-35-2-asph.usdz)
 
 **Shown together · 同组展品**  [Leica M11](https://wangxandy.github.io/Camera-Database/#leica-m11)
 
@@ -84,7 +84,7 @@ Each element has its own closed mesh. The drawing gives an approximate profile. 
 
 ## Credit · 署名
 
-[Leica APO-Summicron-M 35 mm ƒ/2 ASPH.](https://github.com/WangxAndy/Camera-Database/tree/v0.6.0/lenses/leica-apo-summicron-m-35-2-asph), WangxAndy, Camera Database, asset v0.5.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Leica APO-Summicron-M 35 mm ƒ/2 ASPH.](https://github.com/WangxAndy/Camera-Database/tree/v0.7.0/lenses/leica-apo-summicron-m-35-2-asph), WangxAndy, Camera Database, asset v0.5.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

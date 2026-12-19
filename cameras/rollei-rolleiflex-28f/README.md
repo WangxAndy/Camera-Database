@@ -8,7 +8,7 @@ The top Heidosmat frames the picture. The lower Planar exposes the film through 
 
 上方 Heidosmat 用来取景，下方 Planar 后面是五叶镜间快门。展开腰平取景罩，俯看对焦屏。转过机身，可以看到两侧的指针式测光表和折叠卷片摇柄。
 
-[BLEND](rollei-rolleiflex-28f.blend) · [GLB](rollei-rolleiflex-28f.glb) · [USDZ](rollei-rolleiflex-28f.usdz)
+[ZIP · 整包](https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/rollei-rolleiflex-28f-0.6.0.zip) · [BLEND](rollei-rolleiflex-28f.blend) · [GLB](rollei-rolleiflex-28f.glb) · [USDZ](rollei-rolleiflex-28f.usdz)
 
 ## Dimensions · 尺寸
 
@@ -66,7 +66,7 @@ Use **View 3D → Open → Top** to look into the waist-level finder. The table 
 
 ## Credit · 署名
 
-[Rolleiflex 2.8 F](https://github.com/WangxAndy/Camera-Database/tree/v0.6.0/cameras/rollei-rolleiflex-28f), WangxAndy, Camera Database, asset v0.4.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Rolleiflex 2.8 F](https://github.com/WangxAndy/Camera-Database/tree/v0.7.0/cameras/rollei-rolleiflex-28f), WangxAndy, Camera Database, asset v0.4.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

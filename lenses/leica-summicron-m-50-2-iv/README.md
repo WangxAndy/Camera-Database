@@ -8,7 +8,7 @@ The Canadian version of the tabbed 11819 has a curved finger rest. The rear view
 
 按加拿大版 11819 制作。对焦拨片内凹，后组镜片低于黄铜色的测距联动环。
 
-[BLEND](leica-summicron-m-50-2-iv.blend) · [GLB](leica-summicron-m-50-2-iv.glb) · [USDZ](leica-summicron-m-50-2-iv.usdz)
+[ZIP · 整包](https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/leica-summicron-m-50-2-iv-0.6.0.zip) · [BLEND](leica-summicron-m-50-2-iv.blend) · [GLB](leica-summicron-m-50-2-iv.glb) · [USDZ](leica-summicron-m-50-2-iv.usdz)
 
 **Shown together · 同组展品**  [Leica M6](https://wangxandy.github.io/Camera-Database/#leica-m6) · [Leica M11](https://wangxandy.github.io/Camera-Database/#leica-m11)
 
@@ -38,7 +38,7 @@ The flange centre is the origin. The optical axis faces +Z in Blender and +Y in 
 
 ## Credit · 署名
 
-[Leica Summicron-M 50 mm ƒ/2 IV](https://github.com/WangxAndy/Camera-Database/tree/v0.6.0/lenses/leica-summicron-m-50-2-iv), WangxAndy, Camera Database, asset v0.2.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Leica Summicron-M 50 mm ƒ/2 IV](https://github.com/WangxAndy/Camera-Database/tree/v0.7.0/lenses/leica-summicron-m-50-2-iv), WangxAndy, Camera Database, asset v0.2.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

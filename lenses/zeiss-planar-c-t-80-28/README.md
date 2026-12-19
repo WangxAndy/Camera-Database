@@ -8,7 +8,7 @@ Black Synchro-Compur barrel with coupled scales and a three-lug bayonet. The fir
 
 黑色镜筒，联动曝光刻度，三爪卡口。1972 年首批 T* 镀膜版仍为银色。模型采用随后出现的黑色表面处理。
 
-[BLEND](zeiss-planar-c-t-80-28.blend) · [GLB](zeiss-planar-c-t-80-28.glb) · [USDZ](zeiss-planar-c-t-80-28.usdz)
+[ZIP · 整包](https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/zeiss-planar-c-t-80-28-0.6.0.zip) · [BLEND](zeiss-planar-c-t-80-28.blend) · [GLB](zeiss-planar-c-t-80-28.glb) · [USDZ](zeiss-planar-c-t-80-28.usdz)
 
 **Shown together · 同组展品**  [Hasselblad 500C/M](https://wangxandy.github.io/Camera-Database/#hasselblad-500cm)
 
@@ -44,7 +44,7 @@ The flange centre is the origin. The optical axis faces +Z in Blender and +Y in 
 
 ## Credit · 署名
 
-[Zeiss Planar C T* 80 mm ƒ/2.8](https://github.com/WangxAndy/Camera-Database/tree/v0.6.0/lenses/zeiss-planar-c-t-80-28), WangxAndy, Camera Database, asset v0.4.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Zeiss Planar C T* 80 mm ƒ/2.8](https://github.com/WangxAndy/Camera-Database/tree/v0.7.0/lenses/zeiss-planar-c-t-80-28), WangxAndy, Camera Database, asset v0.4.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

@@ -8,7 +8,7 @@ A later Singapore barrel with two rows of controls. The moulded pyramids, apertu
 
 按后期新加坡版双胶圈镜筒制作，刻画橡胶菱纹、光圈联动针和三段卡口。
 
-[BLEND](rollei-hft-planar-50-18-qbm.blend) · [GLB](rollei-hft-planar-50-18-qbm.glb) · [USDZ](rollei-hft-planar-50-18-qbm.usdz)
+[ZIP · 整包](https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/rollei-hft-planar-50-18-qbm-0.6.0.zip) · [BLEND](rollei-hft-planar-50-18-qbm.blend) · [GLB](rollei-hft-planar-50-18-qbm.glb) · [USDZ](rollei-hft-planar-50-18-qbm.usdz)
 
 **Shown together · 同组展品**  [Rolleiflex SL35](https://wangxandy.github.io/Camera-Database/#rollei-rolleiflex-sl35)
 
@@ -41,7 +41,7 @@ The flange centre is the origin. The optical axis faces +Z in Blender and +Y in 
 
 ## Credit · 署名
 
-[Rollei-HFT Planar 50 mm ƒ/1.8](https://github.com/WangxAndy/Camera-Database/tree/v0.6.0/lenses/rollei-hft-planar-50-18-qbm), WangxAndy, Camera Database, asset v0.4.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Rollei-HFT Planar 50 mm ƒ/1.8](https://github.com/WangxAndy/Camera-Database/tree/v0.7.0/lenses/rollei-hft-planar-50-18-qbm), WangxAndy, Camera Database, asset v0.4.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

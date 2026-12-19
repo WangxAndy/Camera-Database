@@ -8,7 +8,7 @@ Silver chrome, type 2416. A 35 mm APO-Summicron sits on the M mount. Remove the 
 
 银铬机身，型号 2416。装上 35 mm APO-Summicron，或换用 50 mm Summicron。取下底部电池，可看到 USB-C 接口一旁的存储卡槽。外壳按徕卡尺寸图定位，内部结构有所简化。
 
-[BLEND](leica-m11.blend) · [GLB](leica-m11.glb) · [USDZ](leica-m11.usdz)
+[ZIP · 整包](https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/leica-m11-0.6.0.zip) · [BLEND](leica-m11.blend) · [GLB](leica-m11.glb) · [USDZ](leica-m11.usdz)
 
 **Shown together · 同组展品**  [Leica APO-Summicron-M 35 mm ƒ/2 ASPH.](https://wangxandy.github.io/Camera-Database/#leica-apo-summicron-m-35-2-asph) · [Leica Summicron-M 50 mm ƒ/2 IV](https://wangxandy.github.io/Camera-Database/#leica-summicron-m-50-2-iv)
 
@@ -75,7 +75,7 @@ The camera files include **Leica APO-Summicron-M 35 mm ƒ/2 ASPH.**. In **View 3
 
 ## Credit · 署名
 
-[Leica M11](https://github.com/WangxAndy/Camera-Database/tree/v0.6.0/cameras/leica-m11), WangxAndy, Camera Database, asset v0.5.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Leica M11](https://github.com/WangxAndy/Camera-Database/tree/v0.7.0/cameras/leica-m11), WangxAndy, Camera Database, asset v0.5.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

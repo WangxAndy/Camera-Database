@@ -635,7 +635,7 @@ rollei-35-prototype,camera,Rollei,Rollei,Rollei 35 prototype,1965,prototype,Fixe
 rollei-wide-rolleiflex-2,camera,Rollei,Rollei,Wide-Angle Rolleiflex (Model 2),1965,production,Fixed,film,120,6×6 TLR,,research
 rollei-35,camera,Rollei,Rollei,Rollei 35,1966,introduced,Fixed,film,135,35 mm compact,,available
 rollei-rolleicord-vb-2,camera,Rollei,Rollei,Rolleicord Vb (Model 2),1966,production,Fixed,film,120,6×6 TLR,,research
-rollei-rolleiflex-sl66,camera,Rollei,Rollei,Rolleiflex SL66,1966,introduced,Rollei SL66,film,120 / 220,6×6 SLR,,research
+rollei-rolleiflex-sl66,camera,Rollei,Rollei,Rolleiflex SL66,1966,introduced,Rollei SL66,film,120 / 220,6×6 SLR,,available
 rollei-rolleiflex-t-3,camera,Rollei,Rollei,Rolleiflex T (Model 3),1966,production,Fixed,film,120,6×6 TLR,,research
 rollei-tele-rolleiflex-2,camera,Rollei,Rollei,Tele-Rolleiflex (Model 2),1966,production,Fixed,film,120,6×6 TLR,,research
 rollei-rolleiflex-sl26,camera,Rollei,Rollei,Rolleiflex SL26,1968,production,Rollei SL26,film,126,126 SLR,,research
@@ -684,7 +684,7 @@ rollei-rolleiflex-28fx-n,camera,Rollei,Rollei,Rolleiflex 2.8 FX-N,2012,productio
 rollei-35af,camera,Rollei,Rollei,Rollei 35AF,2024,introduced,Fixed,film,135,35 mm compact,,research
 zeiss-distagon-50-4-sl66,lens,Rollei,Zeiss,Distagon 50 mm ƒ/4,1966,production,Rollei SL66,,,Photographic lens,,research
 zeiss-mirotar-1000-56-sl66,lens,Rollei,Zeiss,Mirotar 1000 mm ƒ/5.6,1966,production,Rollei SL66,,,Photographic lens,,research
-zeiss-planar-80-28-sl66,lens,Rollei,Zeiss,Planar 80 mm ƒ/2.8,1966,production,Rollei SL66,,,Photographic lens,,research
+zeiss-planar-80-28-sl66,lens,Rollei,Zeiss,Planar 80 mm ƒ/2.8,1966,production,Rollei SL66,,,Photographic lens,Single coating · silver aperture ring · Bay VI,available
 zeiss-s-planar-120-56-sl66,lens,Rollei,Zeiss,S-Planar 120 mm ƒ/5.6,1966,production,Rollei SL66,,,Photographic lens,,research
 zeiss-sonnar-150-4-sl66,lens,Rollei,Zeiss,Sonnar 150 mm ƒ/4,1966,production,Rollei SL66,,,Photographic lens,,research
 zeiss-sonnar-250-56-sl66,lens,Rollei,Zeiss,Sonnar 250 mm ƒ/5.6,1966,production,Rollei SL66,,,Photographic lens,,research
@@ -706,10 +706,13 @@ zeiss-distagon-35-28-qbm,lens,Rollei,Zeiss,Distagon 35 mm ƒ/2.8,1973,production
 zeiss-f-distagon-30-35-sl66,lens,Rollei,Zeiss,F-Distagon 30 mm ƒ/3.5,1973,production,Rollei SL66,,,Photographic lens,,research
 zeiss-planar-85-14-qbm,lens,Rollei,Zeiss,Planar 85 mm ƒ/1.4,1973,production,Rollei QBM,,,Photographic lens,,research
 zeiss-sonnar-135-28-qbm,lens,Rollei,Zeiss,Sonnar 135 mm ƒ/2.8,1973,production,Rollei QBM,,,Photographic lens,,research
+rollei-planar-hft-80-28-sl66,lens,Rollei,Rollei,Planar HFT 80 mm ƒ/2.8,1974,production,Rollei SL66,,,Photographic lens,Made by Rollei · silver ring · Bay VI,research
 rollei-hft-distagon-35-28-qbm,lens,Rollei,Rollei,Rollei-HFT Distagon 35 mm ƒ/2.8,1974,family,Rollei QBM,,,Photographic lens,,available
 rollei-hft-planar-50-18-qbm,lens,Rollei,Rollei,Rollei-HFT Planar 50 mm ƒ/1.8,1974,family,Rollei QBM,,,Photographic lens,,available
+zeiss-planar-hft-80-28-sl66,lens,Rollei,Zeiss,Planar HFT 80 mm ƒ/2.8,1974,production,Rollei SL66,,,Photographic lens,Zeiss · silver aperture ring · Bay VI,research
 zeiss-mirotar-1000-56-qbm,lens,Rollei,Zeiss,Mirotar 1000 mm ƒ/5.6,1981,production,Rollei QBM,,,Photographic lens,,research
 zeiss-mirotar-500-45-qbm,lens,Rollei,Zeiss,Mirotar 500 mm ƒ/4.5,1981,production,Rollei QBM,,,Photographic lens,,research
+rollei-planar-hft-80-28-sl66-meter,lens,Rollei,Rollei,Planar HFT 80 mm ƒ/2.8 (open-aperture),1982,production,Rollei SL66,,,Photographic lens,Made by Rollei · black ring · Bay VI,research
 zeiss-distagon-28-2-qbm,lens,Rollei,Zeiss,Distagon 28 mm ƒ/2,1982,production,Rollei QBM,,,Photographic lens,,research
 zeiss-distagon-35-14-qbm,lens,Rollei,Zeiss,Distagon 35 mm ƒ/1.4,1982,production,Rollei QBM,,,Photographic lens,,research
 zeiss-makro-planar-60-28-qbm,lens,Rollei,Zeiss,Makro-Planar 60 mm ƒ/2.8,1983,production,Rollei QBM,,,Photographic lens,,research

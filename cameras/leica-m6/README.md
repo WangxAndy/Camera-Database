@@ -8,7 +8,7 @@ Early black classic body with an inclined rewind crank and folding advance lever
 
 经典黑色机身与 Summicron-M 50 mm ƒ/2
 
-[BLEND](leica-m6.blend) · [GLB](leica-m6.glb) · [USDZ](leica-m6.usdz)
+[ZIP · 整包](https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/leica-m6-0.6.0.zip) · [BLEND](leica-m6.blend) · [GLB](leica-m6.glb) · [USDZ](leica-m6.usdz)
 
 **Shown together · 同组展品**  [Leica Summicron-M 50 mm ƒ/2 IV](https://wangxandy.github.io/Camera-Database/#leica-summicron-m-50-2-iv)
 
@@ -40,7 +40,7 @@ Bounds include the fitted lens and projecting controls. The body faces −Y in B
 
 ## Credit · 署名
 
-[Leica M6](https://github.com/WangxAndy/Camera-Database/tree/v0.6.0/cameras/leica-m6), WangxAndy, Camera Database, asset v0.1.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Leica M6](https://github.com/WangxAndy/Camera-Database/tree/v0.7.0/cameras/leica-m6), WangxAndy, Camera Database, asset v0.1.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

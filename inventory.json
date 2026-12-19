@@ -1,6 +1,6 @@
 {
-  "schema_version": 5,
-  "revision": "0.6.0",
+  "schema_version": 6,
+  "revision": "0.7.0",
   "source": "https://github.com/WangxAndy/Camera-Database",
   "author": "WangxAndy",
   "license": "CC-BY-SA-4.0",
@@ -4483,11 +4483,56 @@
       "variant": null,
       "references": [
         {
+          "title": "Reference views",
+          "url": "https://www.dancuny.com/camera-collecting-blog/2026/2/25/rolleiflex-sl66"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://emulsive.org/reviews/camera-reviews/camera-review-the-rolleiflex-sl66-by-dave-varo"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://ausgeknipst.de/en/blogs/questions-and-answers/rolleiflex-sl66-sl66e-sl66x-sl66se-modell-erkennen"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.biggscameraused.com/carl-zeiss-planar-80mm-f28-lens-for-rolleiflex-sl6.html"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://fotohandeldelfshaven.nl/product/rollei-carl-zeiss-planar-80mm-f-2-8-for-sl66/"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://mediajoy.co.jp/01_classic-camera/sl66.html"
+        },
+        {
           "title": "Catalogue or chronology",
           "url": "https://sl66.rolleigraphy.eu/sl66cameras.php"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://sl66.rolleigraphy.eu/download/RolleiflexSL66.pdf"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://thelensdb.com/systems/rolleiflex-sl66"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/Rolleiflex_SL66"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/Lens_mount"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://sl66.rolleigraphy.eu/sl66chart.php"
         }
       ],
-      "status": "research"
+      "status": "available",
+      "revision": "0.7.0"
     },
     {
       "id": "rollei-rolleiflex-t-3",
@@ -4585,14 +4630,59 @@
       "medium": null,
       "film": null,
       "category": "Photographic lens",
-      "variant": null,
+      "variant": "Single coating · silver aperture ring · Bay VI",
       "references": [
+        {
+          "title": "Reference views",
+          "url": "https://www.biggscameraused.com/carl-zeiss-planar-80mm-f28-lens-for-rolleiflex-sl6.html"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://fotohandeldelfshaven.nl/product/rollei-carl-zeiss-planar-80mm-f-2-8-for-sl66/"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.dancuny.com/camera-collecting-blog/2026/2/25/rolleiflex-sl66"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://emulsive.org/reviews/camera-reviews/camera-review-the-rolleiflex-sl66-by-dave-varo"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://mediajoy.co.jp/01_classic-camera/sl66.html"
+        },
         {
           "title": "Catalogue or chronology",
           "url": "https://sl66.rolleigraphy.eu/sl66lenses.php"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://sl66.rolleigraphy.eu/sl66cameras.php"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/rollei-sl66-planar-80mm-f28/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://kamerastore.com/en-us/products/carl-zeiss-80mm-f2-8-planar-rollei-sl66-t152816"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://sl66.rolleigraphy.eu/download/RolleiflexSL66.pdf"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://thelensdb.com/systems/rolleiflex-sl66"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/Lens_mount"
         }
       ],
-      "status": "research"
+      "status": "available",
+      "revision": "0.7.0"
     },
     {
       "id": "zeiss-s-planar-120-56-sl66",
@@ -6489,6 +6579,35 @@
       "status": "research"
     },
     {
+      "id": "rollei-planar-hft-80-28-sl66",
+      "type": "lens",
+      "brand": "Rollei",
+      "system": "Rollei",
+      "model": "Planar HFT 80 mm ƒ/2.8",
+      "year": 1974,
+      "date_kind": "production",
+      "mount": "Rollei SL66",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "Made by Rollei · silver ring · Bay VI",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://sl66.rolleigraphy.eu/sl66cameras.php"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://sl66.rolleigraphy.eu/sl66lenses.php"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/rollei-sl66-planar-80mm-f28/"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "rollei-35-s",
       "type": "camera",
       "brand": "Rollei",
@@ -6639,6 +6758,35 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://www.stichtingbehoudvanoud.nl/onze-collectie/fotografica/fototoestellen/rollei"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-planar-hft-80-28-sl66",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Rollei",
+      "model": "Planar HFT 80 mm ƒ/2.8",
+      "year": 1974,
+      "date_kind": "production",
+      "mount": "Rollei SL66",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "Zeiss · silver aperture ring · Bay VI",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://sl66.rolleigraphy.eu/sl66cameras.php"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/rollei-sl66-planar-80mm-f28/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://sl66.rolleigraphy.eu/sl66lenses.php"
         }
       ],
       "status": "research"
@@ -8304,6 +8452,43 @@
       "status": "research"
     },
     {
+      "id": "rollei-planar-hft-80-28-sl66-meter",
+      "type": "lens",
+      "brand": "Rollei",
+      "system": "Rollei",
+      "model": "Planar HFT 80 mm ƒ/2.8 (open-aperture)",
+      "year": 1982,
+      "date_kind": "production",
+      "mount": "Rollei SL66",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "Made by Rollei · black ring · Bay VI",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://sl66.rolleigraphy.eu/sl66cameras.php"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://sl66.rolleigraphy.eu/sl66lenses.php"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/rollei-sl66-planar-80mm-f28/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://kamerastore.com/en-us/products/rollei-80mm-f2-8-planar-rollei-sl66"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://sl66.rolleigraphy.eu/download/SL66SEbrochure.pdf"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "rollei-rolleiflex-sl66e",
       "type": "camera",
       "brand": "Rollei",
@@ -8320,6 +8505,10 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://sl66.rolleigraphy.eu/sl66cameras.php"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://sl66.rolleigraphy.eu/sl66chart.php"
         }
       ],
       "status": "research"
@@ -8919,6 +9108,14 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://sl66.rolleigraphy.eu/sl66cameras.php"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://sl66.rolleigraphy.eu/sl66chart.php"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://sl66.rolleigraphy.eu/download/SL66SEbrochure.pdf"
         }
       ],
       "status": "research"
@@ -8961,6 +9158,14 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://sl66.rolleigraphy.eu/sl66cameras.php"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://sl66.rolleigraphy.eu/sl66chart.php"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://sl66.rolleigraphy.eu/download/SL66SEbrochure.pdf"
         }
       ],
       "status": "research"

@@ -8,7 +8,7 @@ Pull the wider ring toward the front of the lens to uncover distances in metres 
 
 向镜头前端滑动宽对焦环，露出米和英尺两排刻度。55V 有八组九片玻璃。镜片轮廓、光圈外形和滑动距离按图纸与实物照片估算。
 
-[BLEND](hasselblad-xcd-55v-25.blend) · [GLB](hasselblad-xcd-55v-25.glb) · [USDZ](hasselblad-xcd-55v-25.usdz)
+[ZIP · 整包](https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/hasselblad-xcd-55v-25-0.6.0.zip) · [BLEND](hasselblad-xcd-55v-25.blend) · [GLB](hasselblad-xcd-55v-25.glb) · [USDZ](hasselblad-xcd-55v-25.usdz)
 
 **Shown together · 同组展品**  [Hasselblad X2D 100C](https://wangxandy.github.io/Camera-Database/#hasselblad-x2d-100c)
 
@@ -95,7 +95,7 @@ In the 3D view, slide to **MF** to expose the metric and imperial scales. Slide 
 
 ## Credit · 署名
 
-[Hasselblad XCD 55V ƒ/2.5](https://github.com/WangxAndy/Camera-Database/tree/v0.6.0/lenses/hasselblad-xcd-55v-25), WangxAndy, Camera Database, asset v0.6.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Hasselblad XCD 55V ƒ/2.5](https://github.com/WangxAndy/Camera-Database/tree/v0.7.0/lenses/hasselblad-xcd-55v-25), WangxAndy, Camera Database, asset v0.6.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

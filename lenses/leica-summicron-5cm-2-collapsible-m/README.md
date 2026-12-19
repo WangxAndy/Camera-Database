@@ -8,7 +8,7 @@ Shown extended. The sliding tube clears the scalloped socket. The release button
 
 镜筒展开，可见伸缩套筒与底座之间的间隙，以及无穷远锁扣上的释放钮。
 
-[BLEND](leica-summicron-5cm-2-collapsible-m.blend) · [GLB](leica-summicron-5cm-2-collapsible-m.glb) · [USDZ](leica-summicron-5cm-2-collapsible-m.usdz)
+[ZIP · 整包](https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/leica-summicron-5cm-2-collapsible-m-0.6.0.zip) · [BLEND](leica-summicron-5cm-2-collapsible-m.blend) · [GLB](leica-summicron-5cm-2-collapsible-m.glb) · [USDZ](leica-summicron-5cm-2-collapsible-m.usdz)
 
 **Shown together · 同组展品**  [Leica M3](https://wangxandy.github.io/Camera-Database/#leica-m3)
 
@@ -36,7 +36,7 @@ The flange centre is the origin. The optical axis faces +Z in Blender and +Y in 
 
 ## Credit · 署名
 
-[Leica Summicron 5 cm ƒ/2 (Collapsible)](https://github.com/WangxAndy/Camera-Database/tree/v0.6.0/lenses/leica-summicron-5cm-2-collapsible-m), WangxAndy, Camera Database, asset v0.4.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Leica Summicron 5 cm ƒ/2 (Collapsible)](https://github.com/WangxAndy/Camera-Database/tree/v0.7.0/lenses/leica-summicron-5cm-2-collapsible-m), WangxAndy, Camera Database, asset v0.4.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

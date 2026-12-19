@@ -8,7 +8,7 @@ Chrome 500C/M with a folding crank, closed waist-level finder and A12 back. The 
 
 银色 500C/M，配折叠卷片摇柄、腰平取景器和 A12 片盒。拆去镜头与取景器，可见反光镜、上弦联轴器和对焦屏。
 
-[BLEND](hasselblad-500cm.blend) · [GLB](hasselblad-500cm.glb) · [USDZ](hasselblad-500cm.usdz)
+[ZIP · 整包](https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/hasselblad-500cm-0.6.0.zip) · [BLEND](hasselblad-500cm.blend) · [GLB](hasselblad-500cm.glb) · [USDZ](hasselblad-500cm.usdz)
 
 **Shown together · 同组展品**  [Zeiss Planar C T* 80 mm ƒ/2.8](https://wangxandy.github.io/Camera-Database/#zeiss-planar-c-t-80-28) · [Zeiss Sonnar C 150 mm ƒ/4](https://wangxandy.github.io/Camera-Database/#zeiss-sonnar-c-150-4)
 
@@ -73,7 +73,7 @@ The camera files include **Zeiss Planar C T* 80 mm ƒ/2.8**. In **View 3D**, use
 
 ## Credit · 署名
 
-[Hasselblad 500C/M](https://github.com/WangxAndy/Camera-Database/tree/v0.6.0/cameras/hasselblad-500cm), WangxAndy, Camera Database, asset v0.4.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Hasselblad 500C/M](https://github.com/WangxAndy/Camera-Database/tree/v0.7.0/cameras/hasselblad-500cm), WangxAndy, Camera Database, asset v0.4.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

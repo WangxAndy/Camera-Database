@@ -8,7 +8,7 @@ The metric focusing scale faces the photographer. Turn the model over to see the
 
 对焦环采用米制刻度，翻到底部可见 1600F 和 1000F 系统的早期卡口。
 
-[BLEND](kodak-ektar-80-28-hasselblad.blend) · [GLB](kodak-ektar-80-28-hasselblad.glb) · [USDZ](kodak-ektar-80-28-hasselblad.usdz)
+[ZIP · 整包](https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/kodak-ektar-80-28-hasselblad-0.6.0.zip) · [BLEND](kodak-ektar-80-28-hasselblad.blend) · [GLB](kodak-ektar-80-28-hasselblad.glb) · [USDZ](kodak-ektar-80-28-hasselblad.usdz)
 
 **Shown together · 同组展品**  [Hasselblad 1600F](https://wangxandy.github.io/Camera-Database/#hasselblad-1600f)
 
@@ -38,7 +38,7 @@ The flange centre is the origin. The optical axis faces +Z in Blender and +Y in 
 
 ## Credit · 署名
 
-[Kodak Ektar 80 mm ƒ/2.8](https://github.com/WangxAndy/Camera-Database/tree/v0.6.0/lenses/kodak-ektar-80-28-hasselblad), WangxAndy, Camera Database, asset v0.2.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Kodak Ektar 80 mm ƒ/2.8](https://github.com/WangxAndy/Camera-Database/tree/v0.7.0/lenses/kodak-ektar-80-28-hasselblad), WangxAndy, Camera Database, asset v0.2.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

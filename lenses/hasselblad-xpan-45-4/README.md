@@ -8,7 +8,7 @@ A 45 mm panoramic lens without its detachable hood. The hood seats on three shor
 
 拆下遮光罩的 45 mm 宽幅镜头。滤镜螺纹外侧保留三段遮光罩卡槽，后组可从背面查看。
 
-[BLEND](hasselblad-xpan-45-4.blend) · [GLB](hasselblad-xpan-45-4.glb) · [USDZ](hasselblad-xpan-45-4.usdz)
+[ZIP · 整包](https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/hasselblad-xpan-45-4-0.6.0.zip) · [BLEND](hasselblad-xpan-45-4.blend) · [GLB](hasselblad-xpan-45-4.glb) · [USDZ](hasselblad-xpan-45-4.usdz)
 
 **Shown together · 同组展品**  [Hasselblad XPan](https://wangxandy.github.io/Camera-Database/#hasselblad-xpan)
 
@@ -39,7 +39,7 @@ The flange centre is the origin. The optical axis faces +Z in Blender and +Y in 
 
 ## Credit · 署名
 
-[Hasselblad XPan 45 mm ƒ/4](https://github.com/WangxAndy/Camera-Database/tree/v0.6.0/lenses/hasselblad-xpan-45-4), WangxAndy, Camera Database, asset v0.2.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Hasselblad XPan 45 mm ƒ/4](https://github.com/WangxAndy/Camera-Database/tree/v0.7.0/lenses/hasselblad-xpan-45-4), WangxAndy, Camera Database, asset v0.2.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

@@ -8,7 +8,7 @@ First-generation body with 24 × 36 and 24 × 65 mm formats. Both strap slots ar
 
 初代黑色宽幅机身与 45 mm ƒ/4
 
-[BLEND](hasselblad-xpan.blend) · [GLB](hasselblad-xpan.glb) · [USDZ](hasselblad-xpan.usdz)
+[ZIP · 整包](https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/hasselblad-xpan-0.6.0.zip) · [BLEND](hasselblad-xpan.blend) · [GLB](hasselblad-xpan.glb) · [USDZ](hasselblad-xpan.usdz)
 
 **Shown together · 同组展品**  [Hasselblad XPan 45 mm ƒ/4](https://wangxandy.github.io/Camera-Database/#hasselblad-xpan-45-4)
 
@@ -39,7 +39,7 @@ Bounds include the fitted lens and projecting controls. The body faces −Y in B
 
 ## Credit · 署名
 
-[Hasselblad XPan](https://github.com/WangxAndy/Camera-Database/tree/v0.6.0/cameras/hasselblad-xpan), WangxAndy, Camera Database, asset v0.1.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Hasselblad XPan](https://github.com/WangxAndy/Camera-Database/tree/v0.7.0/cameras/hasselblad-xpan), WangxAndy, Camera Database, asset v0.1.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

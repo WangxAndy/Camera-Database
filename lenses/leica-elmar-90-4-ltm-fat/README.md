@@ -8,7 +8,7 @@ An early coupled 9 cm Elmar with a nickel metre scale, an unnumbered name ring a
 
 以带测距联动的早期粗筒版为参照。公制刻度刻在镀镍斜面上，前环没有序列号，后筒较深。按前缘及螺口比例估算这件实物的调焦环外径。
 
-[BLEND](leica-elmar-90-4-ltm-fat.blend) · [GLB](leica-elmar-90-4-ltm-fat.glb) · [USDZ](leica-elmar-90-4-ltm-fat.usdz)
+[ZIP · 整包](https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/leica-elmar-90-4-ltm-fat-0.6.0.zip) · [BLEND](leica-elmar-90-4-ltm-fat.blend) · [GLB](leica-elmar-90-4-ltm-fat.glb) · [USDZ](leica-elmar-90-4-ltm-fat.usdz)
 
 **Shown together · 同组展品**  [Leica II (Model D)](https://wangxandy.github.io/Camera-Database/#leica-ii)
 
@@ -43,7 +43,7 @@ The flange centre is the origin. The optical axis faces +Z in Blender and +Y in 
 
 ## Credit · 署名
 
-[Leica Elmar 9 cm ƒ/4 (fat)](https://github.com/WangxAndy/Camera-Database/tree/v0.6.0/lenses/leica-elmar-90-4-ltm-fat), WangxAndy, Camera Database, asset v0.4.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Leica Elmar 9 cm ƒ/4 (fat)](https://github.com/WangxAndy/Camera-Database/tree/v0.7.0/lenses/leica-elmar-90-4-ltm-fat), WangxAndy, Camera Database, asset v0.4.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

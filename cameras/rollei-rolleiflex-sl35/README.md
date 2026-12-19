@@ -8,7 +8,7 @@ An early chrome housing made in Germany, shown with a later HFT Planar. Open the
 
 以德国制造的早期银顶机身为参照，搭配后期 HFT Planar。打开后盖可从胶卷仓沿导轨看到齿轮和收片轴。原机用快门盘旁的按键收缩光圈测光。
 
-[BLEND](rollei-rolleiflex-sl35.blend) · [GLB](rollei-rolleiflex-sl35.glb) · [USDZ](rollei-rolleiflex-sl35.usdz)
+[ZIP · 整包](https://github.com/WangxAndy/Camera-Database/releases/download/v0.6.0/rollei-rolleiflex-sl35-0.6.0.zip) · [BLEND](rollei-rolleiflex-sl35.blend) · [GLB](rollei-rolleiflex-sl35.glb) · [USDZ](rollei-rolleiflex-sl35.usdz)
 
 **Shown together · 同组展品**  [Rollei-HFT Planar 50 mm ƒ/1.8](https://wangxandy.github.io/Camera-Database/#rollei-hft-planar-50-18-qbm) · [Rollei-HFT Distagon 35 mm ƒ/2.8](https://wangxandy.github.io/Camera-Database/#rollei-hft-distagon-35-28-qbm)
 
@@ -85,7 +85,7 @@ The camera files include **Rollei-HFT Planar 50 mm ƒ/1.8**. In **View 3D**, use
 
 ## Credit · 署名
 
-[Rolleiflex SL35](https://github.com/WangxAndy/Camera-Database/tree/v0.6.0/cameras/rollei-rolleiflex-sl35), WangxAndy, Camera Database, asset v0.4.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Rolleiflex SL35](https://github.com/WangxAndy/Camera-Database/tree/v0.7.0/cameras/rollei-rolleiflex-sl35), WangxAndy, Camera Database, asset v0.4.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 
