@@ -32,7 +32,7 @@ function poseNode(node,part){
   const [x,y,z]=part.offset_mm
   node.translation=add(t,scale([x,z,-y],.001))
 }
-function unpack(raw,parts,mode) {
+function glb(raw,imageStart=0) {
   const d=new DataView(raw),int=at=>d.getUint32(at,true)
   if (int(0)!==0x46546c67 || int(4)!==2 || int(8)!==raw.byteLength || int(16)!==0x4e4f534a)throw Error('header')
   const size=int(12), offset=28+size
@@ -51,35 +51,54 @@ function unpack(raw,parts,mode) {
   })
   const materials=doc.materials.map(m=>{
     const p=m.pbrMetallicRoughness||{}
-    function map(t){return t?doc.textures[t.index].source:-1}
+    function map(t){return t?imageStart+doc.textures[t.index].source:-1}
     return {
       transparent:m.alphaMode==='BLEND',rgba:p.baseColorFactor||[1,1,1,1],metal:p.metallicFactor??1,
       rough:p.roughnessFactor??1,amount:m.normalTexture?.scale??1,
       images:[map(p.baseColorTexture),map(p.metallicRoughnessTexture),map(m.normalTexture)]
     }
   })
+  return {doc,read,images,materials}
+}
+// Treat the loose lens as a second file. Keep its texture and index spaces
+// separate. Work in metres before the display normalisation or shadow pass.
+function unpack(raw,parts,mode,swap=null) {
+  const base=glb(raw),sources=[base]
+  if(swap)sources.push(glb(swap.raw,base.images.length))
+  const materials=sources.flatMap(s=>s.materials),images=sources.flatMap(s=>s.images)
   const groups=new Map((parts||[]).map(p=>[p.key,p]))
   const single=groups.has(mode), spread=mode==='spread'||mode==='ground'
   if(!single && !spread && mode!=='kit')throw Error('part')
   const solids=materials.map(()=>[]),glass=[]
   let nv=0,ni=0
-  for (const node of doc.nodes) {
-    if(node.children||node.matrix||node.skin)throw Error('hierarchy')
-    if(groups.size) {
-      const key=node.name?.split('__')[0], part=groups.get(key)
-      if(!part)throw Error('part')
-      if(single && key!==mode)continue
-      if(spread)poseNode(node,part)
-    }
-    for(const part of doc.meshes[node.mesh].primitives) {
-      if((part.mode??4)!==4)throw Error('indices')
-      const a=part.attributes
-      const p={node,pos:read(a.POSITION),nor:read(a.NORMAL),uv:a.TEXCOORD_0===undefined?null:read(a.TEXCOORD_0),ix:read(part.indices),material:part.material}
-      const m=materials[part.material]
-      if(m.transparent)glass.push(p)
-      else solids[part.material].push(p)
-      nv+=p.pos.length/3
-      ni+=p.ix.length
+  for (const source of sources) {
+    const {doc,read}=source
+    const loose=source!==base,first=loose?base.materials.length:0
+    for(const node of doc.nodes) {
+      if(node.children||node.matrix||node.skin!==undefined)throw Error('hierarchy')
+      if(swap){
+        if(!loose&&node.name?.startsWith('Lens__'))continue
+        if(loose){
+          node.name='Lens__'+node.name
+          poseNode(node,swap.pose)
+        }
+      }
+      if(groups.size) {
+        const key=node.name?.split('__')[0], part=groups.get(key)
+        if(!part)throw Error('part')
+        if(single && key!==mode)continue
+        if(spread)poseNode(node,part)
+      }
+      for(const part of doc.meshes[node.mesh].primitives) {
+        if((part.mode??4)!==4)throw Error('indices')
+        const a=part.attributes
+        const p={node,pos:read(a.POSITION),nor:read(a.NORMAL),uv:a.TEXCOORD_0===undefined?null:read(a.TEXCOORD_0),ix:read(part.indices),material:first+part.material}
+        const m=materials[p.material]
+        if(m.transparent)glass.push(p)
+        else solids[p.material].push(p)
+        nv+=p.pos.length/3
+        ni+=p.ix.length
+      }
     }
   }
   if(!nv || nv>3200000 || ni>4800000 || ni%3)throw Error('size')
@@ -362,8 +381,20 @@ async function decode(image){
   const img=new Image(),url=URL.createObjectURL(image)
   try {img.src=url;await img.decode();return img} finally {URL.revokeObjectURL(url)}
 }
-async function open(canvas,raw,lens,fail,parts=null,initial='kit') {
-  let mode=initial,g=unpack(raw,parts,mode)
+function displayMesh(raw,assembly,state,optic=null){
+  const parts=assembly?.parts
+  if(optic&&!parts?.some(p=>p.key==='Lens'))throw Error('fixed')
+  if(state!=='film')return unpack(raw,parts,state,optic)
+  // The rear moves on its own hinge. The lens stays on the body.
+  const door=assembly?.film_door
+  if(!door)throw Error('door')
+  const posed=parts.map(p=>p.key===door.key?door:{...p,offset_mm:[0,0,0],rotation_deg:null})
+  return unpack(raw,posed,'spread',optic)
+}
+async function open(canvas,raw,lens,fail,assembly=null,initial='kit') {
+  const parts=assembly?.parts
+  const geometry=(state,optic)=>displayMesh(raw,assembly,state,optic)
+  let mode=initial,swap=null,g=geometry(mode,null)
   if(!parts)raw=null
   const images=await Promise.all(g.images.map(decode))
   const gl=canvas.getContext('webgl2',{alpha:false,depth:true,antialias:true,powerPreference:'low-power',preserveDrawingBuffer:true})
@@ -402,8 +433,13 @@ async function open(canvas,raw,lens,fail,parts=null,initial='kit') {
     }
     const ext=gl.getExtension('EXT_texture_filter_anisotropic')
     gl.pixelStorei(gl.UNPACK_COLORSPACE_CONVERSION_WEBGL,gl.NONE)
-    const texs=images.map(im=>{
-      const t=keep('Texture',gl.createTexture())
+    const loaded=new Set()
+    dispose.push(()=>{for(const t of loaded)gl.deleteTexture(t);loaded.clear()})
+    function texture(im){
+      const t=gl.createTexture()
+      if(!t)throw Error('webgl')
+      loaded.add(t)
+      gl.activeTexture(gl.TEXTURE0)
       gl.bindTexture(gl.TEXTURE_2D,t)
       gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,im)
       gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR)
@@ -411,7 +447,8 @@ async function open(canvas,raw,lens,fail,parts=null,initial='kit') {
       gl.generateMipmap(gl.TEXTURE_2D)
       im.close?.()
       return t
-    })
+    }
+    const texs=images.map(texture)
     const light=norm([-.875,1.65,.795]), side=norm(cross([0,1,0],light)),keySpace=[side,cross(light,side),light]
     const shadow=keep('Texture',gl.createTexture()),fb=keep('Framebuffer',gl.createFramebuffer())
     gl.activeTexture(gl.TEXTURE3)
@@ -463,6 +500,8 @@ async function open(canvas,raw,lens,fail,parts=null,initial='kit') {
     let yaw,pitch,zoom,dx,dy,dist,aspect,margin=5.6
     function origin() {
       if(lens)return [Math.PI-.51,.627]
+      if(mode==='film')return [Math.PI-.036,.175]
+      if(mode==='Door')return [-.09,.187]
       if(mode==='ground')return [Math.PI,1.565]
       if(mode==='spread')return parts.some(p=>p.rotation_deg)?[-.545,.353]:[-1.082,.328]
       if(mode==='Finder')return [.48,.818]
@@ -529,6 +568,7 @@ async function open(canvas,raw,lens,fail,parts=null,initial='kit') {
       gl.disable(gl.BLEND)
       canvas.dataset.triangles=String(g.indices.length/3)
       canvas.dataset.part=mode
+      canvas.dataset.optic=swap?.id||assembly?.lens_id||''
       canvas.dataset.span=g.span.join(',')
     }
     function redraw(){if(!dead&&!frame)frame=requestAnimationFrame(draw)}
@@ -544,10 +584,42 @@ async function open(canvas,raw,lens,fail,parts=null,initial='kit') {
       select(key){
         if(!parts||key===mode||dead)return
         try{
-          g=unpack(raw,parts,key)
+          g=geometry(key,swap)
           mode=key;start=origin()
           upload();illuminate()
           dist=0;defaults()
+          cancelAnimationFrame(frame);draw()
+          if(gl.getError()!==gl.NO_ERROR)throw Error('webgl')
+        }catch(_){fail()}
+      },
+      get optic(){return swap?.id||assembly?.lens_id||''},
+      async mount(id,bytes,signal){
+        if(dead||signal.aborted||!assembly?.lens_id)return
+        const builtIn=id===assembly.lens_id
+        const example=assembly.fittings?.find(f=>f.lens_id===id)
+        if(!builtIn&&!example)throw Error('pair')
+        const next=builtIn?null:{id,raw:bytes,pose:{offset_mm:assembly.blender_flange_mm,
+                   rotation_deg:[assembly.rotate_x_deg,0,0]}}
+        const to=['kit','spread','film','Lens'].includes(mode)?mode:'kit'
+        const replacement=geometry(to,next)
+        if(!builtIn){
+          const extent=example[to.toLowerCase()+'_mm']
+          if(!extent||extent.some((n,i)=>Math.abs(n-replacement.span[i])>.02))throw Error('file')
+          if(to!=='Lens'&&example.triangles!==replacement.indices.length/3)throw Error('file')
+        }
+        const pictures=await Promise.all(replacement.images.slice(images.length).map(decode))
+        if(dead||signal.aborted){pictures.forEach(i=>i.close?.());return}
+        // Update one context in place. Keep body textures and the angle of
+        // inspection. Recompute bounds and both contact maps on each change.
+        try{
+          for(const t of texs.splice(images.length)){gl.deleteTexture(t);loaded.delete(t)}
+          for(const im of pictures)texs.push(texture(im))
+          swap=next;g=replacement
+          const changed=mode!==to
+          mode=to;start=origin()
+          if(changed)defaults()
+          upload();illuminate()
+          dist=0
           cancelAnimationFrame(frame);draw()
           if(gl.getError()!==gl.NO_ERROR)throw Error('webgl')
         }catch(_){fail()}
@@ -571,5 +643,6 @@ async function open(canvas,raw,lens,fail,parts=null,initial='kit') {
     }
   }catch(e){destroy();throw e}
 }
-window.cameraOrbit=open
+if(typeof module==='object'&&module.exports)module.exports={displayMesh}
+else window.cameraOrbit=open
 })()

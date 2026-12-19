@@ -10,9 +10,11 @@ A later Singapore barrel with two rows of controls. The moulded pyramids, apertu
 
 [BLEND](rollei-hft-planar-50-18-qbm.blend) · [GLB](rollei-hft-planar-50-18-qbm.glb) · [USDZ](rollei-hft-planar-50-18-qbm.usdz)
 
+**Shown together · 同组展品**  [Rolleiflex SL35](https://wangxandy.github.io/Camera-Database/#rollei-rolleiflex-sl35)
+
 ## Dimensions · 尺寸
 
-Blender XYZ  61.785 × 61.807 × 54.869 mm  ·  214 objects  ·  126,548 triangles
+Blender XYZ  61.785 × 61.807 × 54.869 mm  ·  222 objects  ·  128,951 triangles
 
 The flange centre is the origin. The optical axis faces +Z in Blender and +Y in GLB. The exterior, iris and visible glass are visual approximations.
 
@@ -35,10 +37,11 @@ The flange centre is the origin. The optical axis faces +Z in Blender and +Y in 
 - [Catalogue or chronology · klassik-cameras.de](https://klassik-cameras.de/Rollei_QBM_Zeiss_dt_old.html)
 - [Catalogue or chronology · japb.net](https://japb.net/theory/lensmounts/rollei-qbm/)
 - [Catalogue or chronology · glassbodies.com](https://glassbodies.com/lenses/rollei-qbm-planar-50mm-f18/)
+- [Reference views · kameramuseum.de](https://kameramuseum.de/objekte/rollei-rolleiflex-sl-35/)
 
 ## Credit · 署名
 
-[Rollei-HFT Planar 50 mm ƒ/1.8](https://github.com/WangxAndy/Camera-Database/tree/v0.3.0/lenses/rollei-hft-planar-50-18-qbm), WangxAndy, Camera Database, asset v0.2.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Rollei-HFT Planar 50 mm ƒ/1.8](https://github.com/WangxAndy/Camera-Database/tree/v0.4.0/lenses/rollei-hft-planar-50-18-qbm), WangxAndy, Camera Database, asset v0.4.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

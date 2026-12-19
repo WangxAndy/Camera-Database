@@ -1,6 +1,6 @@
 # Data guide · 数据说明
 
-Schema 3 · Edition v0.3.0. Files use UTF-8. CSV includes headers, JSON uses null for an unknown scalar and SQLite uses NULL. Stable IDs survive changes of display name, dates and revision.
+Schema 4 · Edition v0.4.0. Files use UTF-8. CSV includes headers, JSON uses null for an unknown scalar and SQLite uses NULL. Stable IDs survive changes of display name, dates and revision.
 
 ## Queries
 
@@ -14,6 +14,8 @@ WHERE i.mount = 'Leica M' AND a.role = 'exchange' ORDER BY i.year;
 -- Examples pictured on bodies
 SELECT c.model, l.brand, l.model
 FROM pairings p JOIN cameras c ON c.id = p.camera_id JOIN lenses l ON l.id = p.lens_id;
+-- Alternate assemblies available in the interactive viewer
+SELECT camera_id, lens_id, depth_mm, triangles FROM fittings ORDER BY camera_id, depth_mm;
 -- Find separately inspectable assemblies and their part counts
 SELECT item_id, count(*) AS parts, sum(triangles) AS triangles
 FROM components GROUP BY item_id ORDER BY item_id;
@@ -28,6 +30,7 @@ ORDER BY year IS NULL, year, model;
 | items, cameras, lenses | Only downloadable models. 仅可下载模型。 |
 | assets | One row per object file, render or optional map. 路径相对库根目录，每个文件均附校验值。 |
 | pairings | A combination depicted in the collection. 仅记录展示组合，无法据此判断所有镜头的机械兼容性。 |
+| fittings | Mesh-checked lens alternatives, installation pose and assembled size. 通过表面检查的换镜组合、安装姿态与整机尺寸。 |
 | components | Group names, node counts and alternate poses. 部件前缀、节点数量、展示位置和旋转角度。 |
 | citations, sources | Citations covers the register. Sources covers available models. 全部出处与已有模型出处。 |
 
@@ -61,6 +64,26 @@ The lens `brand` gives the catalogued maker or brand. `system` groups related eq
 Schema 3 adds [components.csv](components.csv), the SQLite `components` table and optional `assembly.parts` in catalog.json. To isolate a part, match the full prefix, for example `Back__`. The original Blender and GLB transforms give the assembled pose. For a second pose, rotate points and normals about the world's X, Y and Z axes in that order by `rotation_deg` (zero if absent). Then add `offset_mm / 1000` to each position. These operations use Blender axes. In GLB use +X, −Z, +Y respectively for the rotations and translate by `[x, z, -y] / 1000`. On a model with `assembly.kind = hood`, the second pose opens the finder. The other models use an exploded view. A working mechanism or its exact path of motion requires separate measurements. USDZ meshes are merged by finish.
 
 第 3 版结构新增 [分件表](components.csv) 和可选的 `assembly.parts`。按 Blender 对象或 GLB 节点名前缀选件，例如 `Back__`。文件以装配状态保存。切换姿态时，先绕 Blender 世界坐标轴 X、Y、Z 依次旋转 `rotation_deg` 度（缺省为零），再平移 `offset_mm / 1000` 米。GLB 的对应转轴为 +X、−Z、+Y，位移为 `[x, z, -y] / 1000`。若 `assembly.kind` 为 `hood`，第二姿态表示打开取景罩。所列参数仅描述展示姿态，未测量运动轨迹。USDZ 按材质合并，分件请用 Blender 或 GLB。
+
+## Lens changes
+
+Use [fittings.csv](fittings.csv) or the SQLite `fittings` table to find alternate lenses. In each row, `default_lens_id` is already in the camera download. Only `lens_id` needs an additional file. In `catalog.json`, the default is `assembly.lens_id` and the other choices are in `assembly.fittings[]`.
+
+1. Hide every camera object with a name starting with `Lens__`.
+2. Load the other lens at its own origin. Rotate the entire lens about X by `rotate_x_deg` degrees, then move it by the flange vector divided by 1000. Use `[x, y, z]` in Blender and `[x, z, -y]` in GLB. Keep the original scales.
+3. For an exploded view, apply each component's second pose, including the `Lens` offset for the new lens. For a dimension check, `kit_mm`, `lens_mm` and `spread_mm` give width, depth and height for the assembled camera, the mounted lens alone and the exploded camera.
+
+第 4 版结构增加[换镜表](fittings.csv)。相机文件原配镜头为 `default_lens_id`，另选镜头为该表的 `lens_id`。在 JSON 中，原配镜头对应 `assembly.lens_id`，可选项位于 `assembly.fittings`。
+
+先隐藏机身文件中以 `Lens__` 开头的对象。将独立镜头作为整体，沿原点绕 X 轴旋转 `rotate_x_deg` 度，再按法兰中心坐标平移。Blender 用 `[x, y, z]`，GLB 用 `[x, z, -y]`，毫米除以 1000 换算成米。分解展示时，额外加上各部件位移。三组尺寸依次记录整机、装配朝向的镜头和分解图，顺序均为宽、深、高。
+
+Checks cover the displayed geometry in the assembled and exploded positions. They cannot establish physical clearance during motion, focus calibration or real-world compatibility. 检查只针对展示姿态的网格表面，无法据此推断装卸路径、对焦校准或实物兼容性。
+
+## Film door
+
+An optional `assembly.film_door` in the JSON catalogue defines a third display pose. From the closed camera, apply its `rotation_deg` followed by `offset_mm` only to nodes whose prefix matches `key`. Keep the current lens on the mount. Its `open_size_mm` describes the stock kit. For a fitted alternative, use `film_mm` from the corresponding fitting. Dimensions use Blender axes.
+
+部分机身在 JSON 中另有 `assembly.film_door`。从合盖的整机开始，只对 `key` 指定的后盖部件先旋转再平移，镜头保留在机身上。开盖的原配尺寸见 `open_size_mm`，换镜后的开盖尺寸见对应组合的 `film_mm`。
 
 ## Attribution
 

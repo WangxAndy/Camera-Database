@@ -1,6 +1,6 @@
 {
-  "schema_version": 3,
-  "revision": "0.3.0",
+  "schema_version": 4,
+  "revision": "0.4.0",
   "source": "https://github.com/WangxAndy/Camera-Database",
   "author": "WangxAndy",
   "license": "CC-BY-SA-4.0",
@@ -113,7 +113,7 @@
         }
       ],
       "status": "available",
-      "revision": "0.2.0"
+      "revision": "0.4.0"
     },
     {
       "id": "leica-i-b",
@@ -381,11 +381,32 @@
       "variant": null,
       "references": [
         {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Elmar-4-9cm-Fat/A01259"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Elmar-4-9cm/AI-11-16448"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Elmar-4-9cm-black-nickel/AI-28-32401"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/de/Elmar-4-9cm-black-nickel/AI-30-34128"
+        },
+        {
           "title": "Catalogue or chronology",
           "url": "https://www.summichronica.com/screw-mount-lenses-90mm"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leicasocietyinternational.org/blog/2018/05/third-party-leica-screw-mount-lenses-vintage-modern"
         }
       ],
-      "status": "research"
+      "status": "available",
+      "revision": "0.4.0"
     },
     {
       "id": "leica-hektor-73-19-ltm",
@@ -2328,7 +2349,7 @@
         }
       ],
       "status": "available",
-      "revision": "0.2.0"
+      "revision": "0.4.0"
     },
     {
       "id": "rollei-rolleicord-v",
@@ -2696,6 +2717,14 @@
       "variant": "Satin chrome · B50",
       "references": [
         {
+          "title": "Reference views",
+          "url": "https://kamerastore.com/en-eu/products/hasselblad-150mm-f4-sonnar-c-silver-20060-hasselblad-v-t156663"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.prophotodc.com/hasselblad-compur-sonnar-150mm-f4.html"
+        },
+        {
           "title": "Catalogue or chronology",
           "url": "https://www.kenrockwell.com/hasselblad/150mm-f4-c.htm"
         },
@@ -2704,15 +2733,20 @@
           "url": "https://en.wikipedia.org/wiki/List_of_lenses_for_Hasselblad_cameras"
         },
         {
-          "title": "Reference views",
-          "url": "https://kamerastore.com/en-eu/products/hasselblad-150mm-f4-sonnar-c-silver-20060-hasselblad-v-t156663"
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/articles/the-hasselblad-v-system-master-guide-c-and-c-t-star-lenses"
         },
         {
           "title": "Catalogue or chronology",
-          "url": "https://emulsive.org/articles/the-hasselblad-v-system-master-guide-c-and-c-t-star-lenses"
+          "url": "https://kamerastore.com/en-fi/products/hasselblad-150mm-f4-sonnar-c-silver-20060-hasselblad-v-t157134"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.graphics.cornell.edu/~westin/misc/mounts-by-register.html"
         }
       ],
-      "status": "research"
+      "status": "available",
+      "revision": "0.4.0"
     },
     {
       "id": "leica-elmar-50-28-m",
@@ -3358,7 +3392,7 @@
         }
       ],
       "status": "available",
-      "revision": "0.3.0"
+      "revision": "0.4.0"
     },
     {
       "id": "rollei-rolleimagic",
@@ -4928,7 +4962,7 @@
         }
       ],
       "status": "available",
-      "revision": "0.3.0"
+      "revision": "0.4.0"
     },
     {
       "id": "hasselblad-500elm",
@@ -5062,11 +5096,56 @@
       "variant": null,
       "references": [
         {
+          "title": "Reference views",
+          "url": "https://mikeeckman.com/2018/04/rolleiflex-sl35-1970/"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Rolleiflex-SL35-chrome/AI-6-24183"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://kameramuseum.de/objekte/rollei-rolleiflex-sl-35/"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.optiksammlung.de/Rollei/RolleiflexSL35.html"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://lippisches-kameramuseum.de/Rollei/Rolleiflex_SL35.htm"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.35mmc.com/05/05/2025/rolleiflex-sl35-a-review-of-a-west-german-made-35mm-slr/"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.trailerdego.com/?p=11343"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.vintagecameragear.com/en/product/rollei-hft-planar-18-50-mm-objektiv-lens-qbm-anschluss-mount-91571/"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://kamerastore.com/en-sg/products/rollei-50mm-f1-8-planar-hft-rollei-qbm-t162683?variant=55558440485197"
+        },
+        {
           "title": "Catalogue or chronology",
           "url": "https://www.stichtingbehoudvanoud.nl/onze-collectie/fotografica/fototoestellen/rollei"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://japb.net/theory/lensmounts/rollei-qbm/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.graphics.cornell.edu/~westin/misc/mounts-by-register.html"
         }
       ],
-      "status": "research"
+      "status": "available",
+      "revision": "0.4.0"
     },
     {
       "id": "zeiss-distagon-25-28-qbm",
@@ -5351,7 +5430,7 @@
         }
       ],
       "status": "available",
-      "revision": "0.3.0"
+      "revision": "0.4.0"
     },
     {
       "id": "zeiss-planar-c-t-80-28-chrome",
@@ -5680,6 +5759,10 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://klassik-cameras.de/Rollei_QBM_Zeiss_dt_old.html"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://allphotolenses.com/lenses/item/c_3185.htm"
         }
       ],
       "status": "research"
@@ -5907,6 +5990,52 @@
       "status": "research"
     },
     {
+      "id": "rollei-hft-distagon-35-28-qbm",
+      "type": "lens",
+      "brand": "Rollei",
+      "system": "Rollei",
+      "model": "Rollei-HFT Distagon 35 mm ƒ/2.8",
+      "year": 1974,
+      "date_kind": "family",
+      "mount": "Rollei QBM",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Reference views",
+          "url": "https://kameramuseum.de/objekte/rollei-rolleiflex-sl-35/"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://otherphotosite.wordpress.com/2024/08/28/rollei-35mm-f28-qbm/"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://allphotolenses.com/lenses/item/c_3116.html"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://note.com/kagizo/n/nf7a6061f85c8?hl=en"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.fuwen.net/index.php/home/photographic-equipment/film-era-equipment/rolleiflex-35mm-slr/hft-wide-angles/35-f2-8-hft-distagon"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://klassik-cameras.de/Rollei_QBM_Zeiss_dt_old.html"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://japb.net/theory/lensmounts/rollei-qbm/"
+        }
+      ],
+      "status": "available",
+      "revision": "0.4.0"
+    },
+    {
       "id": "rollei-hft-planar-50-18-qbm",
       "type": "lens",
       "brand": "Rollei",
@@ -5943,10 +6072,14 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://glassbodies.com/lenses/rollei-qbm-planar-50mm-f18/"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://kameramuseum.de/objekte/rollei-rolleiflex-sl-35/"
         }
       ],
       "status": "available",
-      "revision": "0.2.0"
+      "revision": "0.4.0"
     },
     {
       "id": "rollei-rolleiflex-sl350",

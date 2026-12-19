@@ -10,7 +10,7 @@ A bright chrome 1934 example with separate rangefinder and viewing windows, a pr
 
 [BLEND](leica-ii.blend) · [GLB](leica-ii.glb) · [USDZ](leica-ii.usdz)
 
-**Shown together · 同组展品**  [Leica Elmar 50 mm ƒ/3.5 (coupled)](https://wangxandy.github.io/Camera-Database/#leica-elmar-50-35-ltm)
+**Shown together · 同组展品**  [Leica Elmar 50 mm ƒ/3.5 (coupled)](https://wangxandy.github.io/Camera-Database/#leica-elmar-50-35-ltm) · [Leica Elmar 9 cm ƒ/4 (fat)](https://wangxandy.github.io/Camera-Database/#leica-elmar-90-4-ltm-fat)
 
 ## Dimensions · 尺寸
 
@@ -32,6 +32,16 @@ Use **View 3D → Explode** to see the interfaces, or select a component to stud
 |---|---|---:|---:|
 | `Body__` | Body · 机身 | 586 | 295,110 |
 | `Lens__` | Lens · 镜头 | 238 | 200,054 |
+
+## Change lens · 换镜头
+
+The camera files include **Leica Elmar 50 mm ƒ/3.5 (coupled)**. In **View 3D**, use the focal length menu to try another lens. The viewer loads its standalone GLB. Download both files to reuse this arrangement. The [fitting table](../../fittings.csv) gives the mount centre in Blender coordinates.
+
+相机文件内含 **Leica Elmar 50 mm ƒ/3.5 (coupled)**。在「查看 3D」中点焦距即可换镜。展柜会加载独立镜头的 GLB。另存组合时请同时下载相机和镜头，[装配表](../../fittings.csv)列出 Blender 坐标系下的安装基点。
+
+| Alternative · 另选镜头 | Overall size · 总尺寸 (mm) |
+|---|---:|
+| [Leica Elmar 9 cm ƒ/4 (fat)](https://wangxandy.github.io/Camera-Database/#leica-elmar-90-4-ltm-fat) | 133.1 × 107.4 × 64.5 |
 
 ## Studio renders · 渲染图
 
@@ -64,7 +74,7 @@ Use **View 3D → Explode** to see the interfaces, or select a component to stud
 
 ## Credit · 署名
 
-[Leica II (Model D)](https://github.com/WangxAndy/Camera-Database/tree/v0.3.0/cameras/leica-ii), WangxAndy, Camera Database, asset v0.3.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Leica II (Model D)](https://github.com/WangxAndy/Camera-Database/tree/v0.4.0/cameras/leica-ii), WangxAndy, Camera Database, asset v0.3.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

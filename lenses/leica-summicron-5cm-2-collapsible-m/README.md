@@ -14,7 +14,7 @@ Shown extended. The sliding tube clears the scalloped socket. The release button
 
 ## Dimensions · 尺寸
 
-Blender XYZ  49.739 × 49.14 × 53.839 mm  ·  295 objects  ·  173,603 triangles
+Blender XYZ  49.739 × 49.14 × 53.839 mm  ·  295 objects  ·  173,795 triangles
 
 The flange centre is the origin. The optical axis faces +Z in Blender and +Y in GLB. The exterior, iris and visible glass are visual approximations.
 
@@ -36,7 +36,7 @@ The flange centre is the origin. The optical axis faces +Z in Blender and +Y in 
 
 ## Credit · 署名
 
-[Leica Summicron 5 cm ƒ/2 (Collapsible)](https://github.com/WangxAndy/Camera-Database/tree/v0.3.0/lenses/leica-summicron-5cm-2-collapsible-m), WangxAndy, Camera Database, asset v0.2.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Leica Summicron 5 cm ƒ/2 (Collapsible)](https://github.com/WangxAndy/Camera-Database/tree/v0.4.0/lenses/leica-summicron-5cm-2-collapsible-m), WangxAndy, Camera Database, asset v0.4.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

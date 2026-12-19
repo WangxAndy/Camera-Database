@@ -4,11 +4,11 @@ The original camera and lens models, procedural textures, contact maps, rendered
 
 Recommended credit for an unmodified copy:
 
-> [Camera Database](https://github.com/WangxAndy/Camera-Database), WangxAndy, v0.3.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+> [Camera Database](https://github.com/WangxAndy/Camera-Database), WangxAndy, v0.4.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 For an adaptation, include the item name, your changes and the license for your contribution. Preserve existing credits. Publicly shared adaptations must meet the ShareAlike condition. No additional restrictions may be imposed on the licensed material.
 
-推荐署名「相机模型库，WangxAndy，v0.3.0，CC BY-SA 4.0」，保留项目及许可链接。改编时请注明机型和改动，按许可要求分享。署名不表示作者或厂商认可某项用途。
+推荐署名「相机模型库，WangxAndy，v0.4.0，CC BY-SA 4.0」，保留项目及许可链接。改编时请注明机型和改动，按许可要求分享。署名不表示作者或厂商认可某项用途。
 
 ## How the models were made
 

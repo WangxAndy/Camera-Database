@@ -10,11 +10,11 @@ Chrome 500C/M with a folding crank, closed waist-level finder and A12 back. The 
 
 [BLEND](hasselblad-500cm.blend) · [GLB](hasselblad-500cm.glb) · [USDZ](hasselblad-500cm.usdz)
 
-**Shown together · 同组展品**  [Zeiss Planar C T* 80 mm ƒ/2.8](https://wangxandy.github.io/Camera-Database/#zeiss-planar-c-t-80-28)
+**Shown together · 同组展品**  [Zeiss Planar C T* 80 mm ƒ/2.8](https://wangxandy.github.io/Camera-Database/#zeiss-planar-c-t-80-28) · [Zeiss Sonnar C 150 mm ƒ/4](https://wangxandy.github.io/Camera-Database/#zeiss-sonnar-c-150-4)
 
 ## Dimensions · 尺寸
 
-Blender XYZ  109.604 × 168.462 × 106.686 mm  ·  888 objects  ·  450,601 triangles
+Blender XYZ  109.604 × 168.462 × 106.686 mm  ·  888 objects  ·  450,553 triangles
 
 Bounds include the fitted lens and projecting controls. The body faces −Y in Blender and +Z in GLB.
 
@@ -31,9 +31,19 @@ Use **View 3D → Explode** to see the interfaces, or select a component to stud
 | Prefix · 前缀 | Component · 部件 | Nodes · 节点 | Triangles · 三角面 |
 |---|---|---:|---:|
 | `Body__` | Body · 机身 | 282 | 137,425 |
-| `Lens__` | Lens · 镜头 | 457 | 237,492 |
+| `Lens__` | Lens · 镜头 | 457 | 237,444 |
 | `Finder__` | Finder · 取景器 | 21 | 17,236 |
 | `Back__` | A12 back · A12 片盒 | 128 | 58,448 |
+
+## Change lens · 换镜头
+
+The camera files include **Zeiss Planar C T* 80 mm ƒ/2.8**. In **View 3D**, use the focal length menu to try another lens. The viewer loads its standalone GLB. Download both files to reuse this arrangement. The [fitting table](../../fittings.csv) gives the mount centre in Blender coordinates.
+
+相机文件内含 **Zeiss Planar C T* 80 mm ƒ/2.8**。在「查看 3D」中点焦距即可换镜。展柜会加载独立镜头的 GLB。另存组合时请同时下载相机和镜头，[装配表](../../fittings.csv)列出 Blender 坐标系下的安装基点。
+
+| Alternative · 另选镜头 | Overall size · 总尺寸 (mm) |
+|---|---:|
+| [Zeiss Sonnar C 150 mm ƒ/4](https://wangxandy.github.io/Camera-Database/#zeiss-sonnar-c-150-4) | 109.6 × 218.2 × 106.7 |
 
 ## Studio renders · 渲染图
 
@@ -63,7 +73,7 @@ Use **View 3D → Explode** to see the interfaces, or select a component to stud
 
 ## Credit · 署名
 
-[Hasselblad 500C/M](https://github.com/WangxAndy/Camera-Database/tree/v0.3.0/cameras/hasselblad-500cm), WangxAndy, Camera Database, asset v0.3.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Hasselblad 500C/M](https://github.com/WangxAndy/Camera-Database/tree/v0.4.0/cameras/hasselblad-500cm), WangxAndy, Camera Database, asset v0.4.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

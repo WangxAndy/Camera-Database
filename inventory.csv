@@ -69,7 +69,7 @@ zeiss-distagon-60-56-early,lens,Hasselblad,Zeiss,Distagon 60 mm ƒ/5.6,1954,intr
 zeiss-sonnar-250-56-early,lens,Hasselblad,Zeiss,Sonnar 250 mm ƒ/5.6,1955,introduced,Hasselblad 1600F/1000F,,,Photographic lens,,research
 zeiss-distagon-c-60-56,lens,Hasselblad,Zeiss,Distagon C 60 mm ƒ/5.6,1957,introduced,Hasselblad V,,,Photographic lens,10 41 11,research
 zeiss-planar-c-80-28,lens,Hasselblad,Zeiss,Planar C 80 mm ƒ/2.8,1957,introduced,Hasselblad V,,,Photographic lens,10 20 19 · six elements,research
-zeiss-sonnar-c-150-4,lens,Hasselblad,Zeiss,Sonnar C 150 mm ƒ/4,1957,introduced,Hasselblad V,,,Photographic lens,Satin chrome · B50,research
+zeiss-sonnar-c-150-4,lens,Hasselblad,Zeiss,Sonnar C 150 mm ƒ/4,1957,introduced,Hasselblad V,,,Photographic lens,Satin chrome · B50,available
 zeiss-distagon-c-60-4,lens,Hasselblad,Zeiss,Distagon C 60 mm ƒ/4,1961,production,Hasselblad V,,,Photographic lens,10 41 34 · 1961 production · listed 1961–63,research
 zeiss-planar-c-80-28-ii,lens,Hasselblad,Zeiss,Planar C 80 mm ƒ/2.8 (7 elements),1962,production,Hasselblad V,,,Photographic lens,10 20 76 · seven elements,research
 zeiss-distagon-c-50-4,lens,Hasselblad,Zeiss,Distagon C 50 mm ƒ/4,1964,introduced,Hasselblad V,,,Photographic lens,,research
@@ -274,7 +274,7 @@ leica-elmar-35-35-ltm,lens,Leica,Leica,Elmar 3.5 cm ƒ/3.5,1930,introduced,Leica
 leica-elmar-50-35-ltm-early,lens,Leica,Leica,Elmar 50 mm ƒ/3.5 (uncoupled),1930,introduced,Leica LTM,,,Photographic lens,"Interchangeable, pre-rangefinder",research
 leica-hektor-50-25-ltm,lens,Leica,Leica,Hektor 50 mm ƒ/2.5,1930,announced,Leica LTM,,,Photographic lens,,research
 leica-elmar-135-45-ltm,lens,Leica,Leica,Elmar 135 mm ƒ/4.5,1931,introduced,Leica LTM,,,Photographic lens,,research
-leica-elmar-90-4-ltm-fat,lens,Leica,Leica,Elmar 9 cm ƒ/4 (fat),1931,introduced,Leica LTM,,,Photographic lens,,research
+leica-elmar-90-4-ltm-fat,lens,Leica,Leica,Elmar 9 cm ƒ/4 (fat),1931,introduced,Leica LTM,,,Photographic lens,,available
 leica-hektor-73-19-ltm,lens,Leica,Leica,Hektor 7.3 cm ƒ/1.9,1931,introduced,Leica LTM,,,Photographic lens,,research
 leica-elmar-50-35-ltm,lens,Leica,Leica,Elmar 50 mm ƒ/3.5 (coupled),1932,family,Leica LTM,,,Photographic lens,Rangefinder coupled,available
 leica-elmar-90-4-ltm-thin,lens,Leica,Leica,Elmar 9 cm ƒ/4 (thin),1933,circa,Leica LTM,,,Photographic lens,,research
@@ -528,7 +528,7 @@ rollei-tele-rolleiflex-2,camera,Rollei,Rollei,Tele-Rolleiflex (Model 2),1966,pro
 rollei-rolleiflex-sl26,camera,Rollei,Rollei,Rolleiflex SL26,1968,production,Rollei SL26,film,126,126 SLR,,research
 rollei-b35,camera,Rollei,Rollei,Rollei B35,1969,introduced,Fixed,film,135,35 mm compact,,research
 rollei-c35,camera,Rollei,Rollei,Rollei C35,1969,introduced,Fixed,film,135,35 mm compact,,research
-rollei-rolleiflex-sl35,camera,Rollei,Rollei,Rolleiflex SL35,1970,production,Rollei QBM,film,135,35 mm SLR,,research
+rollei-rolleiflex-sl35,camera,Rollei,Rollei,Rolleiflex SL35,1970,production,Rollei QBM,film,135,35 mm SLR,,available
 rollei-35-s,camera,Rollei,Rollei,Rollei 35 S,1974,production,Fixed,film,135,35 mm compact,,research
 rollei-35-t,camera,Rollei,Rollei,Rollei 35 T,1974,production,Fixed,film,135,35 mm compact,,research
 rollei-rolleiflex-sl350,camera,Rollei,Rollei,Rolleiflex SL350,1974,production,Rollei QBM,film,135,35 mm SLR,,research
@@ -593,6 +593,7 @@ zeiss-distagon-35-28-qbm,lens,Rollei,Zeiss,Distagon 35 mm ƒ/2.8,1973,production
 zeiss-f-distagon-30-35-sl66,lens,Rollei,Zeiss,F-Distagon 30 mm ƒ/3.5,1973,production,Rollei SL66,,,Photographic lens,,research
 zeiss-planar-85-14-qbm,lens,Rollei,Zeiss,Planar 85 mm ƒ/1.4,1973,production,Rollei QBM,,,Photographic lens,,research
 zeiss-sonnar-135-28-qbm,lens,Rollei,Zeiss,Sonnar 135 mm ƒ/2.8,1973,production,Rollei QBM,,,Photographic lens,,research
+rollei-hft-distagon-35-28-qbm,lens,Rollei,Rollei,Rollei-HFT Distagon 35 mm ƒ/2.8,1974,family,Rollei QBM,,,Photographic lens,,available
 rollei-hft-planar-50-18-qbm,lens,Rollei,Rollei,Rollei-HFT Planar 50 mm ƒ/1.8,1974,family,Rollei QBM,,,Photographic lens,,available
 zeiss-mirotar-1000-56-qbm,lens,Rollei,Zeiss,Mirotar 1000 mm ƒ/5.6,1981,production,Rollei QBM,,,Photographic lens,,research
 zeiss-mirotar-500-45-qbm,lens,Rollei,Zeiss,Mirotar 500 mm ƒ/4.5,1981,production,Rollei QBM,,,Photographic lens,,research

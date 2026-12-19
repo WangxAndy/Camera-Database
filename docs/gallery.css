@@ -115,16 +115,43 @@ h1{font:500 clamp(35px,3.42vw,62px)/1.08 var(--serif);letter-spacing:-.042em;tex
 .launch svg{width:18px}
 .tools{gap:0}
 #assembly{pointer-events:auto;display:flex;align-items:stretch;overflow:hidden;min-width:0}
-#stage #assembly button,#stage #component{display:block;font:13px/1.35 var(--sans);width:auto;min-height:38px;min-width:44px;color:#fff;outline-offset:-4px;border:0;border-radius:0;padding:0 12px;background:none}
-#stage #component{cursor:pointer;width:auto;min-width:74px;max-width:110px;padding-right:5px;color-scheme:dark}
-#stage #component option{background:#2f302d;color:white}
-#stage #assembly button[aria-pressed="true"],#stage #component.solo{background:#faf9f2;color:var(--ink);outline-color:var(--accent)}
-#stage #assembly button:hover,#stage #component:hover{box-shadow:inset 0 0 0 1px #ffffff80}
-#stage #component:focus-visible{outline-width:2px}
-#stage.expanded #assembly button,#stage.expanded #component{min-height:44px}
+#stage #assembly button,#stage :is(#component,#optic){display:block;font:13px/1.35 var(--sans);width:auto;min-height:38px;min-width:44px;color:#fff;outline-offset:-4px;border:0;border-radius:0;padding:0 12px;background:none}
+#stage :is(#component,#optic){cursor:pointer;width:auto;min-width:74px;max-width:110px;padding-right:5px;color-scheme:dark}
+#stage :is(#component,#optic) option{background:#2f302d;color:white}
+#stage #assembly button[aria-pressed="true"],#stage :is(#component,#optic).solo{background:#faf9f2;color:var(--ink);outline-color:var(--accent)}
+#stage #assembly button:hover,#stage :is(#component,#optic):hover{box-shadow:inset 0 0 0 1px #ffffff80}
+#stage :is(#component,#optic):focus-visible{outline-width:2px}
+#stage.expanded #assembly button,#stage.expanded :is(#component,#optic){min-height:44px}
 @media(max-width:1050px){
-  #stage #assembly button,#stage #component{padding:0 8px;font-size:12px}
-  #stage #component{padding-right:1px;max-width:94px}
+  #stage #assembly button,#stage :is(#component,#optic){padding:0 8px;font-size:12px}
+  #stage :is(#component,#optic){padding-right:1px;max-width:94px}
+}
+#stage #optic{border-left:1px solid #ffffff48;max-width:137px;min-width:69px;padding-left:10px}
+#stage #optic:disabled{opacity:.7;cursor:progress}
+#stage #assembly:has(#optic:not([hidden])) #component{min-width:56px}
+#stage #optic.changed{background:#423326c9;color:#ffe3b9}
+@media(max-width:420px){
+  #stage #assembly:has(#optic:not([hidden])) :is(button,select){padding:0 5px;font-size:12px}
+  #stage #assembly:has(#optic:not([hidden])) #component{min-width:49px;max-width:86px;padding-right:0}
+  #stage #assembly #optic{max-width:85px;min-width:60px;padding-right:0}
+  #stage #assembly:has(#optic:not([hidden])) button{flex:none}
+}
+.short-door{display:none}
+@media(max-width:389px){
+  #stage .stage-top:has(#assembly.door:not([hidden])){gap:4px}
+  #stage #assembly.door:has(#optic:not([hidden])) #ground{font-size:0}
+  .short-door{display:inline;font-size:12px}
+  #stage #assembly.door:has(#optic:not([hidden])) button{min-width:38px;padding:0 4px}
+  #stage #assembly.door:has(#optic:not([hidden])) #optic{min-width:59px}
+}
+@media(max-width:356px){
+  #stage #assembly:has(#optic:not([hidden])) :is(button,select){font-size:11px;padding-left:3px}
+  #stage #assembly:has(#optic:not([hidden])) button{min-width:35px}
+  #stage .stage-top:has(#assembly.door:not([hidden])) #expand{width:34px;flex:none}
+  #stage #assembly.door:has(#optic:not([hidden])) button{padding:0 2px;min-width:36px}
+  #stage #assembly.door:has(#optic:not([hidden])) #component{min-width:46px;padding-left:1px}
+  #stage #assembly.door:has(#optic:not([hidden])) #optic{min-width:57px;padding:0 0 0 2px}
+  .short-door{font-size:11px}
 }
 .tools button{width:34px;height:36px}
 #message{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);background:#171915dc;color:white;padding:12px 17px;border-radius:4px;width:max-content;max-width:85%;text-align:center;font:14px/1.5 var(--sans)}
@@ -135,6 +162,7 @@ h1{font:500 clamp(35px,3.42vw,62px)/1.08 var(--serif);letter-spacing:-.042em;tex
 .strip button[aria-pressed=true]{outline:2px solid var(--accent)}
 .guide{min-height:41px;gap:10px;font:13px/1.4 var(--sans);color:var(--soft)}
 .guide a{white-space:nowrap}
+.guide a[data-optic]{white-space:normal;text-align:right;color:var(--accent)}
 #stage.expanded{position:fixed;z-index:20;inset:0;width:100vw;height:100vh;height:100dvh;background:#171715;border-radius:0}
 #stage.expanded #mainPhoto{background:#171715}
 #stage.expanded .stage-top{top:max(22px,env(safe-area-inset-top))}

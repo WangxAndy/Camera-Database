@@ -1,6 +1,6 @@
 {
-  "schema_version": 3,
-  "revision": "0.3.0",
+  "schema_version": 4,
+  "revision": "0.4.0",
   "source": "https://github.com/WangxAndy/Camera-Database",
   "author": "WangxAndy",
   "license": "CC-BY-SA-4.0",
@@ -65,39 +65,39 @@
           ]
         }
       },
-      "revision": "0.2.0",
+      "revision": "0.4.0",
       "author": "WangxAndy",
       "license": "CC-BY-SA-4.0",
       "assets": [
         {
           "role": "source",
           "path": "cameras/leica-i-a/leica-i-a.blend",
-          "bytes": 7074815,
-          "sha256": "f2125019c927faa20b119c15054c5d534c47bbe1271f6627b5cfacea5a9c5d7f",
+          "bytes": 7074821,
+          "sha256": "157a5f245b14316e1be8c97101dff84dfeffbe922623dfbab0fcfd5dacffdd06",
           "up_axis": "Z",
           "unit": "m"
         },
         {
           "role": "exchange",
           "path": "cameras/leica-i-a/leica-i-a.glb",
-          "bytes": 12026504,
-          "sha256": "b2058a8b91ad699e18ee696ab7bd534d39e0cfbc2ab17aa46fbe942ddcd8929e",
+          "bytes": 12026508,
+          "sha256": "2fd3f91ccf0f5aed623de237973a56235b37832b02de065ac6ab1accacf1e8b5",
           "up_axis": "Y",
           "unit": "m"
         },
         {
           "role": "spatial",
           "path": "cameras/leica-i-a/leica-i-a.usdz",
-          "bytes": 13907073,
-          "sha256": "430483206eb394f452f39d3bcc0a851e2f05a08530155527ce5e96e89188b13c",
+          "bytes": 13907069,
+          "sha256": "52890b7f31761acc6a5e77a5a5ae1ac2b45a256f30cee948b57208c8e82e10a0",
           "up_axis": "Y",
           "unit": "m"
         },
         {
           "role": "preview",
           "path": "cameras/leica-i-a/front.jpg",
-          "bytes": 322694,
-          "sha256": "6be4f20af16469f172e805b8c43874694d1e6389492572d9f22098013a98da6e",
+          "bytes": 322708,
+          "sha256": "dcd5b02fee7bcebf7adab84146f7d41d346778a0a83c8fb3a9e4362686a54f43",
           "pixels": [
             1600,
             1120
@@ -109,8 +109,8 @@
         {
           "role": "preview",
           "path": "cameras/leica-i-a/back.jpg",
-          "bytes": 316541,
-          "sha256": "9c188b345c1d200333bae1cc0e7e95a3c40a068994c4455637bd8c73fe90748a",
+          "bytes": 316495,
+          "sha256": "457c7ca67f8ffd7e9e931ea25bcdd48322f1227b2d78ea79a7fbd6abbd59e7be",
           "pixels": [
             1600,
             1120
@@ -122,8 +122,8 @@
         {
           "role": "preview",
           "path": "cameras/leica-i-a/crown.jpg",
-          "bytes": 188831,
-          "sha256": "48354e4aceae0f7e7861ea1e2e7265f740b0e263c16c2fb00f48ec4d3348a34c",
+          "bytes": 188769,
+          "sha256": "37ce00ff38640c37280f12d42ac804b5abec1bc3057aa09afc1c0cbe08042c21",
           "pixels": [
             1600,
             1120
@@ -135,8 +135,8 @@
         {
           "role": "preview",
           "path": "cameras/leica-i-a/base.jpg",
-          "bytes": 188959,
-          "sha256": "e8b9f51904e704bc1ae6d64026f5508d0eb6ad0b655ad7b7cdf40ce2cb3b0aab",
+          "bytes": 189076,
+          "sha256": "1b11ed7a27e178543b8057c93b4228f9cc70caa5ca45fed9e8eb51e5b14e5fa4",
           "pixels": [
             1600,
             1120
@@ -148,8 +148,8 @@
         {
           "role": "preview",
           "path": "cameras/leica-i-a/elmar.jpg",
-          "bytes": 481435,
-          "sha256": "39eb4c4bd1e3e677e07e63646bbb729555c2869e7cf2b32ce70c74a2782dcf22",
+          "bytes": 481815,
+          "sha256": "3e565401ca1125636c14d2196f52d241c8eecfbaabef58b36a3e3736d037d5f1",
           "pixels": [
             1600,
             1120
@@ -161,8 +161,8 @@
         {
           "role": "preview",
           "path": "cameras/leica-i-a/transport.jpg",
-          "bytes": 334249,
-          "sha256": "c1072f8f23d599902da82fdda2cd00fdc6651141c956b998a0dadcea14726239",
+          "bytes": 334273,
+          "sha256": "014c12320ce39604d37a59a205d92ae4dd578e4ca438309c5409529a02ae1280",
           "pixels": [
             1600,
             1120
@@ -174,8 +174,8 @@
         {
           "role": "preview",
           "path": "cameras/leica-i-a/finder.jpg",
-          "bytes": 283608,
-          "sha256": "5b522f30502d458c2019313c0dea856b8f0844f76edb549f76a846dcf8fb1730",
+          "bytes": 283576,
+          "sha256": "0f2f5cd45692ccd3de15c264957f868b46764f736789d28a6305cfef3b2bed0a",
           "pixels": [
             1600,
             1120
@@ -398,6 +398,225 @@
       "aperture_max": null,
       "specimen": 1929,
       "assembly": null
+    },
+    {
+      "id": "leica-elmar-90-4-ltm-fat",
+      "type": "lens",
+      "brand": "Leica",
+      "system": "Leica",
+      "model": "Elmar 9 cm ƒ/4 (fat)",
+      "year": 1931,
+      "date_kind": "introduced",
+      "mount": "Leica LTM",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Elmar-4-9cm-Fat/A01259"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Elmar-4-9cm/AI-11-16448"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Elmar-4-9cm-black-nickel/AI-28-32401"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/de/Elmar-4-9cm-black-nickel/AI-30-34128"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.summichronica.com/screw-mount-lenses-90mm"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://leicasocietyinternational.org/blog/2018/05/third-party-leica-screw-mount-lenses-vintage-modern"
+        }
+      ],
+      "introduced": 1931,
+      "geometry": {
+        "kind": "photo-referenced reconstruction",
+        "source_blender": "5.2.5 LTS",
+        "parts": 245,
+        "triangles": 252247,
+        "xyz_bounds_mm": {
+          "min": [
+            -26.689,
+            -26.687,
+            -7.656
+          ],
+          "max": [
+            26.689,
+            26.687,
+            73.702
+          ],
+          "size": [
+            53.378,
+            53.374,
+            81.358
+          ]
+        }
+      },
+      "revision": "0.4.0",
+      "author": "WangxAndy",
+      "license": "CC-BY-SA-4.0",
+      "assets": [
+        {
+          "role": "source",
+          "path": "lenses/leica-elmar-90-4-ltm-fat/leica-elmar-90-4-ltm-fat.blend",
+          "bytes": 4356247,
+          "sha256": "d70e23257945668733e3f8cd65af70ec9151ed985d5aa1fccc521f420f26fad2",
+          "up_axis": "Z",
+          "unit": "m"
+        },
+        {
+          "role": "exchange",
+          "path": "lenses/leica-elmar-90-4-ltm-fat/leica-elmar-90-4-ltm-fat.glb",
+          "bytes": 10165500,
+          "sha256": "64c081e778c161e9fb36d5c7be763f3cc00c7185adf6f31abe9235d950bd473b",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "spatial",
+          "path": "lenses/leica-elmar-90-4-ltm-fat/leica-elmar-90-4-ltm-fat.usdz",
+          "bytes": 13165769,
+          "sha256": "a1b6cfb97734b718e8cefb3171ae52d33bc6497249543ed19b6b390afbd687be",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/leica-elmar-90-4-ltm-fat/front.jpg",
+          "bytes": 192183,
+          "sha256": "19ce19da05df5b8b0433731c914457e39ecf7f4c21465d527db98ca300dcdeba",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "front",
+          "title": "Front",
+          "title_zh": "正面"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/leica-elmar-90-4-ltm-fat/barrel.jpg",
+          "bytes": 203038,
+          "sha256": "554c1708cfff80be9160aa74a04d9681af2786a33fdee98f8e352c1a15e0fe3f",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "barrel",
+          "title": "Barrel",
+          "title_zh": "镜筒"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/leica-elmar-90-4-ltm-fat/mark.jpg",
+          "bytes": 190873,
+          "sha256": "6c423cd8f0f223bcad7ad41a2cffd650901a70704d2285279df5950a85691d12",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "mark",
+          "title": "Engraving",
+          "title_zh": "铭刻"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/leica-elmar-90-4-ltm-fat/back.jpg",
+          "bytes": 183894,
+          "sha256": "299539608b1764f5275e416dda724e86d66afc0aebeafbf6a00a38d93d671a4b",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "back",
+          "title": "Rear quarter",
+          "title_zh": "背面斜视"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/leica-elmar-90-4-ltm-fat/head.jpg",
+          "bytes": 190518,
+          "sha256": "cfdf5311b7def45052ad5c7374d56a0a31cc12b1fd76dbea8ff60601f4b661e4",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "head",
+          "title": "Elevation",
+          "title_zh": "正视"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/leica-elmar-90-4-ltm-fat/base.jpg",
+          "bytes": 216860,
+          "sha256": "bb7d8f95da134e48502af9fbd6558b237cbf0e1ca902bcfc1450199797e18579",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "base",
+          "title": "Rear fitting",
+          "title_zh": "后卡口"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/leica-elmar-90-4-ltm-fat/scale.jpg",
+          "bytes": 304859,
+          "sha256": "4a2bd0129c7ad83e9f84aba5b0e17644d981e4b7ecf98708248af1f6c812d0cf",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "scale",
+          "title": "Depth of field",
+          "title_zh": "景深标尺"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/leica-elmar-90-4-ltm-fat/iris.jpg",
+          "bytes": 266484,
+          "sha256": "5508ec2ec15052d7342aadd0cf322f55e55c6fcceea5d51d948d1a3df2a5866f",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "iris",
+          "title": "Diaphragm",
+          "title_zh": "光圈"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/leica-elmar-90-4-ltm-fat/mount.jpg",
+          "bytes": 241477,
+          "sha256": "9421df79fc6edcbd2cf3c6c46a8ff0b852518f1b290c47ac9ae2f6157e7fca96",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "mount",
+          "title": "Mount",
+          "title_zh": "卡口"
+        }
+      ],
+      "description": "An early coupled 9 cm Elmar with a nickel metre scale, an unnumbered name ring and a deep rear tunnel. The rim and screw fitting set the scale. The width of the focusing grip is estimated for this example.",
+      "description_zh": "以带测距联动的早期粗筒版为参照。公制刻度刻在镀镍斜面上，前环没有序列号，后筒较深。按前缘及螺口比例估算这件实物的调焦环外径。",
+      "lens": null,
+      "nominal_body_width_mm": null,
+      "focal_mm": 90,
+      "aperture_max": 4,
+      "specimen": null,
+      "assembly": null,
+      "datum": "flange"
     },
     {
       "id": "leica-elmar-50-35-ltm",
@@ -910,6 +1129,27 @@
             ],
             "nodes": 238,
             "triangles": 200054
+          }
+        ],
+        "fittings": [
+          {
+            "lens_id": "leica-elmar-90-4-ltm-fat",
+            "kit_mm": [
+              133.0705,
+              107.3858,
+              64.4871
+            ],
+            "lens_mm": [
+              53.378,
+              81.3583,
+              53.3742
+            ],
+            "spread_mm": [
+              133.0705,
+              150.3858,
+              64.4871
+            ],
+            "triangles": 547357
           }
         ]
       }
@@ -1500,7 +1740,7 @@
         "kind": "photo-referenced reconstruction",
         "source_blender": "5.2.5 LTS",
         "parts": 295,
-        "triangles": 173603,
+        "triangles": 173795,
         "xyz_bounds_mm": {
           "min": [
             -25.169,
@@ -1519,39 +1759,39 @@
           ]
         }
       },
-      "revision": "0.2.0",
+      "revision": "0.4.0",
       "author": "WangxAndy",
       "license": "CC-BY-SA-4.0",
       "assets": [
         {
           "role": "source",
           "path": "lenses/leica-summicron-5cm-2-collapsible-m/leica-summicron-5cm-2-collapsible-m.blend",
-          "bytes": 2418520,
-          "sha256": "b212f15d8bd6bd8e17fbb9eff017a333c39ab9b8923d9d2cf3dd4abd65c29d87",
+          "bytes": 2419695,
+          "sha256": "5544505899db91997e2ce295046bd07507e97ba36986fb2a6061e6d28d59d178",
           "up_axis": "Z",
           "unit": "m"
         },
         {
           "role": "exchange",
           "path": "lenses/leica-summicron-5cm-2-collapsible-m/leica-summicron-5cm-2-collapsible-m.glb",
-          "bytes": 6485624,
-          "sha256": "a7858f1e7f93a3b3c7bca85c669ecddb5ae0f6b3fc75a0e0bf85be3d7f761e77",
+          "bytes": 6490156,
+          "sha256": "8421a2b2cce7f969bfbe9de0d4db0790e4a26d47a6e04982ef5f781b61851e84",
           "up_axis": "Y",
           "unit": "m"
         },
         {
           "role": "spatial",
           "path": "lenses/leica-summicron-5cm-2-collapsible-m/leica-summicron-5cm-2-collapsible-m.usdz",
-          "bytes": 9203259,
-          "sha256": "ed591f252e90c816b5d71c8c810a141dae36d1fe82f63eec9d782ca94b7a3b47",
+          "bytes": 9212757,
+          "sha256": "b15de5fd3fb5689c0003ac6d701be4aeb276578acb984d9cc93b77593ac8b943",
           "up_axis": "Y",
           "unit": "m"
         },
         {
           "role": "preview",
           "path": "lenses/leica-summicron-5cm-2-collapsible-m/front.jpg",
-          "bytes": 240531,
-          "sha256": "953ebc9974569e3772fe4ed02c76d626d2ec2ab053de3d94ccb0f624ffd08442",
+          "bytes": 240681,
+          "sha256": "2347d1726ca3dc0c90582749d4d5c280fc6e403892c8b159ad16900abf575302",
           "pixels": [
             1600,
             1120
@@ -1563,8 +1803,8 @@
         {
           "role": "preview",
           "path": "lenses/leica-summicron-5cm-2-collapsible-m/back.jpg",
-          "bytes": 215607,
-          "sha256": "23a9ed6fa4763fe9a4e4f5dd3a71c4fba9710314b13064b24dfb6a8dbbfffcfd",
+          "bytes": 215554,
+          "sha256": "130d4da4556821d57db79e9a7e3b7b18731eabf882682fc43dd353fd2fca5869",
           "pixels": [
             1600,
             1120
@@ -1576,8 +1816,8 @@
         {
           "role": "preview",
           "path": "lenses/leica-summicron-5cm-2-collapsible-m/crown.jpg",
-          "bytes": 227129,
-          "sha256": "87b0ea7ed18f8818fe9ae0564072d2f2d2c14c9845adf21c96dc9edb33cce167",
+          "bytes": 226865,
+          "sha256": "e8009137bf7ff8447bdfe4420cf8ae85ae452a105125d421fc5be8b4d3ad22ee",
           "pixels": [
             1600,
             1120
@@ -1589,8 +1829,8 @@
         {
           "role": "preview",
           "path": "lenses/leica-summicron-5cm-2-collapsible-m/base.jpg",
-          "bytes": 200281,
-          "sha256": "ce38aee9f89f375e4f7d962035ab5d1e88d5765cf86484c2c43ef724c38aab35",
+          "bytes": 200228,
+          "sha256": "8943037e6bfbb22b23ba9c55235c12e8bea66facf373232cfbe95e1909b12b18",
           "pixels": [
             1600,
             1120
@@ -1602,8 +1842,8 @@
         {
           "role": "preview",
           "path": "lenses/leica-summicron-5cm-2-collapsible-m/barrel.jpg",
-          "bytes": 222259,
-          "sha256": "7098111738b6fb07583c54eeb1a79c8e44841b6b42f9eb8612374230d7455e58",
+          "bytes": 218877,
+          "sha256": "04959bedf903812dc3260e3d4fcefc6851c5c622ad6e113efe30b056e1cdc565",
           "pixels": [
             1600,
             1120
@@ -1615,8 +1855,8 @@
         {
           "role": "preview",
           "path": "lenses/leica-summicron-5cm-2-collapsible-m/tab.jpg",
-          "bytes": 228595,
-          "sha256": "a0d9a5231b57b65e5540cddb8bb401c592c48fe8e1287d3b0079f5715dbb14b2",
+          "bytes": 228501,
+          "sha256": "a95cb66a95aafdae7db17b591d1958e78aa7d693f6820cf05a13643a2b0f8a4c",
           "pixels": [
             1600,
             1120
@@ -1632,6 +1872,229 @@
       "nominal_body_width_mm": null,
       "focal_mm": 50,
       "aperture_max": 2,
+      "specimen": null,
+      "assembly": null,
+      "datum": "flange"
+    },
+    {
+      "id": "zeiss-sonnar-c-150-4",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Sonnar C 150 mm ƒ/4",
+      "year": 1957,
+      "date_kind": "introduced",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "Satin chrome · B50",
+      "references": [
+        {
+          "title": "Reference views",
+          "url": "https://kamerastore.com/en-eu/products/hasselblad-150mm-f4-sonnar-c-silver-20060-hasselblad-v-t156663"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.prophotodc.com/hasselblad-compur-sonnar-150mm-f4.html"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.kenrockwell.com/hasselblad/150mm-f4-c.htm"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/List_of_lenses_for_Hasselblad_cameras"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/articles/the-hasselblad-v-system-master-guide-c-and-c-t-star-lenses"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://kamerastore.com/en-fi/products/hasselblad-150mm-f4-sonnar-c-silver-20060-hasselblad-v-t157134"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.graphics.cornell.edu/~westin/misc/mounts-by-register.html"
+        }
+      ],
+      "introduced": 1957,
+      "geometry": {
+        "kind": "photo-referenced reconstruction",
+        "source_blender": "5.2.5 LTS",
+        "parts": 476,
+        "triangles": 293352,
+        "xyz_bounds_mm": {
+          "min": [
+            -39.747,
+            -39.439,
+            -5.298
+          ],
+          "max": [
+            39.579,
+            39.439,
+            96.133
+          ],
+          "size": [
+            79.327,
+            78.878,
+            101.431
+          ]
+        }
+      },
+      "revision": "0.4.0",
+      "author": "WangxAndy",
+      "license": "CC-BY-SA-4.0",
+      "assets": [
+        {
+          "role": "source",
+          "path": "lenses/zeiss-sonnar-c-150-4/zeiss-sonnar-c-150-4.blend",
+          "bytes": 2693049,
+          "sha256": "edc1b5deb197eef5460669182ea19037d39fa460ab45a59aff9ee4841606e2fc",
+          "up_axis": "Z",
+          "unit": "m"
+        },
+        {
+          "role": "exchange",
+          "path": "lenses/zeiss-sonnar-c-150-4/zeiss-sonnar-c-150-4.glb",
+          "bytes": 9808016,
+          "sha256": "fbec39649d56b9f34ba74c86b54f5b17a857913f520f25444a306c192c432eab",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "spatial",
+          "path": "lenses/zeiss-sonnar-c-150-4/zeiss-sonnar-c-150-4.usdz",
+          "bytes": 14142606,
+          "sha256": "1c3d22700290f57b00bd4ef52e3248697754350f6953e1061a598db8ca600c8a",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/zeiss-sonnar-c-150-4/front.jpg",
+          "bytes": 231123,
+          "sha256": "6a5b867c67f1a3ff7ae4e90e344714d9b08ab59c06c1fcc1109c01fb5f37bcf7",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "front",
+          "title": "Front",
+          "title_zh": "正面"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/zeiss-sonnar-c-150-4/barrel.jpg",
+          "bytes": 232100,
+          "sha256": "301a4af11c69da948b096f94857d12033bdf7dc3b49df9fe41628ea7c3ce31c4",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "barrel",
+          "title": "Barrel",
+          "title_zh": "镜筒"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/zeiss-sonnar-c-150-4/mark.jpg",
+          "bytes": 224385,
+          "sha256": "21005928c202c186b2a7ab808cdc09b45d62d073b975d67eb42935c5f235b3ba",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "mark",
+          "title": "Engraving",
+          "title_zh": "铭刻"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/zeiss-sonnar-c-150-4/back.jpg",
+          "bytes": 212169,
+          "sha256": "434a98004a18d2ca844e78a1aaf51e4cc315486e1a62033874b7a9abd837df2c",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "back",
+          "title": "Rear quarter",
+          "title_zh": "背面斜视"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/zeiss-sonnar-c-150-4/head.jpg",
+          "bytes": 206891,
+          "sha256": "4436ec11754b16e65c29db9eddfe1dd2ca53293abdfb13efa4266ce9dc13bbd8",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "head",
+          "title": "Elevation",
+          "title_zh": "正视"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/zeiss-sonnar-c-150-4/base.jpg",
+          "bytes": 229617,
+          "sha256": "3962404b4cbf28dfc105d744445b69bc51dcb8f0c44fa8d69d5b326e405094af",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "base",
+          "title": "Rear fitting",
+          "title_zh": "后卡口"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/zeiss-sonnar-c-150-4/mount.jpg",
+          "bytes": 393911,
+          "sha256": "70591d52636c8ceb5c8697bb25ee087350060d2e2ec7c24875ff2c0c32333155",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "mount",
+          "title": "Mount",
+          "title_zh": "卡口"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/zeiss-sonnar-c-150-4/shutter.jpg",
+          "bytes": 360755,
+          "sha256": "8d5b27dfd225a9737b48c7f2a3fa310a82d1236e90d8da4131527bf1ed8180c6",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "shutter",
+          "title": "Shutter",
+          "title_zh": "快门"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/zeiss-sonnar-c-150-4/sync.jpg",
+          "bytes": 380654,
+          "sha256": "73d8ef37af501e4d8469e36be044221ec5fa4faf15cf50325418dd6fdd9013f1",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "sync",
+          "title": "Sync contact",
+          "title_zh": "闪光同步接点"
+        }
+      ],
+      "description": "Satin chrome and a distance scale in feet. The aperture and shutter speed share a release tab. Look past the mount to see the rounded corners of the square rear opening.",
+      "description_zh": "银色镜筒，英尺刻度。光圈环与快门环由拨片联动。翻到背面，可见圆角方形的后口和上弦轴。",
+      "lens": null,
+      "nominal_body_width_mm": null,
+      "focal_mm": 150,
+      "aperture_max": 4,
       "specimen": null,
       "assembly": null,
       "datum": "flange"
@@ -1711,39 +2174,39 @@
           ]
         }
       },
-      "revision": "0.3.0",
+      "revision": "0.4.0",
       "author": "WangxAndy",
       "license": "CC-BY-SA-4.0",
       "assets": [
         {
           "role": "source",
           "path": "cameras/rollei-rolleiflex-28f/rollei-rolleiflex-28f.blend",
-          "bytes": 8106252,
-          "sha256": "4d953eaf00261a930b4ca5cf1542184be72c8ff87f4378a28bd8a3dd73362561",
+          "bytes": 8107433,
+          "sha256": "b25298f6317a90623a6e437b28f8f9365b12d96c7169b4c9d7bb6f24147224e4",
           "up_axis": "Z",
           "unit": "m"
         },
         {
           "role": "exchange",
           "path": "cameras/rollei-rolleiflex-28f/rollei-rolleiflex-28f.glb",
-          "bytes": 18371692,
-          "sha256": "9feea7005fd72f3b4f17329fb809d2b37bb1fc618f6a8e34da6ada75b9435d21",
+          "bytes": 18371712,
+          "sha256": "c3487248c2f28a5a71f164197817376977616bc66b1605442ee518f8dc701b4a",
           "up_axis": "Y",
           "unit": "m"
         },
         {
           "role": "spatial",
           "path": "cameras/rollei-rolleiflex-28f/rollei-rolleiflex-28f.usdz",
-          "bytes": 24260515,
-          "sha256": "356ce30e20c3e32eaa0045ec66f3fa6526756bfc99abc57db12fd1920ea9d94d",
+          "bytes": 24260472,
+          "sha256": "b37fb7b021688a5b209389f66f1376cefc861b51a6deea45310ae8a74f13539f",
           "up_axis": "Y",
           "unit": "m"
         },
         {
           "role": "preview",
           "path": "cameras/rollei-rolleiflex-28f/front.jpg",
-          "bytes": 281136,
-          "sha256": "49d8a81fded8643b65d4cf68da5c0bc99cdbbdf7cc4f5714739793c6d339697d",
+          "bytes": 281185,
+          "sha256": "7cddc87eae88707a0ead66000311a5f309b1cf3748aacdaff1f10563ff96e0fe",
           "pixels": [
             1600,
             1120
@@ -1755,8 +2218,8 @@
         {
           "role": "preview",
           "path": "cameras/rollei-rolleiflex-28f/opened.jpg",
-          "bytes": 258023,
-          "sha256": "331e3c0eb49ff764af99b5d3e5fefd23c5c74cf83d041b3559f3d8418f72c048",
+          "bytes": 258062,
+          "sha256": "18df6ba0b166a13537a9074d4c4a6b34fed6f75d4dfa392fecbe57b0a5541c33",
           "pixels": [
             1600,
             1120
@@ -1768,8 +2231,8 @@
         {
           "role": "preview",
           "path": "cameras/rollei-rolleiflex-28f/ground.jpg",
-          "bytes": 190192,
-          "sha256": "393053f450dcee552575e93e143036086997c3a703b73d05b44d117b83c92796",
+          "bytes": 190066,
+          "sha256": "5237b0be51017815bc361ffd6aa6a68bbd2efde46a9f1654d56c8a3758faae65",
           "pixels": [
             1600,
             1120
@@ -1781,8 +2244,8 @@
         {
           "role": "preview",
           "path": "cameras/rollei-rolleiflex-28f/openback.jpg",
-          "bytes": 225974,
-          "sha256": "8c994b3ad979c975cdce6e4397090e3568728a607baebd79e04c393bc1b375a7",
+          "bytes": 226042,
+          "sha256": "edfb00c310b31b5e80ac0945e924f472e51cfa292b993b8300d4b937c7875f1b",
           "pixels": [
             1600,
             1120
@@ -1794,8 +2257,8 @@
         {
           "role": "preview",
           "path": "cameras/rollei-rolleiflex-28f/back.jpg",
-          "bytes": 287173,
-          "sha256": "ccc982bd3bd6eb348cc6d8794b60914824568078c7de57c54a10caf5bf58a359",
+          "bytes": 287235,
+          "sha256": "5f86d572bf5684d05f2e40a98d03763146f469d0d36c170bf414709f7a9eaf76",
           "pixels": [
             1600,
             1120
@@ -1807,8 +2270,8 @@
         {
           "role": "preview",
           "path": "cameras/rollei-rolleiflex-28f/crown.jpg",
-          "bytes": 316134,
-          "sha256": "2fbb55441950460fd7e0b9eecf71e6a88b15d7e2d86c3885c6bcc0b49d822660",
+          "bytes": 315968,
+          "sha256": "838db26a3bca2ae740716377abd0047632be10e9495aa4388855b6392d68bdc7",
           "pixels": [
             1600,
             1120
@@ -1820,8 +2283,8 @@
         {
           "role": "preview",
           "path": "cameras/rollei-rolleiflex-28f/base.jpg",
-          "bytes": 262925,
-          "sha256": "a71160b575a80a9037a824db75b89982bb3902b8b13009513effb32861a0cfb0",
+          "bytes": 263103,
+          "sha256": "16f6c18a07775821c74149dbb464eed5b6ea536b758214279fe31b00ba91b885",
           "pixels": [
             1600,
             1120
@@ -1833,8 +2296,8 @@
         {
           "role": "preview",
           "path": "cameras/rollei-rolleiflex-28f/head.jpg",
-          "bytes": 250330,
-          "sha256": "bcaa45330462961cb65f04c347fe5e5dc871985177ab3303fab35b71c6ed977f",
+          "bytes": 251714,
+          "sha256": "93da90132459af30aa31b792419e2f6f96b852795483be477e18039520ec1fdc",
           "pixels": [
             1600,
             1120
@@ -1846,8 +2309,8 @@
         {
           "role": "preview",
           "path": "cameras/rollei-rolleiflex-28f/cells.jpg",
-          "bytes": 386594,
-          "sha256": "7e00f9abdb36f43ad56a730dfbe27edc64c8ecb81ae02e37db8dd03610acba50",
+          "bytes": 387207,
+          "sha256": "d2a678890a572d4b710be720e4342166730fcadc800abae02817a56616ac9dd1",
           "pixels": [
             1600,
             1120
@@ -1859,8 +2322,8 @@
         {
           "role": "preview",
           "path": "cameras/rollei-rolleiflex-28f/shutter.jpg",
-          "bytes": 416820,
-          "sha256": "270d164fc8472319f369940906ebd3d979270ad09e8bc10e9d62666afde1031e",
+          "bytes": 416365,
+          "sha256": "249f0dc28af49cd83b8c3d5f79eefe736ab3d2c2f70762d44745c2f0fcac3b2e",
           "pixels": [
             1600,
             1120
@@ -1872,8 +2335,8 @@
         {
           "role": "preview",
           "path": "cameras/rollei-rolleiflex-28f/meter.jpg",
-          "bytes": 432246,
-          "sha256": "111a131c5869e7a2c6dbf04baef4a6f5790ae71664eacae7baa1bc906b7494d9",
+          "bytes": 431441,
+          "sha256": "f96e49f8635328f54f1c9f5eadd27542c3ae2ba0cf6f5bd449d18644d305bcb9",
           "pixels": [
             1600,
             1120
@@ -1885,8 +2348,8 @@
         {
           "role": "preview",
           "path": "cameras/rollei-rolleiflex-28f/wind.jpg",
-          "bytes": 333685,
-          "sha256": "2d828c063f208aae47ccdfaa173595d87935ac8e3c90ffbf7afd329bda4aefab",
+          "bytes": 333665,
+          "sha256": "620725506b6915910e288a5f62cda219bc59cbd7b29f2cf6c6a7ac6e7fd0333b",
           "pixels": [
             1600,
             1120
@@ -1898,8 +2361,8 @@
         {
           "role": "preview",
           "path": "cameras/rollei-rolleiflex-28f/badge.jpg",
-          "bytes": 400821,
-          "sha256": "8529f55a1c57a9e708dd43f667616e38e45bf8f5fb24c969134315e08be8de3e",
+          "bytes": 400282,
+          "sha256": "913c77f1956de3a36c1f17a512112d56954bd79e5377fad382789ec685eea1b1",
           "pixels": [
             1600,
             1120
@@ -2284,7 +2747,7 @@
         "kind": "photo-referenced reconstruction",
         "source_blender": "5.2.5 LTS",
         "parts": 888,
-        "triangles": 450601,
+        "triangles": 450553,
         "xyz_bounds_mm": {
           "min": [
             -60.613,
@@ -2303,39 +2766,39 @@
           ]
         }
       },
-      "revision": "0.3.0",
+      "revision": "0.4.0",
       "author": "WangxAndy",
       "license": "CC-BY-SA-4.0",
       "assets": [
         {
           "role": "source",
           "path": "cameras/hasselblad-500cm/hasselblad-500cm.blend",
-          "bytes": 8755706,
-          "sha256": "c9446cc8e983f1ef41c0b158f3150a6580a138a4c016f0208e75843835411263",
+          "bytes": 8770955,
+          "sha256": "3c700a7fb8dda660c0c00603dc1b7c669ca350e8d85c6445f97fc4d02988a6d1",
           "up_axis": "Z",
           "unit": "m"
         },
         {
           "role": "exchange",
           "path": "cameras/hasselblad-500cm/hasselblad-500cm.glb",
-          "bytes": 20982920,
-          "sha256": "f5b86af2883e360fdaebeee5161c5a81515231c59c02f6685d27bb8ebfc90446",
+          "bytes": 20977704,
+          "sha256": "650e23c79077ee3c9beea74277aa65aa2cf4dcd857c671f76f8e2204d3fe3501",
           "up_axis": "Y",
           "unit": "m"
         },
         {
           "role": "spatial",
           "path": "cameras/hasselblad-500cm/hasselblad-500cm.usdz",
-          "bytes": 26769667,
-          "sha256": "d51817862e248e32195988ac73f2fe0e7bfabe9e869413e73906398083151475",
+          "bytes": 26767884,
+          "sha256": "64971687a87e543e6cd80c6c521821f3d3cdfd3f3ad086e50af0929ae281f65a",
           "up_axis": "Y",
           "unit": "m"
         },
         {
           "role": "preview",
           "path": "cameras/hasselblad-500cm/front.jpg",
-          "bytes": 304815,
-          "sha256": "ddc0fc3f8d1c6b9b1fa157d846e9d7598478cdc7d1d7fd0349595a6c6a3793a4",
+          "bytes": 304810,
+          "sha256": "0717f9f319762e1003385f3e0e4cff96d9d1e28e44ad732a0ac7b255f7aa2816",
           "pixels": [
             1600,
             1120
@@ -2347,8 +2810,8 @@
         {
           "role": "preview",
           "path": "cameras/hasselblad-500cm/separated.jpg",
-          "bytes": 251237,
-          "sha256": "d7bd968d337cb91bf9349b6bb2a6ce44747ecda49c34af079208bd8281a514d4",
+          "bytes": 251241,
+          "sha256": "f73701e52098e4d3abb5c0c4146e566f66c908f8c47539649b11187fb5cb2359",
           "pixels": [
             1600,
             1120
@@ -2360,8 +2823,8 @@
         {
           "role": "preview",
           "path": "cameras/hasselblad-500cm/throat.jpg",
-          "bytes": 300456,
-          "sha256": "dc939081a52765cb80ab469557df1228044f09362c3e111db88ddf172a65bfd9",
+          "bytes": 300431,
+          "sha256": "7c88f988becf86913b7a53adaa0cfd3b723798e5744e79dfaab678bc3627900c",
           "pixels": [
             1600,
             1120
@@ -2373,8 +2836,8 @@
         {
           "role": "preview",
           "path": "cameras/hasselblad-500cm/ground.jpg",
-          "bytes": 254250,
-          "sha256": "0d344611c54ac021c10bd77aba8dc0ba8e898030cb28b0aa758683e0f31c3083",
+          "bytes": 254219,
+          "sha256": "96c67c922f101e9afc92683b47c71a65b360b915f1f14373466efc0bca2dda29",
           "pixels": [
             1600,
             1120
@@ -2386,8 +2849,8 @@
         {
           "role": "preview",
           "path": "cameras/hasselblad-500cm/darkslide.jpg",
-          "bytes": 240402,
-          "sha256": "1437c78bb5f71ef9d733602ef9064907d7dbe1c3ce361f96ad9020a377b333f4",
+          "bytes": 240365,
+          "sha256": "47d25aab3357b1c9a6c7eedaa87a12c6934dbf97868dde3c13f426f9078e5d11",
           "pixels": [
             1600,
             1120
@@ -2399,8 +2862,8 @@
         {
           "role": "preview",
           "path": "cameras/hasselblad-500cm/wind.jpg",
-          "bytes": 482367,
-          "sha256": "f68123538cb554e3224caefea9ebdc1d0229004f1914efcbac7fe9796ea7357f",
+          "bytes": 482384,
+          "sha256": "6d4ad7dc74d010db9dcbc9079220779ab08f28ac71e1c582afb3f815a5202a8d",
           "pixels": [
             1600,
             1120
@@ -2412,8 +2875,8 @@
         {
           "role": "preview",
           "path": "cameras/hasselblad-500cm/side.jpg",
-          "bytes": 338554,
-          "sha256": "9d2879534df4f7e2b3efc83427844a3dc32d306e96e468f494fb8e22a68dcdd4",
+          "bytes": 338730,
+          "sha256": "6d99b0ab32e1b32b13c7561e9e09fa16adf711847ee21689cb3d069d040487c8",
           "pixels": [
             1600,
             1120
@@ -2425,8 +2888,8 @@
         {
           "role": "preview",
           "path": "cameras/hasselblad-500cm/back.jpg",
-          "bytes": 345665,
-          "sha256": "f2cf8240bd0b8a3e54549dbed21681b0958d17e7c6f4ad344ecf273f943f389f",
+          "bytes": 345780,
+          "sha256": "dfea9d48413fedc71f454e8e0765333263b893b43c34e97697117b9ceb703c49",
           "pixels": [
             1600,
             1120
@@ -2438,8 +2901,8 @@
         {
           "role": "preview",
           "path": "cameras/hasselblad-500cm/crown.jpg",
-          "bytes": 289434,
-          "sha256": "0c84fbfb1c63fb59882dc22ff66cd3620309c38cfb87f1ccf0b2fd41869c56e3",
+          "bytes": 289480,
+          "sha256": "e3f1c8e29bcc9961455adee2a916f2b6217d0be2f9459865cfbb6785f337497f",
           "pixels": [
             1600,
             1120
@@ -2451,8 +2914,8 @@
         {
           "role": "preview",
           "path": "cameras/hasselblad-500cm/base.jpg",
-          "bytes": 315116,
-          "sha256": "35e2b98648b8a35579334750c8a233715dee004e933a45dcc4697f5e3bf240fb",
+          "bytes": 315207,
+          "sha256": "e8d622ad79f912433b3a28ee4da8f36eaf6367a9c56cf739ad9ffba4f1600448",
           "pixels": [
             1600,
             1120
@@ -2500,7 +2963,7 @@
               0
             ],
             "nodes": 457,
-            "triangles": 237492
+            "triangles": 237444
           },
           {
             "key": "Finder",
@@ -2525,6 +2988,416 @@
             ],
             "nodes": 128,
             "triangles": 58448
+          }
+        ],
+        "fittings": [
+          {
+            "lens_id": "zeiss-sonnar-c-150-4",
+            "kit_mm": [
+              109.604,
+              218.1935,
+              106.6863
+            ],
+            "lens_mm": [
+              79.3267,
+              101.431,
+              78.8785
+            ],
+            "spread_mm": [
+              109.604,
+              357.1935,
+              160.6863
+            ],
+            "triangles": 506461
+          }
+        ]
+      }
+    },
+    {
+      "id": "rollei-rolleiflex-sl35",
+      "type": "camera",
+      "brand": "Rollei",
+      "system": "Rollei",
+      "model": "Rolleiflex SL35",
+      "year": 1970,
+      "date_kind": "production",
+      "mount": "Rollei QBM",
+      "medium": "film",
+      "film": "135",
+      "category": "35 mm SLR",
+      "variant": null,
+      "references": [
+        {
+          "title": "Reference views",
+          "url": "https://mikeeckman.com/2018/04/rolleiflex-sl35-1970/"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.leitz-auction.com/en/Rolleiflex-SL35-chrome/AI-6-24183"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://kameramuseum.de/objekte/rollei-rolleiflex-sl-35/"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.optiksammlung.de/Rollei/RolleiflexSL35.html"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://lippisches-kameramuseum.de/Rollei/Rolleiflex_SL35.htm"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.35mmc.com/05/05/2025/rolleiflex-sl35-a-review-of-a-west-german-made-35mm-slr/"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.trailerdego.com/?p=11343"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.vintagecameragear.com/en/product/rollei-hft-planar-18-50-mm-objektiv-lens-qbm-anschluss-mount-91571/"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://kamerastore.com/en-sg/products/rollei-50mm-f1-8-planar-hft-rollei-qbm-t162683?variant=55558440485197"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.stichtingbehoudvanoud.nl/onze-collectie/fotografica/fototoestellen/rollei"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://japb.net/theory/lensmounts/rollei-qbm/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.graphics.cornell.edu/~westin/misc/mounts-by-register.html"
+        }
+      ],
+      "introduced": null,
+      "geometry": {
+        "kind": "photo-referenced reconstruction",
+        "source_blender": "5.2.5 LTS",
+        "parts": 667,
+        "triangles": 331547,
+        "xyz_bounds_mm": {
+          "min": [
+            -73.258,
+            -77.405,
+            -0.074
+          ],
+          "max": [
+            72.911,
+            20.591,
+            92.658
+          ],
+          "size": [
+            146.169,
+            97.996,
+            92.732
+          ]
+        }
+      },
+      "revision": "0.4.0",
+      "author": "WangxAndy",
+      "license": "CC-BY-SA-4.0",
+      "assets": [
+        {
+          "role": "source",
+          "path": "cameras/rollei-rolleiflex-sl35/rollei-rolleiflex-sl35.blend",
+          "bytes": 8189775,
+          "sha256": "ac7dd7b67e5bcfaf1d22498aa5f8861a2b826ca5d87d0119a40158146896db95",
+          "up_axis": "Z",
+          "unit": "m"
+        },
+        {
+          "role": "exchange",
+          "path": "cameras/rollei-rolleiflex-sl35/rollei-rolleiflex-sl35.glb",
+          "bytes": 17161252,
+          "sha256": "c4458378573ab62d18c73aa387498118ddf1433d54884ef9d3677899ef9d3613",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "spatial",
+          "path": "cameras/rollei-rolleiflex-sl35/rollei-rolleiflex-sl35.usdz",
+          "bytes": 21513411,
+          "sha256": "868f3b122d9b6be119ff5e1e55c6e0c5e60361a27015c95ca96c4aba39118a8e",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-sl35/front.jpg",
+          "bytes": 297868,
+          "sha256": "c6015c33247b66b700842bc2c21c5ee24417168625edf64c57b5fbe46938a4f3",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "front",
+          "title": "Front",
+          "title_zh": "正面"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-sl35/film.jpg",
+          "bytes": 159731,
+          "sha256": "b81c748d8860579a409eafca41bbd700f166f49be31f7b7a298e383cc89ba955",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "film",
+          "title": "Film door open",
+          "title_zh": "打开后盖"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-sl35/throat.jpg",
+          "bytes": 363651,
+          "sha256": "39f0792200a866519d68fe1bb784532eee8421b1e270c5e7082427ec30938918",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "throat",
+          "title": "Body mount",
+          "title_zh": "机身卡口"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-sl35/separated.jpg",
+          "bytes": 274004,
+          "sha256": "51fbbff4a72032fd5632a3feba42a1817c588179208a3b61b2b8fb500ad60887",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "separated",
+          "title": "Exploded view",
+          "title_zh": "分解视图"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-sl35/crown.jpg",
+          "bytes": 250614,
+          "sha256": "c47c58a72606004f1e0ed47b822dd3ed01043ec57389b7fcf3ca8cb96222e60d",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "crown",
+          "title": "Top",
+          "title_zh": "机顶"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-sl35/transport.jpg",
+          "bytes": 329256,
+          "sha256": "9a49d33fd4a6fe2c1ae6f24fa2ea9220b73e04498405610a741220ea9ce41683",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "transport",
+          "title": "Transport",
+          "title_zh": "过片机构"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-sl35/rewind.jpg",
+          "bytes": 320116,
+          "sha256": "6fcd3483307d1f667dced49c451cedf5d2d2a22889d7078ec5a6cfb5868179d0",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "rewind",
+          "title": "Rewind crank",
+          "title_zh": "回卷柄"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-sl35/head.jpg",
+          "bytes": 359722,
+          "sha256": "021e7ac5021e5bcd133380413ccdb733f05e500fb00b689e4a71d0307dcc2971",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "head",
+          "title": "Elevation",
+          "title_zh": "正视"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-sl35/back.jpg",
+          "bytes": 352165,
+          "sha256": "1ae700c1ebc212b0e20540f9d72d3bceb6898516726598fbb653bed340a32ee9",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "back",
+          "title": "Rear",
+          "title_zh": "背面"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-sl35/mirror.jpg",
+          "bytes": 454781,
+          "sha256": "4ed3f3fce3b6010b836d5d7575108fd3fd26eef4abece8339940a4474656f483",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "mirror",
+          "title": "Mirror chamber",
+          "title_zh": "反光镜室"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-sl35/channels.jpg",
+          "bytes": 229622,
+          "sha256": "dfcc486feb5a7d22e6aa47a147e7f30980f227a12e0350ba4fbd2f55f42cb32f",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "channels",
+          "title": "Film path",
+          "title_zh": "走片轨道"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-sl35/roll.jpg",
+          "bytes": 198296,
+          "sha256": "67c0bc1020f73ded4bf5ed3b1aada7d6992dfd14320159657342ff235ef94cd4",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "roll",
+          "title": "Take-up spool",
+          "title_zh": "收片轴"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/rollei-rolleiflex-sl35/base.jpg",
+          "bytes": 222263,
+          "sha256": "bf217a647f3bdb76b090e7f95b0845e4d89d2aa8ac7e5ccf57a9a2cd93e4f8af",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "base",
+          "title": "Bottom",
+          "title_zh": "底部"
+        }
+      ],
+      "description": "An early chrome housing made in Germany, shown with a later HFT Planar. Open the back to follow the cartridge fork, the two rails, the sprocket and the take-up spool. The shoulder button meters at the working aperture on the original camera.",
+      "description_zh": "以德国制造的早期银顶机身为参照，搭配后期 HFT Planar。打开后盖可从胶卷仓沿导轨看到齿轮和收片轴。原机用快门盘旁的按键收缩光圈测光。",
+      "lens": "Rollei-HFT Planar 50 mm ƒ/1.8",
+      "nominal_body_width_mm": 141,
+      "focal_mm": null,
+      "aperture_max": null,
+      "specimen": null,
+      "assembly": {
+        "lens_id": "rollei-hft-planar-50-18-qbm",
+        "blender_flange_mm": [
+          6.263,
+          -30.414,
+          32.184
+        ],
+        "rotate_x_deg": 90,
+        "parts": [
+          {
+            "key": "Body",
+            "en": "Body",
+            "zh": "机身",
+            "offset_mm": [
+              0,
+              0,
+              0
+            ],
+            "nodes": 427,
+            "triangles": 193228
+          },
+          {
+            "key": "Lens",
+            "en": "Lens",
+            "zh": "镜头",
+            "offset_mm": [
+              0,
+              -61,
+              0
+            ],
+            "nodes": 222,
+            "triangles": 128951
+          },
+          {
+            "key": "Door",
+            "en": "Film door",
+            "zh": "后盖",
+            "offset_mm": [
+              0,
+              0,
+              0
+            ],
+            "nodes": 18,
+            "triangles": 9368
+          }
+        ],
+        "film_door": {
+          "key": "Door",
+          "offset_mm": [
+            -140.25716,
+            18.94239,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            166.65
+          ],
+          "open_size_mm": [
+            283.326,
+            112.165,
+            92.732
+          ],
+          "open_views": [
+            "film",
+            "channels",
+            "roll"
+          ]
+        },
+        "fittings": [
+          {
+            "lens_id": "rollei-hft-distagon-35-28-qbm",
+            "kit_mm": [
+              146.1694,
+              103.815,
+              92.7318
+            ],
+            "lens_mm": [
+              61.8981,
+              60.6875,
+              61.89
+            ],
+            "spread_mm": [
+              146.1694,
+              164.815,
+              92.7318
+            ],
+            "triangles": 378295,
+            "film_mm": [
+              283.3263,
+              117.9843,
+              92.7318
+            ]
           }
         ]
       }
@@ -2581,12 +3454,12 @@
         "kind": "photo-referenced reconstruction",
         "source_blender": "5.2.5 LTS",
         "parts": 457,
-        "triangles": 237492,
+        "triangles": 237444,
         "xyz_bounds_mm": {
           "min": [
             -39.747,
             -38.97,
-            -5.316
+            -5.298
           ],
           "max": [
             39.106,
@@ -2596,43 +3469,43 @@
           "size": [
             78.853,
             77.939,
-            51.717
+            51.699
           ]
         }
       },
-      "revision": "0.3.0",
+      "revision": "0.4.0",
       "author": "WangxAndy",
       "license": "CC-BY-SA-4.0",
       "assets": [
         {
           "role": "source",
           "path": "lenses/zeiss-planar-c-t-80-28/zeiss-planar-c-t-80-28.blend",
-          "bytes": 2539212,
-          "sha256": "fbde265215e3c2d6ab0e4a307fe896a452d0f497da32bcb05c99f7387f4e5c5a",
+          "bytes": 2538903,
+          "sha256": "07775df4e12122d48baa893234c5f3e9edb98ef070a8bb76ba7029c018f76d80",
           "up_axis": "Z",
           "unit": "m"
         },
         {
           "role": "exchange",
           "path": "lenses/zeiss-planar-c-t-80-28/zeiss-planar-c-t-80-28.glb",
-          "bytes": 8417912,
-          "sha256": "c508258b1fa6cf7ab01ef33f9504550183a014c531bc2a4d282f54929b293b7a",
+          "bytes": 8415692,
+          "sha256": "8026e6aabda8a6bd1f5e4631ecf93f4731c46e102e0db7b9bdbfce0beb99a307",
           "up_axis": "Y",
           "unit": "m"
         },
         {
           "role": "spatial",
           "path": "lenses/zeiss-planar-c-t-80-28/zeiss-planar-c-t-80-28.usdz",
-          "bytes": 11687725,
-          "sha256": "f698b88a1376e549ade7e304f3aadfd2c7b61d6a1a0768c8719e3387326e5817",
+          "bytes": 11686080,
+          "sha256": "16a1a9b3a21b628f2846e8003476d7cdc157eba76f56f82ecb2f82452d765e7c",
           "up_axis": "Y",
           "unit": "m"
         },
         {
           "role": "preview",
           "path": "lenses/zeiss-planar-c-t-80-28/front.jpg",
-          "bytes": 246843,
-          "sha256": "9988fb82a3cb2f932a85d0bcbb56b3eb19d53e65cece9f20b4d90c2f3fd4a85a",
+          "bytes": 246721,
+          "sha256": "8b61e3ffc8b1b210a6d2d376a8f33474b55f8f662fe44008dcf9e420469a7e3d",
           "pixels": [
             1600,
             1120
@@ -2644,8 +3517,8 @@
         {
           "role": "preview",
           "path": "lenses/zeiss-planar-c-t-80-28/back.jpg",
-          "bytes": 217976,
-          "sha256": "766840811215b16bb27cc01dd9ac4c850fd6858387d26bb08c936acebb166837",
+          "bytes": 218483,
+          "sha256": "ad050094be3e93109c9ddeb617a7ae4ae0f68ab00d99e22b31f0cb2b53e31f5e",
           "pixels": [
             1600,
             1120
@@ -2657,8 +3530,8 @@
         {
           "role": "preview",
           "path": "lenses/zeiss-planar-c-t-80-28/head.jpg",
-          "bytes": 249752,
-          "sha256": "8367f5f63663fb98a69e8daa0508ac584b9333e11e82e3ab18f6de3d78e2607c",
+          "bytes": 249997,
+          "sha256": "ee6c131842d7cef3dd565e08f49e3103e0aaa72c2b81f50b83e3f48d83fed0f0",
           "pixels": [
             1600,
             1120
@@ -2670,8 +3543,8 @@
         {
           "role": "preview",
           "path": "lenses/zeiss-planar-c-t-80-28/base.jpg",
-          "bytes": 233594,
-          "sha256": "4ad2d1340a024364377e4610b39e2062656b9f66e0c2a9515ad943bb53509f9f",
+          "bytes": 233710,
+          "sha256": "594aa111eaf7439276355f195ccbd4dbf161f30032aab479bc188e802264f783",
           "pixels": [
             1600,
             1120
@@ -2683,8 +3556,8 @@
         {
           "role": "preview",
           "path": "lenses/zeiss-planar-c-t-80-28/barrel.jpg",
-          "bytes": 264250,
-          "sha256": "bd5bd630ee6f88dd0429d44992361ac626d966fb0f70ce10c2dd60b523f451a9",
+          "bytes": 264215,
+          "sha256": "b38a113769a24619e227c4b9e01973bf50a33694eb9a527e39cb7b8c1479876b",
           "pixels": [
             1600,
             1120
@@ -2696,8 +3569,8 @@
         {
           "role": "preview",
           "path": "lenses/zeiss-planar-c-t-80-28/mark.jpg",
-          "bytes": 252274,
-          "sha256": "f1aa70964ca65668d612f029c2608e50340429d85f5f4ef909ad02d7d7d2e2c1",
+          "bytes": 252269,
+          "sha256": "cac442bc282a376abf666a2b17affd380adcc110baa07a809c0d24e54c66ac8e",
           "pixels": [
             1600,
             1120
@@ -2709,8 +3582,8 @@
         {
           "role": "preview",
           "path": "lenses/zeiss-planar-c-t-80-28/shutter.jpg",
-          "bytes": 287340,
-          "sha256": "9dcebcaa5b3d5f8fff0ba249b99454e46b6f2eb24736e8cd1a0366c604fcc67a",
+          "bytes": 287304,
+          "sha256": "d79ad21b6abdb8ad4c8fa7475e61765d196abeb8c776fb9ed668dc5fda4e9a7f",
           "pixels": [
             1600,
             1120
@@ -2722,8 +3595,8 @@
         {
           "role": "preview",
           "path": "lenses/zeiss-planar-c-t-80-28/mount.jpg",
-          "bytes": 335917,
-          "sha256": "eafb87c090b40bb96efc3ad692042a3659d35e0f6ab5eb72ba702a2a13a0150d",
+          "bytes": 337737,
+          "sha256": "9076e824468aeb1a1c277e8b992874aa83f3b1f3f6df65473ccddc9ad1a85abd",
           "pixels": [
             1600,
             1120
@@ -2738,6 +3611,203 @@
       "lens": null,
       "nominal_body_width_mm": null,
       "focal_mm": 80,
+      "aperture_max": 2.8,
+      "specimen": null,
+      "assembly": null,
+      "datum": "flange"
+    },
+    {
+      "id": "rollei-hft-distagon-35-28-qbm",
+      "type": "lens",
+      "brand": "Rollei",
+      "system": "Rollei",
+      "model": "Rollei-HFT Distagon 35 mm ƒ/2.8",
+      "year": 1974,
+      "date_kind": "family",
+      "mount": "Rollei QBM",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Reference views",
+          "url": "https://kameramuseum.de/objekte/rollei-rolleiflex-sl-35/"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://otherphotosite.wordpress.com/2024/08/28/rollei-35mm-f28-qbm/"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://allphotolenses.com/lenses/item/c_3116.html"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://note.com/kagizo/n/nf7a6061f85c8?hl=en"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.fuwen.net/index.php/home/photographic-equipment/film-era-equipment/rolleiflex-35mm-slr/hft-wide-angles/35-f2-8-hft-distagon"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://klassik-cameras.de/Rollei_QBM_Zeiss_dt_old.html"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://japb.net/theory/lensmounts/rollei-qbm/"
+        }
+      ],
+      "introduced": null,
+      "geometry": {
+        "kind": "photo-referenced reconstruction",
+        "source_blender": "5.2.5 LTS",
+        "parts": 248,
+        "triangles": 175699,
+        "xyz_bounds_mm": {
+          "min": [
+            -30.949,
+            -30.939,
+            -7.877
+          ],
+          "max": [
+            30.949,
+            30.951,
+            52.81
+          ],
+          "size": [
+            61.898,
+            61.89,
+            60.687
+          ]
+        }
+      },
+      "revision": "0.4.0",
+      "author": "WangxAndy",
+      "license": "CC-BY-SA-4.0",
+      "assets": [
+        {
+          "role": "source",
+          "path": "lenses/rollei-hft-distagon-35-28-qbm/rollei-hft-distagon-35-28-qbm.blend",
+          "bytes": 2546341,
+          "sha256": "d4d713e9aefdb107398a3bfc5bfea5715a4265a9dbfe15a245ee72631ecf75c2",
+          "up_axis": "Z",
+          "unit": "m"
+        },
+        {
+          "role": "exchange",
+          "path": "lenses/rollei-hft-distagon-35-28-qbm/rollei-hft-distagon-35-28-qbm.glb",
+          "bytes": 6915304,
+          "sha256": "9f99ed0cdf16cbf8eff7b4cfb46191038c823df4f3ebdbba0347e440ef1c8157",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "spatial",
+          "path": "lenses/rollei-hft-distagon-35-28-qbm/rollei-hft-distagon-35-28-qbm.usdz",
+          "bytes": 9242425,
+          "sha256": "ed1ca858e55e6d9d8266476ffc133b3313de38d4dcf2761066129f04f19b802e",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/rollei-hft-distagon-35-28-qbm/front.jpg",
+          "bytes": 256371,
+          "sha256": "2c0b6fe4ba3cd14e519884e3116ef40e465dd32e62e886f5a21ebfa8dd4387a4",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "front",
+          "title": "Front",
+          "title_zh": "正面"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/rollei-hft-distagon-35-28-qbm/crown.jpg",
+          "bytes": 218966,
+          "sha256": "caf768f4e04fc7c51e9c5df313412dbe283ee37d98be8d25dcaed33a7811c2b4",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "crown",
+          "title": "Front element",
+          "title_zh": "前组"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/rollei-hft-distagon-35-28-qbm/barrel.jpg",
+          "bytes": 273652,
+          "sha256": "07dacfd9ad855b984821b610e9ec0a71b81b86bd737e73d24e9667ff9774c96d",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "barrel",
+          "title": "Barrel",
+          "title_zh": "镜筒"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/rollei-hft-distagon-35-28-qbm/back.jpg",
+          "bytes": 203167,
+          "sha256": "3ae03f1b3ceaafe474f8abfb8f68a2dec2692dc94b4e761fcdc3bbfbbe308c6a",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "back",
+          "title": "Rear quarter",
+          "title_zh": "背面斜视"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/rollei-hft-distagon-35-28-qbm/base.jpg",
+          "bytes": 213362,
+          "sha256": "a1988d868681027acdd77576905d0eb7602e9cb3cda2ce861d38791bed9cef6a",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "base",
+          "title": "Rear fitting",
+          "title_zh": "后卡口"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/rollei-hft-distagon-35-28-qbm/index.jpg",
+          "bytes": 250192,
+          "sha256": "9452c232823238b5ff7e59dffa06780c9615da283cf77fd6ed0043e9208fa837",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "index",
+          "title": "Focusing scale",
+          "title_zh": "对焦刻度"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/rollei-hft-distagon-35-28-qbm/iris.jpg",
+          "bytes": 344026,
+          "sha256": "93b5f44ebf77d676915d07ab86cecec1cfa1fb171745db135f48efaf73dfcd88",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "iris",
+          "title": "Diaphragm",
+          "title_zh": "光圈"
+        }
+      ],
+      "description": "The later rubber-ring version. The museum front view sets the engraving direction. A side elevation sets the two distinct grip heights and scales. Its relatively flat front surface sits below a 49 mm thread.",
+      "description_zh": "按后期双胶圈版本建模。前环刻字朝向参考德国相机博物馆的藏品，两段握环的宽度和双排刻度按侧面照定位。前片较平，藏在 49 mm 滤镜螺纹下方。",
+      "lens": null,
+      "nominal_body_width_mm": null,
+      "focal_mm": 35,
       "aperture_max": 2.8,
       "specimen": null,
       "assembly": null,
@@ -2780,14 +3850,18 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://glassbodies.com/lenses/rollei-qbm-planar-50mm-f18/"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://kameramuseum.de/objekte/rollei-rolleiflex-sl-35/"
         }
       ],
       "introduced": null,
       "geometry": {
         "kind": "photo-referenced reconstruction",
         "source_blender": "5.2.5 LTS",
-        "parts": 214,
-        "triangles": 126548,
+        "parts": 222,
+        "triangles": 128951,
         "xyz_bounds_mm": {
           "min": [
             -30.893,
@@ -2806,39 +3880,39 @@
           ]
         }
       },
-      "revision": "0.2.0",
+      "revision": "0.4.0",
       "author": "WangxAndy",
       "license": "CC-BY-SA-4.0",
       "assets": [
         {
           "role": "source",
           "path": "lenses/rollei-hft-planar-50-18-qbm/rollei-hft-planar-50-18-qbm.blend",
-          "bytes": 2256732,
-          "sha256": "0cd778bdde0c129d10c163d76916165f34e23888747f5f5181318de9498e6893",
+          "bytes": 2274380,
+          "sha256": "1cb7d5703af888dac993444c54e7ff08edd0b6befa8dc956de53e140fd8471d6",
           "up_axis": "Z",
           "unit": "m"
         },
         {
           "role": "exchange",
           "path": "lenses/rollei-hft-planar-50-18-qbm/rollei-hft-planar-50-18-qbm.glb",
-          "bytes": 5519092,
-          "sha256": "5845cbf2cac9e77d09740923df33ffe82617b863cb446de545a23d8aef2d1de5",
+          "bytes": 5613392,
+          "sha256": "1e1a146efdac692bedd56203766c0721045536e6497ca1598bf8476228e578d8",
           "up_axis": "Y",
           "unit": "m"
         },
         {
           "role": "spatial",
           "path": "lenses/rollei-hft-planar-50-18-qbm/rollei-hft-planar-50-18-qbm.usdz",
-          "bytes": 7046634,
-          "sha256": "ec2e2955403cdd082706ec308c6346683eee38c44de3b8c0eda2dbba7e348a42",
+          "bytes": 7164047,
+          "sha256": "dd5c01bcc4425bb32384022e2e15c19dcbab28182ff105e2d9e1b127df7a4271",
           "up_axis": "Y",
           "unit": "m"
         },
         {
           "role": "preview",
           "path": "lenses/rollei-hft-planar-50-18-qbm/front.jpg",
-          "bytes": 251821,
-          "sha256": "3b0a0f1251584c1fcee87cf81646bfa93c561443f4e5c7fc26a9e1ca0dea78a5",
+          "bytes": 253967,
+          "sha256": "c1900d8458099cfeac5922d8228e6c93ce5ee61bd8222fe1522d04e352def91a",
           "pixels": [
             1600,
             1120
@@ -2850,8 +3924,8 @@
         {
           "role": "preview",
           "path": "lenses/rollei-hft-planar-50-18-qbm/back.jpg",
-          "bytes": 204898,
-          "sha256": "810da18f0f88bd81247ccd499928869df63fa63ddba434fd363fd75c82d48eb4",
+          "bytes": 206998,
+          "sha256": "6cf8d0b2debeedec434b535451bb803ca99955b95e93583a705ecb3904a03a62",
           "pixels": [
             1600,
             1120
@@ -2863,8 +3937,8 @@
         {
           "role": "preview",
           "path": "lenses/rollei-hft-planar-50-18-qbm/crown.jpg",
-          "bytes": 216575,
-          "sha256": "9523838f445b9e5f311fdf3b7549928a2e9371066adbfa7aa1265c6935fb7091",
+          "bytes": 220275,
+          "sha256": "0249d3c52b4880c009072880cf98135f786e2bfd3019ea0ad3c9fc3077074ff5",
           "pixels": [
             1600,
             1120
@@ -2876,8 +3950,8 @@
         {
           "role": "preview",
           "path": "lenses/rollei-hft-planar-50-18-qbm/base.jpg",
-          "bytes": 218465,
-          "sha256": "dd64d2b48d68627ba7ea05e96021aee4e4fbe61e8918e204f0286c2bb31dc560",
+          "bytes": 217469,
+          "sha256": "c3a6f7ecdc5218773c3bf8dfdaeac15726524e298c0148e0ffd6dabd292dd900",
           "pixels": [
             1600,
             1120
@@ -2889,8 +3963,8 @@
         {
           "role": "preview",
           "path": "lenses/rollei-hft-planar-50-18-qbm/barrel.jpg",
-          "bytes": 272677,
-          "sha256": "b22f45854788e269b2449893d3a3b144a7a08405e6491b6f5b24c23ca02ffa0b",
+          "bytes": 273504,
+          "sha256": "de12fbcc5066cad5029fa64d23fed4749f2dd2859fd82f469337554e06b1b0e2",
           "pixels": [
             1600,
             1120
@@ -2902,8 +3976,8 @@
         {
           "role": "preview",
           "path": "lenses/rollei-hft-planar-50-18-qbm/index.jpg",
-          "bytes": 272058,
-          "sha256": "ff2d91ba980c460c98a932729785a0d0bef2610a902f0aee786bae78fb0c1c5d",
+          "bytes": 273079,
+          "sha256": "3e98136af2bc2beb70d7d804e0697db30a5263bfa932d90270da96361656eb81",
           "pixels": [
             1600,
             1120
@@ -4010,10 +5084,16 @@
       "hasselblad-xpan-45-4"
     ],
     "hasselblad-500cm": [
-      "zeiss-planar-c-t-80-28"
+      "zeiss-planar-c-t-80-28",
+      "zeiss-sonnar-c-150-4"
     ],
     "leica-ii": [
-      "leica-elmar-50-35-ltm"
+      "leica-elmar-50-35-ltm",
+      "leica-elmar-90-4-ltm-fat"
+    ],
+    "rollei-rolleiflex-sl35": [
+      "rollei-hft-planar-50-18-qbm",
+      "rollei-hft-distagon-35-28-qbm"
     ]
   }
 }

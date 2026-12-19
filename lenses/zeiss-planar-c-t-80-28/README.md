@@ -14,7 +14,7 @@ Black Synchro-Compur barrel with coupled scales and a three-lug bayonet. The fir
 
 ## Dimensions · 尺寸
 
-Blender XYZ  78.853 × 77.939 × 51.717 mm  ·  457 objects  ·  237,492 triangles
+Blender XYZ  78.853 × 77.939 × 51.699 mm  ·  457 objects  ·  237,444 triangles
 
 The flange centre is the origin. The optical axis faces +Z in Blender and +Y in GLB. The exterior, iris and visible glass are visual approximations.
 
@@ -44,7 +44,7 @@ The flange centre is the origin. The optical axis faces +Z in Blender and +Y in 
 
 ## Credit · 署名
 
-[Zeiss Planar C T* 80 mm ƒ/2.8](https://github.com/WangxAndy/Camera-Database/tree/v0.3.0/lenses/zeiss-planar-c-t-80-28), WangxAndy, Camera Database, asset v0.3.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Zeiss Planar C T* 80 mm ƒ/2.8](https://github.com/WangxAndy/Camera-Database/tree/v0.4.0/lenses/zeiss-planar-c-t-80-28), WangxAndy, Camera Database, asset v0.4.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

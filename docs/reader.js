@@ -42,7 +42,10 @@ const word = {
   space:['模型已载入','Model loaded'],listed:['款',' records'],available:['件',' models'],lang:['Switch to English','切换为中文'],
   count:['条目','Record'],match:['型号','Model'],by:['系统','System'],mounthelp:['卡口为系列名称，具体兼容性须按版本核对。','The mount is a family label. Check compatibility by version.'],
   assembly:['装配视图','Assembly'],kit:['整机','Kit'],spread:['分解','Explode'],
-  hood:['取景罩','Finder hood'],folded:['合罩','Closed'],opened:['开罩','Open'],ground:['俯看','Top'],
+  hood:['取景罩','Finder hood'],folded:['合罩','Closed'],opened:['开罩','Open'],ground:['俯看','Top'],filmDoor:['开后盖','Open back'],shortDoor:['后盖','Film'],filmPath:['查看胶卷仓及收片轴','Inspect film chamber and take-up spool'],
+  changeLens:['更换镜头','Change lens'],stock:['套机','kit'],loose:['单独下载镜头','Lens file'],
+  swapFailed:['镜头未载入，已保留原装配','Could not load the lens. Previous assembly kept.'],
+  changing:['正在更换镜头…','Fitting lens…'],
   component:['单件','Part'],partsLabel:['单独查看部件','Isolate component'],
   offline:['离线查看','Offline view'],sourcefile:['Blender 源文件','Blender source']
 }
@@ -70,6 +73,7 @@ for (const r of records) {
 }
 let type = 'all', mode='gallery', id='', seq=[], reverse=false, slide=0, renderKey=0
 let renderer=null, busy=null, generation=0, zoom=1, move=[0,0], moved=false, touch=new Map(), hold=null
+let exchange=null,extraId='',cache=new Map(),messageTimer=0
 const drawer=window.matchMedia('(max-width:800px)')
 const facets=['system','era','maker','mount']
 const $stage=$('stage'), photo=$('mainPhoto')
@@ -277,6 +281,8 @@ function render(translate=false) {
     if(o.nominal_body_width_mm)field(tr('width'),o.nominal_body_width_mm+' mm')
     field(tr('size'),o.geometry.xyz_bounds_mm.size.map(n=>Number(n.toFixed(1))).join(' × ')+' mm')
     field(tr('surfaces'),o.geometry.triangles.toLocaleString('en-US'))
+    $('downloadLabel').textContent=tr('download')+(o.assembly?.fittings?.length?
+        ' · '+db.objects[o.assembly.lens_id].focal_mm+' mm '+tr('stock'):'')
     $('files').replaceChildren()
     for(const [ext,caption] of [['glb','GLB'],['usdz','USDZ'],['blend',tr('sourcefile')]]) {
       const [path,size]=o.files[ext]
@@ -332,6 +338,7 @@ function render(translate=false) {
 }
 
 function status(text) {
+  clearTimeout(messageTimer)
   $('message').textContent=text||''
   $('message').hidden=!text
 }
@@ -361,9 +368,12 @@ function adjust(factor,where=[0,0]) {
 function stopViewer() {
   generation++
   if (busy){busy.abort();busy=null}
+  if(exchange){exchange.abort();exchange=null}
+  cache.clear();extraId=''
   if(renderer){renderer.destroy();renderer=null}
   $('canvases').replaceChildren()
   $('assembly').hidden=true
+  for(const el of $('assembly').children)el.disabled=false
   $('frame').hidden=false
   photo.hidden=false
   status('')
@@ -382,7 +392,9 @@ function setFrame(i) {
   $('frame').textContent=String(i+1).padStart(2,'0')+' / '+String(o.views.length).padStart(2,'0')+'   '+title
   $('guide').textContent=tr('help')
   const path=o.files.glb[0].split('/').slice(0,-1).join('/')+'/'+key+'.jpg'
+  delete $('full').dataset.optic
   $('full').href=asset(path)
+  $('full').title=''
   $('full').textContent=tr('fullPhoto')
   $('full').hidden=false
   const tick=renderKey
@@ -401,26 +413,71 @@ async function verify(raw,info) {
   }
 }
 function viewGuide() {
+  const target=renderer?.optic,obj=db.objects[id]
+  if(target&&obj?.assembly?.fittings?.length) {
+    const other=obj.assembly.fittings.find(f=>f.lens_id===target)
+    const f=$('full')
+    f.href='#'+target
+    f.dataset.optic=target
+    f.textContent=displayName(byId[target])+' ↗'
+    f.title=tr('loose')
+    f.hidden=false
+    if(other){
+      $('guide').textContent=other.kit_mm.map(n=>Number(n.toFixed(1))).join(' × ')+' mm'
+      return
+    }
+  }
   $('guide').textContent=tr(drawer.matches || navigator.maxTouchPoints>0 || matchMedia('(pointer:coarse)').matches ? 'help3d':'helpAlt')
 }
 function markPart(){
   const mode=renderer.part
-  for(const key of ['kit','spread','ground'])buttonState($(key),mode===key)
+  for(const key of ['kit','spread'])buttonState($(key),mode===key)
+  buttonState($('ground'),mode==='ground'||mode==='film')
   const menu=$('component')
-  menu.value=['kit','spread','ground'].includes(mode)?'':mode
+  menu.value=['kit','spread','ground','film'].includes(mode)?'':mode
   menu.classList.toggle('solo',!!menu.value)
+  if(!$('optic').hidden){
+    $('optic').value=renderer.optic
+    $('optic').classList.toggle('changed',renderer.optic!==db.objects[id].assembly.lens_id)
+    $('optic').title=tr('changeLens')+' · '+displayName(byId[renderer.optic])
+  }
 }
 function partControls(){
   const parts=db.objects[id].assembly?.parts
   if(!parts)return
   const box=$('assembly'), menu=$('component')
-  const hood=db.objects[id].assembly.kind==='hood'
+  const assembly=db.objects[id].assembly, hood=assembly.kind==='hood'
+  const dial=$('optic')
+  dial.hidden=!assembly.fittings?.length
+  dial.disabled=!!exchange
+  dial.replaceChildren()
+  if(!dial.hidden){
+    describe(dial,tr('changeLens'))
+    const keys=[assembly.lens_id,...assembly.fittings.map(f=>f.lens_id)]
+    for(const k of keys) {
+      const lens=db.objects[k], n=lens.focal_mm
+      const duplicate=keys.some(other=>other!==k&&db.objects[other].focal_mm===n)
+      const choice=new Option(n+'\u2009mm'+(duplicate?' ƒ/'+lens.aperture_max:''),k)
+      choice.title=displayName(byId[k])
+      dial.add(choice)
+    }
+  }
   box.setAttribute('aria-label',tr(hood?'hood':'assembly'))
   $('frame').hidden=true
   $('kit').textContent=tr(hood?'folded':'kit')
   $('spread').textContent=tr(hood?'opened':'spread')
-  $('ground').textContent=tr('ground')
-  $('ground').hidden=!hood
+  const door=!!assembly.film_door
+  $('ground').textContent=tr(door?'filmDoor':'ground')
+  if(door){
+    const compact=document.createElement('span')
+    compact.className='short-door'
+    compact.textContent=tr('shortDoor')
+    $('ground').append(compact)
+  }
+  describe($('ground'),tr(door?'filmPath':'ground'))
+  $('ground').dataset.pose=door?'film':'ground'
+  $('ground').hidden=!(hood||door)
+  box.classList.toggle('door',door)
   menu.hidden=hood
   const placeholder=new Option(tr('component'),'')
   placeholder.disabled=true
@@ -431,14 +488,71 @@ function partControls(){
   markPart()
 }
 function selectPart(key){
-  if(!renderer||!key)return
+  if(!renderer||!key||exchange)return
+  status('')
   renderer.select(key)
   if(renderer)markPart()
 }
 $('kit').onclick=()=>selectPart('kit')
 $('spread').onclick=()=>selectPart('spread')
-$('ground').onclick=()=>selectPart('ground')
+$('ground').onclick=()=>selectPart($('ground').dataset.pose)
 $('component').onchange=e=>selectPart(e.currentTarget.value)
+async function loadBytes(info,file,signal) {
+  let bytes
+  if(file){
+    if(file.size!==info[1])throw Error('file')
+    bytes=await file.arrayBuffer()
+  }else{
+    const req=await fetch(asset(info[0]),{signal,credentials:'omit'})
+    if(!req.ok)throw Error('network')
+    bytes=await req.arrayBuffer()
+  }
+  await verify(bytes,info)
+  return bytes
+}
+async function changeLens(key,file){
+  if(!renderer||exchange||!key||key===renderer.optic)return
+  const a=db.objects[id].assembly
+  if(!a.fittings?.length||!(key===a.lens_id||a.fittings.some(f=>f.lens_id===key)))return
+  const dial=$('optic'),info=db.objects[key].files.glb
+  const need=key!==a.lens_id&&!cache.has(key)
+  dial.value=renderer.optic
+  if(need&&fileMode&&!file){
+    extraId=key
+    status(tr('localHint')+info[0])
+    $('extra').value=''
+    $('extra').click()
+    return
+  }
+  const run=generation, controller=new AbortController()
+  exchange=controller
+  for(const b of $('assembly').children)b.disabled=true
+  status(tr('changing'))
+  try{
+    const bytes=need?await loadBytes(info,file,controller.signal):cache.get(key)
+    if(run!==generation)return
+    await renderer.mount(key,bytes,controller.signal)
+    if(run!==generation)return
+    if(need){cache.clear();cache.set(key,bytes)}
+    markPart();viewGuide();status('')
+  }catch(err){
+    if(run!==generation)return
+    status(tr(err.message==='file'?'badFile':'swapFailed'))
+    messageTimer=setTimeout(()=>status(''),4100)
+  }finally{
+    if(run===generation){
+      exchange=null
+      for(const b of $('assembly').children)b.disabled=false
+    }
+  }
+}
+$('optic').onchange=e=>changeLens(e.currentTarget.value)
+$('extra').oncancel=()=>{extraId='';status('')}
+$('extra').onchange=()=>{
+  const k=extraId,file=$('extra').files[0]
+  extraId=''
+  if(file&&k)changeLens(k,file)
+}
 async function load3d(file) {
   if(!db.objects[id])return
   const info=db.objects[id].files.glb
@@ -451,26 +565,17 @@ async function load3d(file) {
   busy=new AbortController()
   status(tr('load'));toggleLabel()
   try {
-    let raw
-    if(file){
-      if(file.size!==info[1])throw Error('file')
-      raw=await file.arrayBuffer()
-    }else{
-      const req=await fetch(asset(info[0]),{signal:busy.signal,credentials:'omit'})
-      if(!req.ok)throw Error('network')
-      raw=await req.arrayBuffer()
-    }
-    await verify(raw,info)
+    const raw=await loadBytes(info,file,busy.signal)
     if(run!==generation)return
     const canvas=html('canvas')
     $('canvases').append(canvas)
     const obj=db.objects[id], parts=obj.assembly?.parts
     const view=obj.views[slide][0]
-    const initial=!parts?'kit':obj.assembly.open_views?.includes(view)?
+    const initial=!parts?'kit':obj.assembly.film_door?.open_views.includes(view)?'film':obj.assembly.open_views?.includes(view)?
         (view==='ground'?'ground':'spread'):view==='separated'?'spread':'kit'
     const orbit=await window.cameraOrbit(canvas,raw,byId[id].type==='lens',()=>{
       if(run===generation){setFrame(slide);status(tr('glfail'))}
-    },parts,initial)
+    },obj.assembly,initial)
     if(run!==generation){orbit.destroy();return}
     renderer=orbit
     partControls()
