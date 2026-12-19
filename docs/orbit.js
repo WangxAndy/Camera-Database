@@ -64,7 +64,7 @@ function glb(raw,imageStart=0) {
 }
 // Treat the loose lens as a second file. Keep its texture and index spaces
 // separate. Work in metres before the display normalisation or shadow pass.
-function unpack(raw,parts,mode,swap=null) {
+function unpack(raw,parts,mode,swap=null,motion=null) {
   const base=glb(raw),sources=[base]
   if(swap)sources.push(glb(swap.raw,base.images.length))
   const materials=sources.flatMap(s=>s.materials),images=sources.flatMap(s=>s.images)
@@ -105,11 +105,13 @@ function unpack(raw,parts,mode,swap=null) {
   }
   if(!nv || nv>3200000 || ni>4800000 || ni%3)throw Error('size')
   const verts=new Float32Array(nv*8),indices=new Uint32Array(ni),min=[Infinity,Infinity,Infinity],max=min.map(n=>-n)
+  const mobile=motion?new Uint8Array(nv):null
   let v=0,j=0
   function batch(pieces) {
     const mesh={offset:j*4,material:materials[pieces[0].material],center:[0,0,0]}
     const first=v,start=j
     for(const p of pieces) {
+      if(mobile&&p.node.name.startsWith(motion.key+'__'))mobile.fill(1,v,v+p.pos.length/3)
       const [x,y,z,w]=p.node.rotation||[0,0,0,1]
       const [a,b,c]=p.node.scale||[1,1,1],t=p.node.translation||[0,0,0]
       const r0=1-2*(y*y+z*z),r1=2*(x*y-w*z),r2=2*(x*z+w*y)
@@ -153,7 +155,7 @@ function unpack(raw,parts,mode,swap=null) {
   const center=scale(add(min,max),.5), extent=Math.max(...max.map((n,i)=>n-min[i]))/2
   if(!(extent>0 && extent<1))throw Error('bounds')
   for(let i=0;i<verts.length;i+=8)for(let k=0;k<3;k++)verts[i+k]=(verts[i+k]-center[k])/extent
-  return {verts,indices,images,opaque,blended,count,floor:(min[1]-center[1])/extent,
+  return {verts,indices,images,opaque,blended,count,mobile,extent,center,floor:(min[1]-center[1])/extent,
           span,rail:lift?(max[1]-min[1])/(2*extent):0,
           size:max.map((x,i)=>(x-min[i])/extent)}
 }
@@ -169,22 +171,31 @@ uniform float focal;
 uniform vec2 slide;
 uniform float floorY;
 `
-const objectVS=library+`
+// Share one rigid transform between the model, direct shadow and ambient maps.
+// Only normals of the moving part turn. Translations never affect normals.
+const mechanism=`
+layout(location=3) in float moving;
+uniform vec3 travel;
+uniform mat3 hinge;
+vec3 placed(vec3 p){return moving>.5 ? hinge*p+travel : p;}
+vec3 turned(vec3 v){return moving>.5 ? hinge*v : v;}
+`
+const objectVS=library+mechanism+`
 layout(location=0) in vec3 position;
 layout(location=1) in vec3 normal;
 layout(location=2) in vec2 coords;
 out vec3 P,N;
 out vec2 uv;
 void main(){
-  P=position;N=normal;uv=coords;
+  P=placed(position);N=turned(normal);uv=coords;
   vec3 q=(P-eye)*basis;
   float w=-q.z;
   vec2 xy=q.xy*focal/vec2(aspect,1.)+slide*w;
   gl_Position=vec4(xy,w*1.03389831-1.01694915,w);
 }`
-const lightVS=library+`
+const lightVS=library+mechanism+`
 layout(location=0) in vec3 position;
-void main(){vec3 q=position*keySpace;gl_Position=vec4(q.xy/1.87,-q.z/3.0,1.0);}`
+void main(){vec3 q=placed(position)*keySpace;gl_Position=vec4(q.xy/1.87,-q.z/3.0,1.0);}`
 const plainFS=library+'void main(){}'
 const skyVS=library+`
 out vec2 screen;
@@ -342,6 +353,15 @@ void main(){
   vec3 direct=lobe(n,v,light,vec3(2.36,2.21,2.02),f0,diffuse,rough)*(.15+.85*shadow);
   direct+=lobe(n,v,normalize(vec3(.88,.58,-.61)),vec3(.84,.92,1.04),f0,diffuse,rough);
   direct+=lobe(n,v,normalize(vec3(.39,.24,.99)),vec3(.39,.394,.421),f0,diffuse,rough);
+  // Two vertical reflectors facing the scale side of an upright lens.
+  // Feather the brighter card toward its centre. Preserve the dark strip
+  // between the cards so a cylindrical wall does not read as flat grey.
+  float paper=max(0.,dot(n,normalize(vec3(.016,.14,-1.))));
+  float tall=panel(r,vec3(-.824,-.175,-1.),vec2(.422,.91),max(.415,rough));
+  float soft=panel(r,vec3(.59,-.125,-1.),vec2(.312,.87),max(.486,rough));
+  float strip=(.203+1.18*tall+.605*soft+.54*tall*tall)*paper;
+  indirect+=vec3(.995,1.,1.022)*f*strip*(1.-.84*metal*smoothstep(.12,.53,max(c.r,max(c.g,c.b))));
+  indirect+=diffuse*paper*vec3(.442,.435,.407);
   vec3 total=indirect*ambient*(.75+.25*shadow)+direct*(.63+.37*occ);
   total*=mix(.82,1.06,smoothstep(.015,.48,max(total.r,max(total.g,total.b))));
   float alpha=c.a;
@@ -458,17 +478,36 @@ function displayMesh(raw,assembly,state,optic=null){
     const placed=opticalPose(assembly,state)
     if(placed)return unpack(raw,placed,'spread')
   }
-  if(state!=='film')return unpack(raw,parts,state,optic)
+  if(state!=='film')return unpack(raw,parts,state,optic,state==='kit'?assembly?.motion:null)
   // The rear moves on its own hinge. The lens stays on the body.
   const door=assembly?.film_door
   if(!door)throw Error('door')
   const posed=parts.map(p=>p.key===door.key?door:{...p,offset_mm:[0,0,0],rotation_deg:null})
   return unpack(raw,posed,'spread',optic)
 }
-async function open(canvas,raw,lens,fail,assembly=null,initial='kit') {
+// Coordinates were normalised only for display. Convert the physical travel
+// once per change, keeping scale and the viewer's orbit fixed throughout.
+function travelVector(motion,extent,amount){
+  const [x,y,z]=motion.offset_mm
+  return scale([x,z,-y],.001*amount/extent)
+}
+function movement(motion,g,amount){
+  const identity=[[1,0,0],[0,1,0],[0,0,1]]
+  if(!g.mobile||!amount)return {hinge:identity,travel:[0,0,0]}
+  if(motion.type==='clutch')return {hinge:identity,travel:travelVector(motion,g.extent,amount)}
+  if(motion.type!=='tilt'||motion.axis!=='X')throw Error('motion')
+  // A Blender X hinge is still +X after conversion to glTF coordinates.
+  // Rotate about the axle, never about the viewer's bounding box centre.
+  const [,y,z]=motion.pivot_mm
+  const h=(.001*z-g.center[1])/g.extent,k=(-.001*y-g.center[2])/g.extent
+  const theta=amount*motion.angle_deg*Math.PI/180,c=Math.cos(theta),s=Math.sin(theta)
+  return {hinge:[[1,0,0],[0,c,s],[0,-s,c]],travel:[0,h*(1-c)+k*s,k*(1-c)-h*s]}
+}
+async function open(canvas,raw,lens,fail,assembly=null,initial='kit',initialMotion=0) {
   const parts=assembly?.parts
   const geometry=(state,optic)=>displayMesh(raw,assembly,state,optic)
   let mode=initial,swap=null,g=geometry(mode,null)
+  let amount=initialMotion,changed=false,settle=true
   if(!parts)raw=null
   const images=await Promise.all(g.images.map(decode))
   const gl=canvas.getContext('webgl2',{alpha:false,depth:true,antialias:true,powerPreference:'low-power',preserveDrawingBuffer:true})
@@ -494,8 +533,18 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit') {
     const atlas=keep('VertexArray',gl.createVertexArray())
     gl.bindVertexArray(atlas)
     const vertexBuffer=keep('Buffer',gl.createBuffer()),indexBuffer=keep('Buffer',gl.createBuffer())
+    const mechanismBuffer=assembly?.motion?keep('Buffer',gl.createBuffer()):null
     function upload(){
       gl.bindVertexArray(atlas)
+      if(g.mobile){
+        gl.bindBuffer(gl.ARRAY_BUFFER,mechanismBuffer)
+        gl.bufferData(gl.ARRAY_BUFFER,g.mobile,gl.STATIC_DRAW)
+        gl.enableVertexAttribArray(3)
+        gl.vertexAttribPointer(3,1,gl.UNSIGNED_BYTE,false,1,0)
+      }else{
+        gl.disableVertexAttribArray(3)
+        gl.vertexAttrib1f(3,0)
+      }
       gl.bindBuffer(gl.ARRAY_BUFFER,vertexBuffer)
       gl.bufferData(gl.ARRAY_BUFFER,g.verts,gl.STATIC_DRAW)
       gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,indexBuffer)
@@ -550,7 +599,12 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit') {
     for(const p of [gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T])gl.texParameteri(gl.TEXTURE_2D,p,gl.CLAMP_TO_EDGE)
     gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_COMPARE_MODE,gl.COMPARE_REF_TO_TEXTURE)
     gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_COMPARE_FUNC,gl.LEQUAL)
-    function illuminate(){
+    function illuminate(fast=false){
+      const {hinge,travel}=movement(assembly?.motion,g,amount)
+      for(const program of [objects,caster]){
+        program.use();program.three('travel',travel);program.mat('hinge',hinge)
+      }
+      gl.bindVertexArray(atlas)
       gl.bindFramebuffer(gl.FRAMEBUFFER,fb)
       gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.DEPTH_ATTACHMENT,gl.TEXTURE_2D,shadow,0)
       gl.drawBuffers([gl.NONE]);gl.readBuffer(gl.NONE)
@@ -560,6 +614,9 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit') {
       gl.enable(gl.DEPTH_TEST)
       gl.clear(gl.DEPTH_BUFFER_BIT)
       gl.drawElements(gl.TRIANGLES,g.count,gl.UNSIGNED_INT,0)
+      // The directional shadow follows every drag sample. Refresh all
+      // sixteen ambient views on release, once the position is known.
+      if(fast){gl.bindFramebuffer(gl.FRAMEBUFFER,null);return}
       gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.DEPTH_ATTACHMENT,gl.TEXTURE_2D,dome,0)
       if(gl.checkFramebufferStatus(gl.FRAMEBUFFER)!==gl.FRAMEBUFFER_COMPLETE)throw Error('webgl')
       gl.clear(gl.DEPTH_BUFFER_BIT)
@@ -586,8 +643,12 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit') {
       if(trainView(mode)||mode==='section')return [-.285,.208]
       if(lens&&mode==='spread')return [Math.PI+.335,.295]
       if(lens&&(/^G|^E\d/.test(mode)))return [Math.PI-.527,.36]
+      if(g.mobile&&assembly.motion.type==='tilt')return [Math.PI-.713,.433]
+      if(mode==='Display')return [Math.PI-.164,.154]
+      if(g.mobile)return [Math.PI-.097,.189]
       if(lens)return [Math.PI-.51,.627]
       if(mode==='Battery'||mode==='Card')return [-.493,-.284]
+      if(mode==='spread'&&parts.some(p=>p.key==='Display'))return [-.483,-.349]
       if(mode==='spread'&&parts.some(p=>p.key==='Card'))return [-.47,-.351]
       if(mode==='film')return [Math.PI-.036,.175]
       if(mode==='Door')return [-.09,.187]
@@ -602,7 +663,7 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit') {
     function fit(height){
       const [rt,up,bk]=basis(...start)
       // Leave the top and bottom controls outside the subject on first open.
-      const vertical=trainView(mode)?Math.min(.83,Math.max(.36,1-186/height)):
+      const vertical=(trainView(mode)||g.mobile)?Math.min(.83,Math.max(.36,1-186/height)):
                          Math.min(.86,Math.max(.56,1-126/height))
       let need=1
       const v=g.verts
@@ -612,6 +673,20 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit') {
         const h=up[0]*x+up[1]*y+up[2]*z
         const depth=bk[0]*x+bk[1]*y+bk[2]*z
         need=Math.max(need,depth+Math.max(Math.abs(w)/(aspect*.875),Math.abs(h)/vertical)*margin)
+      }
+      if(g.mobile&&assembly.motion.type==='tilt'){
+        // Frame the complete sweep once. Rotating the screen must not zoom
+        // or move the whole camera underneath the pointer.
+        for(const d of assembly.motion.stops_deg.slice(1)){
+          const {hinge,travel}=movement(assembly.motion,g,d/assembly.motion.angle_deg)
+          for(let i=0;i<v.length;i+=8){
+            if(!g.mobile[i/8])continue
+            const y=v[i+1],z=v[i+2]
+            const q=[v[i],y*hinge[1][1]+z*hinge[2][1]+travel[1],
+                     y*hinge[1][2]+z*hinge[2][2]+travel[2]]
+            need=Math.max(need,dot(bk,q)+Math.max(Math.abs(dot(rt,q))/(aspect*.875),Math.abs(dot(up,q))/vertical)*margin)
+          }
+        }
       }
       if(g.rail){
         // Cover the extreme raised positions, even when a narrower member is selected.
@@ -625,6 +700,7 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit') {
     function draw() {
       frame=0
       if(dead || !canvas.isConnected)return
+      if(changed){illuminate(!settle);changed=false}
       const r=canvas.getBoundingClientRect()
       const ratio=Math.min(2,window.devicePixelRatio||1,2100/Math.max(r.width,r.height))
       const w=Math.max(1,Math.round(r.width*ratio)),h=Math.max(1,Math.round(r.height*ratio))
@@ -634,7 +710,9 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit') {
       const axes=basis(yaw,pitch)
       const uniforms=p=>{
         p.use();p.mat('basis',axes);p.three('eye',scale(axes[2],dist))
-        p.one('aspect',aspect);p.one('focal',zoom*margin);p.two('slide',[dx,dy+(trainView(mode)?Math.min(.17,48/r.height):0)])
+        const tilt=g.mobile&&assembly.motion.type==='tilt'
+        const lift=tilt?Math.min(.184,92/r.height):(trainView(mode)||g.mobile)?Math.min(.17,48/r.height):0
+        p.one('aspect',aspect);p.one('focal',zoom*margin);p.two('slide',[dx,dy+lift])
       }
       gl.viewport(0,0,w,h)
       gl.clear(gl.DEPTH_BUFFER_BIT|gl.COLOR_BUFFER_BIT)
@@ -682,6 +760,8 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit') {
       canvas.dataset.part=mode
       canvas.dataset.optic=swap?.id||assembly?.lens_id||''
       canvas.dataset.span=g.span.join(',')
+      if(g.mobile)canvas.dataset.travel=String(Math.round(amount*(assembly.motion.angle_deg||100)))
+      else delete canvas.dataset.travel
     }
     function redraw(){if(!dead&&!frame)frame=requestAnimationFrame(draw)}
     function defaults(){yaw=start[0];pitch=start[1];zoom=1;dx=dy=0}
@@ -694,6 +774,19 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit') {
     if(initError!==gl.NO_ERROR){console.error('Orbit startup GL error',initError);throw Error('webgl')}
     return {destroy,redraw,
       get part(){return mode},
+      get position(){return amount},
+      movePart(value,final=true){
+        if(!g.mobile||dead||!Number.isFinite(value))return
+        amount=Math.min(1,Math.max(0,value))
+        changed=true;settle=final
+        // Coalesce slider drags. Render a chosen stop or the last value now,
+        // even in a WebKit view which throttles animation callbacks.
+        if(!final){redraw();return}
+        try{
+          cancelAnimationFrame(frame);draw()
+          if(gl.getError()!==gl.NO_ERROR)throw Error('webgl')
+        }catch(_){fail()}
+      },
       select(key){
         if(!parts||key===mode||dead)return
         try{
@@ -757,6 +850,6 @@ async function open(canvas,raw,lens,fail,assembly=null,initial='kit') {
     }
   }catch(e){destroy();throw e}
 }
-if(typeof module==='object'&&module.exports)module.exports={displayMesh}
+if(typeof module==='object'&&module.exports)module.exports={displayMesh,travelVector,movement}
 else window.cameraOrbit=open
 })()

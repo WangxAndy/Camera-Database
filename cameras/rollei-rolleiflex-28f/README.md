@@ -66,7 +66,7 @@ Use **View 3D → Open → Top** to look into the waist-level finder. The table 
 
 ## Credit · 署名
 
-[Rolleiflex 2.8 F](https://github.com/WangxAndy/Camera-Database/tree/v0.5.0/cameras/rollei-rolleiflex-28f), WangxAndy, Camera Database, asset v0.4.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Rolleiflex 2.8 F](https://github.com/WangxAndy/Camera-Database/tree/v0.6.0/cameras/rollei-rolleiflex-28f), WangxAndy, Camera Database, asset v0.4.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

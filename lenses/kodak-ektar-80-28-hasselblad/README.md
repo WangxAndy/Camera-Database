@@ -38,7 +38,7 @@ The flange centre is the origin. The optical axis faces +Z in Blender and +Y in 
 
 ## Credit · 署名
 
-[Kodak Ektar 80 mm ƒ/2.8](https://github.com/WangxAndy/Camera-Database/tree/v0.5.0/lenses/kodak-ektar-80-28-hasselblad), WangxAndy, Camera Database, asset v0.2.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Kodak Ektar 80 mm ƒ/2.8](https://github.com/WangxAndy/Camera-Database/tree/v0.6.0/lenses/kodak-ektar-80-28-hasselblad), WangxAndy, Camera Database, asset v0.2.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

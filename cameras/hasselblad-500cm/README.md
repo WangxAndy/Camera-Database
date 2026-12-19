@@ -73,7 +73,7 @@ The camera files include **Zeiss Planar C T* 80 mm ƒ/2.8**. In **View 3D**, use
 
 ## Credit · 署名
 
-[Hasselblad 500C/M](https://github.com/WangxAndy/Camera-Database/tree/v0.5.0/cameras/hasselblad-500cm), WangxAndy, Camera Database, asset v0.4.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Hasselblad 500C/M](https://github.com/WangxAndy/Camera-Database/tree/v0.6.0/cameras/hasselblad-500cm), WangxAndy, Camera Database, asset v0.4.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

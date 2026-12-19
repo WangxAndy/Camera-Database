@@ -1,15 +1,17 @@
 # Camera Database · 相机模型库
 
-[**Explore in 3D · 打开三维展柜**](https://wangxandy.github.io/Camera-Database/)  /  [Download · 下载](https://github.com/WangxAndy/Camera-Database/releases/tag/v0.5.0)  /  [CC BY-SA 4.0](ATTRIBUTION.md)
+[**Explore in 3D · 打开三维展柜**](https://wangxandy.github.io/Camera-Database/)  /  [Download · 下载](https://github.com/WangxAndy/Camera-Database/releases/tag/v0.6.0)  /  [CC BY-SA 4.0](ATTRIBUTION.md)
 
 <a href="https://wangxandy.github.io/Camera-Database/#leica-ii"><img src="cameras/leica-ii/front.jpg" width="32%" alt="Leica II (Model D)"></a><a href="https://wangxandy.github.io/Camera-Database/#rollei-rolleiflex-28f"><img src="cameras/rollei-rolleiflex-28f/front.jpg" width="32%" alt="Rolleiflex 2.8 F"></a><a href="https://wangxandy.github.io/Camera-Database/#hasselblad-500cm"><img src="cameras/hasselblad-500cm/front.jpg" width="32%" alt="Hasselblad 500C/M"></a>
 
-**14 cameras and 11 standalone lenses** in Blender, GLB and USDZ. Browse the studio renders or turn a model around in the browser. Each reconstruction is based on photographs, with approximate dimensions, engraving and glass.
+**15 cameras and 12 standalone lenses** in Blender, GLB and USDZ. Browse the studio renders or turn a model around in the browser. Each reconstruction is based on photographs, with approximate dimensions, engraving and glass.
 
-**14 台相机与 11 支独立镜头**。可看多角度渲染图、在线旋转模型，或下载 Blender、GLB 与 USDZ。模型按实物照片和文献重建，尺寸、刻字和玻璃曲面含估算。
+**15 台相机与 12 支独立镜头**。可看多角度渲染图、在线旋转模型，或下载 Blender、GLB 与 USDZ。模型按实物照片和文献重建，尺寸、刻字和玻璃曲面含估算。
 
 ### Try in 3D · 查看 3D
 
+- [**Hasselblad X2D 100C**](https://wangxandy.github.io/Camera-Database/#hasselblad-x2d-100c) · Tilt the display to 40° or 70°. 试试翻折屏的两档角度，再单看机身卡口。
+- [**XCD 2,5/55V**](https://wangxandy.github.io/Camera-Database/#hasselblad-xcd-55v-25) · Slide the focus ring or inspect nine elements in eight groups. 滑动对焦环查看距离刻度，点「镜组」看八组九片玻璃。
 - [**APO-Summicron-M 35 mm**](https://wangxandy.github.io/Camera-Database/#leica-apo-summicron-m-35-2-asph) · Select **Glass** and lift out a single element or a group. 点「镜组」，可移出整组或单片玻璃。
 - [**Leica M11**](https://wangxandy.github.io/Camera-Database/#leica-m11) · Try the 35 and 50 mm lenses, then find the SD card behind the battery. 换上 50 mm 镜头，再看电池后方的存储卡。
 - [**Leica II**](https://wangxandy.github.io/Camera-Database/#leica-ii) · Compare the 50 mm Elmar with the wide-barrel 90 mm Elmar. 切换 50 mm 与 90 mm，比较两支 Elmar 的镜筒长度。
@@ -23,9 +25,9 @@
 
 [Hasselblad](systems/hasselblad.md)  /  [Leica](systems/leica.md)  /  [Nikon](systems/nikon.md)  /  [Pentax](systems/pentax.md)  /  [Rollei](systems/rollei.md)
 
-The historical index includes **311 camera and 399 lens records**. Only rows marked **3D** have files. The index follows the camera system, then the maker of the lens, the mount and the year. Undated records appear last. Coverage is partial.
+The historical index includes **314 camera and 454 lens records**. Only rows marked **3D** have files. The index follows the camera system, then the maker of the lens, the mount and the year. Undated records appear last. Coverage is partial.
 
-历史目录共有 **710 条**记录，涵盖 311 款机身与 399 款镜头。带 **3D** 的条目已有模型。系统与镜头品牌分别记录，例如哈苏 1600F 下可找到柯达 Ektar。年份无可靠依据时留空。目录仍在补充。
+历史目录共有 **768 条**记录，涵盖 314 款机身与 454 款镜头。带 **3D** 的条目已有模型。系统与镜头品牌分别记录，例如哈苏 1600F 下可找到柯达 Ektar。年份无可靠依据时留空。目录仍在补充。
 
 ## Models · 可下载模型
 
@@ -55,6 +57,8 @@ The historical index includes **311 camera and 399 lens records**. Only rows mar
 | 1998 | Camera · 机身 | [Hasselblad XPan](cameras/hasselblad-xpan/) | Hasselblad XPan | [3D](https://wangxandy.github.io/Camera-Database/#hasselblad-xpan) · [GLB](cameras/hasselblad-xpan/hasselblad-xpan.glb) · [USDZ](cameras/hasselblad-xpan/hasselblad-xpan.usdz) · [Blender](cameras/hasselblad-xpan/hasselblad-xpan.blend) |
 | 1998 | Lens · 镜头 | [Hasselblad XPan 45 mm ƒ/4](lenses/hasselblad-xpan-45-4/) | Hasselblad XPan | [3D](https://wangxandy.github.io/Camera-Database/#hasselblad-xpan-45-4) · [GLB](lenses/hasselblad-xpan-45-4/hasselblad-xpan-45-4.glb) · [USDZ](lenses/hasselblad-xpan-45-4/hasselblad-xpan-45-4.usdz) · [Blender](lenses/hasselblad-xpan-45-4/hasselblad-xpan-45-4.blend) |
 | 2021 | Lens · 镜头 | [Leica APO-Summicron-M 35 mm ƒ/2 ASPH.](lenses/leica-apo-summicron-m-35-2-asph/) | Leica M | [3D](https://wangxandy.github.io/Camera-Database/#leica-apo-summicron-m-35-2-asph) · [GLB](lenses/leica-apo-summicron-m-35-2-asph/leica-apo-summicron-m-35-2-asph.glb) · [USDZ](lenses/leica-apo-summicron-m-35-2-asph/leica-apo-summicron-m-35-2-asph.usdz) · [Blender](lenses/leica-apo-summicron-m-35-2-asph/leica-apo-summicron-m-35-2-asph.blend) |
+| 2022 | Camera · 机身 | [Hasselblad X2D 100C](cameras/hasselblad-x2d-100c/) | Hasselblad X | [3D](https://wangxandy.github.io/Camera-Database/#hasselblad-x2d-100c) · [GLB](cameras/hasselblad-x2d-100c/hasselblad-x2d-100c.glb) · [USDZ](cameras/hasselblad-x2d-100c/hasselblad-x2d-100c.usdz) · [Blender](cameras/hasselblad-x2d-100c/hasselblad-x2d-100c.blend) |
+| 2022 | Lens · 镜头 | [Hasselblad XCD 55V ƒ/2.5](lenses/hasselblad-xcd-55v-25/) | Hasselblad X | [3D](https://wangxandy.github.io/Camera-Database/#hasselblad-xcd-55v-25) · [GLB](lenses/hasselblad-xcd-55v-25/hasselblad-xcd-55v-25.glb) · [USDZ](lenses/hasselblad-xcd-55v-25/hasselblad-xcd-55v-25.usdz) · [Blender](lenses/hasselblad-xcd-55v-25/hasselblad-xcd-55v-25.blend) |
 | 2022 | Camera · 机身 | [Leica M11](cameras/leica-m11/) | Leica M | [3D](https://wangxandy.github.io/Camera-Database/#leica-m11) · [GLB](cameras/leica-m11/leica-m11.glb) · [USDZ](cameras/leica-m11/leica-m11.usdz) · [Blender](cameras/leica-m11/leica-m11.blend) |
 
 ## Get the data · 数据

@@ -49,6 +49,8 @@ const word = {
   optical:['光学结构','Lens construction'],entire:['整镜','Lens'],train:['镜组','Glass'],
   section:['原位镜组','In place'],group:['整组','Groups'],element:['单片','Elements'],lift:['虚拟移出','Lift out'],
   selectGlass:['选择镜片','Choose glass'],seat:['放回','Return'],study:['单独查看','Isolate'],
+  rearScreen:['翻折屏','Rear screen'],tilt:['翻屏','Tilt'],foldDisplay:['合上屏幕','Close screen'],tiltDisplay:['翻起屏幕','Tilt screen'],
+  ring:['对焦环','Focus ring'],manual:['手动对焦','Manual focus'],automatic:['自动对焦','Autofocus'],
   benchNote:['镜片移出仅作结构演示','Virtual separation for study'],
   component:['单件','Part'],partsLabel:['单独查看部件','Isolate component'],
   offline:['离线查看','Offline view'],sourcefile:['Blender 源文件','Blender source']
@@ -378,6 +380,7 @@ function stopViewer() {
   $('canvases').replaceChildren()
   $('assembly').hidden=true
   $('bench').hidden=true
+  $('mechanism').hidden=true
   $('lift').replaceChildren()
   for(const el of $('assembly').children)el.disabled=false
   $('frame').hidden=false
@@ -448,12 +451,57 @@ function glassChoices(menu,assembly){
   for(const p of assembly.parts)if(/^E\d/.test(p.key))pieces.append(new Option(p[lang],p.key))
   menu.append(sets,pieces)
 }
+function motionControl(position){
+  const control=db.objects[id].assembly.motion
+  const tilt=control.type==='tilt', max=control.angle_deg||100
+  const p=Math.round(max*position)
+  $('controlRange').value=p
+  $('controlRange').setAttribute('aria-valuetext',tilt?p+'°':p===0?tr('manual'):p===100?tr('automatic'):p+'%')
+  $('mechanism').querySelector('label').textContent=tilt?(control.stops_deg.includes(p)?tr('tilt'):p+'°'):tr('ring')
+  buttonState($('rest'),p===0)
+  buttonState($('moved'),p===max)
+  buttonState($('notch'),tilt&&p===control.stops_deg[1])
+}
+function drive(position,final){
+  if(!renderer||$('mechanism').hidden||exchange)return
+  renderer.movePart(position,final)
+  motionControl(position)
+}
+$('rest').onclick=()=>drive(0,true)
+$('moved').onclick=()=>drive(1,true)
+$('notch').onclick=()=>{
+  const m=db.objects[id].assembly.motion
+  drive(m.stops_deg[1]/m.angle_deg,true)
+}
+$('controlRange').oninput=e=>drive(e.target.valueAsNumber/Number(e.target.max),false)
+$('controlRange').onchange=e=>drive(e.target.valueAsNumber/Number(e.target.max),true)
+$('controlRange').onpointercancel=$('controlRange').onchange
 function markPart(){
   const mode=renderer.part
   for(const key of ['kit','spread'])buttonState($(key),mode===key)
   const onRail=mode==='train'||mode.startsWith('train:')
   buttonState($('ground'),mode==='ground'||mode==='film'||onRail)
   $('bench').hidden=!onRail
+  const mechanism=db.objects[id].assembly.motion
+  $('mechanism').hidden=!mechanism||mode!=='kit'
+  if(!$('mechanism').hidden){
+    const tilt=mechanism.type==='tilt'
+    const name=tr(tilt?'rearScreen':'ring')
+    $('mechanism').classList.toggle('tilt',tilt)
+    $('mechanism').setAttribute('aria-label',name)
+    $('controlRange').max=mechanism.angle_deg||100
+    describe($('controlRange'),name)
+    $('rest').textContent=tilt?'0°':'MF'
+    $('moved').textContent=tilt?mechanism.angle_deg+'°':'AF'
+    $('notch').hidden=!tilt
+    if(tilt){
+      $('notch').textContent=mechanism.stops_deg[1]+'°'
+      describe($('notch'),tr('tiltDisplay')+' '+$('notch').textContent)
+    }
+    describe($('rest'),tilt?tr('foldDisplay'):tr('manual'))
+    describe($('moved'),tilt?tr('tiltDisplay')+' '+$('moved').textContent:tr('automatic'))
+    motionControl(renderer.position)
+  }
   if(onRail){
     $('lift').value=mode.slice(6)
     $('seat').disabled=!$('lift').value
@@ -614,9 +662,11 @@ async function load3d(file) {
     const initial=!parts?'kit':obj.assembly.kind==='optics'&&['train','section'].includes(view)?view:
         obj.assembly.film_door?.open_views.includes(view)?'film':obj.assembly.open_views?.includes(view)?
         (view==='ground'?'ground':'spread'):view==='separated'?'spread':'kit'
+    const control=obj.assembly?.motion
+    const amount=control?.type==='tilt'?(control.views[view]||0)/control.angle_deg:view===control?.view?1:0
     const orbit=await window.cameraOrbit(canvas,raw,byId[id].type==='lens',()=>{
       if(run===generation){setFrame(slide);status(tr('glfail'))}
-    },obj.assembly,initial)
+    },obj.assembly,initial,amount)
     if(run!==generation){orbit.destroy();return}
     renderer=orbit
     partControls()
@@ -704,7 +754,7 @@ surface.addEventListener('wheel',e=>{
   adjust(Math.exp(-Math.max(-120,Math.min(120,e.deltaY))*.003),position(e))
 },{passive:false})
 $stage.onkeydown=e=>{
-  if(e.target.closest('select'))return
+  if(e.target.closest('input,select'))return
   if(e.key==='+'||e.key==='=')adjust(1.2)
   else if(e.key==='-')adjust(1/1.2)
   else if(e.key==='0')$('center').click()

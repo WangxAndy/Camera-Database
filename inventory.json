@@ -1,6 +1,6 @@
 {
   "schema_version": 5,
-  "revision": "0.5.0",
+  "revision": "0.6.0",
   "source": "https://github.com/WangxAndy/Camera-Database",
   "author": "WangxAndy",
   "license": "CC-BY-SA-4.0",
@@ -2166,11 +2166,15 @@
       "medium": "film",
       "film": "120",
       "category": "6×6 superwide",
-      "variant": null,
+      "variant": "Zeiss Biogon 38 mm ƒ/4.5",
       "references": [
         {
           "title": "Catalogue or chronology",
           "url": "https://emulsive.org/reviews/camera-reviews/hasselblad-camera-reviews/the-hasselblad-v-system-master-guide-overview"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://filmphotograph.com/hasselblad-supreme-wide-angle-1954"
         }
       ],
       "status": "research"
@@ -2394,6 +2398,43 @@
       "status": "research"
     },
     {
+      "id": "zeiss-sonnar-135-35-early",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Sonnar 135 mm ƒ/3.5",
+      "year": 1955,
+      "date_kind": "introduced",
+      "mount": "Hasselblad 1600F/1000F",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.marcocavina.com/articoli_fotografici/Hasselblad_first_lenses/00_pag.htm"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/List_of_lenses_for_Hasselblad_cameras"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.hasselbladhistorical.eu/HW/HWPre57Lenses.aspx"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.hasselbladhistorical.eu/HW/HWPre57ZLds.aspx"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://thelensdb.com/lenses/carl-zeiss-sonnar-135mm-f35"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "zeiss-sonnar-250-56-early",
       "type": "lens",
       "brand": "Zeiss",
@@ -2480,11 +2521,15 @@
       "medium": "film",
       "film": "120",
       "category": "6×6 superwide",
-      "variant": null,
+      "variant": "Zeiss Biogon 38 mm ƒ/4.5",
       "references": [
         {
           "title": "Catalogue or chronology",
           "url": "https://emulsive.org/reviews/camera-reviews/hasselblad-camera-reviews/the-hasselblad-v-system-master-guide-overview"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
         }
       ],
       "status": "research"
@@ -2747,6 +2792,35 @@
       ],
       "status": "available",
       "revision": "0.4.0"
+    },
+    {
+      "id": "zeiss-sonnar-c-250-56",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Sonnar C 250 mm ƒ/5.6",
+      "year": 1957,
+      "date_kind": "introduced",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/articles/the-hasselblad-v-system-master-guide-c-and-c-t-star-lenses"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://kamerastore.com/en-us/products/hasselblad-250mm-f5-6-sonnar-c-t-hasselblad-v"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.marcocavina.com/articoli_fotografici/Hasselblad_first_lenses/00_pag.htm"
+        }
+      ],
+      "status": "research"
     },
     {
       "id": "leica-elmar-50-28-m",
@@ -3100,11 +3174,19 @@
       "medium": "film",
       "film": "120",
       "category": "6×6 superwide",
-      "variant": null,
+      "variant": "Zeiss Biogon C 38 mm ƒ/4.5 · later T*",
       "references": [
         {
           "title": "Catalogue or chronology",
           "url": "https://emulsive.org/reviews/camera-reviews/hasselblad-camera-reviews/the-hasselblad-v-system-master-guide-overview"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/articles/the-hasselblad-v-system-master-guide-c-and-c-t-star-lenses"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/List_of_lenses_for_Hasselblad_cameras"
         }
       ],
       "status": "research"
@@ -3441,6 +3523,31 @@
       "status": "research"
     },
     {
+      "id": "zeiss-tele-tessar-c-500-8",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Tele-Tessar C 500 mm ƒ/8",
+      "year": 1961,
+      "date_kind": "introduced",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/articles/the-hasselblad-v-system-master-guide-c-and-c-t-star-lenses"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.marcocavina.com/articoli_fotografici/Zeiss_Tele-Tessar_500mm/00_pag.htm"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "leica-summilux-35-14-i-m",
       "type": "lens",
       "brand": "Leica",
@@ -3745,7 +3852,7 @@
       "system": "Hasselblad",
       "model": "Distagon C 50 mm ƒ/4",
       "year": 1964,
-      "date_kind": "introduced",
+      "date_kind": "circa",
       "mount": "Hasselblad V",
       "medium": null,
       "film": null,
@@ -3763,6 +3870,43 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://emulsive.org/articles/the-hasselblad-v-system-master-guide-c-and-c-t-star-lenses"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-s-planar-c-120-56",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "S-Planar C 120 mm ƒ/5.6",
+      "year": 1964,
+      "date_kind": "circa",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/articles/the-hasselblad-v-system-master-guide-c-and-c-t-star-lenses"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://kamerastore.com/en-us/products/hasselblad-120mm-f5-6-s-planar-hasselblad-v-1"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://8camera.com/stories/hasselblad-v-lenses-guide"
         }
       ],
       "status": "research"
@@ -4514,6 +4658,76 @@
       "status": "research"
     },
     {
+      "id": "zeiss-distagon-c-40-4",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Distagon C 40 mm ƒ/4",
+      "year": 1967,
+      "date_kind": "circa",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/articles/the-hasselblad-v-system-master-guide-c-and-c-t-star-lenses"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/distagon-40mm-f4/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.35mm.org/lens/zeiss-carl-zeiss-distagon-c-40mm-f-4"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://8camera.com/stories/hasselblad-v-lenses-guide"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-uv-sonnar-c-105-43",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "UV-Sonnar C 105 mm ƒ/4.3",
+      "year": 1967,
+      "date_kind": "documented",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/articles/the-hasselblad-v-system-master-guide-c-and-c-t-star-lenses"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://filmphotograph.com/carl-zeiss-uv-sonnar-105mm-1967"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://8camera.com/stories/hasselblad-v-lenses-guide"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "leica-m4",
       "type": "camera",
       "brand": "Leica",
@@ -4576,6 +4790,72 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://sl66.rolleigraphy.eu/sl66lenses.php"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "hasselblad-500el-hec",
+      "type": "camera",
+      "brand": "Hasselblad",
+      "system": "Hasselblad",
+      "model": "Hasselblad Electric Camera (HEC)",
+      "year": 1968,
+      "date_kind": "documented",
+      "mount": "Hasselblad V",
+      "medium": "film",
+      "film": "70 mm",
+      "category": "Metric / specialist",
+      "variant": "500EL · Apollo 8 / 11",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.hasselblad.com/about/history/hasselblad-in-space/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11-hass.html"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.nasa.gov/history/astronaut-still-photography-during-apollo/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.dpreview.com/news/hasselblad-re-issues-1969-press-release-on-moon-landing-cameras/"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-s-planar-c-135-56",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "S-Planar C 135 mm ƒ/5.6",
+      "year": 1968,
+      "date_kind": "circa",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "Bellows",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/articles/the-hasselblad-v-system-master-guide-c-and-c-t-star-lenses"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/s-planar-135mm-f56/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://8camera.com/stories/hasselblad-v-lenses-guide"
         }
       ],
       "status": "research"
@@ -4764,6 +5044,105 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://sl66.rolleigraphy.eu/sl66lenses.php"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "hasselblad-500el-hdc",
+      "type": "camera",
+      "brand": "Hasselblad",
+      "system": "Hasselblad",
+      "model": "Hasselblad 500EL Data Camera (HDC)",
+      "year": 1969,
+      "date_kind": "documented",
+      "mount": "Hasselblad V",
+      "medium": "film",
+      "film": "70 mm",
+      "category": "Metric / specialist",
+      "variant": "Apollo 11 · Réseau plate · Biogon 60 mm",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.hasselblad.com/about/history/hasselblad-in-space/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11-hass.html"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.nasa.gov/history/astronaut-still-photography-during-apollo/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.dpreview.com/news/hasselblad-re-issues-1969-press-release-on-moon-landing-cameras/"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-biogon-c-60-56",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Biogon C 60 mm ƒ/5.6",
+      "year": 1969,
+      "date_kind": "documented",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "Apollo 11 · 500EL Data Camera",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.hasselblad.com/about/history/hasselblad-in-space/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11-hass.html"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/List_of_lenses_for_Hasselblad_cameras"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-planar-c-100-35",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Planar C 100 mm ƒ/3.5",
+      "year": 1969,
+      "date_kind": "circa",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/articles/the-hasselblad-v-system-master-guide-c-and-c-t-star-lenses"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/planar-100mm-f35/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://kamerastore.com/en-us/products/hasselblad-100mm-f3-5-planar-c-hasselblad-v"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://8camera.com/stories/hasselblad-v-lenses-guide"
         }
       ],
       "status": "research"
@@ -5454,6 +5833,35 @@
       "status": "research"
     },
     {
+      "id": "zeiss-sonnar-superachromat-c-250-56",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Sonnar-Superachromat C 250 mm ƒ/5.6",
+      "year": 1972,
+      "date_kind": "introduced",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/articles/the-hasselblad-v-system-master-guide-c-and-c-t-star-lenses"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.zeiss.com/corporate/en/about-zeiss/past/history/technological-milestones/camera-and-cine-lenses.html"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://8camera.com/stories/hasselblad-v-lenses-guide"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "leica-elcan-50-2-m",
       "type": "lens",
       "brand": "Leica",
@@ -5655,6 +6063,31 @@
       "status": "research"
     },
     {
+      "id": "zeiss-distagon-c-t-40-4",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Distagon C T* 40 mm ƒ/4",
+      "year": 1973,
+      "date_kind": "circa",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/distagon-40mm-f4/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/articles/the-hasselblad-v-system-master-guide-c-and-c-t-star-lenses"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "zeiss-distagon-c-t-50-4",
       "type": "lens",
       "brand": "Zeiss",
@@ -5686,7 +6119,7 @@
       "system": "Hasselblad",
       "model": "F-Distagon C T* 30 mm ƒ/3.5",
       "year": 1973,
-      "date_kind": "introduced",
+      "date_kind": "circa",
       "mount": "Hasselblad V",
       "medium": null,
       "film": null,
@@ -5696,6 +6129,10 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://emulsive.org/articles/the-hasselblad-v-system-master-guide-c-and-c-t-star-lenses"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/f-distagon-30mm-f35/"
         }
       ],
       "status": "research"
@@ -5707,7 +6144,7 @@
       "system": "Hasselblad",
       "model": "Tele-Tessar C T* 350 mm ƒ/5.6",
       "year": 1973,
-      "date_kind": "introduced",
+      "date_kind": "circa",
       "mount": "Hasselblad V",
       "medium": null,
       "film": null,
@@ -5717,6 +6154,10 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://emulsive.org/articles/the-hasselblad-v-system-master-guide-c-and-c-t-star-lenses"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
         }
       ],
       "status": "research"
@@ -5826,6 +6267,106 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://klassik-cameras.de/Rollei_QBM_Zeiss_dt_old.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "hasselblad-mk-70",
+      "type": "camera",
+      "brand": "Hasselblad",
+      "system": "Hasselblad",
+      "model": "Hasselblad MK 70",
+      "year": 1974,
+      "date_kind": "production",
+      "mount": "Hasselblad V",
+      "medium": "film",
+      "film": "70 mm",
+      "category": "Metric / specialist",
+      "variant": "Photogrammetry · Planar 100 mm",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.leitz-auction.com/en/Hasselblad-MK70-outfit/AI-14-17986"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/planar-100mm-f35/"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-planar-c-t-100-35",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Planar C T* 100 mm ƒ/3.5",
+      "year": 1974,
+      "date_kind": "circa",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/planar-100mm-f35/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/articles/the-hasselblad-v-system-master-guide-c-and-c-t-star-lenses"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-planar-mk-100-35",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Planar MK 100 mm ƒ/3.5",
+      "year": 1974,
+      "date_kind": "documented",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "MK 70 · photogrammetry",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.leitz-auction.com/en/Hasselblad-MK70-outfit/AI-14-17986"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/planar-100mm-f35/"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-s-planar-c-t-135-56",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "S-Planar C T* 135 mm ƒ/5.6",
+      "year": 1974,
+      "date_kind": "circa",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "Bellows lens",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/s-planar-135mm-f56/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/articles/the-hasselblad-v-system-master-guide-c-and-c-t-star-lenses"
         }
       ],
       "status": "research"
@@ -6400,6 +6941,180 @@
       "status": "research"
     },
     {
+      "id": "schneider-kreuznach-variogon-c-140-280-56",
+      "type": "lens",
+      "brand": "Schneider-Kreuznach",
+      "system": "Hasselblad",
+      "model": "Variogon C 140–280 mm ƒ/5.6",
+      "year": 1977,
+      "date_kind": "circa",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://kamerastore.com/en-us/products/schneider-kreuznach-140-280mm-f5-6-variogon-c-1"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/variogon-140-280mm-f56/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "schneider-kreuznach-variogon-f-140-280-56",
+      "type": "lens",
+      "brand": "Schneider-Kreuznach",
+      "system": "Hasselblad",
+      "model": "Variogon F 140–280 mm ƒ/5.6",
+      "year": 1977,
+      "date_kind": "circa",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/variogon-140-280mm-f56/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://zonelightmeter.com/lenses/hasselblad-250mm-f4-f/"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-distagon-f-50-28",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Distagon F 50 mm ƒ/2.8",
+      "year": 1977,
+      "date_kind": "introduced",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/distagon-50mm-f28/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://zonelightmeter.com/lenses/hasselblad-250mm-f4-f/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-planar-f-110-2",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Planar F 110 mm ƒ/2",
+      "year": 1977,
+      "date_kind": "introduced",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.pebbleplace.com/reviews/medium_format/hasselblad_110mm_planar/index.html"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://zonelightmeter.com/lenses/hasselblad-250mm-f4-f/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-planar-f-80-28",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Planar F 80 mm ƒ/2.8",
+      "year": 1977,
+      "date_kind": "family",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://zonelightmeter.com/lenses/hasselblad-250mm-f4-f/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/cameras/hasselblad-2000fc/"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-sonnar-f-150-28",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Sonnar F 150 mm ƒ/2.8",
+      "year": 1977,
+      "date_kind": "introduced",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://kamerastore.com/en-int/products/hasselblad-150mm-f2-8-sonnar-t-f-20435-hasselblad-v-t157877"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://zonelightmeter.com/lenses/hasselblad-250mm-f4-f/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "leica-elmarit-r-90-28-ii",
       "type": "lens",
       "brand": "Leica",
@@ -6445,6 +7160,35 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://www.overgaard.dk/leica_lens_compendium.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-mirotar-f-1000-56",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Mirotar F 1000 mm ƒ/5.6",
+      "year": 1978,
+      "date_kind": "documented",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "Focal-plane shutter · mirror lens",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://zonelightmeter.com/lenses/hasselblad-250mm-f4-f/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/List_of_lenses_for_Hasselblad_cameras"
         }
       ],
       "status": "research"
@@ -6767,11 +7511,44 @@
       "medium": "film",
       "film": "120",
       "category": "6×6 superwide",
-      "variant": null,
+      "variant": "Zeiss Biogon 38 mm ƒ/4.5 · C T* / CF",
       "references": [
         {
           "title": "Catalogue or chronology",
           "url": "https://emulsive.org/reviews/camera-reviews/hasselblad-camera-reviews/the-hasselblad-v-system-master-guide-overview"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/reviews/camera-reviews/hasselblad-camera-reviews/the-hasselblad-v-system-master-guide-cf-cf-fle-and-ihi-lenses"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/List_of_lenses_for_Hasselblad_cameras"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-tele-tessar-f-250-4",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Tele-Tessar F 250 mm ƒ/4",
+      "year": 1980,
+      "date_kind": "announced",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "20478",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://zonelightmeter.com/lenses/hasselblad-250mm-f4-f/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
         }
       ],
       "status": "research"
@@ -7141,6 +7918,35 @@
       "status": "research"
     },
     {
+      "id": "zeiss-distagon-cf-fle-40-4",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Distagon CF FLE 40 mm ƒ/4",
+      "year": 1982,
+      "date_kind": "family",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/distagon-40mm-f4/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/reviews/camera-reviews/hasselblad-camera-reviews/the-hasselblad-v-system-master-guide-cf-cf-fle-and-ihi-lenses"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "zeiss-distagon-cf-50-4",
       "type": "lens",
       "brand": "Zeiss",
@@ -7166,6 +7972,122 @@
       "status": "research"
     },
     {
+      "id": "zeiss-f-distagon-cf-30-35",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "F-Distagon CF 30 mm ƒ/3.5",
+      "year": 1982,
+      "date_kind": "family",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "Diagonal fisheye",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/f-distagon-30mm-f35/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/reviews/camera-reviews/hasselblad-camera-reviews/the-hasselblad-v-system-master-guide-cf-cf-fle-and-ihi-lenses"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-makro-planar-cf-120-4",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Makro-Planar CF 120 mm ƒ/4",
+      "year": 1982,
+      "date_kind": "family",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/makro-planar-120mm-f4/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/reviews/camera-reviews/hasselblad-camera-reviews/the-hasselblad-v-system-master-guide-cf-cf-fle-and-ihi-lenses"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-makro-planar-cf-135-56",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Makro-Planar CF 135 mm ƒ/5.6",
+      "year": 1982,
+      "date_kind": "family",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "Bellows lens",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/s-planar-135mm-f56/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/reviews/camera-reviews/hasselblad-camera-reviews/the-hasselblad-v-system-master-guide-cf-cf-fle-and-ihi-lenses"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-planar-cf-100-35",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Planar CF 100 mm ƒ/3.5",
+      "year": 1982,
+      "date_kind": "family",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/planar-100mm-f35/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/reviews/camera-reviews/hasselblad-camera-reviews/the-hasselblad-v-system-master-guide-cf-cf-fle-and-ihi-lenses"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "zeiss-planar-cf-80-28",
       "type": "lens",
       "brand": "Zeiss",
@@ -7182,6 +8104,180 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://jacksonlauriecameras.com/lenses/zeiss-planar-80mm/"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-sonnar-cf-150-4",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Sonnar CF 150 mm ƒ/4",
+      "year": 1982,
+      "date_kind": "family",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/reviews/camera-reviews/hasselblad-camera-reviews/the-hasselblad-v-system-master-guide-cf-cf-fle-and-ihi-lenses"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://8camera.com/stories/hasselblad-v-lenses-guide"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-sonnar-cf-250-56",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Sonnar CF 250 mm ƒ/5.6",
+      "year": 1982,
+      "date_kind": "family",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/reviews/camera-reviews/hasselblad-camera-reviews/the-hasselblad-v-system-master-guide-cf-cf-fle-and-ihi-lenses"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://8camera.com/stories/hasselblad-v-lenses-guide"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-sonnar-superachromat-cf-250-56",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Sonnar Superachromat CF 250 mm ƒ/5.6",
+      "year": 1982,
+      "date_kind": "family",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/reviews/camera-reviews/hasselblad-camera-reviews/the-hasselblad-v-system-master-guide-cf-cf-fle-and-ihi-lenses"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://8camera.com/stories/hasselblad-v-lenses-guide"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-tele-apotessar-cf-500-8",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Tele-Apotessar CF 500 mm ƒ/8",
+      "year": 1982,
+      "date_kind": "circa",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/tele-apotessar-500mm-f8/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/reviews/camera-reviews/hasselblad-camera-reviews/the-hasselblad-v-system-master-guide-cf-cf-fle-and-ihi-lenses"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-tele-tessar-cf-350-56",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Tele-Tessar CF 350 mm ƒ/5.6",
+      "year": 1982,
+      "date_kind": "family",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/reviews/camera-reviews/hasselblad-camera-reviews/the-hasselblad-v-system-master-guide-cf-cf-fle-and-ihi-lenses"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://8camera.com/stories/hasselblad-v-lenses-guide"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-uv-sonnar-cf-105-43",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "UV-Sonnar CF 105 mm ƒ/4.3",
+      "year": 1982,
+      "date_kind": "family",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/reviews/camera-reviews/hasselblad-camera-reviews/the-hasselblad-v-system-master-guide-cf-cf-fle-and-ihi-lenses"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://8camera.com/stories/hasselblad-v-lenses-guide"
         }
       ],
       "status": "research"
@@ -7417,6 +8513,39 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://emulsive.org/reviews/camera-reviews/hasselblad-camera-reviews/the-hasselblad-v-system-master-guide-overview"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-f-distagon-ihi-24-35",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "F-Distagon IHI 24 mm ƒ/3.5",
+      "year": 1984,
+      "date_kind": "circa",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "Shutterless · ƒ/3.5–5.6",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.thefisheyelist.com/lens_mount/hasselblad/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://thelensdb.com/lenses/carl-zeiss-f-distagon-24mm-f35-cf-ihi-shutterless"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/reviews/camera-reviews/hasselblad-camera-reviews/the-hasselblad-v-system-master-guide-cf-cf-fle-and-ihi-lenses"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.thefisheyelist.com/lens/hasselblad-zeiss-f-distagon-ihi-cf-24mm-f3-5-5-6/"
         }
       ],
       "status": "research"
@@ -7681,6 +8810,31 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://sl66.rolleigraphy.eu/sl66lenses.php"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-tele-tessar-f-350-4",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Tele-Tessar F 350 mm ƒ/4 IF",
+      "year": 1985,
+      "date_kind": "documented",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/tele-tessar-350mm-f4/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
         }
       ],
       "status": "research"
@@ -7953,11 +9107,48 @@
       "medium": "film",
       "film": "120",
       "category": "6×6 superwide",
-      "variant": null,
+      "variant": "Zeiss Biogon CF 38 mm ƒ/4.5",
       "references": [
         {
           "title": "Catalogue or chronology",
           "url": "https://emulsive.org/reviews/camera-reviews/hasselblad-camera-reviews/the-hasselblad-v-system-master-guide-overview"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/reviews/camera-reviews/hasselblad-camera-reviews/the-hasselblad-v-system-master-guide-cf-cf-fle-and-ihi-lenses"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/List_of_lenses_for_Hasselblad_cameras"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "schneider-kreuznach-variogon-cf-140-280-56",
+      "type": "lens",
+      "brand": "Schneider-Kreuznach",
+      "system": "Hasselblad",
+      "model": "Variogon CF 140–280 mm ƒ/5.6",
+      "year": 1988,
+      "date_kind": "circa",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/variogon-140-280mm-f56/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/reviews/camera-reviews/hasselblad-camera-reviews/the-hasselblad-v-system-master-guide-cf-cf-fle-and-ihi-lenses"
         }
       ],
       "status": "research"
@@ -8139,6 +9330,35 @@
       "status": "research"
     },
     {
+      "id": "zeiss-sonnar-cf-180-4",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Sonnar CF 180 mm ƒ/4",
+      "year": 1990,
+      "date_kind": "circa",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/sonnar-180mm-f4/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/reviews/camera-reviews/hasselblad-camera-reviews/the-hasselblad-v-system-master-guide-cf-cf-fle-and-ihi-lenses"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://8camera.com/stories/hasselblad-v-lenses-guide"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "leica-elmarit-m-90-28",
       "type": "lens",
       "brand": "Leica",
@@ -8272,6 +9492,180 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://emulsive.org/reviews/camera-reviews/hasselblad-camera-reviews/the-hasselblad-v-system-master-guide-overview"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-distagon-fe-50-28",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Distagon FE 50 mm ƒ/2.8",
+      "year": 1991,
+      "date_kind": "family",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "F-TCC / FE · 205TCC databus",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/distagon-50mm-f28/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.photoethnography.com/ClassicCameras/Hasselblad200.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-planar-fe-110-2",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Planar FE 110 mm ƒ/2",
+      "year": 1991,
+      "date_kind": "family",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "F-TCC / FE · 205TCC databus",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.pebbleplace.com/reviews/medium_format/hasselblad_110mm_planar/index.html"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.photoethnography.com/ClassicCameras/Hasselblad200.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-planar-fe-80-28",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Planar FE 80 mm ƒ/2.8",
+      "year": 1991,
+      "date_kind": "family",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "F-TCC / FE · 205TCC databus",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/List_of_lenses_for_Hasselblad_cameras"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.photoethnography.com/ClassicCameras/Hasselblad200.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-sonnar-fe-150-28",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Sonnar FE 150 mm ƒ/2.8",
+      "year": 1991,
+      "date_kind": "family",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "F-TCC / FE · 205TCC databus",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.ephotozine.com/article/hasselblad-introduces-three-new-cfe-lenses-635"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.photoethnography.com/ClassicCameras/Hasselblad200.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-tele-tessar-fe-250-4",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Tele-Tessar FE 250 mm ƒ/4",
+      "year": 1991,
+      "date_kind": "family",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "F-TCC / FE · 205TCC databus",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.ephotozine.com/article/hasselblad-introduces-three-new-cfe-lenses-635"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.photoethnography.com/ClassicCameras/Hasselblad200.html"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-tele-tessar-fe-350-4",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Tele-Tessar FE 350 mm ƒ/4 IF",
+      "year": 1991,
+      "date_kind": "family",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "F-TCC / FE · 205TCC databus",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/tele-tessar-350mm-f4/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.photoethnography.com/ClassicCameras/Hasselblad200.html"
         }
       ],
       "status": "research"
@@ -8570,6 +9964,35 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://emulsive.org/reviews/camera-reviews/hasselblad-camera-reviews/the-hasselblad-v-system-master-guide-overview"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-planar-c-80-28-501",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Planar C 80 mm ƒ/2.8 (501C)",
+      "year": 1994,
+      "date_kind": "introduced",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "501C kit",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/reviews/camera-reviews/hasselblad-camera-reviews/the-hasselblad-v-system-master-guide-overview"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/reviews/camera-reviews/hasselblad-camera-reviews/the-hasselblad-v-system-master-guide-cf-cf-fle-and-ihi-lenses"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://8camera.com/stories/hasselblad-v-lenses-guide"
         }
       ],
       "status": "research"
@@ -9127,6 +10550,105 @@
       "status": "research"
     },
     {
+      "id": "rodenstock-apo-grandagon-35-45-arc",
+      "type": "lens",
+      "brand": "Rodenstock",
+      "system": "Hasselblad",
+      "model": "Apo-Grandagon 35 mm ƒ/4.5",
+      "year": 1997,
+      "date_kind": "family",
+      "mount": "Hasselblad ArcBody",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "27035",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.notice-facile.com/en/manual/1625026/hasselblad%2Barcbody"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.hasselbladhistorical.eu/PDF/HasManuals/Arcbody.pdf"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/reviews/camera-reviews/hasselblad-camera-reviews/the-hasselblad-v-system-master-guide-overview"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "rodenstock-apo-grandagon-45-45-arc",
+      "type": "lens",
+      "brand": "Rodenstock",
+      "system": "Hasselblad",
+      "model": "Apo-Grandagon 45 mm ƒ/4.5",
+      "year": 1997,
+      "date_kind": "family",
+      "mount": "Hasselblad ArcBody",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "27045",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.notice-facile.com/en/manual/1625026/hasselblad%2Barcbody"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.hasselbladhistorical.eu/PDF/HasManuals/Arcbody.pdf"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/reviews/camera-reviews/hasselblad-camera-reviews/the-hasselblad-v-system-master-guide-overview"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "rodenstock-grandagon-n-75-45-arc",
+      "type": "lens",
+      "brand": "Rodenstock",
+      "system": "Hasselblad",
+      "model": "Grandagon-N 75 mm ƒ/4.5",
+      "year": 1997,
+      "date_kind": "family",
+      "mount": "Hasselblad ArcBody",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "27075",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.notice-facile.com/en/manual/1625026/hasselblad%2Barcbody"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.hasselbladhistorical.eu/PDF/HasManuals/Arcbody.pdf"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://emulsive.org/reviews/camera-reviews/hasselblad-camera-reviews/the-hasselblad-v-system-master-guide-overview"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "zeiss-distagon-cb-60-35",
       "type": "lens",
       "brand": "Zeiss",
@@ -9437,6 +10959,114 @@
       "status": "research"
     },
     {
+      "id": "hasselblad-zoom-fe-60-120-48",
+      "type": "lens",
+      "brand": "Hasselblad",
+      "system": "Hasselblad",
+      "model": "Zoom FE 60–120 mm ƒ/4.8",
+      "year": 1998,
+      "date_kind": "circa",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "20583 · focal-plane shutter",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://kamerastore.com/en-eu/products/hasselblad-60-120mm-f4-8-tcc-fe-20583-hasselblad-v"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/hasselblad-fe-60-120mm-f48/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/variogon-140-280mm-f56/"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-distagon-cfe-fle-40-4",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Distagon CFE FLE 40 mm ƒ/4",
+      "year": 1998,
+      "date_kind": "family",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/distagon-40mm-f4/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-makro-planar-cb-120-4",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Makro-Planar CB 120 mm ƒ/4",
+      "year": 1998,
+      "date_kind": "circa",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/makro-planar-120mm-f4/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-makro-planar-cfi-120-4",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Makro-Planar CFi 120 mm ƒ/4",
+      "year": 1998,
+      "date_kind": "family",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/makro-planar-120mm-f4/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "zeiss-planar-cfe-80-28",
       "type": "lens",
       "brand": "Zeiss",
@@ -9453,6 +11083,114 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://jacksonlauriecameras.com/lenses/zeiss-planar-80mm/"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-planar-cfi-100-35",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Planar CFi 100 mm ƒ/3.5",
+      "year": 1998,
+      "date_kind": "family",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/planar-100mm-f35/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-sonnar-cfi-150-4",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Sonnar CFi 150 mm ƒ/4",
+      "year": 1998,
+      "date_kind": "family",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/List_of_lenses_for_Hasselblad_cameras"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://8camera.com/stories/hasselblad-v-lenses-guide"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-sonnar-cfi-180-4",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Sonnar CFi 180 mm ƒ/4",
+      "year": 1998,
+      "date_kind": "family",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/sonnar-180mm-f4/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-sonnar-cfi-250-56",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Sonnar CFi 250 mm ƒ/5.6",
+      "year": 1998,
+      "date_kind": "family",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/List_of_lenses_for_Hasselblad_cameras"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://8camera.com/stories/hasselblad-v-lenses-guide"
         }
       ],
       "status": "research"
@@ -9705,6 +11443,89 @@
       "status": "research"
     },
     {
+      "id": "zeiss-sonnar-superachromat-cfi-250-56",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Sonnar Superachromat CFi 250 mm ƒ/5.6",
+      "year": 1999,
+      "date_kind": "documented",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.photo.net/forums/topic/2997-cfi-250mm-f56-sa-superacrhromat/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-tele-superachromat-cfe-350-56",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Tele-Superachromat CFE 350 mm ƒ/5.6",
+      "year": 1999,
+      "date_kind": "documented",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.photo.net/forums/topic/1117-telesuperachromat-350-56-cfe/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/List_of_lenses_for_Hasselblad_cameras"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-tele-superachromat-fe-300-28",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Tele-Superachromat FE 300 mm ƒ/2.8 IF",
+      "year": 1999,
+      "date_kind": "documented",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "Telephoto Power Pack",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://device.report/m/85706237c362a5f04fc2baf52086682c4fbfa0b6e0e0bcd699d9f32efef600a2"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/tele-superachromat-300mm-f28/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "leica-c1",
       "type": "camera",
       "brand": "Leica",
@@ -9843,6 +11664,35 @@
       "status": "research"
     },
     {
+      "id": "zeiss-f-distagon-cfi-30-35",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "F-Distagon CFi 30 mm ƒ/3.5",
+      "year": 2000,
+      "date_kind": "circa",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "Diagonal fisheye",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.thefisheyelist.com/lens_manaufacterer/zeiss/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/f-distagon-30mm-f35/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "leica-digilux-zoom-2000",
       "type": "camera",
       "brand": "Leica",
@@ -9908,11 +11758,19 @@
       "medium": "film",
       "film": "120",
       "category": "6×6 superwide",
-      "variant": null,
+      "variant": "Zeiss Biogon CFi 38 mm ƒ/4.5",
       "references": [
         {
           "title": "Catalogue or chronology",
           "url": "https://emulsive.org/reviews/camera-reviews/hasselblad-camera-reviews/the-hasselblad-v-system-master-guide-overview"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/List_of_lenses_for_Hasselblad_cameras"
         }
       ],
       "status": "research"
@@ -9934,6 +11792,93 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://www.nocsensei.com/camera/tecnica/marco-cavina/marcocavina/i-carl-zeiss-distagon-60mm-per-hasselblad/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://en.wikipedia.org/wiki/List_of_lenses_for_Hasselblad_cameras"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-makro-planar-cfe-120-4",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Makro-Planar CFE 120 mm ƒ/4",
+      "year": 2001,
+      "date_kind": "announced",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.ephotozine.com/article/hasselblad-introduces-three-new-cfe-lenses-635"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/makro-planar-120mm-f4/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-sonnar-cfe-180-4",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Sonnar CFE 180 mm ƒ/4",
+      "year": 2001,
+      "date_kind": "announced",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.ephotozine.com/article/hasselblad-introduces-three-new-cfe-lenses-635"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/sonnar-180mm-f4/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "zeiss-sonnar-superachromat-cfe-250-56",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Sonnar Superachromat CFE 250 mm ƒ/5.6",
+      "year": 2001,
+      "date_kind": "announced",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.ephotozine.com/article/hasselblad-introduces-three-new-cfe-lenses-635"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
         },
         {
           "title": "Catalogue or chronology",
@@ -10369,6 +12314,35 @@
       "status": "research"
     },
     {
+      "id": "zeiss-distagon-cfe-if-40-4",
+      "type": "lens",
+      "brand": "Zeiss",
+      "system": "Hasselblad",
+      "model": "Distagon CFE IF 40 mm ƒ/4",
+      "year": 2003,
+      "date_kind": "circa",
+      "mount": "Hasselblad V",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "30 20039",
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.bhphotovideo.com/c/product/285511-REG/Hasselblad_3020039_40mm_f_4_CFE_IF.html"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://glassbodies.com/lenses/distagon-40mm-f4/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%A9%E8%A3%BD%E5%93%81%E4%B8%80%E8%A6%A7"
+        }
+      ],
+      "status": "research"
+    },
+    {
       "id": "leica-d-lux",
       "type": "camera",
       "brand": "Leica",
@@ -10452,6 +12426,39 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://www.hasselblad.com/h-system/lenses/"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "hasselblad-hc-300-45",
+      "type": "lens",
+      "brand": "Hasselblad",
+      "system": "Hasselblad",
+      "model": "HC 300 mm ƒ/4.5",
+      "year": 2004,
+      "date_kind": "introduced",
+      "mount": "Hasselblad H",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://thelensdb.com/systems/hasselblad-h"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.hasselblad.com/h-system/lenses/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://shuttermuse.com/complete-list-of-hasselblad-h-system-lenses-and-specifications/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.hasselblad.com/h-system/lenses/hc45-300mm/"
         }
       ],
       "status": "research"
@@ -11021,6 +13028,39 @@
         {
           "title": "Catalogue or chronology",
           "url": "https://www.imaging-resource.com/ir-archive/news-archive/sales-under-way-of-first-two-leica-lenses-designed-specifically-for-the-digital-slr-camera-2/"
+        }
+      ],
+      "status": "research"
+    },
+    {
+      "id": "hasselblad-hc-150-32-n",
+      "type": "lens",
+      "brand": "Hasselblad",
+      "system": "Hasselblad",
+      "model": "HC 150 mm ƒ/3.2 N",
+      "year": 2007,
+      "date_kind": "circa",
+      "mount": "Hasselblad H",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": null,
+      "references": [
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://thelensdb.com/systems/hasselblad-h"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.hasselblad.com/h-system/lenses/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://shige-art.net/en/hasselblad-hc150/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.leitz-auction.com/en/Hasselblad-HC-3.2-150mm-N/AI-28-33125"
         }
       ],
       "status": "research"
@@ -14387,11 +16427,60 @@
       "variant": null,
       "references": [
         {
+          "title": "Reference views",
+          "url": "https://www.fujiya-camera.co.jp/blog/detail/pro/20221225"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://dc.watch.impress.co.jp/docs/review/pview/1438218.html"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.thephoblographer.com/2022/10/04/slow-beautiful-hasselblad-x2d-100c-review/"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.thephoblographer.com/2022/10/10/your-most-beautiful-portraits-hasselblad-55mm-f2-5-lens-review/"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.hasselblad.com/x-system/lenses/xcd-55v/"
+        },
+        {
           "title": "Catalogue or chronology",
           "url": "https://www.hasselblad.com/press/press-releases/2022/hasselblad-launches-new-flagship-camera-and-three-all-new-lenses/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://cdn.hasselblad.com/f/77891/x/38effba8fe/x2d_100c_datasheet_en.pdf"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://cdn.hasselblad.com/manuals/X2D-100C-User-Manual/User_Manual/X2D_100C_User_Manual_v1_EN.pdf"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.hasselblad.com/x-system/x2d-100c/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.hasselblad.com/x-system/x2d-100c-faq/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://iso3200.org/blog/references/hasselblad-xcd-mount-lenses/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://surfaceandstop.com/mounts/hasselblad-xcd/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://store-eu.hasselblad.com/products/high-capacity-battery"
         }
       ],
-      "status": "research"
+      "status": "available",
+      "revision": "0.6.0"
     },
     {
       "id": "hasselblad-xcd-38v-25",
@@ -14426,14 +16515,47 @@
       "medium": null,
       "film": null,
       "category": "Photographic lens",
-      "variant": null,
+      "variant": "CP.HB.00000718.01 · XCD 2,5/55V · Ø72",
       "references": [
+        {
+          "title": "Reference views",
+          "url": "https://www.hasselblad.com/x-system/lenses/xcd-55v/"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://dc.watch.impress.co.jp/docs/review/pview/1438218.html"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.thephoblographer.com/2022/10/10/your-most-beautiful-portraits-hasselblad-55mm-f2-5-lens-review/"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.fujiya-camera.co.jp/blog/detail/pro/20221225"
+        },
         {
           "title": "Catalogue or chronology",
           "url": "https://www.hasselblad.com/press/press-releases/2022/hasselblad-launches-new-flagship-camera-and-three-all-new-lenses/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://cdn.hasselblad.com/f/77891/x/b93840f8a0/xcd_55v_lens_datasheet_en.pdf"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.hasselblad.com/x-system/xcd-lens-faq/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://iso3200.org/blog/references/hasselblad-xcd-mount-lenses/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://surfaceandstop.com/mounts/hasselblad-xcd/"
         }
       ],
-      "status": "research"
+      "status": "available",
+      "revision": "0.6.0"
     },
     {
       "id": "hasselblad-xcd-90v-25",
@@ -15294,252 +17416,26 @@
       "status": "research"
     },
     {
-      "id": "hasselblad-hc-150-32-n",
+      "id": "zeiss-f-distagon-cf-ihi-24-35",
       "type": "lens",
-      "brand": "Hasselblad",
+      "brand": "Zeiss",
       "system": "Hasselblad",
-      "model": "HC 150 mm ƒ/3.2 N",
+      "model": "F-Distagon CF IHI 24 mm ƒ/3.5",
       "year": null,
       "date_kind": "unknown",
-      "mount": "Hasselblad H",
+      "mount": "Hasselblad V",
       "medium": null,
       "film": null,
       "category": "Photographic lens",
-      "variant": null,
+      "variant": "Leaf shutter · ƒ/3.5–22",
       "references": [
         {
           "title": "Catalogue or chronology",
-          "url": "https://thelensdb.com/systems/hasselblad-h"
+          "url": "https://emulsive.org/reviews/camera-reviews/hasselblad-camera-reviews/the-hasselblad-v-system-master-guide-cf-cf-fle-and-ihi-lenses"
         },
         {
           "title": "Catalogue or chronology",
-          "url": "https://www.hasselblad.com/h-system/lenses/"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "hasselblad-hc-300-45",
-      "type": "lens",
-      "brand": "Hasselblad",
-      "system": "Hasselblad",
-      "model": "HC 300 mm ƒ/4.5",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Hasselblad H",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://thelensdb.com/systems/hasselblad-h"
-        },
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://www.hasselblad.com/h-system/lenses/"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "zeiss-distagon-c-40-4",
-      "type": "lens",
-      "brand": "Zeiss",
-      "system": "Hasselblad",
-      "model": "Distagon C 40 mm ƒ/4",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Hasselblad V",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://emulsive.org/articles/the-hasselblad-v-system-master-guide-c-and-c-t-star-lenses"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "zeiss-planar-c-100-35",
-      "type": "lens",
-      "brand": "Zeiss",
-      "system": "Hasselblad",
-      "model": "Planar C 100 mm ƒ/3.5",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Hasselblad V",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://emulsive.org/articles/the-hasselblad-v-system-master-guide-c-and-c-t-star-lenses"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "zeiss-s-planar-c-120-56",
-      "type": "lens",
-      "brand": "Zeiss",
-      "system": "Hasselblad",
-      "model": "S-Planar C 120 mm ƒ/5.6",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Hasselblad V",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://emulsive.org/articles/the-hasselblad-v-system-master-guide-c-and-c-t-star-lenses"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "zeiss-s-planar-c-135-56",
-      "type": "lens",
-      "brand": "Zeiss",
-      "system": "Hasselblad",
-      "model": "S-Planar C 135 mm ƒ/5.6",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Hasselblad V",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://emulsive.org/articles/the-hasselblad-v-system-master-guide-c-and-c-t-star-lenses"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "zeiss-sonnar-135-35-early",
-      "type": "lens",
-      "brand": "Zeiss",
-      "system": "Hasselblad",
-      "model": "Sonnar 135 mm ƒ/3.5",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Hasselblad 1600F/1000F",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://www.marcocavina.com/articoli_fotografici/Hasselblad_first_lenses/00_pag.htm"
-        },
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://en.wikipedia.org/wiki/List_of_lenses_for_Hasselblad_cameras"
-        },
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://www.hasselbladhistorical.eu/HW/HWPre57Lenses.aspx"
-        },
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://www.hasselbladhistorical.eu/HW/HWPre57ZLds.aspx"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "zeiss-sonnar-c-250-56",
-      "type": "lens",
-      "brand": "Zeiss",
-      "system": "Hasselblad",
-      "model": "Sonnar C 250 mm ƒ/5.6",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Hasselblad V",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://emulsive.org/articles/the-hasselblad-v-system-master-guide-c-and-c-t-star-lenses"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "zeiss-sonnar-superachromat-c-250-56",
-      "type": "lens",
-      "brand": "Zeiss",
-      "system": "Hasselblad",
-      "model": "Sonnar-Superachromat C 250 mm ƒ/5.6",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Hasselblad V",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://emulsive.org/articles/the-hasselblad-v-system-master-guide-c-and-c-t-star-lenses"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "zeiss-tele-tessar-c-500-8",
-      "type": "lens",
-      "brand": "Zeiss",
-      "system": "Hasselblad",
-      "model": "Tele-Tessar C 500 mm ƒ/8",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Hasselblad V",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://emulsive.org/articles/the-hasselblad-v-system-master-guide-c-and-c-t-star-lenses"
-        }
-      ],
-      "status": "research"
-    },
-    {
-      "id": "zeiss-uv-sonnar-c-105-43",
-      "type": "lens",
-      "brand": "Zeiss",
-      "system": "Hasselblad",
-      "model": "UV-Sonnar C 105 mm ƒ/4.3",
-      "year": null,
-      "date_kind": "unknown",
-      "mount": "Hasselblad V",
-      "medium": null,
-      "film": null,
-      "category": "Photographic lens",
-      "variant": null,
-      "references": [
-        {
-          "title": "Catalogue or chronology",
-          "url": "https://emulsive.org/articles/the-hasselblad-v-system-master-guide-c-and-c-t-star-lenses"
+          "url": "https://www.thefisheyelist.com/lens_mount/hasselblad/"
         }
       ],
       "status": "research"

@@ -44,7 +44,7 @@ The flange centre is the origin. The optical axis faces +Z in Blender and +Y in 
 
 ## Credit · 署名
 
-[Zeiss Sonnar C 150 mm ƒ/4](https://github.com/WangxAndy/Camera-Database/tree/v0.5.0/lenses/zeiss-sonnar-c-150-4), WangxAndy, Camera Database, asset v0.4.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Zeiss Sonnar C 150 mm ƒ/4](https://github.com/WangxAndy/Camera-Database/tree/v0.6.0/lenses/zeiss-sonnar-c-150-4), WangxAndy, Camera Database, asset v0.4.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

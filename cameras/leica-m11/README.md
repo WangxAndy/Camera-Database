@@ -75,7 +75,7 @@ The camera files include **Leica APO-Summicron-M 35 mm ƒ/2 ASPH.**. In **View 3
 
 ## Credit · 署名
 
-[Leica M11](https://github.com/WangxAndy/Camera-Database/tree/v0.5.0/cameras/leica-m11), WangxAndy, Camera Database, asset v0.5.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Leica M11](https://github.com/WangxAndy/Camera-Database/tree/v0.6.0/cameras/leica-m11), WangxAndy, Camera Database, asset v0.5.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

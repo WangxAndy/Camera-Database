@@ -6,22 +6,25 @@ hasselblad-mk-80,camera,Hasselblad,Hasselblad,Hasselblad MK 80,1943,production,H
 hasselblad-ska5,camera,Hasselblad,Hasselblad,Hasselblad SKa5,1943,production,Historical fitting,film,,Aerial / specialist,,research
 hasselblad-1600f,camera,Hasselblad,Hasselblad,Hasselblad 1600F,1948,announced,Hasselblad 1600F/1000F,film,120,6×6 SLR,,available
 hasselblad-1000f,camera,Hasselblad,Hasselblad,Hasselblad 1000F,1952,production,Hasselblad 1600F/1000F,film,120,6×6 SLR,,research
-hasselblad-swa,camera,Hasselblad,Hasselblad,Hasselblad SWA,1954,production,Fixed,film,120,6×6 superwide,,research
-hasselblad-sw,camera,Hasselblad,Hasselblad,Hasselblad SW,1956,production,Fixed,film,120,6×6 superwide,,research
+hasselblad-swa,camera,Hasselblad,Hasselblad,Hasselblad SWA,1954,production,Fixed,film,120,6×6 superwide,Zeiss Biogon 38 mm ƒ/4.5,research
+hasselblad-sw,camera,Hasselblad,Hasselblad,Hasselblad SW,1956,production,Fixed,film,120,6×6 superwide,Zeiss Biogon 38 mm ƒ/4.5,research
 hasselblad-500c,camera,Hasselblad,Hasselblad,Hasselblad 500C,1957,introduced,Hasselblad V,film,120,6×6 SLR,,research
-hasselblad-swc,camera,Hasselblad,Hasselblad,Hasselblad SWC,1959,production,Fixed,film,120,6×6 superwide,,research
+hasselblad-swc,camera,Hasselblad,Hasselblad,Hasselblad SWC,1959,production,Fixed,film,120,6×6 superwide,Zeiss Biogon C 38 mm ƒ/4.5 · later T*,research
 hasselblad-500el,camera,Hasselblad,Hasselblad,Hasselblad 500EL,1965,introduced,Hasselblad V,film,120,6×6 SLR,,research
+hasselblad-500el-hec,camera,Hasselblad,Hasselblad,Hasselblad Electric Camera (HEC),1968,documented,Hasselblad V,film,70 mm,Metric / specialist,500EL · Apollo 8 / 11,research
+hasselblad-500el-hdc,camera,Hasselblad,Hasselblad,Hasselblad 500EL Data Camera (HDC),1969,documented,Hasselblad V,film,70 mm,Metric / specialist,Apollo 11 · Réseau plate · Biogon 60 mm,research
 hasselblad-500cm,camera,Hasselblad,Hasselblad,Hasselblad 500C/M,1970,introduced,Hasselblad V,film,120,6×6 SLR,,available
 hasselblad-500elm,camera,Hasselblad,Hasselblad,Hasselblad 500EL/M,1970,production,Hasselblad V,film,120,6×6 SLR,,research
+hasselblad-mk-70,camera,Hasselblad,Hasselblad,Hasselblad MK 70,1974,production,Hasselblad V,film,70 mm,Metric / specialist,Photogrammetry · Planar 100 mm,research
 hasselblad-2000fc,camera,Hasselblad,Hasselblad,Hasselblad 2000FC,1977,production,Hasselblad V,film,120,6×6 SLR,,research
-hasselblad-swcm,camera,Hasselblad,Hasselblad,Hasselblad SWC/M,1980,production,Fixed,film,120,6×6 superwide,,research
+hasselblad-swcm,camera,Hasselblad,Hasselblad,Hasselblad SWC/M,1980,production,Fixed,film,120,6×6 superwide,Zeiss Biogon 38 mm ƒ/4.5 · C T* / CF,research
 hasselblad-2000fcm,camera,Hasselblad,Hasselblad,Hasselblad 2000FC/M,1981,production,Hasselblad V,film,120,6×6 SLR,,research
 hasselblad-2000fcw,camera,Hasselblad,Hasselblad,Hasselblad 2000FCW,1984,production,Hasselblad V,film,120,6×6 SLR,,research
 hasselblad-500elx,camera,Hasselblad,Hasselblad,Hasselblad 500ELX,1984,production,Hasselblad V,film,120,6×6 SLR,,research
 hasselblad-2003fcw,camera,Hasselblad,Hasselblad,Hasselblad 2003FCW,1988,production,Hasselblad V,film,120,6×6 SLR,,research
 hasselblad-503cx,camera,Hasselblad,Hasselblad,Hasselblad 503CX,1988,production,Hasselblad V,film,120,6×6 SLR,,research
 hasselblad-553elx,camera,Hasselblad,Hasselblad,Hasselblad 553ELX,1988,production,Hasselblad V,film,120,6×6 SLR,,research
-hasselblad-903-swc,camera,Hasselblad,Hasselblad,Hasselblad 903 SWC,1988,production,Fixed,film,120,6×6 superwide,,research
+hasselblad-903-swc,camera,Hasselblad,Hasselblad,Hasselblad 903 SWC,1988,production,Fixed,film,120,6×6 superwide,Zeiss Biogon CF 38 mm ƒ/4.5,research
 hasselblad-500-classic,camera,Hasselblad,Hasselblad,Hasselblad 500 Classic,1989,production,Hasselblad V,film,120,6×6 SLR,,research
 hasselblad-205tcc,camera,Hasselblad,Hasselblad,Hasselblad 205TCC,1991,production,Hasselblad V,film,120,6×6 SLR,,research
 hasselblad-201f,camera,Hasselblad,Hasselblad,Hasselblad 201F,1994,production,Hasselblad V,film,120,6×6 SLR,,research
@@ -36,7 +39,7 @@ hasselblad-arcbody,camera,Hasselblad,Hasselblad,Hasselblad ArcBody,1997,producti
 hasselblad-202fa,camera,Hasselblad,Hasselblad,Hasselblad 202FA,1998,production,Hasselblad V,film,120,6×6 SLR,,research
 hasselblad-555eld,camera,Hasselblad,Hasselblad,Hasselblad 555ELD,1998,production,Hasselblad V,film,120,6×6 SLR,,research
 hasselblad-xpan,camera,Hasselblad,Hasselblad,Hasselblad XPan,1998,introduced,Hasselblad XPan,film,135,Panoramic rangefinder,,available
-hasselblad-905-swc,camera,Hasselblad,Hasselblad,Hasselblad 905 SWC,2001,production,Fixed,film,120,6×6 superwide,,research
+hasselblad-905-swc,camera,Hasselblad,Hasselblad,Hasselblad 905 SWC,2001,production,Fixed,film,120,6×6 superwide,Zeiss Biogon CFi 38 mm ƒ/4.5,research
 hasselblad-h1,camera,Hasselblad,Hasselblad,Hasselblad H1,2002,introduced,Hasselblad H,modular,120 / 220,Modular 645 SLR,,research
 hasselblad-xpan-ii,camera,Hasselblad,Hasselblad,Hasselblad XPan II,2003,introduced,Hasselblad XPan,film,135,Panoramic rangefinder,,research
 hasselblad-h1d,camera,Hasselblad,Hasselblad,Hasselblad H1D,2004,introduced,Hasselblad H,digital,,Digital SLR,,research
@@ -56,7 +59,7 @@ hasselblad-h6d-400c-ms,camera,Hasselblad,Hasselblad,Hasselblad H6D-400c MS,2018,
 hasselblad-907x-special,camera,Hasselblad,Hasselblad,Hasselblad 907X Special Edition,2019,announced,Hasselblad X,digital,,Digital mirrorless,,research
 hasselblad-x1d-ii-50c,camera,Hasselblad,Hasselblad,Hasselblad X1D II 50C,2019,introduced,Hasselblad X,digital,,Digital mirrorless,,research
 hasselblad-907x-50c,camera,Hasselblad,Hasselblad,Hasselblad 907X 50C,2020,introduced,Hasselblad X,digital,,Digital mirrorless,,research
-hasselblad-x2d-100c,camera,Hasselblad,Hasselblad,Hasselblad X2D 100C,2022,introduced,Hasselblad X,digital,,Digital mirrorless,,research
+hasselblad-x2d-100c,camera,Hasselblad,Hasselblad,Hasselblad X2D 100C,2022,introduced,Hasselblad X,digital,,Digital mirrorless,,available
 hasselblad-907x-cfv-100c,camera,Hasselblad,Hasselblad,Hasselblad 907X & CFV 100C,2024,introduced,Hasselblad X,digital,,Digital mirrorless,,research
 hasselblad-x2d-ii-100c,camera,Hasselblad,Hasselblad,Hasselblad X2D II 100C,2025,introduced,Hasselblad X,digital,,Digital mirrorless,,research
 kodak-ektar-254-56-hasselblad,lens,Hasselblad,Kodak,Ektar 254 mm ƒ/5.6,1948,prototype,Hasselblad 1600F/1000F,,,Photographic lens,Early 10 inch specimen · EI 0002,research
@@ -66,44 +69,109 @@ kodak-ektar-80-28-hasselblad,lens,Hasselblad,Kodak,Ektar 80 mm ƒ/2.8,1949,docum
 zeiss-sonnar-250-4-early,lens,Hasselblad,Zeiss,Sonnar 250 mm ƒ/4,1951,documented,Hasselblad 1600F/1000F,,,Photographic lens,,research
 zeiss-tessar-80-28-early,lens,Hasselblad,Zeiss,Tessar 80 mm ƒ/2.8,1953,circa,Hasselblad 1600F/1000F,,,Photographic lens,,research
 zeiss-distagon-60-56-early,lens,Hasselblad,Zeiss,Distagon 60 mm ƒ/5.6,1954,introduced,Hasselblad 1600F/1000F,,,Photographic lens,Zeiss 10 41 02,research
+zeiss-sonnar-135-35-early,lens,Hasselblad,Zeiss,Sonnar 135 mm ƒ/3.5,1955,introduced,Hasselblad 1600F/1000F,,,Photographic lens,,research
 zeiss-sonnar-250-56-early,lens,Hasselblad,Zeiss,Sonnar 250 mm ƒ/5.6,1955,introduced,Hasselblad 1600F/1000F,,,Photographic lens,,research
 zeiss-distagon-c-60-56,lens,Hasselblad,Zeiss,Distagon C 60 mm ƒ/5.6,1957,introduced,Hasselblad V,,,Photographic lens,10 41 11,research
 zeiss-planar-c-80-28,lens,Hasselblad,Zeiss,Planar C 80 mm ƒ/2.8,1957,introduced,Hasselblad V,,,Photographic lens,10 20 19 · six elements,research
 zeiss-sonnar-c-150-4,lens,Hasselblad,Zeiss,Sonnar C 150 mm ƒ/4,1957,introduced,Hasselblad V,,,Photographic lens,Satin chrome · B50,available
+zeiss-sonnar-c-250-56,lens,Hasselblad,Zeiss,Sonnar C 250 mm ƒ/5.6,1957,introduced,Hasselblad V,,,Photographic lens,,research
 zeiss-distagon-c-60-4,lens,Hasselblad,Zeiss,Distagon C 60 mm ƒ/4,1961,production,Hasselblad V,,,Photographic lens,10 41 34 · 1961 production · listed 1961–63,research
+zeiss-tele-tessar-c-500-8,lens,Hasselblad,Zeiss,Tele-Tessar C 500 mm ƒ/8,1961,introduced,Hasselblad V,,,Photographic lens,,research
 zeiss-planar-c-80-28-ii,lens,Hasselblad,Zeiss,Planar C 80 mm ƒ/2.8 (7 elements),1962,production,Hasselblad V,,,Photographic lens,10 20 76 · seven elements,research
-zeiss-distagon-c-50-4,lens,Hasselblad,Zeiss,Distagon C 50 mm ƒ/4,1964,introduced,Hasselblad V,,,Photographic lens,,research
+zeiss-distagon-c-50-4,lens,Hasselblad,Zeiss,Distagon C 50 mm ƒ/4,1964,circa,Hasselblad V,,,Photographic lens,,research
+zeiss-s-planar-c-120-56,lens,Hasselblad,Zeiss,S-Planar C 120 mm ƒ/5.6,1964,circa,Hasselblad V,,,Photographic lens,,research
+zeiss-distagon-c-40-4,lens,Hasselblad,Zeiss,Distagon C 40 mm ƒ/4,1967,circa,Hasselblad V,,,Photographic lens,,research
+zeiss-uv-sonnar-c-105-43,lens,Hasselblad,Zeiss,UV-Sonnar C 105 mm ƒ/4.3,1967,documented,Hasselblad V,,,Photographic lens,,research
+zeiss-s-planar-c-135-56,lens,Hasselblad,Zeiss,S-Planar C 135 mm ƒ/5.6,1968,circa,Hasselblad V,,,Photographic lens,Bellows,research
+zeiss-biogon-c-60-56,lens,Hasselblad,Zeiss,Biogon C 60 mm ƒ/5.6,1969,documented,Hasselblad V,,,Photographic lens,Apollo 11 · 500EL Data Camera,research
+zeiss-planar-c-100-35,lens,Hasselblad,Zeiss,Planar C 100 mm ƒ/3.5,1969,circa,Hasselblad V,,,Photographic lens,,research
 zeiss-planar-c-t-80-28,lens,Hasselblad,Zeiss,Planar C T* 80 mm ƒ/2.8,1972,circa,Hasselblad V,,,Photographic lens,10 20 76 · black T*,available
 zeiss-planar-c-t-80-28-chrome,lens,Hasselblad,Zeiss,Planar C T* 80 mm ƒ/2.8 (chrome),1972,production,Hasselblad V,,,Photographic lens,10 20 76 · chrome with T*,research
+zeiss-sonnar-superachromat-c-250-56,lens,Hasselblad,Zeiss,Sonnar-Superachromat C 250 mm ƒ/5.6,1972,introduced,Hasselblad V,,,Photographic lens,,research
+zeiss-distagon-c-t-40-4,lens,Hasselblad,Zeiss,Distagon C T* 40 mm ƒ/4,1973,circa,Hasselblad V,,,Photographic lens,,research
 zeiss-distagon-c-t-50-4,lens,Hasselblad,Zeiss,Distagon C T* 50 mm ƒ/4,1973,circa,Hasselblad V,,,Photographic lens,Series VIII,research
-zeiss-f-distagon-c-30-35,lens,Hasselblad,Zeiss,F-Distagon C T* 30 mm ƒ/3.5,1973,introduced,Hasselblad V,,,Photographic lens,,research
-zeiss-tele-tessar-c-350-56,lens,Hasselblad,Zeiss,Tele-Tessar C T* 350 mm ƒ/5.6,1973,introduced,Hasselblad V,,,Photographic lens,,research
+zeiss-f-distagon-c-30-35,lens,Hasselblad,Zeiss,F-Distagon C T* 30 mm ƒ/3.5,1973,circa,Hasselblad V,,,Photographic lens,,research
+zeiss-tele-tessar-c-350-56,lens,Hasselblad,Zeiss,Tele-Tessar C T* 350 mm ƒ/5.6,1973,circa,Hasselblad V,,,Photographic lens,,research
+zeiss-planar-c-t-100-35,lens,Hasselblad,Zeiss,Planar C T* 100 mm ƒ/3.5,1974,circa,Hasselblad V,,,Photographic lens,,research
+zeiss-planar-mk-100-35,lens,Hasselblad,Zeiss,Planar MK 100 mm ƒ/3.5,1974,documented,Hasselblad V,,,Photographic lens,MK 70 · photogrammetry,research
+zeiss-s-planar-c-t-135-56,lens,Hasselblad,Zeiss,S-Planar C T* 135 mm ƒ/5.6,1974,circa,Hasselblad V,,,Photographic lens,Bellows lens,research
 zeiss-distagon-c-60-35,lens,Hasselblad,Zeiss,Distagon C T* 60 mm ƒ/3.5,1975,introduced,Hasselblad V,,,Photographic lens,10 48 52,research
+schneider-kreuznach-variogon-c-140-280-56,lens,Hasselblad,Schneider-Kreuznach,Variogon C 140–280 mm ƒ/5.6,1977,circa,Hasselblad V,,,Photographic lens,,research
+schneider-kreuznach-variogon-f-140-280-56,lens,Hasselblad,Schneider-Kreuznach,Variogon F 140–280 mm ƒ/5.6,1977,circa,Hasselblad V,,,Photographic lens,,research
+zeiss-distagon-f-50-28,lens,Hasselblad,Zeiss,Distagon F 50 mm ƒ/2.8,1977,introduced,Hasselblad V,,,Photographic lens,,research
+zeiss-planar-f-110-2,lens,Hasselblad,Zeiss,Planar F 110 mm ƒ/2,1977,introduced,Hasselblad V,,,Photographic lens,,research
+zeiss-planar-f-80-28,lens,Hasselblad,Zeiss,Planar F 80 mm ƒ/2.8,1977,family,Hasselblad V,,,Photographic lens,,research
+zeiss-sonnar-f-150-28,lens,Hasselblad,Zeiss,Sonnar F 150 mm ƒ/2.8,1977,introduced,Hasselblad V,,,Photographic lens,,research
+zeiss-mirotar-f-1000-56,lens,Hasselblad,Zeiss,Mirotar F 1000 mm ƒ/5.6,1978,documented,Hasselblad V,,,Photographic lens,Focal-plane shutter · mirror lens,research
+zeiss-tele-tessar-f-250-4,lens,Hasselblad,Zeiss,Tele-Tessar F 250 mm ƒ/4,1980,announced,Hasselblad V,,,Photographic lens,20478,research
 zeiss-distagon-cf-60-35,lens,Hasselblad,Zeiss,Distagon CF 60 mm ƒ/3.5,1982,introduced,Hasselblad V,,,Photographic lens,10 48 69,research
+zeiss-distagon-cf-fle-40-4,lens,Hasselblad,Zeiss,Distagon CF FLE 40 mm ƒ/4,1982,family,Hasselblad V,,,Photographic lens,,research
 zeiss-distagon-cf-50-4,lens,Hasselblad,Zeiss,Distagon CF T* 50 mm ƒ/4,1982,introduced,Hasselblad V,,,Photographic lens,B60,research
+zeiss-f-distagon-cf-30-35,lens,Hasselblad,Zeiss,F-Distagon CF 30 mm ƒ/3.5,1982,family,Hasselblad V,,,Photographic lens,Diagonal fisheye,research
+zeiss-makro-planar-cf-120-4,lens,Hasselblad,Zeiss,Makro-Planar CF 120 mm ƒ/4,1982,family,Hasselblad V,,,Photographic lens,,research
+zeiss-makro-planar-cf-135-56,lens,Hasselblad,Zeiss,Makro-Planar CF 135 mm ƒ/5.6,1982,family,Hasselblad V,,,Photographic lens,Bellows lens,research
+zeiss-planar-cf-100-35,lens,Hasselblad,Zeiss,Planar CF 100 mm ƒ/3.5,1982,family,Hasselblad V,,,Photographic lens,,research
 zeiss-planar-cf-80-28,lens,Hasselblad,Zeiss,Planar CF 80 mm ƒ/2.8,1982,introduced,Hasselblad V,,,Photographic lens,,research
+zeiss-sonnar-cf-150-4,lens,Hasselblad,Zeiss,Sonnar CF 150 mm ƒ/4,1982,family,Hasselblad V,,,Photographic lens,,research
+zeiss-sonnar-cf-250-56,lens,Hasselblad,Zeiss,Sonnar CF 250 mm ƒ/5.6,1982,family,Hasselblad V,,,Photographic lens,,research
+zeiss-sonnar-superachromat-cf-250-56,lens,Hasselblad,Zeiss,Sonnar Superachromat CF 250 mm ƒ/5.6,1982,family,Hasselblad V,,,Photographic lens,,research
+zeiss-tele-apotessar-cf-500-8,lens,Hasselblad,Zeiss,Tele-Apotessar CF 500 mm ƒ/8,1982,circa,Hasselblad V,,,Photographic lens,,research
+zeiss-tele-tessar-cf-350-56,lens,Hasselblad,Zeiss,Tele-Tessar CF 350 mm ƒ/5.6,1982,family,Hasselblad V,,,Photographic lens,,research
+zeiss-uv-sonnar-cf-105-43,lens,Hasselblad,Zeiss,UV-Sonnar CF 105 mm ƒ/4.3,1982,family,Hasselblad V,,,Photographic lens,,research
+zeiss-f-distagon-ihi-24-35,lens,Hasselblad,Zeiss,F-Distagon IHI 24 mm ƒ/3.5,1984,circa,Hasselblad V,,,Photographic lens,Shutterless · ƒ/3.5–5.6,research
+zeiss-tele-tessar-f-350-4,lens,Hasselblad,Zeiss,Tele-Tessar F 350 mm ƒ/4 IF,1985,documented,Hasselblad V,,,Photographic lens,,research
+schneider-kreuznach-variogon-cf-140-280-56,lens,Hasselblad,Schneider-Kreuznach,Variogon CF 140–280 mm ƒ/5.6,1988,circa,Hasselblad V,,,Photographic lens,,research
 zeiss-distagon-cf-fle-50-4,lens,Hasselblad,Zeiss,Distagon CF FLE 50 mm ƒ/4,1989,introduced,Hasselblad V,,,Photographic lens,B60,research
+zeiss-sonnar-cf-180-4,lens,Hasselblad,Zeiss,Sonnar CF 180 mm ƒ/4,1990,circa,Hasselblad V,,,Photographic lens,,research
+zeiss-distagon-fe-50-28,lens,Hasselblad,Zeiss,Distagon FE 50 mm ƒ/2.8,1991,family,Hasselblad V,,,Photographic lens,F-TCC / FE · 205TCC databus,research
+zeiss-planar-fe-110-2,lens,Hasselblad,Zeiss,Planar FE 110 mm ƒ/2,1991,family,Hasselblad V,,,Photographic lens,F-TCC / FE · 205TCC databus,research
+zeiss-planar-fe-80-28,lens,Hasselblad,Zeiss,Planar FE 80 mm ƒ/2.8,1991,family,Hasselblad V,,,Photographic lens,F-TCC / FE · 205TCC databus,research
+zeiss-sonnar-fe-150-28,lens,Hasselblad,Zeiss,Sonnar FE 150 mm ƒ/2.8,1991,family,Hasselblad V,,,Photographic lens,F-TCC / FE · 205TCC databus,research
+zeiss-tele-tessar-fe-250-4,lens,Hasselblad,Zeiss,Tele-Tessar FE 250 mm ƒ/4,1991,family,Hasselblad V,,,Photographic lens,F-TCC / FE · 205TCC databus,research
+zeiss-tele-tessar-fe-350-4,lens,Hasselblad,Zeiss,Tele-Tessar FE 350 mm ƒ/4 IF,1991,family,Hasselblad V,,,Photographic lens,F-TCC / FE · 205TCC databus,research
+zeiss-planar-c-80-28-501,lens,Hasselblad,Zeiss,Planar C 80 mm ƒ/2.8 (501C),1994,introduced,Hasselblad V,,,Photographic lens,501C kit,research
+rodenstock-apo-grandagon-35-45-arc,lens,Hasselblad,Rodenstock,Apo-Grandagon 35 mm ƒ/4.5,1997,family,Hasselblad ArcBody,,,Photographic lens,27035,research
+rodenstock-apo-grandagon-45-45-arc,lens,Hasselblad,Rodenstock,Apo-Grandagon 45 mm ƒ/4.5,1997,family,Hasselblad ArcBody,,,Photographic lens,27045,research
+rodenstock-grandagon-n-75-45-arc,lens,Hasselblad,Rodenstock,Grandagon-N 75 mm ƒ/4.5,1997,family,Hasselblad ArcBody,,,Photographic lens,27075,research
 zeiss-distagon-cb-60-35,lens,Hasselblad,Zeiss,Distagon CB 60 mm ƒ/3.5,1997,introduced,Hasselblad V,,,Photographic lens,10 49 40,research
 zeiss-planar-cb-80-28,lens,Hasselblad,Zeiss,Planar CB 80 mm ƒ/2.8,1997,introduced,Hasselblad V,,,Photographic lens,Six elements,research
 zeiss-tessar-cb-160-48,lens,Hasselblad,Zeiss,Tessar CB 160 mm ƒ/4.8,1997,introduced,Hasselblad V,,,Photographic lens,,research
 hasselblad-xpan-45-4,lens,Hasselblad,Hasselblad,XPan 45 mm ƒ/4,1998,introduced,Hasselblad XPan,,,Photographic lens,,available
 hasselblad-xpan-90-4,lens,Hasselblad,Hasselblad,XPan 90 mm ƒ/4,1998,introduced,Hasselblad XPan,,,Photographic lens,,research
+hasselblad-zoom-fe-60-120-48,lens,Hasselblad,Hasselblad,Zoom FE 60–120 mm ƒ/4.8,1998,circa,Hasselblad V,,,Photographic lens,20583 · focal-plane shutter,research
+zeiss-distagon-cfe-fle-40-4,lens,Hasselblad,Zeiss,Distagon CFE FLE 40 mm ƒ/4,1998,family,Hasselblad V,,,Photographic lens,,research
+zeiss-makro-planar-cb-120-4,lens,Hasselblad,Zeiss,Makro-Planar CB 120 mm ƒ/4,1998,circa,Hasselblad V,,,Photographic lens,,research
+zeiss-makro-planar-cfi-120-4,lens,Hasselblad,Zeiss,Makro-Planar CFi 120 mm ƒ/4,1998,family,Hasselblad V,,,Photographic lens,,research
 zeiss-planar-cfe-80-28,lens,Hasselblad,Zeiss,Planar CFE 80 mm ƒ/2.8,1998,introduced,Hasselblad V,,,Photographic lens,,research
+zeiss-planar-cfi-100-35,lens,Hasselblad,Zeiss,Planar CFi 100 mm ƒ/3.5,1998,family,Hasselblad V,,,Photographic lens,,research
+zeiss-sonnar-cfi-150-4,lens,Hasselblad,Zeiss,Sonnar CFi 150 mm ƒ/4,1998,family,Hasselblad V,,,Photographic lens,,research
+zeiss-sonnar-cfi-180-4,lens,Hasselblad,Zeiss,Sonnar CFi 180 mm ƒ/4,1998,family,Hasselblad V,,,Photographic lens,,research
+zeiss-sonnar-cfi-250-56,lens,Hasselblad,Zeiss,Sonnar CFi 250 mm ƒ/5.6,1998,family,Hasselblad V,,,Photographic lens,,research
 hasselblad-xpan-30-56,lens,Hasselblad,Hasselblad,XPan 30 mm ƒ/5.6,1999,announced,Hasselblad XPan,,,Photographic lens,,research
+zeiss-sonnar-superachromat-cfi-250-56,lens,Hasselblad,Zeiss,Sonnar Superachromat CFi 250 mm ƒ/5.6,1999,documented,Hasselblad V,,,Photographic lens,,research
+zeiss-tele-superachromat-cfe-350-56,lens,Hasselblad,Zeiss,Tele-Superachromat CFE 350 mm ƒ/5.6,1999,documented,Hasselblad V,,,Photographic lens,,research
+zeiss-tele-superachromat-fe-300-28,lens,Hasselblad,Zeiss,Tele-Superachromat FE 300 mm ƒ/2.8 IF,1999,documented,Hasselblad V,,,Photographic lens,Telephoto Power Pack,research
 zeiss-distagon-cfi-50-4,lens,Hasselblad,Zeiss,Distagon CFi FLE 50 mm ƒ/4,2000,introduced,Hasselblad V,,,Photographic lens,B60,research
+zeiss-f-distagon-cfi-30-35,lens,Hasselblad,Zeiss,F-Distagon CFi 30 mm ƒ/3.5,2000,circa,Hasselblad V,,,Photographic lens,Diagonal fisheye,research
 zeiss-distagon-cfi-60-35,lens,Hasselblad,Zeiss,Distagon CFi 60 mm ƒ/3.5,2001,introduced,Hasselblad V,,,Photographic lens,10 49 57,research
+zeiss-makro-planar-cfe-120-4,lens,Hasselblad,Zeiss,Makro-Planar CFE 120 mm ƒ/4,2001,announced,Hasselblad V,,,Photographic lens,,research
+zeiss-sonnar-cfe-180-4,lens,Hasselblad,Zeiss,Sonnar CFE 180 mm ƒ/4,2001,announced,Hasselblad V,,,Photographic lens,,research
+zeiss-sonnar-superachromat-cfe-250-56,lens,Hasselblad,Zeiss,Sonnar Superachromat CFE 250 mm ƒ/5.6,2001,announced,Hasselblad V,,,Photographic lens,,research
 hasselblad-hc-150-32,lens,Hasselblad,Hasselblad,HC 150 mm ƒ/3.2,2002,introduced,Hasselblad H,,,Photographic lens,,research
 hasselblad-hc-35-35,lens,Hasselblad,Hasselblad,HC 35 mm ƒ/3.5,2002,introduced,Hasselblad H,,,Photographic lens,,research
 hasselblad-hc-50-110,lens,Hasselblad,Hasselblad,HC 50–110 mm ƒ/3.5–4.5,2002,introduced,Hasselblad H,,,Photographic lens,,research
 hasselblad-hc-80-28,lens,Hasselblad,Hasselblad,HC 80 mm ƒ/2.8,2002,introduced,Hasselblad H,,,Photographic lens,,research
 hasselblad-hc-210-4,lens,Hasselblad,Hasselblad,HC 210 mm ƒ/4,2003,introduced,Hasselblad H,,,Photographic lens,,research
 hasselblad-hc-50-35,lens,Hasselblad,Hasselblad,HC 50 mm ƒ/3.5,2003,introduced,Hasselblad H,,,Photographic lens,,research
+zeiss-distagon-cfe-if-40-4,lens,Hasselblad,Zeiss,Distagon CFE IF 40 mm ƒ/4,2003,circa,Hasselblad V,,,Photographic lens,30 20039,research
 hasselblad-hc-100-22,lens,Hasselblad,Hasselblad,HC 100 mm ƒ/2.2,2004,introduced,Hasselblad H,,,Photographic lens,,research
+hasselblad-hc-300-45,lens,Hasselblad,Hasselblad,HC 300 mm ƒ/4.5,2004,introduced,Hasselblad H,,,Photographic lens,,research
 hasselblad-hc-macro-120-4,lens,Hasselblad,Hasselblad,HC Macro 120 mm ƒ/4,2004,introduced,Hasselblad H,,,Photographic lens,,research
 hasselblad-hcd-28-4,lens,Hasselblad,Hasselblad,HCD 28 mm ƒ/4,2006,introduced,Hasselblad H,,,Photographic lens,,research
 zeiss-distagon-zv-50-4,lens,Hasselblad,Zeiss,Distagon T* 50 mm ƒ/4 ZV,2006,announced,Hasselblad V,,,Photographic lens,,research
 zeiss-makro-planar-zv-120-4,lens,Hasselblad,Zeiss,Makro-Planar T* 120 mm ƒ/4 ZV,2006,announced,Hasselblad V,,,Photographic lens,,research
 zeiss-sonnar-zv-180-4,lens,Hasselblad,Zeiss,Sonnar T* 180 mm ƒ/4 ZV,2006,announced,Hasselblad V,,,Photographic lens,,research
+hasselblad-hc-150-32-n,lens,Hasselblad,Hasselblad,HC 150 mm ƒ/3.2 N,2007,circa,Hasselblad H,,,Photographic lens,,research
 hasselblad-hcd-35-90,lens,Hasselblad,Hasselblad,HCD 35–90 mm ƒ/4–5.6,2008,introduced,Hasselblad H,,,Photographic lens,,research
 hasselblad-hc-50-35-ii,lens,Hasselblad,Hasselblad,HC 50 mm ƒ/3.5 II,2010,introduced,Hasselblad H,,,Photographic lens,,research
 hasselblad-hc-macro-120-4-ii,lens,Hasselblad,Hasselblad,HC Macro 120 mm ƒ/4 II,2010,introduced,Hasselblad H,,,Photographic lens,,research
@@ -119,7 +187,7 @@ hasselblad-xcd-80-19,lens,Hasselblad,Hasselblad,XCD 80 mm ƒ/1.9,2018,announced,
 hasselblad-xcd-35-75-35-45,lens,Hasselblad,Hasselblad,XCD 35–75 mm ƒ/3.5–4.5,2019,announced,Hasselblad X,,,Photographic lens,,research
 hasselblad-xcd-45p-4,lens,Hasselblad,Hasselblad,XCD 45P ƒ/4,2020,introduced,Hasselblad X,,,Photographic lens,,research
 hasselblad-xcd-38v-25,lens,Hasselblad,Hasselblad,XCD 38V ƒ/2.5,2022,announced,Hasselblad X,,,Photographic lens,,research
-hasselblad-xcd-55v-25,lens,Hasselblad,Hasselblad,XCD 55V ƒ/2.5,2022,announced,Hasselblad X,,,Photographic lens,,research
+hasselblad-xcd-55v-25,lens,Hasselblad,Hasselblad,XCD 55V ƒ/2.5,2022,announced,Hasselblad X,,,Photographic lens,"CP.HB.00000718.01 · XCD 2,5/55V · Ø72",available
 hasselblad-xcd-90v-25,lens,Hasselblad,Hasselblad,XCD 90V ƒ/2.5,2022,announced,Hasselblad X,,,Photographic lens,,research
 hasselblad-xcd-28p-4,lens,Hasselblad,Hasselblad,XCD 28P ƒ/4,2023,introduced,Hasselblad X,,,Photographic lens,,research
 hasselblad-xcd-20-35e-32-45,lens,Hasselblad,Hasselblad,XCD 20–35E ƒ/3.2–4.5,2024,introduced,Hasselblad X,,,Photographic lens,,research
@@ -127,17 +195,7 @@ hasselblad-xcd-25v-25,lens,Hasselblad,Hasselblad,XCD 25V ƒ/2.5,2024,introduced,
 hasselblad-xcd-75p-34,lens,Hasselblad,Hasselblad,XCD 75P ƒ/3.4,2024,introduced,Hasselblad X,,,Photographic lens,,research
 hasselblad-xcd-35-100e-28-4,lens,Hasselblad,Hasselblad,XCD 35–100E ƒ/2.8–4,2025,introduced,Hasselblad X,,,Photographic lens,,research
 hasselblad-xcd-65e-17,lens,Hasselblad,Hasselblad,XCD 65E ƒ/1.7,2026,introduced,Hasselblad X,,,Photographic lens,,research
-hasselblad-hc-150-32-n,lens,Hasselblad,Hasselblad,HC 150 mm ƒ/3.2 N,,unknown,Hasselblad H,,,Photographic lens,,research
-hasselblad-hc-300-45,lens,Hasselblad,Hasselblad,HC 300 mm ƒ/4.5,,unknown,Hasselblad H,,,Photographic lens,,research
-zeiss-distagon-c-40-4,lens,Hasselblad,Zeiss,Distagon C 40 mm ƒ/4,,unknown,Hasselblad V,,,Photographic lens,,research
-zeiss-planar-c-100-35,lens,Hasselblad,Zeiss,Planar C 100 mm ƒ/3.5,,unknown,Hasselblad V,,,Photographic lens,,research
-zeiss-s-planar-c-120-56,lens,Hasselblad,Zeiss,S-Planar C 120 mm ƒ/5.6,,unknown,Hasselblad V,,,Photographic lens,,research
-zeiss-s-planar-c-135-56,lens,Hasselblad,Zeiss,S-Planar C 135 mm ƒ/5.6,,unknown,Hasselblad V,,,Photographic lens,,research
-zeiss-sonnar-135-35-early,lens,Hasselblad,Zeiss,Sonnar 135 mm ƒ/3.5,,unknown,Hasselblad 1600F/1000F,,,Photographic lens,,research
-zeiss-sonnar-c-250-56,lens,Hasselblad,Zeiss,Sonnar C 250 mm ƒ/5.6,,unknown,Hasselblad V,,,Photographic lens,,research
-zeiss-sonnar-superachromat-c-250-56,lens,Hasselblad,Zeiss,Sonnar-Superachromat C 250 mm ƒ/5.6,,unknown,Hasselblad V,,,Photographic lens,,research
-zeiss-tele-tessar-c-500-8,lens,Hasselblad,Zeiss,Tele-Tessar C 500 mm ƒ/8,,unknown,Hasselblad V,,,Photographic lens,,research
-zeiss-uv-sonnar-c-105-43,lens,Hasselblad,Zeiss,UV-Sonnar C 105 mm ƒ/4.3,,unknown,Hasselblad V,,,Photographic lens,,research
+zeiss-f-distagon-cf-ihi-24-35,lens,Hasselblad,Zeiss,F-Distagon CF IHI 24 mm ƒ/3.5,,unknown,Hasselblad V,,,Photographic lens,Leaf shutter · ƒ/3.5–22,research
 leica-ur,camera,Leica,Leica,Ur-Leica,1914,prototype,Fixed,film,135,35 mm viewfinder,1913–14,research
 leica-0-series,camera,Leica,Leica,Leica 0-Series,1923,prototype,Fixed,film,135,35 mm viewfinder,,research
 leica-i-a,camera,Leica,Leica,Leica I (Model A),1925,introduced,Fixed,film,135,35 mm viewfinder,,available

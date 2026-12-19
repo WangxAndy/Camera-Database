@@ -84,7 +84,7 @@ Each element has its own closed mesh. The drawing gives an approximate profile. 
 
 ## Credit · 署名
 
-[Leica APO-Summicron-M 35 mm ƒ/2 ASPH.](https://github.com/WangxAndy/Camera-Database/tree/v0.5.0/lenses/leica-apo-summicron-m-35-2-asph), WangxAndy, Camera Database, asset v0.5.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Leica APO-Summicron-M 35 mm ƒ/2 ASPH.](https://github.com/WangxAndy/Camera-Database/tree/v0.6.0/lenses/leica-apo-summicron-m-35-2-asph), WangxAndy, Camera Database, asset v0.5.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

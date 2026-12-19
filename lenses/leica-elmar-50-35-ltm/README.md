@@ -46,7 +46,7 @@ The flange centre is the origin. The optical axis faces +Z in Blender and +Y in 
 
 ## Credit · 署名
 
-[Leica Elmar 50 mm ƒ/3.5 (coupled)](https://github.com/WangxAndy/Camera-Database/tree/v0.5.0/lenses/leica-elmar-50-35-ltm), WangxAndy, Camera Database, asset v0.3.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
+[Leica Elmar 50 mm ƒ/3.5 (coupled)](https://github.com/WangxAndy/Camera-Database/tree/v0.6.0/lenses/leica-elmar-50-35-ltm), WangxAndy, Camera Database, asset v0.3.0, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [attribution](../../ATTRIBUTION.md).
 
 Photo-referenced reconstruction with AI-assisted Blender modelling. Dimensions, engraved details and finishes are approximate.
 

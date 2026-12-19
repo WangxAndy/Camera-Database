@@ -1,6 +1,6 @@
 {
   "schema_version": 5,
-  "revision": "0.5.0",
+  "revision": "0.6.0",
   "source": "https://github.com/WangxAndy/Camera-Database",
   "author": "WangxAndy",
   "license": "CC-BY-SA-4.0",
@@ -5544,6 +5544,903 @@
       "datum": "flange"
     },
     {
+      "id": "hasselblad-x2d-100c",
+      "type": "camera",
+      "brand": "Hasselblad",
+      "system": "Hasselblad",
+      "model": "Hasselblad X2D 100C",
+      "year": 2022,
+      "date_kind": "introduced",
+      "mount": "Hasselblad X",
+      "medium": "digital",
+      "film": null,
+      "category": "Digital mirrorless",
+      "variant": null,
+      "references": [
+        {
+          "title": "Reference views",
+          "url": "https://www.fujiya-camera.co.jp/blog/detail/pro/20221225"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://dc.watch.impress.co.jp/docs/review/pview/1438218.html"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.thephoblographer.com/2022/10/04/slow-beautiful-hasselblad-x2d-100c-review/"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.thephoblographer.com/2022/10/10/your-most-beautiful-portraits-hasselblad-55mm-f2-5-lens-review/"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.hasselblad.com/x-system/lenses/xcd-55v/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.hasselblad.com/press/press-releases/2022/hasselblad-launches-new-flagship-camera-and-three-all-new-lenses/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://cdn.hasselblad.com/f/77891/x/38effba8fe/x2d_100c_datasheet_en.pdf"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://cdn.hasselblad.com/manuals/X2D-100C-User-Manual/User_Manual/X2D_100C_User_Manual_v1_EN.pdf"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.hasselblad.com/x-system/x2d-100c/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.hasselblad.com/x-system/x2d-100c-faq/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://iso3200.org/blog/references/hasselblad-xcd-mount-lenses/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://surfaceandstop.com/mounts/hasselblad-xcd/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://store-eu.hasselblad.com/products/high-capacity-battery"
+        }
+      ],
+      "introduced": 2022,
+      "geometry": {
+        "kind": "photo-referenced reconstruction",
+        "source_blender": "5.2.5 LTS",
+        "parts": 753,
+        "triangles": 552919,
+        "xyz_bounds_mm": {
+          "min": [
+            -96.1,
+            -67.0,
+            -0.016
+          ],
+          "max": [
+            52.4,
+            62.6,
+            106.0
+          ],
+          "size": [
+            148.5,
+            129.6,
+            106.016
+          ]
+        }
+      },
+      "revision": "0.6.0",
+      "author": "WangxAndy",
+      "license": "CC-BY-SA-4.0",
+      "assets": [
+        {
+          "role": "source",
+          "path": "cameras/hasselblad-x2d-100c/hasselblad-x2d-100c.blend",
+          "bytes": 9972594,
+          "sha256": "5aa55ff706215da29dfd0bb7f4c21c4e0a8203e1287f8fb9dff465ad84307ada",
+          "up_axis": "Z",
+          "unit": "m"
+        },
+        {
+          "role": "exchange",
+          "path": "cameras/hasselblad-x2d-100c/hasselblad-x2d-100c.glb",
+          "bytes": 22739116,
+          "sha256": "0359173c5c76ddc6f9dfb4567a2d1957cd73c5534f81cbf734e906f082f3ca87",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "spatial",
+          "path": "cameras/hasselblad-x2d-100c/hasselblad-x2d-100c.usdz",
+          "bytes": 30905489,
+          "sha256": "a46b2abc6b04d7eaf9b1452d6468824f94fd55062abf5b3113ba681bd565f110",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-x2d-100c/front.jpg",
+          "bytes": 272440,
+          "sha256": "03a732cf4e88503fc0fba503ddf688bca2e83a984a6ef7294855d6eb57ad0003",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "front",
+          "title": "Front",
+          "title_zh": "正面"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-x2d-100c/head.jpg",
+          "bytes": 291256,
+          "sha256": "adf563989a16fe4162276eaf7eb06b4ec43856440d87ce8ca3e2e5ed6287bd5f",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "head",
+          "title": "Elevation",
+          "title_zh": "正视"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-x2d-100c/back.jpg",
+          "bytes": 235388,
+          "sha256": "c0b721448fb9b15f8d28e1128c58d244504bbb80c2c197cb4a8966e17e84ba0c",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "back",
+          "title": "Rear",
+          "title_zh": "背面"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-x2d-100c/tilt.jpg",
+          "bytes": 235339,
+          "sha256": "3246dce5f100d7f79289b32b319e05cbc29192f4b0881273f30b049a52cf1d33",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "tilt",
+          "title": "Display at 40°",
+          "title_zh": "翻折屏 40°"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-x2d-100c/raised.jpg",
+          "bytes": 238137,
+          "sha256": "25323d216d64cf6ca78efb254337d346f38a32bbf7c3cc45c044bb7fc1f0af45",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "raised",
+          "title": "Display at 70°",
+          "title_zh": "翻折屏 70°"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-x2d-100c/shutter.jpg",
+          "bytes": 298946,
+          "sha256": "a14f5e53f1f1c001b342efb5ac70aac4d5baefd0ecbc832494d78d742255ea69",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "shutter",
+          "title": "Shutter",
+          "title_zh": "快门"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-x2d-100c/crown.jpg",
+          "bytes": 222203,
+          "sha256": "ae7b7c1252d8a4a51f57c4a7ae137885baa2ae60c38457b95b0dc2fd750dc5fc",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "crown",
+          "title": "Top",
+          "title_zh": "机顶"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-x2d-100c/base.jpg",
+          "bytes": 195639,
+          "sha256": "334a4b1c61e10293102e56aee937f793c7ef1f40e049929deddbb564f4281dca",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "base",
+          "title": "Bottom",
+          "title_zh": "底部"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-x2d-100c/throat.jpg",
+          "bytes": 310694,
+          "sha256": "565d196c645ecf4f98d7c7f76aa199f271402bfee9943d669e68033a5edb0cfc",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "throat",
+          "title": "Body mount",
+          "title_zh": "机身卡口"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-x2d-100c/sensor.jpg",
+          "bytes": 295980,
+          "sha256": "838fce38b09b26a68a8c6c6a68324c3767c8badf2452437ad12632c3e0876eed",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "sensor",
+          "title": "Image sensor",
+          "title_zh": "传感器"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-x2d-100c/separated.jpg",
+          "bytes": 188939,
+          "sha256": "7e3dc559554c0db32966b732c395c6a49816819fe2ad795c410eb3c79e0f051b",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "separated",
+          "title": "Exploded view",
+          "title_zh": "分解视图"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-x2d-100c/screen.jpg",
+          "bytes": 256016,
+          "sha256": "25175eb90d08748a06202648a66cee88a9bc5aaeef16b1994b5f5567f3404d08",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "screen",
+          "title": "Rear controls",
+          "title_zh": "机背按键"
+        },
+        {
+          "role": "preview",
+          "path": "cameras/hasselblad-x2d-100c/pack.jpg",
+          "bytes": 197702,
+          "sha256": "b760db332a49f18875562a54f0db7ca0b9c3d48b75fd2194c3ff2733b8c8a02d",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "pack",
+          "title": "Battery grip",
+          "title_zh": "手柄电池"
+        }
+      ],
+      "description": "Tilt the rear screen to 40° or 70°, then isolate the body to see the mount and 43.8 × 32.9 mm sensor. The hinge, battery bay, screen graphics and inner fittings are illustrative.",
+      "description_zh": "将屏幕翻到 40° 或 70°，再单看机身，观察卡口与 43.8 × 32.9 毫米的传感器。转轴、电池仓、屏幕读数和内部结构按实物资料示意。",
+      "lens": "XCD 2,5/55V",
+      "nominal_body_width_mm": 148.5,
+      "focal_mm": null,
+      "aperture_max": null,
+      "specimen": 2022,
+      "assembly": {
+        "lens_id": "hasselblad-xcd-55v-25",
+        "blender_flange_mm": [
+          0,
+          0,
+          44.25
+        ],
+        "rotate_x_deg": 90,
+        "parts": [
+          {
+            "key": "Body",
+            "en": "Body",
+            "zh": "机身",
+            "offset_mm": [
+              0,
+              0,
+              0
+            ],
+            "nodes": 299,
+            "triangles": 208398
+          },
+          {
+            "key": "Lens",
+            "en": "Lens",
+            "zh": "镜头",
+            "offset_mm": [
+              0,
+              -75,
+              0
+            ],
+            "nodes": 360,
+            "triangles": 320215
+          },
+          {
+            "key": "Display",
+            "en": "Rear display",
+            "zh": "翻折屏",
+            "offset_mm": [
+              81,
+              55,
+              -76
+            ],
+            "rotation_deg": [
+              -19,
+              0,
+              154
+            ],
+            "nodes": 75,
+            "triangles": 18636
+          },
+          {
+            "key": "Battery",
+            "en": "Battery",
+            "zh": "电池",
+            "offset_mm": [
+              -23,
+              1,
+              -79
+            ],
+            "nodes": 19,
+            "triangles": 5670
+          }
+        ],
+        "motion": {
+          "type": "tilt",
+          "key": "Display",
+          "axis": "X",
+          "pivot_mm": [
+            0,
+            48.123,
+            66.585
+          ],
+          "angle_deg": 70,
+          "stops_deg": [
+            0,
+            40,
+            70
+          ],
+          "views": {
+            "tilt": 40,
+            "raised": 70
+          }
+        }
+      }
+    },
+    {
+      "id": "hasselblad-xcd-55v-25",
+      "type": "lens",
+      "brand": "Hasselblad",
+      "system": "Hasselblad",
+      "model": "XCD 55V ƒ/2.5",
+      "year": 2022,
+      "date_kind": "announced",
+      "mount": "Hasselblad X",
+      "medium": null,
+      "film": null,
+      "category": "Photographic lens",
+      "variant": "CP.HB.00000718.01 · XCD 2,5/55V · Ø72",
+      "references": [
+        {
+          "title": "Reference views",
+          "url": "https://www.hasselblad.com/x-system/lenses/xcd-55v/"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://dc.watch.impress.co.jp/docs/review/pview/1438218.html"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.thephoblographer.com/2022/10/10/your-most-beautiful-portraits-hasselblad-55mm-f2-5-lens-review/"
+        },
+        {
+          "title": "Reference views",
+          "url": "https://www.fujiya-camera.co.jp/blog/detail/pro/20221225"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.hasselblad.com/press/press-releases/2022/hasselblad-launches-new-flagship-camera-and-three-all-new-lenses/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://cdn.hasselblad.com/f/77891/x/b93840f8a0/xcd_55v_lens_datasheet_en.pdf"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://www.hasselblad.com/x-system/xcd-lens-faq/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://iso3200.org/blog/references/hasselblad-xcd-mount-lenses/"
+        },
+        {
+          "title": "Catalogue or chronology",
+          "url": "https://surfaceandstop.com/mounts/hasselblad-xcd/"
+        }
+      ],
+      "introduced": 2022,
+      "geometry": {
+        "kind": "photo-referenced reconstruction",
+        "source_blender": "5.2.5 LTS",
+        "parts": 360,
+        "triangles": 320215,
+        "xyz_bounds_mm": {
+          "min": [
+            -38.0,
+            -38.0,
+            -5.0
+          ],
+          "max": [
+            38.0,
+            38.0,
+            67.0
+          ],
+          "size": [
+            76.0,
+            76.0,
+            72.0
+          ]
+        }
+      },
+      "revision": "0.6.0",
+      "author": "WangxAndy",
+      "license": "CC-BY-SA-4.0",
+      "assets": [
+        {
+          "role": "source",
+          "path": "lenses/hasselblad-xcd-55v-25/hasselblad-xcd-55v-25.blend",
+          "bytes": 3787980,
+          "sha256": "4a1cf2666bee86231b9fd3a460fd89f7dcfbc892cb63ca615fbbf3ecb32afed3",
+          "up_axis": "Z",
+          "unit": "m"
+        },
+        {
+          "role": "exchange",
+          "path": "lenses/hasselblad-xcd-55v-25/hasselblad-xcd-55v-25.glb",
+          "bytes": 10518140,
+          "sha256": "b7e151e0213b74a679f7e1b32625b9fcbe3659d5920866300618eb6cb8345c25",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "spatial",
+          "path": "lenses/hasselblad-xcd-55v-25/hasselblad-xcd-55v-25.usdz",
+          "bytes": 15408324,
+          "sha256": "0706faa115cf89c08f8d08c814fa3ba57f038ce8a20580ed0b2c3f2c33be8955",
+          "up_axis": "Y",
+          "unit": "m"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/hasselblad-xcd-55v-25/front.jpg",
+          "bytes": 204408,
+          "sha256": "da75f32c109e7297b15d3689c1e8176f72fb5eb22223ce03c8a47560cc21d110",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "front",
+          "title": "Front",
+          "title_zh": "正面"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/hasselblad-xcd-55v-25/barrel.jpg",
+          "bytes": 238761,
+          "sha256": "71f4afea7da3cfb336a1d56122740f7b6e3e6442384707bef1806ca695aee7ed",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "barrel",
+          "title": "Barrel",
+          "title_zh": "镜筒"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/hasselblad-xcd-55v-25/clutch.jpg",
+          "bytes": 227095,
+          "sha256": "5bc7b38ab61d306734fedb00d5575f5038336af7f1564aefb2d137b6ff3ef76d",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "clutch",
+          "title": "Autofocus",
+          "title_zh": "自动对焦"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/hasselblad-xcd-55v-25/index.jpg",
+          "bytes": 281743,
+          "sha256": "7523a2221d0d842f2e16bec68a6ea6e88a51a6e57f7f15a6b424068d47aff217",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "index",
+          "title": "Focusing scale",
+          "title_zh": "对焦刻度"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/hasselblad-xcd-55v-25/train.jpg",
+          "bytes": 135600,
+          "sha256": "956720c665bc44d5d51013e95dc255f2cd1696705493f0765c8bb206b10d5b74",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "train",
+          "title": "Lens groups",
+          "title_zh": "光学分组"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/hasselblad-xcd-55v-25/section.jpg",
+          "bytes": 152548,
+          "sha256": "3f6f19f77cb6b36c28a2972d5df2d94648afe4e615e0177061e8eec84ad87b20",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "section",
+          "title": "Optical train",
+          "title_zh": "镜组"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/hasselblad-xcd-55v-25/separated.jpg",
+          "bytes": 207536,
+          "sha256": "af05443e87743b5b9101f3bed5d190c2aa3839385e91800baf22e19ac48f598b",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "separated",
+          "title": "Exploded view",
+          "title_zh": "分解视图"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/hasselblad-xcd-55v-25/mark.jpg",
+          "bytes": 242185,
+          "sha256": "2334ba22484880910e0483675c8bb2dda0f3834b16e6938d5e05ffa5779e7ba3",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "mark",
+          "title": "Engraving",
+          "title_zh": "铭刻"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/hasselblad-xcd-55v-25/crown.jpg",
+          "bytes": 162537,
+          "sha256": "8b6d8d0abe2c13dee5c6a64251898def53009529d3c9f7c5d167421697c3c4e3",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "crown",
+          "title": "Front element",
+          "title_zh": "前组"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/hasselblad-xcd-55v-25/base.jpg",
+          "bytes": 213525,
+          "sha256": "f4b5e1742503219202c16e39c07fb890a4f5308f52e4332fc6936730223a3643",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "base",
+          "title": "Rear fitting",
+          "title_zh": "后卡口"
+        },
+        {
+          "role": "preview",
+          "path": "lenses/hasselblad-xcd-55v-25/back.jpg",
+          "bytes": 189082,
+          "sha256": "dafe11b7f1a09af8b667a9425ce06afcffd1cc95475fbe1d77485caea340a5f8",
+          "pixels": [
+            1600,
+            1120
+          ],
+          "view": "back",
+          "title": "Rear quarter",
+          "title_zh": "背面斜视"
+        }
+      ],
+      "description": "Pull the wider ring toward the front of the lens to uncover distances in metres and feet. The 55V has nine elements in eight groups. The section, iris and ring travel are estimates based on drawings and photographs.",
+      "description_zh": "向镜头前端滑动宽对焦环，露出米和英尺两排刻度。55V 有八组九片玻璃。镜片轮廓、光圈外形和滑动距离按图纸与实物照片估算。",
+      "lens": null,
+      "nominal_body_width_mm": null,
+      "focal_mm": 55,
+      "aperture_max": 2.5,
+      "specimen": null,
+      "assembly": {
+        "kind": "optics",
+        "parts": [
+          {
+            "key": "Body",
+            "en": "Barrel",
+            "zh": "镜筒",
+            "offset_mm": [
+              -33,
+              0,
+              0
+            ],
+            "nodes": 298,
+            "triangles": 170429
+          },
+          {
+            "key": "Focus",
+            "en": "Focus ring",
+            "zh": "对焦环",
+            "offset_mm": [
+              -33,
+              0,
+              42
+            ],
+            "nodes": 1,
+            "triangles": 42560
+          },
+          {
+            "key": "Stop",
+            "en": "Diaphragm",
+            "zh": "光圈",
+            "offset_mm": [
+              33,
+              0,
+              23
+            ],
+            "nodes": 27,
+            "triangles": 15834
+          },
+          {
+            "key": "E01",
+            "en": "Element 1",
+            "zh": "第 1 片",
+            "offset_mm": [
+              33,
+              0,
+              54
+            ],
+            "nodes": 4,
+            "triangles": 10416
+          },
+          {
+            "key": "E02",
+            "en": "Element 2",
+            "zh": "第 2 片",
+            "offset_mm": [
+              33,
+              0,
+              48
+            ],
+            "nodes": 4,
+            "triangles": 10416
+          },
+          {
+            "key": "E03",
+            "en": "Element 3",
+            "zh": "第 3 片",
+            "offset_mm": [
+              33,
+              0,
+              42
+            ],
+            "nodes": 4,
+            "triangles": 10416
+          },
+          {
+            "key": "E04",
+            "en": "Element 4",
+            "zh": "第 4 片",
+            "offset_mm": [
+              33,
+              0,
+              36
+            ],
+            "nodes": 4,
+            "triangles": 10416
+          },
+          {
+            "key": "E05",
+            "en": "Element 5",
+            "zh": "第 5 片",
+            "offset_mm": [
+              33,
+              0,
+              30
+            ],
+            "nodes": 4,
+            "triangles": 10416
+          },
+          {
+            "key": "E06",
+            "en": "Element 6",
+            "zh": "第 6 片",
+            "offset_mm": [
+              33,
+              0,
+              17
+            ],
+            "nodes": 3,
+            "triangles": 9240
+          },
+          {
+            "key": "E07",
+            "en": "Element 7",
+            "zh": "第 7 片",
+            "offset_mm": [
+              33,
+              0,
+              17
+            ],
+            "nodes": 3,
+            "triangles": 9240
+          },
+          {
+            "key": "E08",
+            "en": "Element 8",
+            "zh": "第 8 片",
+            "offset_mm": [
+              33,
+              0,
+              10
+            ],
+            "nodes": 4,
+            "triangles": 10416
+          },
+          {
+            "key": "E09",
+            "en": "Element 9",
+            "zh": "第 9 片",
+            "offset_mm": [
+              33,
+              0,
+              3
+            ],
+            "nodes": 4,
+            "triangles": 10416
+          }
+        ],
+        "groups": [
+          [
+            "E01"
+          ],
+          [
+            "E02"
+          ],
+          [
+            "E03"
+          ],
+          [
+            "E04"
+          ],
+          [
+            "E05"
+          ],
+          [
+            "E06",
+            "E07"
+          ],
+          [
+            "E08"
+          ],
+          [
+            "E09"
+          ]
+        ],
+        "lift_mm": 50,
+        "section_gaps_mm": [
+          51,
+          45,
+          39,
+          33,
+          27,
+          14,
+          7,
+          0
+        ],
+        "diaphragm_gap_mm": 20,
+        "motion": {
+          "type": "clutch",
+          "key": "Focus",
+          "view": "clutch",
+          "offset_mm": [
+            0,
+            0,
+            -6.27
+          ]
+        },
+        "section_mm": [
+          43.788,
+          43.788,
+          67.0076
+        ],
+        "train_mm": [
+          43.788,
+          43.788,
+          118.0076
+        ],
+        "spread_mm": [
+          125.894,
+          75.9998,
+          122.1356
+        ],
+        "groups_mm": [
+          [
+            43.788,
+            43.788,
+            8.2576
+          ],
+          [
+            31.908,
+            31.908,
+            8.914
+          ],
+          [
+            26.968,
+            26.968,
+            3.494
+          ],
+          [
+            20.668,
+            20.668,
+            3.1397
+          ],
+          [
+            19.308,
+            19.308,
+            1.8732
+          ],
+          [
+            19.468,
+            19.468,
+            7.5041
+          ],
+          [
+            27.728,
+            27.728,
+            3.2413
+          ],
+          [
+            34.608,
+            34.608,
+            8.6403
+          ]
+        ],
+        "clutch_mm": [
+          0,
+          0,
+          -6.27
+        ]
+      },
+      "datum": "flange"
+    },
+    {
       "id": "leica-m11",
       "type": "camera",
       "brand": "Leica",
@@ -5942,6 +6839,9 @@
     "leica-m11": [
       "leica-apo-summicron-m-35-2-asph",
       "leica-summicron-m-50-2-iv"
+    ],
+    "hasselblad-x2d-100c": [
+      "hasselblad-xcd-55v-25"
     ]
   }
 }

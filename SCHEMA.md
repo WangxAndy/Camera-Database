@@ -1,6 +1,6 @@
 # Data guide · 数据说明
 
-Schema 5 · Edition v0.5.0. Files use UTF-8. CSV includes headers, JSON uses null for an unknown scalar and SQLite uses NULL. Stable IDs survive changes of display name, dates and revision.
+Schema 5 · Edition v0.6.0. Files use UTF-8. CSV includes headers, JSON uses null for an unknown scalar and SQLite uses NULL. Stable IDs survive changes of display name, dates and revision.
 
 ## Queries
 
@@ -93,6 +93,12 @@ For a lens with `assembly.kind = optics`, [elements.csv](elements.csv) and the S
 The original optical layout uses the saved node transforms with barrel and hood hidden. To display groups apart, move each one along the lens axis by `display_offset_mm` (JSON `section_gaps_mm`) and use `diaphragm_gap_mm` for the stop. The viewer then turns this assembly sideways about Blender Y by −90° and lifts a selected piece along +Z by `lift_mm`. These distances are layout aids. Reported `section_mm`, `train_mm` and `groups_mm` are extents in the original Blender axes. The complete exploded pose uses only the component table.
 
 隐藏镜筒与遮光罩后可按文件原位置查看。分组视图沿光轴增加组间距，再整体横放。移出的部分沿图面向上平移。分组间距、移出量和粘合面微小留缝仅供展示。原件的光学处方、玻璃牌号与镀膜参数均不能从本库推导。
+
+## Moving parts · 可动部件
+
+An optional `assembly.motion` in the JSON catalogue describes a demonstration from the assembled pose. Apply it only to nodes starting with `key` followed by two underscores. In a `clutch`, interpolate the Blender translation from zero to `offset_mm`. In a `tilt`, rotate about the X axis through `pivot_mm` from zero to `angle_deg`. The photographed positions correspond to `stops_deg`. A positive angle tilts the screen up. The separate exploded pose still uses the component table.
+
+用 `assembly.motion` 从整机原位演示运动。只操作以 `key` 加两个下划线开头的节点。对焦环按 `offset_mm` 平移，翻折屏绕穿过 `pivot_mm` 的 X 轴向上转动，单位为毫米和度。`stops_deg` 给出包含闭合位置的档位。分解图单独采用分件表的坐标。
 
 ## Film door
 

@@ -154,6 +154,23 @@ h1{font:500 clamp(35px,3.42vw,62px)/1.08 var(--serif);letter-spacing:-.042em;tex
   .short-door{font-size:11px}
 }
 .tools button{width:34px;height:36px}
+#mechanism{position:absolute;left:50%;bottom:max(68px,calc(env(safe-area-inset-bottom) + 76px));transform:translateX(-50%);
+  display:flex;align-items:center;gap:5px;white-space:nowrap;font:13px/1.35 var(--sans);
+  color:#fafaf4;border:1px solid #ffffff30;border-radius:6px;background:#1e1e1bd9;
+  max-width:calc(100% - 22px);backdrop-filter:blur(10px);padding:2px 4px 2px 14px}
+#mechanism label{padding-right:4px}
+#mechanism.tilt label{font-variant-numeric:tabular-nums;min-width:3.5em;text-align:center}
+#stage #mechanism.tilt button{min-width:36px;padding:0 5px}
+#mechanism.tilt input{min-width:36px}
+#mechanism.tilt button{order:1}
+@media(max-width:420px){
+  #mechanism.tilt label{min-width:2.3em;padding-right:0}
+  #mechanism.tilt{padding-left:5px}
+}
+#mechanism input{accent-color:#f1b370;touch-action:none;cursor:ew-resize;width:clamp(72px,15vw,132px);height:38px;margin:0}
+#stage #mechanism button{color:#dededb;min-width:42px;padding:0 7px;border-radius:4px;background:none;font-weight:600}
+#stage #mechanism button:hover{background:#51514c}
+#stage #mechanism button[aria-pressed="true"]{color:#2e2722;background:#f5f4e9}
 #bench{position:absolute;left:50%;bottom:max(68px,calc(env(safe-area-inset-bottom) + 76px));transform:translateX(-50%);display:flex;align-items:center;
   color:white;border-radius:5px;background:#1c1c19c9;backdrop-filter:blur(12px);border:1px solid #ffffff30;
   white-space:nowrap;font:13px/1.35 var(--sans);padding-left:14px;max-width:calc(100% - 20px)}
@@ -170,8 +187,9 @@ h1{font:500 clamp(35px,3.42vw,62px)/1.08 var(--serif);letter-spacing:-.042em;tex
   #stage #assembly.glass :is(button,#component){min-width:38px;padding:0 5px;font-size:12px}
   #stage #assembly.glass #component{min-width:60px;max-width:92px;padding-right:1px}
   #stage #assembly.glass button{flex:none}
+  #mechanism{bottom:calc(env(safe-area-inset-bottom) + 58px);font-size:12px;padding-left:10px;gap:3px}
   #bench{bottom:calc(env(safe-area-inset-bottom) + 58px);font-size:12px;padding-left:10px}
-  #stage.expanded #bench{bottom:calc(env(safe-area-inset-bottom) + 75px)}
+  #stage.expanded #mechanism,#stage.expanded #bench{bottom:calc(env(safe-area-inset-bottom) + 75px)}
 }
 @media(max-width:360px){
   #stage #assembly.glass :is(button,#component){font-size:11px;padding-left:3px;padding-right:3px;min-width:33px}
